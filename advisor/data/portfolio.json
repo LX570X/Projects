@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T07:45+00:00",
+ "updated": "2026-11-29T07:50+00:00",
  "note": "User holdings tracked by the advisor. Plan levels frozen at entry. Position size ~$66: alerts must say CONVERT (to USDT) or buy more - never \"sell/cash out\". Stocks start soon; add positions when user confirms purchases.",
  "cash": {
   "USDT": null,
@@ -539,11 +539,11 @@
   "why_it_matters": "On a day when every asset on the crypto board fell and four names confirmed trend breaks, the system produced no trade. That is the design: the BTC stop is a single daily close below a fixed level and that level was not touched, and the satellite trigger needed a qualifying name and there was none. Both outcomes were computed, not decided."
  },
  "book_signal_state": {
-  "as_of": "2026-11-28",
-  "for_the_user": "Nov-1 list: go-ahead stands; still waiting for 'done'. Dec-1 monthly list on Monday. No notification.",
-  "crypto": "BTC 59,418 (-3.8%), ETH 1,649 (-4.9%). The Thanksgiving bounce faded on Fri Nov 27 after the Deribit expiry and during US hours, while US stocks rallied (Nasdaq +2.3%). BTC ETFs -$389M Nov 27 (8th straight outflow day; November ~-$5.78B, a record); ETH ETFs -$69M (9th day). BTC, ETH and BNB moved SELL to HOLD only because RSI is oversold (26-28); trend and momentum are unchanged, so this is not a buy signal.",
-  "uae": "Friday Nov 27 (single-source closes): DFM +1.4% to ~6,575, its first close above the pre-war level; week ~+5.6%. ENBD 35.20 (+3.3%), DIB 9.83 (+0.4%; ~+27% this week), Emaar 13.46 (+2.0%), Aldar 8.98 (+1.8%). Several names are overbought (DIB RSI ~90). Not buyable until the user has a broker.",
-  "macro": "Fed hike on Dec 9 ~99% priced after core PCE 3.3% (highest since Nov 2023); 10Y ~4.94%. Brent settled $95.44 Nov 27 (-1.2%), ~+3% for the week. OPEC+ meets Sun Nov 29 and is expected to keep Q1 2027 targets. Gulf: Kun Peng tanker hit off Oman Nov 26; the US disabled the bulk carrier Pacific Archer in the Gulf of Oman (CENTCOM Nov 27); the IRGC claims a tanker hit a mine (Iranian claim only). No attack on UAE territory found."
+  "as_of": "2026-11-29",
+  "for_the_user": "Nov-1 list: go-ahead stands; still waiting for 'done'. Dec-1 monthly list arrives Tue Dec 1. No notification.",
+  "crypto": "Flat weekend: BTC ~59,470, ETH ~1,649. Fear & Greed ~10 (extreme fear, about 16 days running). BTC is ~-20% in November, its weakest month since June 2022. BTC/ETH/BNB are HOLD only on oversold relief; everything else SELL. MSCI deletes Strategy at the Nov 30 close (~$2.8B passive selling of MSTR shares, no forced BTC sale).",
+  "uae": "Closed for the weekend. Confirmed Friday: DFM 6,575.07 (+1.4%; week +5.6%, best in ~17 months, back above pre-war); ADX +0.5% (week +1.8%). National Day holiday Dec 2-3 (private sector, MoHRE); markets expected closed Dec 2-3, reopening Fri Dec 4 (not yet confirmed by a DFM/ADX notice). Not buyable until the user has a broker.",
+  "macro": "No attack on UAE territory found Nov 27-29 (three independent searches). Iranian strikes on UAE neighbours were active to Nov 26 (Kuwait, Bahrain). OPEC+ meets today; a hold of Q1 2027 targets is expected. Brent $95.44. Fed hike Dec 9 ~94-98% priced; US jobs Dec 4."
  },
  "bookkeeping_correction": {
   "found": "2026-09-29",
@@ -969,6 +969,10 @@
   "status_2026_11_28": {
    "venue_check": "No new hack, outage, solvency worry or regulator action against Binance found for Nov 26-28. USDC is still paused on Hedera and World Chain (low hot-wallet balance) and on Sonic. One small outlet says USDT on Solana was also blocked Nov 27, but only that source reports it and it may repeat an October status. TRC20, ERC20 and BEP20 are not listed as blocked. Brazil granted Binance Brasil an FX licence (announced Nov 27). Binance Blockchain Week in Bangkok Nov 28-29; the technical post-mortem has still not been published.",
    "decision": "Go-ahead stands. If the user ever withdraws USDT, use TRC20/BEP20/ERC20, not Solana."
+  },
+  "status_2026_11_29": {
+   "venue_check": "No new hack, outage or regulator action against Binance for Nov 27-29. USDT withdrawals on Solana were reportedly re-paused Nov 26 ('Low Hot Wallet Balance', reported by Unchained and others, with no Binance statement). USDC is paused on Hedera, World Chain and Sonic. Binance moved 7,500 BTC from SAFU to its treasury and $500M USDC into SAFU (it calls these internal transfers) - watchers may misread these as a drain. WLFI perpetual futures were auto-closed on Nov 28 (trading issue only, not custody). At BBW Bangkok, CZ said Binance had 'lost focus' on security; Teng said it remains financially secure. Brazil FX licence; in-principle approval in Bhutan. ADGM hearing Dec 1.",
+   "decision": "Go-ahead stands. If the user withdraws USDT, use TRC20/BEP20/ERC20, not Solana."
   }
  },
  "pre_uae_trade_fixes": [
