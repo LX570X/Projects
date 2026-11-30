@@ -1,4 +1,95 @@
 {
- "generated_at_utc": "2026-11-29T07:08:11+00:00",
- "alerts": []
+ "generated_at_utc": "2026-11-30T07:08:39+00:00",
+ "alerts": [
+  {
+   "ticker": "ETHUSDT",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "ETHUSDT: HOLD -> SELL (score -15 -> -35) \u2014 oversold relief withdrawn, trend/momentum unchanged"
+  },
+  {
+   "ticker": "BNBUSDT",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "BNBUSDT: HOLD -> SELL (score -5 -> -35)"
+  },
+  {
+   "ticker": "EMAAR",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "EMAAR moved +5.8% in the last day (now 13.96 AED)"
+  },
+  {
+   "ticker": "EMAAR",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "EMAAR: STRONG BUY -> BUY (score 45 -> 35) \u2014 stretch penalty applied, trend/momentum unchanged"
+  },
+  {
+   "ticker": "EMIRATESNBD",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "EMIRATESNBD: RSI crossed above 70 (now 70.2)"
+  },
+  {
+   "ticker": "DIB",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "DIB: STRONG BUY -> BUY (score 45 -> 35) \u2014 stretch penalty applied, trend/momentum unchanged"
+  },
+  {
+   "ticker": "SALIK",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "SALIK: RSI crossed above 70 (now 70.3)"
+  },
+  {
+   "ticker": "TALABAT",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "TALABAT: BUY -> STRONG BUY (score 30 -> 45)"
+  },
+  {
+   "ticker": "TECOM",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "TECOM moved +2.7% in the last day (now 3.38 AED)"
+  },
+  {
+   "ticker": "TECOM",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "TECOM: HOLD -> BUY (score 15 -> 40)"
+  },
+  {
+   "ticker": "TECOM",
+   "severity": "info",
+   "type": "macd",
+   "msg": "TECOM: MACD bullish cross"
+  },
+  {
+   "ticker": "ALDAR",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "ALDAR moved +2.8% in the last day (now 9.23 AED)"
+  },
+  {
+   "ticker": "ALDAR",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "ALDAR: RSI crossed above 70 (now 73.0)"
+  },
+  {
+   "ticker": "ADCB",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "ADCB: RSI crossed above 70 (now 72.1)"
+  },
+  {
+   "ticker": "ADNOCGAS",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "ADNOCGAS: RSI crossed above 70 (now 70.2)"
+  }
+ ]
 }
