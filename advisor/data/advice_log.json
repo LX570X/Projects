@@ -2960,6 +2960,13 @@
    "action": "no change - Nov-1 go-ahead stands",
    "rationale": "Quiet weekend: crypto flat, UAE closed, no alerts. Binance check clean apart from network-level pauses (USDT on Solana reportedly re-paused), which don't matter if the user avoids that network. No notification.",
    "status": "no action"
+  },
+  {
+   "date": "2026-11-30",
+   "ticker": "daily",
+   "action": "no change - Nov-1 go-ahead stands",
+   "rationale": "ETH/BNB HOLD -> SELL (oversold relief removed) - the user holds neither, and core DCA ignores signals. The UAE rally continues (ENBD +5%, Emaar +3.7% Monday), but the user has no broker. Binance check clean. No notification.",
+   "status": "no action"
   }
  ]
 }

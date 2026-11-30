@@ -1,21 +1,21 @@
 {
- "updated": "2026-11-29T07:50+00:00",
+ "updated": "2026-11-30T07:55+00:00",
  "market_notes": [
   {
-   "market": "Quiet crypto weekend",
-   "note": "BTC ~59.5k, ETH ~1,650, both flat. Sentiment is at extreme fear. Still no buy signal. Your Dec 1 list arrives on Tuesday."
+   "market": "UAE rally keeps going",
+   "note": "Monday: Emirates NBD ~+5%, Emaar ~+3.7%, Aldar ~+2.8% vs Friday. No single news trigger found - momentum after Dubai's best week in ~17 months. Many names are now very stretched."
   },
   {
-   "market": "Binance: no new problems",
-   "note": "Withdrawals are open. If you ever withdraw USDT, pick TRC20, BEP20 or ERC20 - USDT on Solana is reportedly paused."
+   "market": "UAE closed Dec 2-3",
+   "note": "Official: ADX (and Dubai Clear) closed Wed Dec 2 and Thu Dec 3 for National Day; trading resumes Fri Dec 4."
   },
   {
-   "market": "UAE holiday next week",
-   "note": "National Day: UAE markets are expected to be closed Wed Dec 2 and Thu Dec 3, reopening Fri Dec 4. Dubai had its best week in ~17 months."
+   "market": "Crypto back near 60k",
+   "note": "BTC ~60k, ETH ~1,670. ETH and BNB back to SELL. Your December list arrives tomorrow (Tue Dec 1)."
   },
   {
-   "market": "Gulf: no attack on the UAE",
-   "note": "No attack on the UAE found Nov 27-29, though neighbours were hit earlier in the week. OPEC+ meets today. Oil ~$95."
+   "market": "Binance and the Gulf",
+   "note": "Binance: no new problems. OPEC+ kept Q1 2027 output unchanged. Iran says Hormuz stays closed; no attack on the UAE."
   }
  ],
  "asset_notes": {
@@ -1081,6 +1081,12 @@
     "impact": "neutral",
     "date": "2026-11-27",
     "source": "Yahoo feed; research pass"
+   },
+   {
+    "headline": "Emirates Islamic deal: 0.642 new DIB shares per EI share; ENBD to own 32.5% of enlarged DIB; needs Central Bank and CMA approval; DIB shareholder vote Dec 19",
+    "impact": "neutral",
+    "date": "2026-11-30",
+    "source": "Gulf News, Gulf Business, Economy Middle East"
    }
   ],
   "EMIRATESNBD": [
@@ -1191,6 +1197,12 @@
     "impact": "bullish",
     "date": "2026-11-27",
     "source": "Yahoo feed; research pass (no independent confirmation)"
+   },
+   {
+    "headline": "~36.98 intraday Mon Nov 30 (+5.1% vs Fri 35.20, confirmed via Reuters' Fri +3.3%); no company-specific news found; 52w high/ATH 37.40 (Feb 23 2026)",
+    "impact": "bullish",
+    "date": "2026-11-30",
+    "source": "Yahoo feed; Reuters/Zawya Friday wrap"
    }
   ],
   "TALABAT": [
@@ -1923,6 +1935,12 @@
     "impact": "neutral",
     "date": "2026-11-07",
     "source": "The National"
+   },
+   {
+    "headline": "Dh15 cash offer: no minimum acceptance; Emaar buys all tendered shares; independent directors recommend acceptance (Nov 17); closes 3pm Thu Dec 10 (extendable 14 days)",
+    "impact": "neutral",
+    "date": "2026-11-30",
+    "source": "DFM disclosure via research pass"
    }
   ],
   "AVAXUSDT": [
@@ -2429,7 +2447,8 @@
   ]
  },
  "risk_flags": [
-  "VENUE RISK (updated 2026-11-29): Binance post-hack withdrawal suspension lifted Nov 26; no new incident Nov 27-29. Network pauses: USDT on Solana reportedly re-paused Nov 26 (low hot-wallet balance); USDC on Hedera/World Chain/Sonic. SAFU being rebuilt (BTC moved out to treasury, $500M USDC in). Proof of reserves Nov 12 (198 tokens). Active phishing ('refund'/'speed up withdrawal').",
+  "VENUE RISK (updated 2026-11-30): Binance post-hack withdrawal suspension lifted Nov 26; no new incident Nov 28-30. Network pauses: USDT on Solana (reported, not restored), USDC on Hedera/World Chain/Sonic. USD1 briefly depegged to ~$0.94 on Binance Nov 28 (WLFI crash). Active phishing ('refund'/'speed up withdrawal').",
+  "HORMUZ (2026-11-28/29): Iran's army chief says Hormuz stays closed until Iran's conditions are met; Iranian mine claims for 2-3 tankers, one north of Khasab next to UAE waters (unconfirmed by UKMTO/CENTCOM); CENTCOM destroyed an IRGC mine-laying USV. No attack on UAE territory Nov 28-30.",
   "GULF SHIPPING (2026-11-26/27): Kun Peng tanker hit by a projectile off Oman (engine-room fire); CENTCOM says a US aircraft disabled the bulk carrier Pacific Archer in the Gulf of Oman (Nov 26); the IRGC claims a tanker hit a mine near Hormuz Nov 27 (unverified Iranian claim); Tehran threatened retaliation. No attack on UAE territory found (not independently confirmed - search budget ran out).",
   "GULF CASUALTIES (2026-11-26): two Italian Rheinmetall technicians killed at a Kuwaiti air-defence site (Kuwait blames Iranian drones); Aramco Jazan refinery hit (1 dead). Tanker struck ~18nm E of Khasab Nov 25. The UAE has not been hit directly so far.",
   "WEST OF DUBAI (2026-11-25): UKMTO - an unknown projectile exploded near a tanker ~50nm west of Dubai (no damage). Houthi claims on Ras Tanura and repeated hits on Riyadh's PIF tower show the war widening across the Gulf. UAE territory not attacked so far.",
@@ -2519,20 +2538,24 @@
   "2026-10-13: the engine's stop_hit test used the live tick rather than the last completed daily close. Fixed with last_completed_close().",
   "2026-11-09: Friday-bar model held again - the Fri Nov 6 UAE bar (served over the weekend) was deleted on Monday, and Thursday Nov 5 was backfilled a day late. UAE moving averages keep missing Fridays.",
   "2026-11-12: all ten DFM names carry a placeholder Tue Nov 10 bar (O=H=L=C = Monday's close); Wednesday not yet backfilled; Yahoo's previous close was Monday's. Daily UAE moves today span Monday close to Thursday draft. DEWA has no Thursday draft at all. Added to pre_uae_trade_fixes.",
-  "2026-11-28: the Yahoo Thursday Nov 26 bar for ENBD was backfilled to 34.08 (yesterday it showed a 34.82 draft). ENBD has closed at its daily low on three straight bars (Nov 24-26) - possible bar-shift artefact, already covered by pre_uae_trade_fixes. EAND keeps failing on the TradingView scanner ('not in response')."
+  "2026-11-28: the Yahoo Thursday Nov 26 bar for ENBD was backfilled to 34.08 (yesterday it showed a 34.82 draft). ENBD has closed at its daily low on three straight bars (Nov 24-26) - possible bar-shift artefact, already covered by pre_uae_trade_fixes. EAND keeps failing on the TradingView scanner ('not in response').",
+  "2026-11-30: Monday's Yahoo pull deleted the Friday Nov 27 bar again (known quirk), so the feed's 24h moves for DFM names are measured from Thursday (ENBD shows +8.5%; the real move vs Friday is +5.1%). Monday bars are live intraday (fetched 11:08 Dubai)."
  ],
- "research_pass_quality": "2026-11-29: all four areas independently checked within the search budget. Unconfirmed: the DFM/ADX holiday notice (Dec 2-3 inferred from the MoHRE private-sector holiday and the 2025 precedent), and IRGC mine claims.",
+ "research_pass_quality": "2026-11-30: all four areas were independently checked. Unconfirmed: the date of the Morgan Stanley UAE 'overweight' upgrade, Iranian mine claims, Monday Brent direction (sources split: Reuters early Monday shows it down).",
  "upcoming": [
-  "OPEC+ meeting - today, Sun Nov 29 (hold expected; the UAE is reportedly no longer a member)",
-  "MSCI deletes Strategy - Mon Nov 30 close; Strategy 8-K Nov 30",
+  "MSCI deletes Strategy - tonight (Nov 30 close); Strategy 8-K expected today",
+  "Jan Brent expires today; headline price rolls to Feb (~$4.5 lower)",
   "Next monthly contribution - Tue Dec 1 (monthly routine)",
-  "ADGM freezing-order hearing - Dec 1",
-  "UAE National Day - markets expected closed Wed Dec 2-Thu Dec 3, reopen Fri Dec 4",
+  "ADGM freezing-order hearing - Tue Dec 1",
+  "US ISM manufacturing + JOLTS - Tue Dec 1",
+  "UAE National Day - ADX/DFM closed Wed Dec 2-Thu Dec 3, reopen Fri Dec 4 (ADX notice)",
   "US November jobs report - Fri Dec 4",
   "FAB rights-issue EGM Dec 7",
-  "FOMC Dec 8-9 (hike ~94-98% priced)",
+  "FOMC Dec 8-9 (hike ~95-100% priced)",
   "Emaar Development Dh15 offer closes 3pm Dec 10",
+  "US government stopgap expires Dec 11",
   "Colorado TRON-address freeze hearing - Dec 17",
+  "DIB shareholder vote on Emirates Islamic deal - Dec 19",
   "AD Ports squeeze-out settlement ~Dec 22, then delisting",
   "Deribit quarterly expiry Dec 25 (~$10B BTC)"
  ]
