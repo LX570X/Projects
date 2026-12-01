@@ -1,119 +1,35 @@
 {
- "generated_at_utc": "2026-12-01T05:48:25+00:00",
+ "generated_at_utc": "2026-12-01T07:09:07+00:00",
  "alerts": [
   {
-   "ticker": "BTCUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "BTCUSDT: HOLD -> SELL (score -15 -> -35) \u2014 oversold relief withdrawn, trend/momentum unchanged"
-  },
-  {
-   "ticker": "ADAUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "ADAUSDT moved +4.6% in the last day (now 0.1512 USD)"
-  },
-  {
    "ticker": "DIB",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "DIB moved +11.2% in the last day (now 9.92 AED)"
-  },
-  {
-   "ticker": "SALIK",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "SALIK moved +6.3% in the last day (now 6.11 AED)"
-  },
-  {
-   "ticker": "SALIK",
    "severity": "actionable",
    "type": "signal_change",
-   "msg": "SALIK: STRONG BUY -> BUY (score 45 -> 35) \u2014 stretch penalty applied, trend/momentum unchanged"
+   "msg": "DIB: BUY -> STRONG BUY (score 35 -> 45) \u2014 penalty relief only, trend/momentum unchanged"
   },
   {
-   "ticker": "DEWA",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "DEWA moved +2.8% in the last day (now 2.94 AED)"
-  },
-  {
-   "ticker": "DEWA",
+   "ticker": "TALABAT",
    "severity": "actionable",
    "type": "signal_change",
-   "msg": "DEWA: STRONG BUY -> BUY (score 65 -> 35) \u2014 stretch penalty applied, trend/momentum unchanged"
+   "msg": "TALABAT: STRONG BUY -> BUY (score 45 -> 30)"
   },
   {
-   "ticker": "DEWA",
-   "severity": "info",
-   "type": "rsi",
-   "msg": "DEWA: RSI crossed above 70 (now 73.0)"
-  },
-  {
-   "ticker": "AIRARABIA",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "AIRARABIA moved +4.3% in the last day (now 5.32 AED)"
-  },
-  {
-   "ticker": "AIRARABIA",
+   "ticker": "EMAARDEV",
    "severity": "info",
    "type": "macd",
-   "msg": "AIRARABIA: MACD bullish cross"
-  },
-  {
-   "ticker": "DU",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "DU moved +7.3% in the last day (now 14.76 AED)"
-  },
-  {
-   "ticker": "DU",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "DU: STRONG BUY -> BUY (score 45 -> 35) \u2014 stretch penalty applied, trend/momentum unchanged"
+   "msg": "EMAARDEV: MACD bearish cross"
   },
   {
    "ticker": "TECOM",
    "severity": "info",
    "type": "macd",
-   "msg": "TECOM: MACD bearish cross"
+   "msg": "TECOM: MACD bullish cross"
   },
   {
-   "ticker": "FAB",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "FAB moved +4.9% in the last day (now 22.98 AED)"
-  },
-  {
-   "ticker": "FAB",
-   "severity": "info",
-   "type": "rsi",
-   "msg": "FAB: RSI crossed above 70 (now 74.0)"
-  },
-  {
-   "ticker": "ADCB",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "ADCB moved +3.8% in the last day (now 19.3 AED)"
-  },
-  {
-   "ticker": "ADCB",
+   "ticker": "ADPORTS",
    "severity": "actionable",
-   "type": "signal_change",
-   "msg": "ADCB: STRONG BUY -> BUY (score 45 -> 35) \u2014 stretch penalty applied, trend/momentum unchanged"
-  },
-  {
-   "ticker": "IHC",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "IHC: HOLD -> SELL (score -5 -> -25) \u2014 oversold relief withdrawn, trend/momentum unchanged"
-  },
-  {
-   "ticker": "ADNOCDRILL",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "ADNOCDRILL: STRONG BUY -> BUY (score 50 -> 30)"
+   "type": "trend",
+   "msg": "ADPORTS: price crossed above its 50-day average \u2014 trend change"
   }
  ]
 }

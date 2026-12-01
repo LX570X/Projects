@@ -1,8 +1,8 @@
 # Trading Advisor — Signal Report
 
-- Data fetched: 2026-12-01T05:48:25+00:00 UTC
-- Report time: 2026-12-01 09:48 Dubai time
-- UAE market (DFM/ADX): CLOSED (hours Mon–Fri 10:00–15:00 Dubai)
+- Data fetched: 2026-12-01T07:09:07+00:00 UTC
+- Report time: 2026-12-01 11:09 Dubai time
+- UAE market (DFM/ADX): OPEN (hours Mon–Fri 10:00–15:00 Dubai)
 - Data failures this run: EAND
 
 > Educational, rules-based technical screen — not licensed financial advice. Markets can move against any signal; never risk money you cannot afford to lose.
@@ -11,92 +11,78 @@
 
 | Asset | Price | 24h/1d | Signal | Score | RSI | Stop | Target 1 | Target 2 |
 |---|---|---|---|---|---|---|---|---|
-| BTCUSDT (Bitcoin) | 60,563.18 USD | +0.7% | **SELL** | -35 | 32.8 | 54,469.22 | 66,657.14 | 72,751.09 |
-| ETHUSDT (Ethereum) | 1,701.49 USD | +1.6% | **SELL** | -35 | 34.7 | 1,508.60 | 1,894.38 | 2,087.27 |
-| BNBUSDT (BNB) | 563.71 USD | +1.4% | **SELL** | -35 | 35.0 | 513.01 | 614.41 | 665.12 |
-| SOLUSDT (Solana) | 73.48 USD | +2.2% | **SELL** | -35 | 40.7 | 65.32 | 81.64 | 89.81 |
-| XRPUSDT (XRP) | 0.9536 USD | +1.0% | **SELL** | -35 | 37.4 | 0.8508 | 1.056 | 1.159 |
-| DOGEUSDT (Dogecoin) | 0.05964 USD | +3.4% | **SELL** | -35 | 43.6 | 0.05321 | 0.06607 | 0.07251 |
-| LINKUSDT (Chainlink) | 9.357 USD | +2.4% | **SELL** | -35 | 45.3 | 8.318 | 10.4 | 11.44 |
-| AVAXUSDT (Avalanche) | 6.65 USD | +3.4% | **SELL** | -35 | 37.3 | 5.857 | 7.443 | 8.237 |
-| ADAUSDT (Cardano) | 0.1512 USD | +4.6% | **SELL** | -35 | 40.6 | 0.1337 | 0.1687 | 0.1862 |
-| GRAMUSDT (Gram (ex-Toncoin)) | 0.989 USD | +1.5% | **SELL** | -35 | 42.2 | 0.8716 | 1.106 | 1.224 |
-| LTCUSDT (Litecoin) | 43.8 USD | +0.5% | **SELL** | -35 | 41.4 | 39.06 | 48.54 | 53.28 |
+| BTCUSDT (Bitcoin) | 60,521.59 USD | +0.8% | **SELL** | -35 | 32.6 | 54,427.63 | 66,615.55 | 72,709.50 |
+| ETHUSDT (Ethereum) | 1,697.04 USD | +1.5% | **SELL** | -35 | 34.1 | 1,504.15 | 1,889.93 | 2,082.82 |
+| BNBUSDT (BNB) | 561.86 USD | +1.1% | **SELL** | -35 | 34.0 | 511.16 | 612.56 | 663.27 |
+| SOLUSDT (Solana) | 73.02 USD | +1.4% | **SELL** | -35 | 39.5 | 64.86 | 81.18 | 89.35 |
+| XRPUSDT (XRP) | 0.9512 USD | +0.5% | **SELL** | -35 | 36.8 | 0.8484 | 1.054 | 1.157 |
+| DOGEUSDT (Dogecoin) | 0.05918 USD | +2.2% | **SELL** | -35 | 42.2 | 0.05275 | 0.06561 | 0.07205 |
+| LINKUSDT (Chainlink) | 9.332 USD | +2.4% | **SELL** | -35 | 44.9 | 8.293 | 10.37 | 11.41 |
+| AVAXUSDT (Avalanche) | 6.624 USD | +2.9% | **SELL** | -35 | 36.6 | 5.831 | 7.417 | 8.211 |
+| ADAUSDT (Cardano) | 0.1506 USD | +4.1% | **SELL** | -35 | 39.8 | 0.1331 | 0.1681 | 0.1856 |
+| GRAMUSDT (Gram (ex-Toncoin)) | 0.975 USD | -0.4% | **SELL** | -35 | 40.3 | 0.8576 | 1.092 | 1.21 |
+| LTCUSDT (Litecoin) | 43.41 USD | -0.4% | **SELL** | -35 | 40.4 | 38.65 | 48.17 | 52.94 |
 
 **BTCUSDT** — SELL (score -35): price below 50-day average (7.251e+04) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 33 neutral.
-**ETHUSDT** — SELL (score -35): price below 50-day average (2087) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 35 neutral.
-**BNBUSDT** — SELL (score -35): price below 50-day average (659.9) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 35 neutral.
-**SOLUSDT** — SELL (score -35): price below 50-day average (87.66) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 41 neutral.
+**ETHUSDT** — SELL (score -35): price below 50-day average (2087) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 34 neutral.
+**BNBUSDT** — SELL (score -35): price below 50-day average (656.3) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 34 neutral.
+**SOLUSDT** — SELL (score -35): price below 50-day average (87.65) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 39 neutral.
 **XRPUSDT** — SELL (score -35): price below 50-day average (1.137) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 37 neutral.
-**DOGEUSDT** — SELL (score -35): price below 50-day average (0.06926) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 44 neutral.
+**DOGEUSDT** — SELL (score -35): price below 50-day average (0.06925) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 42 neutral.
 **LINKUSDT** — SELL (score -35): price below 50-day average (10.57) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 45 neutral.
 **AVAXUSDT** — SELL (score -35): price below 50-day average (8.168) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 37 neutral.
-**ADAUSDT** — SELL (score -35): price below 50-day average (0.1819) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 41 neutral.
-**GRAMUSDT** — SELL (score -35): price below 50-day average (1.142) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 42 neutral.
-**LTCUSDT** — SELL (score -35): price below 50-day average (51.33) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 41 neutral.
+**ADAUSDT** — SELL (score -35): price below 50-day average (0.1819) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 40 neutral.
+**GRAMUSDT** — SELL (score -35): price below 50-day average (1.142) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 40 neutral.
+**LTCUSDT** — SELL (score -35): price below 50-day average (51.33) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 40 neutral.
 
 ## UAE Stocks (trade via Al Ramz)
 
 | Asset | Price | 24h/1d | Signal | Score | RSI | Stop | Target 1 | Target 2 |
 |---|---|---|---|---|---|---|---|---|
-| AIRARABIA (Air Arabia) | 5.32 AED | +4.3% | **STRONG BUY** | 75 | 67.1 | 4.87 | 5.484 | 5.649 |
-| ADIB (Abu Dhabi Islamic Bank) | 24.62 AED | -0.8% | **STRONG BUY** | 65 | 62.0 | 19.82 | 25.86 | 27.09 |
-| EMIRATESNBD (Emirates NBD) | 37.7 AED | +10.6% | **STRONG BUY** | 45 | 72.2 | 29.56 | 39.89 | 42.09 |
-| TALABAT (Talabat Holding) | 1.185 AED | -0.4% | **STRONG BUY** | 45 | 59.0 | 1.08 | 1.231 | 1.278 |
-| ALDAR (Aldar Properties) | 9.28 AED | +3.3% | **STRONG BUY** | 45 | 73.8 | 7.64 | 9.705 | 10.13 |
-| FAB (First Abu Dhabi Bank) | 22.98 AED | +4.9% | **STRONG BUY** | 45 | 74.0 | 18.52 | 24.08 | 25.19 |
-| ADNOCGAS (ADNOC Gas) | 3.53 AED | +1.7% | **STRONG BUY** | 45 | 72.7 | 3.12 | 3.63 | 3.731 |
-| EMAAR (Emaar Properties) | 14 AED | +6.1% | **BUY** | 35 | 78.6 | 11.48 | 14.63 | 15.27 |
-| DIB (Dubai Islamic Bank) | 9.92 AED | +11.2% | **BUY** | 35 | 90.0 | 6.99 | 10.54 | 11.17 |
-| SALIK (Salik Company) | 6.11 AED | +6.3% | **BUY** | 35 | 77.8 | 5.17 | 6.324 | 6.539 |
-| DEWA (Dubai Electricity & Water Authority) | 2.94 AED | +2.8% | **BUY** | 35 | 73.0 | 2.67 | 3.026 | 3.111 |
-| DU (Emirates Integrated Telecom (du)) | 14.76 AED | +7.3% | **BUY** | 35 | 83.5 | 12.04 | 15.36 | 15.95 |
-| ADCB (Abu Dhabi Commercial Bank) | 19.3 AED | +3.8% | **BUY** | 35 | 74.7 | 15.9 | 20.41 | 21.51 |
-| ADPORTS (AD Ports Group) | 6.17 AED | +0.2% | **BUY** | 35 | 59.1 | 6.06 | 6.267 | 6.364 |
-| EMAARDEV (Emaar Development) | 14.76 AED | +0.1% | **BUY** | 30 | 72.1 | 12.06 | 14.99 | 15.22 |
-| ADNOCDRILL (ADNOC Drilling) | 5.75 AED | -1.4% | **BUY** | 30 | 47.7 | 5.569 | 5.931 | 6.111 |
-| TECOM (TECOM Group) | 3.38 AED | +3.0% | **HOLD** | 5 | 55.1 | 3.18 | 3.569 | 3.757 |
-| IHC (International Holding Company) | 316.90 AED | +1.4% | **SELL** | -25 | 34.9 | 307.42 | 326.38 | 335.86 |
+| DEWA (Dubai Electricity & Water Authority) | 2.9 AED | +1.8% | **STRONG BUY** | 65 | 69.7 | 2.67 | 2.99 | 3.08 |
+| FAB (First Abu Dhabi Bank) | 22.44 AED | -2.3% | **STRONG BUY** | 65 | 66.2 | 18.52 | 23.55 | 24.66 |
+| ADIB (Abu Dhabi Islamic Bank) | 24.6 AED | -0.1% | **STRONG BUY** | 65 | 61.7 | 19.82 | 25.79 | 26.98 |
+| AIRARABIA (Air Arabia) | 5.17 AED | +2.0% | **STRONG BUY** | 60 | 60.8 | 4.87 | 5.331 | 5.493 |
+| EMIRATESNBD (Emirates NBD) | 37.04 AED | +8.7% | **STRONG BUY** | 45 | 70.4 | 29.56 | 39.45 | 41.85 |
+| DIB (Dubai Islamic Bank) | 9.7 AED | -0.9% | **STRONG BUY** | 45 | 86.4 | 6.99 | 10.31 | 10.92 |
+| ALDAR (Aldar Properties) | 9.25 AED | -0.3% | **STRONG BUY** | 45 | 72.5 | 7.64 | 9.671 | 10.09 |
+| ADCB (Abu Dhabi Commercial Bank) | 19.28 AED | -0.1% | **STRONG BUY** | 45 | 74.3 | 15.9 | 20.35 | 21.42 |
+| ADNOCGAS (ADNOC Gas) | 3.57 AED | +1.1% | **STRONG BUY** | 45 | 75.5 | 3.12 | 3.672 | 3.773 |
+| TECOM (TECOM Group) | 3.38 AED | +2.7% | **BUY** | 40 | 55.1 | 3.184 | 3.576 | 3.771 |
+| ADNOCDRILL (ADNOC Drilling) | 5.79 AED | +0.7% | **BUY** | 40 | 50.8 | 5.614 | 5.966 | 6.143 |
+| EMAAR (Emaar Properties) | 13.9 AED | +5.3% | **BUY** | 35 | 77.9 | 11.48 | 14.57 | 15.23 |
+| SALIK (Salik Company) | 6.01 AED | +4.5% | **BUY** | 35 | 75.9 | 5.17 | 6.237 | 6.464 |
+| DU (Emirates Integrated Telecom (du)) | 14.48 AED | +5.2% | **BUY** | 35 | 81.7 | 12.04 | 15.09 | 15.69 |
+| TALABAT (Talabat Holding) | 1.185 AED | +0.9% | **BUY** | 30 | 59.0 | 1.08 | 1.229 | 1.272 |
+| ADPORTS (AD Ports Group) | 6.2 AED | +0.5% | **BUY** | 25 | 66.0 | 6.06 | 6.294 | 6.389 |
+| EMAARDEV (Emaar Development) | 14.76 AED | +0.1% | **BUY** | 20 | 72.1 | 12.06 | 14.89 | 15.03 |
+| IHC (International Holding Company) | 316.00 AED | -0.3% | **SELL** | -35 | 33.6 | 307.07 | 324.93 | 333.86 |
 
-**AIRARABIA** — STRONG BUY (score 75): price above 50-day average (4.912) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum positive; fresh MACD bullish cross (last 3 days); RSI 67 neutral.
-**ADIB** — STRONG BUY (score 65): price above 50-day average (22.78) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum positive; RSI 62 neutral; TradingView technical consensus bullish.
-**EMIRATESNBD** — STRONG BUY (score 45): price above 50-day average (31.88) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum positive; RSI 72 overbought — pullback risk.
-**TALABAT** — STRONG BUY (score 45): price above 50-day average (1.141) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping down; MACD momentum positive; RSI 59 neutral.
-**ALDAR** — STRONG BUY (score 45): price above 50-day average (8.217) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum positive; RSI 74 overbought — pullback risk; TradingView technical consensus bullish.
-**FAB** — STRONG BUY (score 45): price above 50-day average (19.86) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum positive; RSI 74 overbought — pullback risk; TradingView technical consensus bullish.
-**ADNOCGAS** — STRONG BUY (score 45): price above 50-day average (3.304) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum positive; RSI 73 overbought — pullback risk; TradingView technical consensus bullish.
-**EMAAR** — BUY (score 35): price above 50-day average (11.82) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum positive; RSI 79 overbought — pullback risk; price above upper Bollinger band (stretched up).
-**DIB** — BUY (score 35): price above 50-day average (7.466) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum positive; RSI 90 overbought — pullback risk; price above upper Bollinger band (stretched up).
-**SALIK** — BUY (score 35): price above 50-day average (5.394) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum positive; RSI 78 overbought — pullback risk; price above upper Bollinger band (stretched up).
-**DEWA** — BUY (score 35): price above 50-day average (2.742) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum positive; RSI 73 overbought — pullback risk; price above upper Bollinger band (stretched up).
-**DU** — BUY (score 35): price above 50-day average (12.39) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum positive; RSI 84 overbought — pullback risk; price above upper Bollinger band (stretched up).
-**ADCB** — BUY (score 35): price above 50-day average (16.81) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum positive; RSI 75 overbought — pullback risk; price above upper Bollinger band (stretched up); TradingView technical consensus bullish.
-**ADPORTS** — BUY (score 35): price above 50-day average (6.16) — uptrend; 20/50-day averages within 0.39% — no structural edge (not scored); MACD momentum flat (not scored); RSI 59 neutral; TradingView technical consensus bullish.
-**EMAARDEV** — BUY (score 30): price above 50-day average (13.45) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum flat (not scored); RSI 72 overbought — pullback risk.
-**ADNOCDRILL** — BUY (score 30): price above 50-day average (5.729) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum flat (not scored); RSI 48 neutral; TradingView technical consensus bearish.
-**TECOM** — HOLD (score 5): price above 50-day average (3.304) — uptrend; 20/50-day averages within 0.26% — no structural edge (not scored); 50-day average sloping down; MACD momentum flat (not scored); fresh MACD bearish cross (last 3 days); RSI 55 neutral.
-**IHC** — SELL (score -25): price below 50-day average (340.6) — downtrend; 20-day avg below 50-day avg (bearish structure); MACD momentum positive; RSI 35 neutral.
+**DEWA** — STRONG BUY (score 65): price above 50-day average (2.744) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum positive; RSI 70 neutral.
+**FAB** — STRONG BUY (score 65): price above 50-day average (19.91) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum positive; RSI 66 neutral; TradingView technical consensus bullish.
+**ADIB** — STRONG BUY (score 65): price above 50-day average (22.81) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum positive; RSI 62 neutral; TradingView technical consensus bullish.
+**AIRARABIA** — STRONG BUY (score 60): price above 50-day average (4.916) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum flat (not scored); fresh MACD bullish cross (last 3 days); RSI 61 neutral.
+**EMIRATESNBD** — STRONG BUY (score 45): price above 50-day average (32) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum positive; RSI 70 overbought — pullback risk.
+**DIB** — STRONG BUY (score 45): price above 50-day average (7.511) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum positive; RSI 86 overbought — pullback risk.
+**ALDAR** — STRONG BUY (score 45): price above 50-day average (8.241) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum positive; RSI 72 overbought — pullback risk; TradingView technical consensus bullish.
+**ADCB** — STRONG BUY (score 45): price above 50-day average (16.87) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum positive; RSI 74 overbought — pullback risk; TradingView technical consensus bullish.
+**ADNOCGAS** — STRONG BUY (score 45): price above 50-day average (3.31) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum positive; RSI 76 overbought — pullback risk; TradingView technical consensus bullish.
+**TECOM** — BUY (score 40): price above 50-day average (3.304) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping down; MACD momentum flat (not scored); fresh MACD bullish cross (last 3 days); RSI 55 neutral.
+**ADNOCDRILL** — BUY (score 40): price above 50-day average (5.732) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum flat (not scored); RSI 51 neutral.
+**EMAAR** — BUY (score 35): price above 50-day average (11.88) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum positive; RSI 78 overbought — pullback risk; price above upper Bollinger band (stretched up).
+**SALIK** — BUY (score 35): price above 50-day average (5.405) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum positive; RSI 76 overbought — pullback risk; price above upper Bollinger band (stretched up).
+**DU** — BUY (score 35): price above 50-day average (12.45) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum positive; RSI 82 overbought — pullback risk; price above upper Bollinger band (stretched up).
+**TALABAT** — BUY (score 30): price above 50-day average (1.141) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping down; MACD momentum flat (not scored); RSI 59 neutral.
+**ADPORTS** — BUY (score 25): price above 50-day average (6.161) — uptrend; 20/50-day averages within 0.34% — no structural edge (not scored); MACD momentum flat (not scored); RSI 66 neutral; price above upper Bollinger band (stretched up); TradingView technical consensus bullish.
+**EMAARDEV** — BUY (score 20): price above 50-day average (13.49) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum flat (not scored); fresh MACD bearish cross (last 3 days); RSI 72 overbought — pullback risk.
+**IHC** — SELL (score -35): price below 50-day average (339.3) — downtrend; 20-day avg below 50-day avg (bearish structure); MACD momentum positive; RSI 34 neutral; TradingView technical consensus bearish.
 
 ## Alerts (changes since previous run)
-- [actionable] BTCUSDT: HOLD -> SELL (score -15 -> -35) — oversold relief withdrawn, trend/momentum unchanged
-- [info] ADAUSDT moved +4.6% in the last day (now 0.1512 USD)
-- [info] DIB moved +11.2% in the last day (now 9.92 AED)
-- [info] SALIK moved +6.3% in the last day (now 6.11 AED)
-- [actionable] SALIK: STRONG BUY -> BUY (score 45 -> 35) — stretch penalty applied, trend/momentum unchanged
-- [info] DEWA moved +2.8% in the last day (now 2.94 AED)
-- [actionable] DEWA: STRONG BUY -> BUY (score 65 -> 35) — stretch penalty applied, trend/momentum unchanged
-- [info] DEWA: RSI crossed above 70 (now 73.0)
-- [info] AIRARABIA moved +4.3% in the last day (now 5.32 AED)
-- [info] AIRARABIA: MACD bullish cross
-- [info] DU moved +7.3% in the last day (now 14.76 AED)
-- [actionable] DU: STRONG BUY -> BUY (score 45 -> 35) — stretch penalty applied, trend/momentum unchanged
-- [info] TECOM: MACD bearish cross
-- [info] FAB moved +4.9% in the last day (now 22.98 AED)
-- [info] FAB: RSI crossed above 70 (now 74.0)
-- [info] ADCB moved +3.8% in the last day (now 19.3 AED)
-- [actionable] ADCB: STRONG BUY -> BUY (score 45 -> 35) — stretch penalty applied, trend/momentum unchanged
-- [actionable] IHC: HOLD -> SELL (score -5 -> -25) — oversold relief withdrawn, trend/momentum unchanged
-- [actionable] ADNOCDRILL: STRONG BUY -> BUY (score 50 -> 30)
+- [actionable] DIB: BUY -> STRONG BUY (score 35 -> 45) — penalty relief only, trend/momentum unchanged
+- [actionable] TALABAT: STRONG BUY -> BUY (score 45 -> 30)
+- [info] EMAARDEV: MACD bearish cross
+- [info] TECOM: MACD bullish cross
+- [actionable] ADPORTS: price crossed above its 50-day average — trend change
 
 Position sizing: risk no more than 1–2% of capital per idea; the suggested stop defines the risk per unit.
 
