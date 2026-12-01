@@ -1,95 +1,119 @@
 {
- "generated_at_utc": "2026-11-30T07:08:39+00:00",
+ "generated_at_utc": "2026-12-01T05:48:25+00:00",
  "alerts": [
   {
-   "ticker": "ETHUSDT",
+   "ticker": "BTCUSDT",
    "severity": "actionable",
    "type": "signal_change",
-   "msg": "ETHUSDT: HOLD -> SELL (score -15 -> -35) \u2014 oversold relief withdrawn, trend/momentum unchanged"
+   "msg": "BTCUSDT: HOLD -> SELL (score -15 -> -35) \u2014 oversold relief withdrawn, trend/momentum unchanged"
   },
   {
-   "ticker": "BNBUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "BNBUSDT: HOLD -> SELL (score -5 -> -35)"
-  },
-  {
-   "ticker": "EMAAR",
+   "ticker": "ADAUSDT",
    "severity": "info",
    "type": "big_move",
-   "msg": "EMAAR moved +5.8% in the last day (now 13.96 AED)"
-  },
-  {
-   "ticker": "EMAAR",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "EMAAR: STRONG BUY -> BUY (score 45 -> 35) \u2014 stretch penalty applied, trend/momentum unchanged"
-  },
-  {
-   "ticker": "EMIRATESNBD",
-   "severity": "info",
-   "type": "rsi",
-   "msg": "EMIRATESNBD: RSI crossed above 70 (now 70.2)"
+   "msg": "ADAUSDT moved +4.6% in the last day (now 0.1512 USD)"
   },
   {
    "ticker": "DIB",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "DIB: STRONG BUY -> BUY (score 45 -> 35) \u2014 stretch penalty applied, trend/momentum unchanged"
+   "severity": "info",
+   "type": "big_move",
+   "msg": "DIB moved +11.2% in the last day (now 9.92 AED)"
   },
   {
    "ticker": "SALIK",
    "severity": "info",
-   "type": "rsi",
-   "msg": "SALIK: RSI crossed above 70 (now 70.3)"
+   "type": "big_move",
+   "msg": "SALIK moved +6.3% in the last day (now 6.11 AED)"
   },
   {
-   "ticker": "TALABAT",
+   "ticker": "SALIK",
    "severity": "actionable",
    "type": "signal_change",
-   "msg": "TALABAT: BUY -> STRONG BUY (score 30 -> 45)"
+   "msg": "SALIK: STRONG BUY -> BUY (score 45 -> 35) \u2014 stretch penalty applied, trend/momentum unchanged"
   },
   {
-   "ticker": "TECOM",
+   "ticker": "DEWA",
    "severity": "info",
    "type": "big_move",
-   "msg": "TECOM moved +2.7% in the last day (now 3.38 AED)"
+   "msg": "DEWA moved +2.8% in the last day (now 2.94 AED)"
   },
   {
-   "ticker": "TECOM",
+   "ticker": "DEWA",
    "severity": "actionable",
    "type": "signal_change",
-   "msg": "TECOM: HOLD -> BUY (score 15 -> 40)"
+   "msg": "DEWA: STRONG BUY -> BUY (score 65 -> 35) \u2014 stretch penalty applied, trend/momentum unchanged"
+  },
+  {
+   "ticker": "DEWA",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "DEWA: RSI crossed above 70 (now 73.0)"
+  },
+  {
+   "ticker": "AIRARABIA",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "AIRARABIA moved +4.3% in the last day (now 5.32 AED)"
+  },
+  {
+   "ticker": "AIRARABIA",
+   "severity": "info",
+   "type": "macd",
+   "msg": "AIRARABIA: MACD bullish cross"
+  },
+  {
+   "ticker": "DU",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "DU moved +7.3% in the last day (now 14.76 AED)"
+  },
+  {
+   "ticker": "DU",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "DU: STRONG BUY -> BUY (score 45 -> 35) \u2014 stretch penalty applied, trend/momentum unchanged"
   },
   {
    "ticker": "TECOM",
    "severity": "info",
    "type": "macd",
-   "msg": "TECOM: MACD bullish cross"
+   "msg": "TECOM: MACD bearish cross"
   },
   {
-   "ticker": "ALDAR",
+   "ticker": "FAB",
    "severity": "info",
    "type": "big_move",
-   "msg": "ALDAR moved +2.8% in the last day (now 9.23 AED)"
+   "msg": "FAB moved +4.9% in the last day (now 22.98 AED)"
   },
   {
-   "ticker": "ALDAR",
+   "ticker": "FAB",
    "severity": "info",
    "type": "rsi",
-   "msg": "ALDAR: RSI crossed above 70 (now 73.0)"
+   "msg": "FAB: RSI crossed above 70 (now 74.0)"
   },
   {
    "ticker": "ADCB",
    "severity": "info",
-   "type": "rsi",
-   "msg": "ADCB: RSI crossed above 70 (now 72.1)"
+   "type": "big_move",
+   "msg": "ADCB moved +3.8% in the last day (now 19.3 AED)"
   },
   {
-   "ticker": "ADNOCGAS",
-   "severity": "info",
-   "type": "rsi",
-   "msg": "ADNOCGAS: RSI crossed above 70 (now 70.2)"
+   "ticker": "ADCB",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "ADCB: STRONG BUY -> BUY (score 45 -> 35) \u2014 stretch penalty applied, trend/momentum unchanged"
+  },
+  {
+   "ticker": "IHC",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "IHC: HOLD -> SELL (score -5 -> -25) \u2014 oversold relief withdrawn, trend/momentum unchanged"
+  },
+  {
+   "ticker": "ADNOCDRILL",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "ADNOCDRILL: STRONG BUY -> BUY (score 50 -> 30)"
   }
  ]
 }
