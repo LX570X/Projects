@@ -2974,6 +2974,13 @@
    "action": "600 AED to Binance as USDT; $34 BTC + $34 ETH; rest USDT; 400 AED in bank",
    "rationale": "core_crypto 50/50 (both below trend, SELL -35); opportunity and satellite hold as USDT (no crypto BUY); UAE bucket accumulates in the bank (no broker). Venue check clean. If November was skipped, no catch-up.",
    "status": "pending user confirmation"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "daily",
+   "action": "no change - December list stands",
+   "rationale": "BTC back to SELL (oversold relief withdrawn) does not affect core DCA, which is signal-agnostic. The UAE record rally (ENBD new high Monday) is unbuyable without a broker. Venue check clean; ADGM outcome pending. No further notification on top of this morning's monthly push.",
+   "status": "no action"
   }
  ]
 }
