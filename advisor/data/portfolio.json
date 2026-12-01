@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:55+00:00",
+ "updated": "2026-12-01T06:05+00:00",
  "note": "User holdings tracked by the advisor. Plan levels frozen at entry. Position size ~$66: alerts must say CONVERT (to USDT) or buy more - never \"sell/cash out\". Stocks start soon; add positions when user confirms purchases.",
  "cash": {
   "USDT": null,
@@ -46,6 +46,12 @@
     "opportunity_usdt_aed": 250,
     "satellite_reserve_aed": 100,
     "rule": "These move into the confirmed figures above ONLY when the user confirms the deposit. Crediting buckets on instruction rather than execution is exactly how three months of imaginary balances built up."
+   },
+   "pending_2026_12_01": {
+    "core_uae_stocks_aed": 400,
+    "opportunity_usdt_aed": 250,
+    "satellite_reserve_aed": 100,
+    "rule": "Same as November: credit only when the user confirms the deposit."
    }
   },
   "dca_history": [
@@ -216,7 +222,52 @@
      "Keep 400 AED in your bank for UAE stocks."
     ],
     "status_2026_11_05": "ON HOLD - Binance hack of 2026-10-29 found on 2026-11-05. Do not deposit until the proof of reserves is published; then execute unchanged. funded stays PENDING.",
-    "status_2026_11_07": "HOLD LIFTED - go ahead after the in-app check that USDT reserves show >= 100%. funded stays PENDING until the user confirms."
+    "status_2026_11_07": "HOLD LIFTED - go ahead after the in-app check that USDT reserves show >= 100%. funded stays PENDING until the user confirms.",
+    "status_2026_12_01": "SUPERSEDED for the user by the Dec-1 list. Still PENDING: if the user says it was done, credit the Nov buckets; if they say it was skipped, it lapses with no catch-up."
+   },
+   {
+    "date": "2026-12-01",
+    "amount_aed": 1000,
+    "funded": "PENDING - instruction issued; user to confirm",
+    "core_crypto": {
+     "aed": 250,
+     "usd": 68.07,
+     "btc_aed": 125,
+     "btc_usd": 34.04,
+     "btc_qty_indicative": 0.000562,
+     "btc_price": 60563.18,
+     "eth_aed": 125,
+     "eth_usd": 34.04,
+     "eth_qty_indicative": 0.02001,
+     "eth_price": 1701.49,
+     "split_reason": "50/50. Both are below trend and rated SELL: BTC -16.5% vs its 50-day (score -35), ETH -18.5% (score -35). Both MACD histograms are positive, and BTC is only slightly healthier, which is not enough to tilt. The plan's rule is 'both below trend -> still buy 50/50'. DCA is signal-agnostic and has no stop."
+    },
+    "core_uae_stocks": {
+     "action": "accumulate - keep in your bank",
+     "aed": 400,
+     "bucket_total_aed": "400 confirmed-pending this month; 800 if November's 400 was also set aside (unconfirmed)",
+     "reason": "Al Ramz/broker account still not open; the user has not decided on UAE stocks. UAE BUY-rated names exist (ADIB 65, AIRARABIA 75, ENBD/ALDAR/FAB/ADNOCGAS 45) but most are stretched (RSI 72-90) and none can be bought without a broker."
+    },
+    "opportunity": {
+     "action": "hold as USDT this month",
+     "aed": 250,
+     "usd": 68.07,
+     "reason": "No crypto rated BUY - all eleven are SELL. UAE BUYs cannot be bought without a broker."
+    },
+    "satellite": {
+     "action": "wait - hold as USDT",
+     "aed": 100,
+     "usd": 27.23,
+     "reason": "No non-BTC/ETH alt rated BUY or better (all SELL, score -35)."
+    },
+    "venue_check": "Clean (verified): no new Binance hack, outage, deposit/withdrawal or AED-channel suspension, regulator action or USDT depeg for Nov 29-Dec 1. ADGM hearing today concerns third-party recovery only.",
+    "november_interaction": "November's list is still unconfirmed. Told the user: if November was skipped, do NOT catch up - just do December's. If it was done, December's is the second contribution.",
+    "user_steps": [
+     "Buy 600 AED of USDT on Binance (about $163) - official app, AED bank transfer/Aani.",
+     "Convert $34 of USDT to BTC and $34 of USDT to ETH (Convert).",
+     "Leave the rest as USDT.",
+     "Keep 400 AED in your bank for UAE stocks."
+    ]
    }
   ],
   "satellite_candidate": {
@@ -362,8 +413,8 @@
    "adports_status": "Board recommends ACCEPT at AED 6.25 following HSBC's fairness opinion (Aug 26). Deal risk materially reduced; trades as a stub to the Sept 15 3pm close. Remains OFF the core shortlist - a merger-arb stub heading to a delisting is not what the stock bucket is for."
   },
   "next_dca": {
-   "date": "2026-12-01",
-   "note": "Second real contribution - if November's is confirmed."
+   "date": "2027-01-01",
+   "note": "Third monthly contribution if Nov and Dec are confirmed. The UAE bucket reaches 1,200 AED only after three CONFIRMED 400s - none is confirmed yet."
   },
   "where_the_money_physically_goes": {
    "adopted": "2026-10-19",
@@ -626,13 +677,13 @@
   "EMAARDEV": "stale_runs 1 at 12.80. Threshold for stocks is 10 runs. Nothing flagged."
  },
  "last_action": {
-  "date": "2026-11-07",
-  "ticker": "BINANCE - NOV 1 PLAN",
-  "action": "GO AHEAD - do the Nov 1 list",
-  "end_state": "1) In the Binance app, search 'Proof of Reserves' and check that USDT shows 100% or more. 2) If it does: buy 600 AED of USDT, convert $34 to BTC and $34 to ETH, and keep the rest as USDT. 3) Keep 400 AED in your bank for UAE stocks.",
-  "why": "Binance published the proof for its latest reserve snapshot on Nov 6 and says customer balances are backed at least 1:1. There has been no new incident at Binance since, and USDT withdrawals have worked since Nov 1. The monthly buy is not about timing, so there is no reason to wait any longer.",
-  "do_not": "If the app shows USDT below 100%, or you cannot find the page, do not deposit - tell me first.",
-  "execution": "PENDING - reply 'done' once it's done"
+  "date": "2026-12-01",
+  "ticker": "BINANCE - DEC 1 PLAN",
+  "action": "Do the Dec 1 list",
+  "end_state": "1) Buy 600 AED of USDT on Binance. 2) Convert $34 to BTC and $34 to ETH; keep the rest as USDT. 3) Keep 400 AED in your bank for UAE stocks.",
+  "why": "Monthly plan. BTC and ETH are both below trend, so the split is 50/50; nothing else is rated BUY, so the other 350 AED waits as USDT. Binance safety check today was clean.",
+  "do_not": "If you skipped November's list, don't double up - just do this one. Ignore any 'refund' or 'compensation' messages. Don't use WLFI, USD1 or futures.",
+  "execution": "PENDING - reply 'done' (and say whether you also did November's)"
  },
  "eth_exit": {
   "date": "2026-10-13",
@@ -977,6 +1028,10 @@
   "status_2026_11_30": {
    "venue_check": "No new hack, outage, solvency rumour, SAFU movement or regulator action for Nov 28-30. USDT on Solana is still reported paused, with no restoration found. USDC is paused on Hedera, World Chain and Sonic. WLFI perpetuals auto-closed Nov 28: Binance is 'reviewing', no compensation yet. USD1 briefly fell to ~$0.94 vs USDT on Binance on Nov 28 and recovered within hours; USDT was not affected. ADGM hearing tomorrow (Dec 1).",
    "decision": "Go-ahead stands. Withdraw USDT only via TRC20/BEP20/ERC20. Don't route conversions through USD1."
+  },
+  "status_2026_12_01": {
+   "venue_check": "Monthly-day check (verified): no new hack, outage, deposit/withdrawal or AED-channel suspension, regulator action, solvency report or USDT depeg for Nov 29-Dec 1. Binance launched Hong Kong stock trading (USDC) Dec 1. ADGM hearing today; outcome pending. No proof-of-reserves snapshot newer than Nov 12 (USDT 104.34%).",
+   "decision": "No blocker - December deposit goes ahead."
   }
  },
  "pre_uae_trade_fixes": [

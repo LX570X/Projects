@@ -2967,6 +2967,13 @@
    "action": "no change - Nov-1 go-ahead stands",
    "rationale": "ETH/BNB HOLD -> SELL (oversold relief removed) - the user holds neither, and core DCA ignores signals. The UAE rally continues (ENBD +5%, Emaar +3.7% Monday), but the user has no broker. Binance check clean. No notification.",
    "status": "no action"
+  },
+  {
+   "date": "2026-12-01",
+   "ticker": "MONTHLY DCA - DEC 1",
+   "action": "600 AED to Binance as USDT; $34 BTC + $34 ETH; rest USDT; 400 AED in bank",
+   "rationale": "core_crypto 50/50 (both below trend, SELL -35); opportunity and satellite hold as USDT (no crypto BUY); UAE bucket accumulates in the bank (no broker). Venue check clean. If November was skipped, no catch-up.",
+   "status": "pending user confirmation"
   }
  ]
 }
