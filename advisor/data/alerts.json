@@ -1,35 +1,83 @@
 {
- "generated_at_utc": "2026-12-01T07:09:07+00:00",
+ "generated_at_utc": "2026-12-02T07:08:59+00:00",
  "alerts": [
   {
-   "ticker": "DIB",
+   "ticker": "BTCUSDT",
+   "severity": "info",
+   "type": "signal_change",
+   "msg": "BTCUSDT: SELL -> HOLD (score -35 -> -15) \u2014 oversold relief applied, trend/momentum unchanged"
+  },
+  {
+   "ticker": "BTCUSDT",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "BTCUSDT: RSI crossed below 30 (now 29.0)"
+  },
+  {
+   "ticker": "ETHUSDT",
+   "severity": "info",
+   "type": "signal_change",
+   "msg": "ETHUSDT: SELL -> HOLD (score -35 -> -15) \u2014 oversold relief applied, trend/momentum unchanged"
+  },
+  {
+   "ticker": "ETHUSDT",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "ETHUSDT: RSI crossed below 30 (now 29.7)"
+  },
+  {
+   "ticker": "LINKUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "LINKUSDT moved -4.7% in the last day (now 8.896 USD)"
+  },
+  {
+   "ticker": "AIRARABIA",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "AIRARABIA moved +3.9% in the last day (now 5.27 AED)"
+  },
+  {
+   "ticker": "ALDAR",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "ALDAR moved +2.6% in the last day (now 9.52 AED)"
+  },
+  {
+   "ticker": "ALDAR",
    "severity": "actionable",
    "type": "signal_change",
-   "msg": "DIB: BUY -> STRONG BUY (score 35 -> 45) \u2014 penalty relief only, trend/momentum unchanged"
+   "msg": "ALDAR: STRONG BUY -> BUY (score 45 -> 35) \u2014 stretch penalty applied, trend/momentum unchanged"
   },
   {
-   "ticker": "TALABAT",
+   "ticker": "FAB",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "FAB moved -3.0% in the last day (now 22.3 AED)"
+  },
+  {
+   "ticker": "IHC",
+   "severity": "info",
+   "type": "signal_change",
+   "msg": "IHC: SELL -> HOLD (score -35 -> -15) \u2014 oversold relief applied, trend/momentum unchanged"
+  },
+  {
+   "ticker": "IHC",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "IHC: RSI crossed below 30 (now 28.8)"
+  },
+  {
+   "ticker": "ADNOCGAS",
    "severity": "actionable",
    "type": "signal_change",
-   "msg": "TALABAT: STRONG BUY -> BUY (score 45 -> 30)"
+   "msg": "ADNOCGAS: STRONG BUY -> BUY (score 45 -> 35) \u2014 stretch penalty applied, trend/momentum unchanged"
   },
   {
-   "ticker": "EMAARDEV",
-   "severity": "info",
-   "type": "macd",
-   "msg": "EMAARDEV: MACD bearish cross"
-  },
-  {
-   "ticker": "TECOM",
-   "severity": "info",
-   "type": "macd",
-   "msg": "TECOM: MACD bullish cross"
-  },
-  {
-   "ticker": "ADPORTS",
+   "ticker": "ADNOCDRILL",
    "severity": "actionable",
-   "type": "trend",
-   "msg": "ADPORTS: price crossed above its 50-day average \u2014 trend change"
+   "type": "signal_change",
+   "msg": "ADNOCDRILL: BUY -> STRONG BUY (score 40 -> 50)"
   }
  ]
 }
