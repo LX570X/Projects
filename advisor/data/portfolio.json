@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:45+00:00",
+ "updated": "2026-12-03T07:50+00:00",
  "note": "User holdings tracked by the advisor. Plan levels frozen at entry. Position size ~$66: alerts must say CONVERT (to USDT) or buy more - never \"sell/cash out\". Stocks start soon; add positions when user confirms purchases.",
  "cash": {
   "USDT": null,
@@ -590,11 +590,11 @@
   "why_it_matters": "On a day when every asset on the crypto board fell and four names confirmed trend breaks, the system produced no trade. That is the design: the BTC stop is a single daily close below a fixed level and that level was not touched, and the satellite trigger needed a qualifying name and there was none. Both outcomes were computed, not decided."
  },
  "book_signal_state": {
-  "as_of": "2026-12-02",
-  "for_the_user": "December list stands; still waiting for 'done' (and whether November was done). No notification.",
-  "crypto": "BTC ~59,800 (-1.2%), ETH ~1,665 (-1.9%), LINK -4.7%. BTC and ETH SELL -> HOLD again only on oversold relief (RSI ~29-30); everything else SELL. The Dec 1 bounce to ~61.2k failed as the US 10-year topped 5% and the dollar hit a ~21-month high after strong JOLTS (7.74M) and ISM (55.4). BTC ETFs -$314M (10th straight outflow day). Fear & Greed 12. Small odds (~11%) of a 50bp Fed hike on Dec 9 have appeared.",
-  "uae": "Closed Dec 2-3 (National Day); reopens Fri Dec 4. Tue Dec 1: DFM -0.5% to ~6,722, ADX -0.6/-0.7% to ~10,058 after Monday's surge. ENBD ~37.20, FAB ~22.30, DIB ~9.68, Aldar ~9.52 (feed; single-source moves).",
-  "macro": "Oil jumped: Feb Brent settled $94.79 (+4.8%) Dec 1; ~$95 Dec 2. Gulf: a Houthi missile strike on a Yemeni army unit inside southern Saudi Arabia (AFP sources: 60 killed; disputed - Xinhua 31); the IRGC claims 2-3 tankers mined off Musandam/Khasab (unverified, a repeat pattern). No attack on UAE territory Dec 1-2 and no new UKMTO notice off the UAE east coast."
+  "as_of": "2026-12-03",
+  "for_the_user": "December list stands (signal-agnostic DCA). Still waiting for 'done'. No notification - holdings are unconfirmed and nothing is rated BUY.",
+  "crypto": "Sharp sell-off: BTC ~56,780 (-5.1%; low ~56.3k), ETH ~1,595 (-4.2%, near a 5-month low), SOL -7.2%, most alts -4 to -6%. BTC is still ABOVE the Nov 21 cycle low (~55.1-55.5k by venue); below that, $53k is the next level cited. Drivers: a Fed hiking cycle (25bp Dec 9 near-certain, more priced for early 2027), US 10Y ~5.08%, dollar at a ~21-month high, ~$730M of liquidations (~$613M longs). BTC ETFs had their first INFLOW in 11 sessions on Dec 2 (+$190M). Fear & Greed ~12-13. BNB/SOL/XRP/AVAX SELL -> HOLD only on oversold relief.",
+  "uae": "Closed today (National Day); reopens Fri Dec 4. EMAAR/SALIK/DU BUY -> STRONG BUY is penalty relief on unchanged holiday data, not news. The user has no broker.",
+  "macro": "US November jobs report Fri Dec 4 - the last big number before the Dec 9 Fed decision. Gulf: the LNG tanker MT Glasgow was hit leaving Hormuz Dec 2 (crew safe); the crude tanker Leader was hit by a drone Dec 1; the IRGC claims 5 tankers mined (CENTCOM: false; lanes clear). Iran's armed forces chief threatened Gulf oil terminals if Iran's energy sites are hit. Missile debris hit a Riyadh office tower (4 hurt). No attack on the UAE. Brent ~$95."
  },
  "bookkeeping_correction": {
   "found": "2026-09-29",
@@ -1038,6 +1038,10 @@
    "adgm_outcome": "Dec 1 hearing went Binance's way: Justice Stone kept the six-week deadline for third parties to hand linked assets to Binance; returned disputed assets are held separately until ownership is settled; Singapore enforcement wording approved. ~$2.86B of ~$6.3B frozen/recovered. Settlements reached or near with five defendants; Resolv returned assets; World Liberty moved ~27.8M USD1 back to a Binance deposit address. Circle's USDC goes through the US forfeiture case instead.",
    "venue_check": "Dec 1: a ~34-minute withdrawal outage ('technical issue', ~14:27-15:01 UTC) was fixed and the backlog cleared; Binance says it is unrelated to the hack. Deposits were not affected. NYT investigation (Dec 1) into an ex-executive's account and Iran-linked flows is a reputational story - no new charges or regulator action. No VARA/FSRA action. AED bank-transfer deposits (via ADCB) may be delayed by the UAE bank holiday Dec 2-3 until Fri Dec 4.",
    "decision": "No change - the December list stands. A short, fixed withdrawal glitch is not a venue event that changes what the user should do."
+  },
+  "status_2026_12_03": {
+   "venue_check": "No new hack, outage, deposit/withdrawal suspension, solvency rumour or regulator action for Dec 2-3. Co-CEO Yi He says the Dec 1 withdrawal pause came from new risk controls that automatically pause withdrawals briefly when values swing - expect more brief pauses. Teng apologised for the hack (CoinDesk) and says customer assets were fully replaced; SAFU is ~$500M (USDC, described as regulatory capital) vs a $1B target. NYT story: Binance admitted it was slow to fire an executive; no new charges. ADGM orders served on-chain to ~23,444 hacker BTC addresses.",
+   "decision": "No change - the December list stands. Tell the user that brief automatic withdrawal pauses may happen and are not by themselves a reason to worry."
   }
  },
  "pre_uae_trade_fixes": [
