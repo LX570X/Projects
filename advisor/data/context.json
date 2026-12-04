@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-03T07:50+00:00",
+ "updated": "2026-12-04T07:55+00:00",
  "market_notes": [
   {
-   "market": "Crypto drops again",
-   "note": "BTC ~56.8k (-5%), ETH ~1,595 (-4%), most coins -4 to -7%, driven by rising US interest rates and forced selling. BTC is just above its November low (~55k). Your monthly buy still goes ahead - it isn't timed to the market."
+   "market": "Bitcoin breaks its November low",
+   "note": "BTC fell ~9.5% to ~$51,300 (low ~$50,700, the lowest since early 2024). Trigger: a US government warning to speed up 'quantum-safe' encryption, which spooked holders even though it said there is no immediate threat and no one has broken Bitcoin. ETH held up better at ~$1,550."
   },
   {
-   "market": "Binance: no new problems",
-   "note": "No new incident. Binance says new safety controls can pause withdrawals for a few minutes during big price swings - that's what happened Dec 1."
+   "market": "Your money and Binance",
+   "note": "No problem at Binance - it says funds are safe. Beware scams: Binance will never ask you to move coins to a 'quantum-safe wallet' or share your seed phrase. Your December list stands; nothing is rated BUY, so no extra buying."
   },
   {
-   "market": "Gulf tension rises",
-   "note": "Iran threatened Gulf oil terminals if its own energy sites are hit; another tanker was hit leaving Hormuz. No attack on the UAE. Oil ~$95."
+   "market": "UAE stocks reopen",
+   "note": "Markets reopened after National Day and are steady. A UAE-managed gas tanker was hit leaving Hormuz on Dec 2 (crew safe); no attack on UAE land."
   },
   {
-   "market": "Big day Friday",
-   "note": "UAE markets reopen and the US jobs report is out - the last big number before the Dec 9 Fed decision."
+   "market": "US jobs report today",
+   "note": "Out at 17:30 Dubai - the last big number before the Dec 9 Fed decision. Oil eased to ~$93."
   }
  ],
  "asset_notes": {
@@ -559,6 +559,12 @@
     "impact": "bearish",
     "date": "2026-12-03",
     "source": "The Defiant, CoinGlass via Crypto Times, SoSoValue"
+   },
+   {
+    "headline": "-9.5% to ~51.3k (Dec 3 low ~$50.7-50.9k, lowest since Feb 2024) after the NSA/CISA post-quantum advisory; dormant 2009-era coins moved (200-2,350 BTC by tracker; read as custody migration); ETFs -$715.6M Dec 3; Fear & Greed 6; MSTR -15.5% to ~$70.96",
+    "impact": "bearish",
+    "date": "2026-12-03",
+    "source": "CNBC, CoinDesk, Farside, alternative.me"
    }
   ],
   "ETHUSDT": [
@@ -905,6 +911,12 @@
     "impact": "bearish",
     "date": "2026-11-21",
     "source": "TokenPost, Blockchain.News, CoinCentral"
+   },
+   {
+    "headline": "-6.4% with the market (wick to ~$500); no BNB/Binance-specific shock found",
+    "impact": "bearish",
+    "date": "2026-12-04",
+    "source": "research pass"
    }
   ],
   "SOLUSDT": [
@@ -2489,8 +2501,10 @@
   ]
  },
  "risk_flags": [
-  "VENUE RISK (updated 2026-12-03): no new Binance incident Dec 2-3. New risk controls can briefly pause withdrawals automatically during price swings (Yi He) - the Dec 1 pause was one. SAFU ~$500M USDC vs a $1B target. NYT compliance story: no new charges. Network pauses: USDT on Solana (reported), USDC on Hedera/World Chain/Sonic. Phishing active.",
-  "CRYPTO BREAKDOWN RISK (2026-12-03): BTC ~56.8k (low ~56.3k), ~1-2% above the Nov 21 cycle low (~55.1-55.5k by venue). A break opens ~$53k. Fed hiking cycle plus 10Y ~5.08% and DXY at a ~21-month high are the main headwinds.",
+  "VENUE RISK (updated 2026-12-04): no Binance incident during the Dec 3 crash; Binance says funds are safe and cryptography is not broken. Scam warning: Binance will never ask users to move funds to a 'quantum-safe wallet' or share seed phrases/API keys. Brief automatic withdrawal pauses during volatility are possible. SAFU ~$500M USDC vs $1B target. USDT withdrawals: prefer ERC20/BEP20 (first reopened Nov 1); check TRC20 in the withdraw screen; avoid Solana.",
+  "CRYPTO BREAKDOWN (2026-12-03/04): BTC broke the Nov 21 cycle low; Dec 3 low ~$50.7-50.9k (lowest since Feb 2024); below realized price (~$53k). Next levels cited: $50k, ~$48.2k (LTH cost basis), $45-50k. Trigger: the NSA/CISA/ONCD post-quantum advisory (Dec 2) on top of a Fed hiking cycle, 10Y >5%, record ETF outflows and long liquidations. Fear & Greed 6.",
+  "QUANTUM/CRYPTOGRAPHY (2026-12-02): the NSA, CISA and ONCD told national-security-system operators to 'immediately accelerate' post-quantum migration, citing 'recent discoveries' disclosed by frontier AI companies (Fortune links this to lattice-cryptography research published ~Nov 30). It named no schemes and said there is no immediate widespread threat. Eight big tech firms backed the push. No break of Bitcoin's secp256k1 has been reported. Expect headline-driven volatility and scams.",
+  "UAE-LINKED SHIP HIT (2026-12-02): the LNG carrier Glasgow (Liberia-flagged, reported as ADNOC L&S-managed) was struck by a projectile leaving Hormuz; crew safe. The most recent UAE-linked maritime attack.",
   "GULF THREAT (2026-12-02): Iran's armed forces chief warned Iran would strike oil terminals and infrastructure across the Gulf if its own energy facilities are attacked. The LNG tanker MT Glasgow was hit leaving Hormuz Dec 2; the tanker Leader was hit by a drone Dec 1. No attack on the UAE.",
   "RATES (2026-12-01): US 10-year closed ~5.06% (above 5% for the first time in ~2 weeks) and DXY ~104.7 (~21-month high) after strong JOLTS (7.74M openings) and ISM (55.4). The Dec 9 Fed hike is near-certain, with ~11% odds of 50bp. A headwind for crypto.",
   "SAUDI-HOUTHI (2026-12-01): Houthi missiles hit a Yemeni army unit at Al-Thuwaylah inside southern Saudi Arabia - 60 killed per AFP's Yemeni military sources (Xinhua 31; disputed). Oil +4.8%. The IRGC claims 2-3 tankers mined off Musandam/Khasab (unverified; repeat pattern since October).",
@@ -2568,7 +2582,9 @@
   "2026-11-29: my Nov 27 and Nov 28 messages said the December list arrives 'Monday, Dec 1'. Dec 1 2026 is a TUESDAY.",
   "2026-12-01: 'DFM back above its pre-war level' (Nov 27-28) needs qualifying - it passed the Feb 27 pre-war close (6,503.50), but the 2026 high was ~6,774-6,785 on Feb 10; Monday's 6,754 is still ~0.3% below it.",
   "2026-12-02: the Dec 1 claim that the ADX/DFM holiday was 'unconfirmed' is superseded - the ADX notice and Dubai Clear circular were confirmed Nov 30. The Dec 1 'Brent ~$91' was before Dec 1's +4.8% jump (Feb settled $94.79).",
-  "2026-12-03: yesterday's 'ADP' wasn't covered; today's research calls the Dec 2 ADP (76K) a miss, but it matched the Dow Jones consensus (75K) - in line. Yesterday's '~11% odds of a 50bp hike' is now ~4-8.5% (sources differ)."
+  "2026-12-03: yesterday's 'ADP' wasn't covered; today's research calls the Dec 2 ADP (76K) a miss, but it matched the Dow Jones consensus (75K) - in line. Yesterday's '~11% odds of a 50bp hike' is now ~4-8.5% (sources differ).",
+  "2026-12-04: my earlier advice listed TRC20 among safe USDT withdrawal routes. The verified first reopening phase (Nov 1) covered USDT on ERC20 and BEP20; TRC20's status is unconfirmed. Advice is now: prefer ERC20/BEP20 and check the withdraw screen.",
+  "2026-12-04: yesterday's 'no attack on the UAE' was right for UAE territory, but missed that the LNG carrier hit Dec 2 (Glasgow) is reported as ADNOC L&S-managed - a UAE-linked ship."
  ],
  "missing": [
   "GENIUS Act stablecoin final-rules deadline is July 18, 2026 \u2014 TOMORROW: six agencies (OCC, FDIC, NCUA, Treasury, FinCEN, OFAC) must finalize rules one year after enactment; comment periods closed June 9 and there is no statutory fallback if they miss. Direct near-term catalyst/risk for stablecoins (USDC/Coinbase economics \u2014 which the findings themselves cite in the CLARITY yield fight \u2014 and Tether) yet absent from all three crypto findings. (Kraken blog Jul 15, CryptoSlate, OCC Bulletin 2026-3, Chapman tracker.)",
@@ -2590,17 +2606,17 @@
   "2026-11-12: all ten DFM names carry a placeholder Tue Nov 10 bar (O=H=L=C = Monday's close); Wednesday not yet backfilled; Yahoo's previous close was Monday's. Daily UAE moves today span Monday close to Thursday draft. DEWA has no Thursday draft at all. Added to pre_uae_trade_fixes.",
   "2026-11-28: the Yahoo Thursday Nov 26 bar for ENBD was backfilled to 34.08 (yesterday it showed a 34.82 draft). ENBD has closed at its daily low on three straight bars (Nov 24-26) - possible bar-shift artefact, already covered by pre_uae_trade_fixes. EAND keeps failing on the TradingView scanner ('not in response').",
   "2026-11-30: Monday's Yahoo pull deleted the Friday Nov 27 bar again (known quirk), so the feed's 24h moves for DFM names are measured from Thursday (ENBD shows +8.5%; the real move vs Friday is +5.1%). Monday bars are live intraday (fetched 11:08 Dubai).",
-  "2026-12-01: the Yahoo pull now skips BOTH Fri Nov 27 and Mon Nov 30 for DFM names - bars go Nov 26 then a live Dec 1 bar - so the feed's 24h moves (ENBD +8.7%) span three sessions. Monday's real closes come from the 05:48 UTC pre-open fetch (ENBD 37.70, Emaar 14.00, DIB 9.92). Another case for pre_uae_trade_fixes."
+  "2026-12-01: the Yahoo pull now skips BOTH Fri Nov 27 and Mon Nov 30 for DFM names - bars go Nov 26 then a live Dec 1 bar - so the feed's 24h moves (ENBD +8.7%) span three sessions. Monday's real closes come from the 05:48 UTC pre-open fetch (ENBD 37.70, Emaar 14.00, DIB 9.92). Another case for pre_uae_trade_fixes.",
+  "2026-12-04: Yahoo filled the Dec 2-3 UAE holidays with carried-forward placeholder bars (close = Dec 1 close, e.g. ENBD 37.2 three days running). Signal changes on EMAAR/SALIK/DU (Dec 3) and ALDAR/ADNOCGAS (Dec 4) are penalty-relief artefacts on holiday data."
  ],
- "research_pass_quality": "2026-12-03: all three areas independently checked. Unconfirmed: whale-selling figures (40k BTC/week), the Nov 30 tug-and-tanker report date, IRGC mine claims (CENTCOM calls them false).",
+ "research_pass_quality": "2026-12-04: all areas independently checked; two verifiers each returned 'no Binance venue event'. Unconfirmed: liquidation totals ($1.6-2.6B by source), on-chain levels (realized price ~$53k), BNB-specific details, Dec 4 Brent intraday.",
  "upcoming": [
-  "UAE markets reopen - Fri Dec 4",
-  "US November jobs report - Fri Dec 4",
+  "US November jobs report - today Fri Dec 4 13:30 UTC (consensus ~+86k)",
   "FAB rights-issue EGM Dec 7",
-  "FOMC Dec 8-9 (25bp hike ~91-96% priced; more expected early 2027)",
+  "FOMC Dec 8-9 (25bp hike ~fully priced)",
   "Emaar Development Dh15 offer closes 3pm Dec 10",
   "US government stopgap expires Dec 11",
-  "ADGM six-week handover deadline for hack-linked assets - ~mid-January",
+  "ADGM six-week handover deadline for hack-linked assets - ~Jan 12",
   "Colorado TRON-address freeze hearing - Dec 17",
   "DIB shareholder vote on Emirates Islamic deal - Dec 19",
   "AD Ports squeeze-out settlement ~Dec 22, then delisting",

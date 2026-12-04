@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:50+00:00",
+ "updated": "2026-12-04T07:55+00:00",
  "note": "User holdings tracked by the advisor. Plan levels frozen at entry. Position size ~$66: alerts must say CONVERT (to USDT) or buy more - never \"sell/cash out\". Stocks start soon; add positions when user confirms purchases.",
  "cash": {
   "USDT": null,
@@ -590,11 +590,11 @@
   "why_it_matters": "On a day when every asset on the crypto board fell and four names confirmed trend breaks, the system produced no trade. That is the design: the BTC stop is a single daily close below a fixed level and that level was not touched, and the satellite trigger needed a qualifying name and there was none. Both outcomes were computed, not decided."
  },
  "book_signal_state": {
-  "as_of": "2026-12-03",
-  "for_the_user": "December list stands (signal-agnostic DCA). Still waiting for 'done'. No notification - holdings are unconfirmed and nothing is rated BUY.",
-  "crypto": "Sharp sell-off: BTC ~56,780 (-5.1%; low ~56.3k), ETH ~1,595 (-4.2%, near a 5-month low), SOL -7.2%, most alts -4 to -6%. BTC is still ABOVE the Nov 21 cycle low (~55.1-55.5k by venue); below that, $53k is the next level cited. Drivers: a Fed hiking cycle (25bp Dec 9 near-certain, more priced for early 2027), US 10Y ~5.08%, dollar at a ~21-month high, ~$730M of liquidations (~$613M longs). BTC ETFs had their first INFLOW in 11 sessions on Dec 2 (+$190M). Fear & Greed ~12-13. BNB/SOL/XRP/AVAX SELL -> HOLD only on oversold relief.",
-  "uae": "Closed today (National Day); reopens Fri Dec 4. EMAAR/SALIK/DU BUY -> STRONG BUY is penalty relief on unchanged holiday data, not news. The user has no broker.",
-  "macro": "US November jobs report Fri Dec 4 - the last big number before the Dec 9 Fed decision. Gulf: the LNG tanker MT Glasgow was hit leaving Hormuz Dec 2 (crew safe); the crude tanker Leader was hit by a drone Dec 1; the IRGC claims 5 tankers mined (CENTCOM: false; lanes clear). Iran's armed forces chief threatened Gulf oil terminals if Iran's energy sites are hit. Missile debris hit a Riyadh office tower (4 hurt). No attack on the UAE. Brent ~$95."
+  "as_of": "2026-12-04",
+  "for_the_user": "December list stands (signal-agnostic DCA, no stop). Still waiting for 'done'. No notification - no confirmed holdings and no venue event.",
+  "crypto": "Crash: BTC ~51,320 (-9.5%; Dec 3 low ~$50.7-50.9k by venue, lowest since Feb 2024), now SELL with core -75 after a MACD bearish cross; the Nov 21 cycle low (~55.1-55.5k) is broken and BTC is below its realized price (~$53k). ETH ~1,553 (-2.5%) held up better; XRP -6.8%, BNB -6.4%, GRAM STRONG SELL. Trigger: a Dec 2 NSA/CISA/ONCD advisory to 'immediately accelerate' post-quantum cryptography after AI-lab disclosures (no schemes named; it said no immediate widespread threat; no break of Bitcoin's cryptography reported), plus dormant 2009-era coins moving, BTC ETF outflows of -$715.6M Dec 3, rate-hike pricing and ~$1.6-2.6B of long liquidations. Fear & Greed 6 - lowest since February. Analyst levels: $50k, then ~$48.2k (long-term-holder cost basis), $45-50k.",
+  "uae": "Reopened Fri Dec 4 after National Day; flat-to-firm early (ENBD 37.06, DIB 9.73, Emaar 13.96). The user has no broker.",
+  "macro": "US November jobs report today 13:30 UTC (consensus ~+86k, unemployment 4.1%). Dec 9 Fed hike ~fully priced. Brent fell to $92.94 (-2.5%) Dec 3 on record US output and a crude build. Gulf: the LNG carrier Glasgow (reported as ADNOC L&S-managed) was hit leaving Hormuz Dec 2 - a UAE-linked ship; IRGC mine claims continue; Houthi missile debris hit a Riyadh tower Dec 3; a second Riyadh intercept Dec 4. No attack on UAE territory. FinCEN proposed AML action against UBL's UAE branches over Iran-linked flows."
  },
  "bookkeeping_correction": {
   "found": "2026-09-29",
@@ -1042,6 +1042,10 @@
   "status_2026_12_03": {
    "venue_check": "No new hack, outage, deposit/withdrawal suspension, solvency rumour or regulator action for Dec 2-3. Co-CEO Yi He says the Dec 1 withdrawal pause came from new risk controls that automatically pause withdrawals briefly when values swing - expect more brief pauses. Teng apologised for the hack (CoinDesk) and says customer assets were fully replaced; SAFU is ~$500M (USDC, described as regulatory capital) vs a $1B target. NYT story: Binance admitted it was slow to fire an executive; no new charges. ADGM orders served on-chain to ~23,444 hacker BTC addresses.",
    "decision": "No change - the December list stands. Tell the user that brief automatic withdrawal pauses may happen and are not by themselves a reason to worry."
+  },
+  "status_2026_12_04": {
+   "venue_check": "During the Dec 3 crash: no Binance hack, withdrawal/deposit freeze, insolvency report or regulator action (two independent verifiers: 'none'). Binance said Dec 3 there is 'no public evidence' Bitcoin's or other major chains' cryptography is broken and user funds are safe. It warned it will NEVER ask users to move funds to a 'quantum-safe wallet' or share seed phrases or API keys - quantum-themed scams are the main retail risk now. USDT peg ~$0.998-0.999. Correction to earlier advice: the Nov 1 first reopening phase covered USDT on ERC20 and BEP20; TRC20's status is unconfirmed - check the withdraw screen before using it.",
+   "decision": "No venue event - no push. December list stands."
   }
  },
  "pre_uae_trade_fixes": [
