@@ -1,102 +1,102 @@
 {
- "generated_at_utc": "2026-12-03T07:09:01+00:00",
+ "generated_at_utc": "2026-12-04T07:08:24+00:00",
  "movers": [
   {
    "symbol": "MEMEUSDT",
-   "last": 0.000537,
-   "change24h_pct": 84.536,
-   "quote_volume24h": 41711679.987206,
-   "rsi": 69.6,
+   "last": 0.000389,
+   "change24h_pct": -28.229,
+   "quote_volume24h": 8375263.640581,
+   "rsi": 52.4,
+   "above_sma20": true,
+   "above_sma50": false,
+   "setup": false
+  },
+  {
+   "symbol": "ZECUSDT",
+   "last": 908.89,
+   "change24h_pct": 25.64,
+   "quote_volume24h": 564472239.98002,
+   "rsi": 50.9,
+   "above_sma20": true,
+   "above_sma50": false,
+   "setup": false
+  },
+  {
+   "symbol": "STRKUSDT",
+   "last": 0.03181,
+   "change24h_pct": 24.112,
+   "quote_volume24h": 76928459.6765977,
+   "rsi": 47.5,
+   "above_sma20": true,
+   "above_sma50": false,
+   "setup": false
+  },
+  {
+   "symbol": "ALGOUSDT",
+   "last": 0.0986,
+   "change24h_pct": 17.802,
+   "quote_volume24h": 47555789.2714,
+   "rsi": 66.3,
    "above_sma20": true,
    "above_sma50": true,
    "setup": true
   },
   {
-   "symbol": "PARTIUSDT",
-   "last": 0.0292,
-   "change24h_pct": -33.636,
-   "quote_volume24h": 7858358.10296,
-   "rsi": 38.1,
-   "above_sma20": false,
-   "above_sma50": false,
-   "setup": false
-  },
-  {
-   "symbol": "APEUSDT",
-   "last": 0.054,
-   "change24h_pct": -24.051,
-   "quote_volume24h": 8695080.316578,
-   "rsi": 18.8,
-   "above_sma20": false,
-   "above_sma50": false,
-   "setup": false
-  },
-  {
-   "symbol": "MARSCOINUSDT",
-   "last": 0.0408,
-   "change24h_pct": 17.919,
-   "quote_volume24h": 18494224.92744,
-   "rsi": 52.9,
-   "above_sma20": true,
-   "above_sma50": false,
-   "setup": false
-  },
-  {
-   "symbol": "DOGSUSDT",
-   "last": 2.787e-05,
-   "change24h_pct": 16.27,
-   "quote_volume24h": 5037812.03878388,
-   "rsi": 52.0,
-   "above_sma20": true,
-   "above_sma50": false,
-   "setup": false
-  },
-  {
-   "symbol": "RAREUSDT",
-   "last": 0.01078,
-   "change24h_pct": -15.252,
-   "quote_volume24h": 6720277.445878,
-   "rsi": 43.9,
-   "above_sma20": false,
-   "above_sma50": false,
-   "setup": false
-  },
-  {
-   "symbol": "VANAUSDT",
-   "last": 0.666,
-   "change24h_pct": -13.842,
-   "quote_volume24h": 8251112.03703,
-   "rsi": 49.7,
-   "above_sma20": true,
-   "above_sma50": false,
-   "setup": false
-  },
-  {
    "symbol": "WLFIUSDT",
-   "last": 0.0125,
-   "change24h_pct": -13.194,
-   "quote_volume24h": 12474441.26492,
-   "rsi": 11.5,
-   "above_sma20": false,
-   "above_sma50": false,
-   "setup": false
-  },
-  {
-   "symbol": "ZROUSDT",
-   "last": 0.956,
-   "change24h_pct": -11.481,
-   "quote_volume24h": 9744294.83809,
-   "rsi": 29.8,
+   "last": 0.0105,
+   "change24h_pct": -16.667,
+   "quote_volume24h": 19574794.42111,
+   "rsi": 10.7,
    "above_sma20": false,
    "above_sma50": false,
    "setup": false
   },
   {
    "symbol": "KORUBUSDT",
-   "last": 8.48,
-   "change24h_pct": 10.85,
-   "quote_volume24h": 10267881.8189,
-   "rsi": 55.9,
+   "last": 7.25,
+   "change24h_pct": -14.605,
+   "quote_volume24h": 18925565.1295,
+   "rsi": 47.9,
+   "above_sma20": true,
+   "above_sma50": false,
+   "setup": false
+  },
+  {
+   "symbol": "INITUSDT",
+   "last": 0.11343,
+   "change24h_pct": 14.529,
+   "quote_volume24h": 6193067.577287,
+   "rsi": 51.2,
+   "above_sma20": true,
+   "above_sma50": false,
+   "setup": false
+  },
+  {
+   "symbol": "EIGENUSDT",
+   "last": 0.0875,
+   "change24h_pct": -13.366,
+   "quote_volume24h": 6311552.566142,
+   "rsi": 19.2,
+   "above_sma20": false,
+   "above_sma50": false,
+   "setup": false
+  },
+  {
+   "symbol": "CKBUSDT",
+   "last": 0.000885,
+   "change24h_pct": 11.742,
+   "quote_volume24h": 11634458.864355,
+   "rsi": 49.3,
+   "above_sma20": true,
+   "above_sma50": false,
+   "setup": false
+  },
+  {
+   "symbol": "MARSCOINUSDT",
+   "last": 0.0366,
+   "change24h_pct": -10.949,
+   "quote_volume24h": 9924655.59258,
+   "rsi": 47.6,
    "above_sma20": true,
    "above_sma50": false,
    "setup": false

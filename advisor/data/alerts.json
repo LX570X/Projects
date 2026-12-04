@@ -1,125 +1,65 @@
 {
- "generated_at_utc": "2026-12-03T07:09:01+00:00",
+ "generated_at_utc": "2026-12-04T07:08:24+00:00",
  "alerts": [
   {
    "ticker": "BTCUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "BTCUSDT moved -5.1% in the last day (now 56780.3 USD)"
-  },
-  {
-   "ticker": "ETHUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "ETHUSDT moved -4.2% in the last day (now 1594.6 USD)"
-  },
-  {
-   "ticker": "BNBUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "BNBUSDT moved -4.4% in the last day (now 541.74 USD)"
-  },
-  {
-   "ticker": "BNBUSDT",
-   "severity": "info",
+   "severity": "actionable",
    "type": "signal_change",
-   "msg": "BNBUSDT: SELL -> HOLD (score -35 -> -15) \u2014 oversold relief applied, trend/momentum unchanged"
+   "msg": "BTCUSDT: HOLD -> SELL (score -15 -> -45)"
   },
   {
-   "ticker": "BNBUSDT",
+   "ticker": "BTCUSDT",
    "severity": "info",
-   "type": "rsi",
-   "msg": "BNBUSDT: RSI crossed below 30 (now 29.7)"
-  },
-  {
-   "ticker": "SOLUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "SOLUSDT moved -7.2% in the last day (now 67.18 USD)"
-  },
-  {
-   "ticker": "SOLUSDT",
-   "severity": "info",
-   "type": "signal_change",
-   "msg": "SOLUSDT: SELL -> HOLD (score -35 -> -5) \u2014 oversold relief applied, trend/momentum unchanged"
-  },
-  {
-   "ticker": "SOLUSDT",
-   "severity": "info",
-   "type": "rsi",
-   "msg": "SOLUSDT: RSI crossed below 30 (now 29.8)"
-  },
-  {
-   "ticker": "XRPUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "XRPUSDT moved -4.7% in the last day (now 0.9012 USD)"
-  },
-  {
-   "ticker": "XRPUSDT",
-   "severity": "info",
-   "type": "signal_change",
-   "msg": "XRPUSDT: SELL -> HOLD (score -35 -> -15) \u2014 oversold relief applied, trend/momentum unchanged"
-  },
-  {
-   "ticker": "XRPUSDT",
-   "severity": "info",
-   "type": "rsi",
-   "msg": "XRPUSDT: RSI crossed below 30 (now 29.6)"
-  },
-  {
-   "ticker": "DOGEUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "DOGEUSDT moved -5.8% in the last day (now 0.05598 USD)"
+   "type": "macd",
+   "msg": "BTCUSDT: MACD bearish cross"
   },
   {
    "ticker": "AVAXUSDT",
    "severity": "info",
-   "type": "big_move",
-   "msg": "AVAXUSDT moved -4.5% in the last day (now 6.171 USD)"
+   "type": "rsi",
+   "msg": "AVAXUSDT: RSI crossed below 30 (now 29.3)"
   },
   {
-   "ticker": "AVAXUSDT",
-   "severity": "info",
+   "ticker": "GRAMUSDT",
+   "severity": "actionable",
    "type": "signal_change",
-   "msg": "AVAXUSDT: SELL -> HOLD (score -35 -> -15) \u2014 oversold relief applied, trend/momentum unchanged"
-  },
-  {
-   "ticker": "ADAUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "ADAUSDT moved -5.1% in the last day (now 0.141 USD)"
+   "msg": "GRAMUSDT: SELL -> STRONG SELL (score -35 -> -55)"
   },
   {
    "ticker": "GRAMUSDT",
    "severity": "info",
-   "type": "big_move",
-   "msg": "GRAMUSDT moved -6.3% in the last day (now 0.916 USD)"
+   "type": "rsi",
+   "msg": "GRAMUSDT: RSI crossed below 30 (now 28.8)"
   },
   {
-   "ticker": "LTCUSDT",
+   "ticker": "GRAMUSDT",
    "severity": "info",
-   "type": "big_move",
-   "msg": "LTCUSDT moved -5.5% in the last day (now 40.33 USD)"
+   "type": "macd",
+   "msg": "GRAMUSDT: MACD bearish cross"
   },
   {
-   "ticker": "EMAAR",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "EMAAR: BUY -> STRONG BUY (score 35 -> 45) \u2014 penalty relief only, trend/momentum unchanged"
+   "ticker": "TALABAT",
+   "severity": "info",
+   "type": "macd",
+   "msg": "TALABAT: MACD bearish cross"
   },
   {
-   "ticker": "SALIK",
-   "severity": "actionable",
+   "ticker": "EMAARDEV",
+   "severity": "info",
    "type": "signal_change",
-   "msg": "SALIK: BUY -> STRONG BUY (score 35 -> 45) \u2014 penalty relief only, trend/momentum unchanged"
+   "msg": "EMAARDEV: BUY -> HOLD (score 20 -> 15)"
   },
   {
-   "ticker": "DU",
+   "ticker": "ALDAR",
    "severity": "actionable",
    "type": "signal_change",
-   "msg": "DU: BUY -> STRONG BUY (score 35 -> 45) \u2014 penalty relief only, trend/momentum unchanged"
+   "msg": "ALDAR: BUY -> STRONG BUY (score 35 -> 45) \u2014 penalty relief only, trend/momentum unchanged"
+  },
+  {
+   "ticker": "ADNOCGAS",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "ADNOCGAS: BUY -> STRONG BUY (score 35 -> 45) \u2014 penalty relief only, trend/momentum unchanged"
   }
  ]
 }
