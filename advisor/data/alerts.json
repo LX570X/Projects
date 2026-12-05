@@ -1,65 +1,179 @@
 {
- "generated_at_utc": "2026-12-04T07:08:24+00:00",
+ "generated_at_utc": "2026-12-05T07:08:12+00:00",
  "alerts": [
   {
-   "ticker": "BTCUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "BTCUSDT: HOLD -> SELL (score -15 -> -45)"
+   "ticker": "ETHUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "ETHUSDT moved -9.5% in the last day (now 1403.67 USD)"
   },
   {
-   "ticker": "BTCUSDT",
+   "ticker": "ETHUSDT",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "ETHUSDT: HOLD -> SELL (score -15 -> -45)"
+  },
+  {
+   "ticker": "ETHUSDT",
    "severity": "info",
    "type": "macd",
-   "msg": "BTCUSDT: MACD bearish cross"
+   "msg": "ETHUSDT: MACD bearish cross"
+  },
+  {
+   "ticker": "BNBUSDT",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "BNBUSDT: HOLD -> SELL (score -5 -> -45)"
+  },
+  {
+   "ticker": "BNBUSDT",
+   "severity": "info",
+   "type": "macd",
+   "msg": "BNBUSDT: MACD bearish cross"
+  },
+  {
+   "ticker": "SOLUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "SOLUSDT moved -15.0% in the last day (now 57.57 USD)"
+  },
+  {
+   "ticker": "SOLUSDT",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "SOLUSDT: RSI crossed below 30 (now 20.7)"
+  },
+  {
+   "ticker": "SOLUSDT",
+   "severity": "info",
+   "type": "macd",
+   "msg": "SOLUSDT: MACD bearish cross"
+  },
+  {
+   "ticker": "XRPUSDT",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "XRPUSDT: HOLD -> SELL (score -20 -> -45)"
+  },
+  {
+   "ticker": "XRPUSDT",
+   "severity": "info",
+   "type": "macd",
+   "msg": "XRPUSDT: MACD bearish cross"
+  },
+  {
+   "ticker": "DOGEUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "DOGEUSDT moved -17.2% in the last day (now 0.04629 USD)"
+  },
+  {
+   "ticker": "DOGEUSDT",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "DOGEUSDT: RSI crossed below 30 (now 22.8)"
+  },
+  {
+   "ticker": "DOGEUSDT",
+   "severity": "info",
+   "type": "macd",
+   "msg": "DOGEUSDT: MACD bearish cross"
+  },
+  {
+   "ticker": "LINKUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "LINKUSDT moved -11.6% in the last day (now 7.531 USD)"
+  },
+  {
+   "ticker": "LINKUSDT",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "LINKUSDT: RSI crossed below 30 (now 25.8)"
+  },
+  {
+   "ticker": "LINKUSDT",
+   "severity": "info",
+   "type": "macd",
+   "msg": "LINKUSDT: MACD bearish cross"
   },
   {
    "ticker": "AVAXUSDT",
    "severity": "info",
-   "type": "rsi",
-   "msg": "AVAXUSDT: RSI crossed below 30 (now 29.3)"
+   "type": "big_move",
+   "msg": "AVAXUSDT moved -10.7% in the last day (now 5.467 USD)"
   },
   {
-   "ticker": "GRAMUSDT",
+   "ticker": "AVAXUSDT",
    "severity": "actionable",
    "type": "signal_change",
-   "msg": "GRAMUSDT: SELL -> STRONG SELL (score -35 -> -55)"
+   "msg": "AVAXUSDT: HOLD -> SELL (score -15 -> -45)"
   },
   {
-   "ticker": "GRAMUSDT",
-   "severity": "info",
-   "type": "rsi",
-   "msg": "GRAMUSDT: RSI crossed below 30 (now 28.8)"
-  },
-  {
-   "ticker": "GRAMUSDT",
+   "ticker": "AVAXUSDT",
    "severity": "info",
    "type": "macd",
-   "msg": "GRAMUSDT: MACD bearish cross"
+   "msg": "AVAXUSDT: MACD bearish cross"
   },
   {
-   "ticker": "TALABAT",
+   "ticker": "ADAUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "ADAUSDT moved -12.8% in the last day (now 0.1222 USD)"
+  },
+  {
+   "ticker": "ADAUSDT",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "ADAUSDT: RSI crossed below 30 (now 22.8)"
+  },
+  {
+   "ticker": "ADAUSDT",
    "severity": "info",
    "type": "macd",
-   "msg": "TALABAT: MACD bearish cross"
+   "msg": "ADAUSDT: MACD bearish cross"
   },
   {
-   "ticker": "EMAARDEV",
+   "ticker": "LTCUSDT",
    "severity": "info",
-   "type": "signal_change",
-   "msg": "EMAARDEV: BUY -> HOLD (score 20 -> 15)"
+   "type": "big_move",
+   "msg": "LTCUSDT moved -14.2% in the last day (now 34 USD)"
   },
   {
-   "ticker": "ALDAR",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "ALDAR: BUY -> STRONG BUY (score 35 -> 45) \u2014 penalty relief only, trend/momentum unchanged"
+   "ticker": "LTCUSDT",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "LTCUSDT: RSI crossed below 30 (now 24.1)"
   },
   {
-   "ticker": "ADNOCGAS",
+   "ticker": "LTCUSDT",
+   "severity": "info",
+   "type": "macd",
+   "msg": "LTCUSDT: MACD bearish cross"
+  },
+  {
+   "ticker": "DIB",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "DIB moved +3.3% in the last day (now 10 AED)"
+  },
+  {
+   "ticker": "DEWA",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "DEWA: RSI crossed above 70 (now 71.0)"
+  },
+  {
+   "ticker": "TECOM",
    "severity": "actionable",
    "type": "signal_change",
-   "msg": "ADNOCGAS: BUY -> STRONG BUY (score 35 -> 45) \u2014 penalty relief only, trend/momentum unchanged"
+   "msg": "TECOM: BUY -> STRONG BUY (score 30 -> 45)"
+  },
+  {
+   "ticker": "IHC",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "IHC: HOLD -> SELL (score -15 -> -35) \u2014 oversold relief withdrawn, trend/momentum unchanged"
   }
  ]
 }
