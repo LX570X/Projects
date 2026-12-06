@@ -1,7 +1,7 @@
 # Trading Advisor — Signal Report
 
-- Data fetched: 2026-12-05T07:08:12+00:00 UTC
-- Report time: 2026-12-05 11:08 Dubai time
+- Data fetched: 2026-12-06T07:08:32+00:00 UTC
+- Report time: 2026-12-06 11:08 Dubai time
 - UAE market (DFM/ADX): CLOSED (hours Mon–Fri 10:00–15:00 Dubai)
 - Data failures this run: EAND
 
@@ -11,29 +11,29 @@
 
 | Asset | Price | 24h/1d | Signal | Score | RSI | Stop | Target 1 | Target 2 |
 |---|---|---|---|---|---|---|---|---|
-| BTCUSDT (Bitcoin) | 44,885.79 USD | -12.5% | **SELL** | -45 | 12.2 | 37,410.12 | 52,361.46 | 59,837.14 |
-| ETHUSDT (Ethereum) | 1,403.67 USD | -9.5% | **SELL** | -45 | 17.5 | 1,192.20 | 1,615.14 | 1,826.60 |
-| BNBUSDT (BNB) | 440.65 USD | -13.0% | **SELL** | -45 | 19.5 | 375.73 | 505.57 | 570.50 |
-| SOLUSDT (Solana) | 57.57 USD | -15.0% | **SELL** | -45 | 20.7 | 47.36 | 67.78 | 78 |
-| XRPUSDT (XRP) | 0.7434 USD | -11.5% | **SELL** | -45 | 19.3 | 0.6199 | 0.8669 | 0.9905 |
-| DOGEUSDT (Dogecoin) | 0.04629 USD | -17.2% | **SELL** | -45 | 22.8 | 0.03825 | 0.05433 | 0.06236 |
-| LINKUSDT (Chainlink) | 7.531 USD | -11.6% | **SELL** | -45 | 25.8 | 6.33 | 8.732 | 9.932 |
-| AVAXUSDT (Avalanche) | 5.467 USD | -10.7% | **SELL** | -45 | 23.4 | 4.602 | 6.332 | 7.197 |
-| ADAUSDT (Cardano) | 0.1222 USD | -12.8% | **SELL** | -45 | 22.8 | 0.1017 | 0.1427 | 0.1633 |
-| GRAMUSDT (Gram (ex-Toncoin)) | 0.722 USD | -14.7% | **SELL** | -45 | 25.4 | 0.5741 | 0.8699 | 1.018 |
-| LTCUSDT (Litecoin) | 34 USD | -14.2% | **SELL** | -45 | 24.1 | 28.44 | 39.56 | 45.11 |
+| BTCUSDT (Bitcoin) | 43,548.60 USD | -2.9% | **SELL** | -45 | 13.1 | 35,933.80 | 51,163.40 | 58,778.21 |
+| ETHUSDT (Ethereum) | 1,389.37 USD | -1.0% | **SELL** | -45 | 23.0 | 1,162.15 | 1,616.59 | 1,843.80 |
+| BNBUSDT (BNB) | 435.34 USD | -1.2% | **SELL** | -45 | 19.3 | 368.23 | 502.45 | 569.56 |
+| XRPUSDT (XRP) | 0.7395 USD | -0.6% | **SELL** | -45 | 18.5 | 0.6149 | 0.8641 | 0.9886 |
+| DOGEUSDT (Dogecoin) | 0.04569 USD | -1.3% | **SELL** | -45 | 24.7 | 0.0374 | 0.05398 | 0.06226 |
+| LINKUSDT (Chainlink) | 7.35 USD | -2.5% | **SELL** | -45 | 25.6 | 6.121 | 8.579 | 9.808 |
+| AVAXUSDT (Avalanche) | 5.416 USD | -1.0% | **SELL** | -45 | 23.7 | 4.538 | 6.294 | 7.171 |
+| ADAUSDT (Cardano) | 0.1223 USD | +0.1% | **SELL** | -45 | 22.9 | 0.1019 | 0.1427 | 0.1631 |
+| LTCUSDT (Litecoin) | 32.88 USD | -3.4% | **SELL** | -45 | 23.7 | 27.08 | 38.68 | 44.48 |
+| SOLUSDT (Solana) | 58.45 USD | +1.5% | **STRONG SELL** | -55 | 24.9 | 47.9 | 69 | 79.55 |
+| GRAMUSDT (Gram (ex-Toncoin)) | 0.776 USD | +7.3% | **STRONG SELL** | -75 | 32.0 | 0.6254 | 0.9266 | 1.077 |
 
-**BTCUSDT** — SELL (score -45): price below 50-day average (6.923e+04) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 12 oversold — bounce candidate; price below lower Bollinger band (stretched down).
-**ETHUSDT** — SELL (score -45): price below 50-day average (1993) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 17 oversold — bounce candidate; price below lower Bollinger band (stretched down).
-**BNBUSDT** — SELL (score -45): price below 50-day average (640.5) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 19 oversold — bounce candidate; price below lower Bollinger band (stretched down).
-**SOLUSDT** — SELL (score -45): price below 50-day average (83.4) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 21 oversold — bounce candidate; price below lower Bollinger band (stretched down).
-**XRPUSDT** — SELL (score -45): price below 50-day average (1.096) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 19 oversold — bounce candidate; price below lower Bollinger band (stretched down).
-**DOGEUSDT** — SELL (score -45): price below 50-day average (0.06682) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 23 oversold — bounce candidate; price below lower Bollinger band (stretched down).
-**LINKUSDT** — SELL (score -45): price below 50-day average (10.21) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 26 oversold — bounce candidate; price below lower Bollinger band (stretched down).
-**AVAXUSDT** — SELL (score -45): price below 50-day average (7.831) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 23 oversold — bounce candidate; price below lower Bollinger band (stretched down).
-**ADAUSDT** — SELL (score -45): price below 50-day average (0.174) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 23 oversold — bounce candidate; price below lower Bollinger band (stretched down).
-**GRAMUSDT** — SELL (score -45): price below 50-day average (1.096) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 25 oversold — bounce candidate; price below lower Bollinger band (stretched down).
-**LTCUSDT** — SELL (score -45): price below 50-day average (48.98) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 24 oversold — bounce candidate; price below lower Bollinger band (stretched down).
+**BTCUSDT** — SELL (score -45): price below 50-day average (6.917e+04) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 13 oversold — bounce candidate; price below lower Bollinger band (stretched down).
+**ETHUSDT** — SELL (score -45): price below 50-day average (1991) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 23 oversold — bounce candidate; price below lower Bollinger band (stretched down).
+**BNBUSDT** — SELL (score -45): price below 50-day average (634.5) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 19 oversold — bounce candidate; price below lower Bollinger band (stretched down).
+**XRPUSDT** — SELL (score -45): price below 50-day average (1.073) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; RSI 19 oversold — bounce candidate.
+**DOGEUSDT** — SELL (score -45): price below 50-day average (0.06611) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 25 oversold — bounce candidate; price below lower Bollinger band (stretched down).
+**LINKUSDT** — SELL (score -45): price below 50-day average (10.11) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 26 oversold — bounce candidate; price below lower Bollinger band (stretched down).
+**AVAXUSDT** — SELL (score -45): price below 50-day average (7.742) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 24 oversold — bounce candidate; price below lower Bollinger band (stretched down).
+**ADAUSDT** — SELL (score -45): price below 50-day average (0.172) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 23 oversold — bounce candidate; price below lower Bollinger band (stretched down).
+**LTCUSDT** — SELL (score -45): price below 50-day average (48.93) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 24 oversold — bounce candidate; price below lower Bollinger band (stretched down).
+**SOLUSDT** — STRONG SELL (score -55): price below 50-day average (82.48) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 25 oversold — bounce candidate.
+**GRAMUSDT** — STRONG SELL (score -75): price below 50-day average (1.086) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum negative; fresh MACD bearish cross (last 3 days); RSI 32 neutral.
 
 ## UAE Stocks (trade via Al Ramz)
 
@@ -78,35 +78,7 @@
 **IHC** — SELL (score -35): price below 50-day average (338.1) — downtrend; 20-day avg below 50-day avg (bearish structure); MACD momentum positive; RSI 34 neutral; TradingView technical consensus bearish.
 
 ## Alerts (changes since previous run)
-- [info] ETHUSDT moved -9.5% in the last day (now 1403.67 USD)
-- [actionable] ETHUSDT: HOLD -> SELL (score -15 -> -45)
-- [info] ETHUSDT: MACD bearish cross
-- [actionable] BNBUSDT: HOLD -> SELL (score -5 -> -45)
-- [info] BNBUSDT: MACD bearish cross
-- [info] SOLUSDT moved -15.0% in the last day (now 57.57 USD)
-- [info] SOLUSDT: RSI crossed below 30 (now 20.7)
-- [info] SOLUSDT: MACD bearish cross
-- [actionable] XRPUSDT: HOLD -> SELL (score -20 -> -45)
-- [info] XRPUSDT: MACD bearish cross
-- [info] DOGEUSDT moved -17.2% in the last day (now 0.04629 USD)
-- [info] DOGEUSDT: RSI crossed below 30 (now 22.8)
-- [info] DOGEUSDT: MACD bearish cross
-- [info] LINKUSDT moved -11.6% in the last day (now 7.531 USD)
-- [info] LINKUSDT: RSI crossed below 30 (now 25.8)
-- [info] LINKUSDT: MACD bearish cross
-- [info] AVAXUSDT moved -10.7% in the last day (now 5.467 USD)
-- [actionable] AVAXUSDT: HOLD -> SELL (score -15 -> -45)
-- [info] AVAXUSDT: MACD bearish cross
-- [info] ADAUSDT moved -12.8% in the last day (now 0.1222 USD)
-- [info] ADAUSDT: RSI crossed below 30 (now 22.8)
-- [info] ADAUSDT: MACD bearish cross
-- [info] LTCUSDT moved -14.2% in the last day (now 34 USD)
-- [info] LTCUSDT: RSI crossed below 30 (now 24.1)
-- [info] LTCUSDT: MACD bearish cross
-- [info] DIB moved +3.3% in the last day (now 10 AED)
-- [info] DEWA: RSI crossed above 70 (now 71.0)
-- [actionable] TECOM: BUY -> STRONG BUY (score 30 -> 45)
-- [actionable] IHC: HOLD -> SELL (score -15 -> -35) — oversold relief withdrawn, trend/momentum unchanged
+- [actionable] SOLUSDT: SELL -> STRONG SELL (score -45 -> -55) — oversold relief withdrawn, trend/momentum unchanged
 
 Position sizing: risk no more than 1–2% of capital per idea; the suggested stop defines the risk per unit.
 
