@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:55+00:00",
+ "updated": "2026-12-06T07:55+00:00",
  "note": "User holdings tracked by the advisor. Plan levels frozen at entry. Position size ~$66: alerts must say CONVERT (to USDT) or buy more - never \"sell/cash out\". Stocks start soon; add positions when user confirms purchases.",
  "cash": {
   "USDT": null,
@@ -590,11 +590,11 @@
   "why_it_matters": "On a day when every asset on the crypto board fell and four names confirmed trend breaks, the system produced no trade. That is the design: the BTC stop is a single daily close below a fixed level and that level was not touched, and the satellite trigger needed a qualifying name and there was none. Both outcomes were computed, not decided."
  },
  "book_signal_state": {
-  "as_of": "2026-12-05",
-  "for_the_user": "December list stands (signal-agnostic, no stop). Still waiting for 'done'. No notification - USDT is safe and nothing is rated BUY. Per reporting_rule, no P&L is quoted on the unconfirmed Nov/Dec buys.",
-  "crypto": "Second crash day: BTC ~44,886 (-12.5%; low $41,666 Bitstamp / ~$42k Binance at ~23:09 UTC Dec 4, lowest since Feb 2024, ~65% below the Oct 2025 ATH, ~-50% YTD). ETH ~1,404 (-9.5%), BNB -13%, SOL -15%, DOGE -17%. Every coin SELL, core -75. Trigger: Martin Shkreli's UNVERIFIED claim (Dec 4) that OpenAI had a P=BQP proof and a practical P-256 attack - denied by OpenAI researchers in personal posts. No attack on Bitcoin's secp256k1 has been shown; NIST says it remains confident in its post-quantum standards. Also: the US November jobs report -6k (vs ~+86k), BTC ETFs -$535.7M Dec 4 (-$1.25B over Dec 3-4), $3.6-3.9B of liquidations, and a Trump Media margin call on a BTC-backed loan. Fear & Greed at or near a record low (CMC 4, unverified).",
-  "uae": "Fri Dec 4: Dubai +0.6%, Abu Dhabi +0.6%; DIB +3.3% to 10.00, FAB +2.2% after Fitch raised its 2027 outlook for UAE banks to neutral. Weekend now. The user has no broker.",
-  "macro": "Jobs -6k, unemployment 4.0% (labour force shrank); a Fed hike Dec 9 is still ~92-94% priced; 10Y ~5.02%. Brent $91.63 (-1.4%; ~-4% on the week). Gulf: a US F-16 went down near Hormuz Dec 4, pilot rescued, cause under investigation; the IRGC claims more tankers mined (4th near-identical claim, unverified); a Houthi missile at Riyadh was intercepted early Dec 5. No attack on the UAE."
+  "as_of": "2026-12-06",
+  "for_the_user": "December list stands. Still waiting for 'done'. No notification.",
+  "crypto": "BTC ~43,550 (-2.9%); new cycle low Dec 5 ~$40.8-41.0k by venue (lowest since Jan 2024). ETH ~1,389 (Dec 5 low ~1,280-1,313, lowest since Jan 2023). Every coin SELL/STRONG SELL. CMC Fear & Greed 2/100 on Dec 5 - an all-time low. Cryptography story now primary-sourced: on Dec 5 Anthropic and OpenAI jointly said their researchers found weaknesses in some deployed classical cryptography while testing unreleased models - the discoveries behind the NSA's Dec 2 warning - with no immediate threat; details withheld. Chrome will stop trusting ECDSA P-256 CA keys from Mar 15 2027. Bitcoin developers made post-quantum signatures 'top priority' (drafts by end-Jan 2027). Shkreli's P=BQP rumour: denied by OpenAI's Mark Chen/Dan Roberts and walked back.",
+  "uae": "Weekend; markets reopen Mon Dec 7. Watch: tankers hit in UAE waters off Fujairah and Dibba Dec 4-5 (see macro). FAB EGM Dec 7. The user has no broker.",
+  "macro": "Escalation in UAE waters: projectiles hit tankers at anchor off Fujairah (engine-room fire ~9-10nm east, 3 crew hospitalised, Dec 4) and ~15nm east of Dibba; the Indian state-owned VLCC Desh Viraat was hit at Fujairah anchorage Dec 5 (33 crew safe). The IRGC claims five tankers exploded east of Hormuz (Dec 5, unverified). No attack on UAE land. CENTCOM destroyed a second Iranian mine-laying drone. The F-16 loss is under investigation (friendly fire reported by some outlets; unconfirmed). Houthis hit a Farasan port pier (Dec 5) and declared Saudi airspace 'unsafe'. Brent $91.63 (Dec 4). FOMC decision Wed Dec 9 (~95-98% for a 25bp hike); US CPI Thu Dec 10."
  },
  "bookkeeping_correction": {
   "found": "2026-09-29",
@@ -1049,6 +1049,10 @@
   },
   "status_2026_12_05": {
    "venue_check": "Through the Dec 3-5 crash: no Binance withdrawal/deposit suspension, outage, hack, insolvency or regulator action. USDT held its peg (~$0.998-1.00 across venues); Tether's redemptions are orderly (Q3 attestation: ~$7.95B excess reserves). No major exchange or lender failure. All three verifiers: no action needed for a USDT holder. Single networks can still be paused - check binance.com/en/network before any withdrawal.",
+   "decision": "No venue event - no push. December list stands."
+  },
+  "status_2026_12_06": {
+   "venue_check": "No Binance withdrawal/deposit suspension, outage, hack or regulator action Dec 5-6. USDT ~$0.998-1.00, small discount narrowing; Tether redemptions orderly (supply -$520M Dec 4-5). An allegation that Tether sold BTC reserves was disputed with on-chain data by Galaxy Research - unproven. ~370M USDT net outflow from Binance Dec 5 (single source). Dec 5: Binance announced a $10M post-quantum research program and a STAGED MOVE of its BTC to new cold-wallet addresses over several days - users need to do nothing; large on-chain Binance BTC movements in coming days are likely this, not outflows. Expect 'wallet migration' phishing.",
    "decision": "No venue event - no push. December list stands."
   }
  },
