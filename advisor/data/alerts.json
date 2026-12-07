@@ -1,113 +1,17 @@
 {
- "generated_at_utc": "2026-12-07T07:08:35+00:00",
+ "generated_at_utc": "2026-12-07T07:48:38+00:00",
  "alerts": [
   {
-   "ticker": "BTCUSDT",
+   "ticker": "XRPUSDT",
    "severity": "info",
-   "type": "big_move",
-   "msg": "BTCUSDT moved +10.8% in the last day (now 48273.3 USD)"
+   "type": "rsi",
+   "msg": "XRPUSDT: RSI crossed below 30 (now 29.1)"
   },
   {
-   "ticker": "ETHUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "ETHUSDT moved +7.7% in the last day (now 1496.16 USD)"
-  },
-  {
-   "ticker": "ETHUSDT",
+   "ticker": "DOGEUSDT",
    "severity": "info",
    "type": "macd",
-   "msg": "ETHUSDT: MACD bullish cross"
-  },
-  {
-   "ticker": "BNBUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "BNBUSDT moved +7.0% in the last day (now 465.87 USD)"
-  },
-  {
-   "ticker": "SOLUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "SOLUSDT moved +6.2% in the last day (now 62.11 USD)"
-  },
-  {
-   "ticker": "XRPUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "XRPUSDT moved +7.7% in the last day (now 0.797 USD)"
-  },
-  {
-   "ticker": "XRPUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "XRPUSDT: SELL -> STRONG SELL (score -45 -> -65) \u2014 oversold relief withdrawn, trend/momentum unchanged"
-  },
-  {
-   "ticker": "DOGEUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "DOGEUSDT moved +10.0% in the last day (now 0.05027 USD)"
-  },
-  {
-   "ticker": "DOGEUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "DOGEUSDT: SELL -> STRONG SELL (score -45 -> -65) \u2014 oversold relief withdrawn, trend/momentum unchanged"
-  },
-  {
-   "ticker": "LINKUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "LINKUSDT moved +4.2% in the last day (now 7.661 USD)"
-  },
-  {
-   "ticker": "LINKUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "LINKUSDT: SELL -> STRONG SELL (score -45 -> -65) \u2014 oversold relief withdrawn, trend/momentum unchanged"
-  },
-  {
-   "ticker": "AVAXUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "AVAXUSDT moved +7.0% in the last day (now 5.798 USD)"
-  },
-  {
-   "ticker": "AVAXUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "AVAXUSDT: SELL -> STRONG SELL (score -45 -> -65) \u2014 oversold relief withdrawn, trend/momentum unchanged"
-  },
-  {
-   "ticker": "ADAUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "ADAUSDT moved +6.6% in the last day (now 0.1304 USD)"
-  },
-  {
-   "ticker": "ADAUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "ADAUSDT: SELL -> STRONG SELL (score -45 -> -60) \u2014 oversold relief withdrawn, trend/momentum unchanged"
-  },
-  {
-   "ticker": "LTCUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "LTCUSDT moved +7.1% in the last day (now 35.21 USD)"
-  },
-  {
-   "ticker": "LTCUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "LTCUSDT: SELL -> STRONG SELL (score -45 -> -65) \u2014 oversold relief withdrawn, trend/momentum unchanged"
-  },
-  {
-   "ticker": "ADNOCGAS",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "ADNOCGAS: STRONG BUY -> BUY (score 45 -> 35) \u2014 stretch penalty applied, trend/momentum unchanged"
+   "msg": "DOGEUSDT: MACD bearish cross"
   }
  ]
 }
