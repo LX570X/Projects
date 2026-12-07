@@ -1,0 +1,194 @@
+#!/usr/bin/env python3
+"""Regression tests for the fixes made after the 2026-12-07 code review:
+draft bars never act as a daily close, venue alerts veto crypto buys, nominal
+reward/risk is labelled, the eval verdict only judges the current engine and
+needs selection (not just market timing), forecast lines survive a conflicted
+rebase, homepage 'sources' cannot mark a context item verified, and the
+sentinel's all-clear needs two checks like its alert.
+
+    python3 -m unittest advisor/test_review_fixes.py
+"""
+import json
+import os
+import sys
+import tempfile
+import unittest
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import engine  # noqa: E402
+import evaluate  # noqa: E402
+import ledger  # noqa: E402
+import overlays  # noqa: E402
+import sentinel  # noqa: E402
+import uae_store  # noqa: E402
+
+DUBAI = timezone(timedelta(hours=4))
+
+
+def _ts(d, hour=0):
+    return int(datetime(d.year, d.month, d.day, hour, tzinfo=timezone.utc).timestamp())
+
+
+class DraftBars(unittest.TestCase):
+    def test_last_completed_close_skips_draft(self):
+        now = datetime(2026, 12, 8, 7, 0, tzinfo=timezone.utc)
+        bars = [{"t": _ts(date(2026, 12, 3)), "c": 9.0},
+                {"t": _ts(date(2026, 12, 4)), "c": 10.5, "draft": True},
+                {"t": _ts(date(2026, 12, 8)), "c": 9.2}]
+        self.assertEqual(engine.last_completed_close(bars, now), 9.0)
+
+    def test_session_stats_ignores_draft_prev(self):
+        bars = [{"t": _ts(date(2026, 12, 3), 8), "c": 10.0, "settled": True},
+                {"t": _ts(date(2026, 12, 4), 8), "c": 10.5, "settled": True, "draft": True},
+                {"t": _ts(date(2026, 12, 7), 8), "c": 9.0, "settled": False}]
+        st = uae_store.session_stats(bars, 9.0, session_date="2026-12-07")
+        self.assertIsNone(st["change_pct"])
+        # with TradingView's change column the change is measured honestly
+        st = uae_store.session_stats(bars, 9.0, tv_change=-2.0, session_date="2026-12-07")
+        self.assertEqual(st["basis"], "tradingview_change")
+        self.assertAlmostEqual(st["change_pct"], -2.0, places=3)
+
+
+class VenueVeto(unittest.TestCase):
+    def sig(self, kind="crypto"):
+        s = {"ticker": "SOLUSDT", "kind": kind, "status": "RATED", "signal": "BUY", "rr": 2.0,
+             "gates": [], "reasons": []}
+        s["buy_allowed"] = engine.buy_allowed(s)
+        return s
+
+    def test_alert_blocks_crypto_only(self):
+        c, u = self.sig(), self.sig("uae_stock")
+        self.assertTrue(c["buy_allowed"])
+        engine.apply_venue_veto([c, u], {"status": "alert"})
+        self.assertFalse(c["buy_allowed"])
+        self.assertEqual(c["gates"][-1]["gate"], "block_new_buys")
+        self.assertTrue(u["buy_allowed"])
+        engine.apply_venue_veto([c], {"status": "alert"})          # idempotent
+        self.assertEqual(sum(g["id"] == "venue-alert" for g in c["gates"]), 1)
+
+    def test_warn_does_not_block(self):
+        c = self.sig()
+        engine.apply_venue_veto([c], {"status": "warn"})
+        self.assertTrue(c["buy_allowed"])
+
+
+class RRBasis(unittest.TestCase):
+    def test_atr_cap_vs_level(self):
+        stop, t1, _t2, rr = engine.trade_levels(100.0, 2.0, lo20=90.0, s50=95.0, hi20=99.0, hi52=99.5)
+        self.assertEqual(engine.rr_basis({"target1": t1, "last": 100.0, "atr14": 2.0}), "atr_cap")
+        self.assertAlmostEqual(rr, 1.5)
+        stop, t1, _t2, rr = engine.trade_levels(100.0, 2.0, lo20=90.0, s50=95.0, hi20=104.0, hi52=110)
+        self.assertEqual(engine.rr_basis({"target1": t1, "last": 100.0, "atr14": 2.0}), "level")
+
+
+def _hist(ticker, d, band, last, run, kind="crypto", source="binance", score=50):
+    return {"run_utc": run, "bar_date": d.isoformat(), "ticker": ticker, "kind": kind,
+            "source": source, "last": str(last), "score": str(score), "signal": band, "status": "RATED"}
+
+
+class EvalVerdict(unittest.TestCase):
+    def test_dedupe_keeps_first_publication_after_bar(self):
+        d = date(2026, 12, 4)  # Friday
+        rows = [_hist("EMAAR", d, "BUY", 10.0, "2026-12-05T07:08:00Z", "uae_stock", "yahoo:EMAAR.AE"),
+                _hist("EMAAR", d, "BUY", 10.0, "2026-12-06T07:08:00Z", "uae_stock", "yahoo:EMAAR.AE"),
+                _hist("EMAAR", d, "BUY", 10.6, "2026-12-07T07:08:00Z", "uae_stock", "yahoo:EMAAR.AE")]
+        kept = evaluate.dedupe(rows)
+        self.assertEqual(kept[("EMAAR", d)]["run_utc"], "2026-12-05T07:08:00Z")
+        # old-style rows (dated by run day) still keep the last run of the day
+        rows = [_hist("BTC", d, "BUY", 1, "2026-12-04T01:00:00Z"),
+                _hist("BTC", d, "SELL", 2, "2026-12-04T09:00:00Z")]
+        self.assertEqual(evaluate.dedupe(rows)[("BTC", d)]["signal"], "SELL")
+
+    def _rows(self, start, n_days, buy_edge, market_drift, run_offset_days=1):
+        """Rated rows with fwd7 attached, as build_rows would return them."""
+        out = []
+        for i in range(n_days):
+            d = start + timedelta(days=i)
+            run = datetime(d.year, d.month, d.day, 7, tzinfo=timezone.utc) + timedelta(days=run_offset_days)
+            for j, band in enumerate(("BUY", "BUY", "HOLD", "SELL", "SELL")):
+                f = market_drift + (buy_edge if band == "BUY" else -buy_edge if band == "SELL" else 0)
+                f += ((i * 7 + j * 3) % 5 - 2) * 0.01
+                out.append({"ticker": f"T{j}", "date": d, "market": "crypto", "band": band,
+                            "fwd7": f, "score": 0, "run": run})
+        return out
+
+    def test_old_engine_rows_never_validate(self):
+        rows = self._rows(date(2026, 6, 1), 120, buy_edge=3.0, market_drift=0.0)
+        v, basis = evaluate._verdict(rows, n_boot=200)
+        self.assertEqual(v, "insufficient data")
+        self.assertEqual(basis["rows"], 0)
+
+    def test_selection_required(self):
+        rows = self._rows(date(2026, 12, 8), 60, buy_edge=2.0, market_drift=0.0)
+        v, basis = evaluate._verdict(rows, n_boot=200)
+        self.assertEqual(v, "positive spread")
+        self.assertGreater(basis["selection_ci90"][0], 0)
+        # market timing only: BUY rows on up days, SELL rows on down days, no
+        # difference between names on the same date
+        timing = []
+        for i in range(60):
+            d = date(2026, 12, 8) + timedelta(days=i)
+            run = datetime(d.year, d.month, d.day, 7, tzinfo=timezone.utc) + timedelta(days=1)
+            up = i % 2 == 0
+            for j in range(5):
+                timing.append({"ticker": f"T{j}", "date": d, "market": "crypto",
+                               "band": "BUY" if up else "SELL",
+                               "fwd7": (3.0 if up else -3.0) + ((i + j) % 3 - 1) * 0.01,
+                               "score": 0, "run": run})
+        v, _ = evaluate._verdict(timing, n_boot=200)
+        self.assertEqual(v, "timing only")
+
+
+class ForecastMerge(unittest.TestCase):
+    def test_merge_restores_missing_ids(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            loc, rem = Path(tmp) / "local.jsonl", Path(tmp) / "remote.jsonl"
+            loc.write_text(json.dumps({"id": "old1", "status": "resolved"}) + "\n"
+                           + json.dumps({"id": "bl-1"}) + "\n")
+            rem.write_text(json.dumps({"id": "old1", "status": "open"}) + "\n"
+                           + json.dumps({"id": "ses-BTC-7d"}) + "\n")
+            self.assertEqual(ledger.merge_missing_forecasts(str(loc), str(rem)), 1)
+            ids = [o["id"] for o in ledger.load_forecasts(str(loc))]
+            self.assertEqual(ids, ["old1", "bl-1", "ses-BTC-7d"])
+            self.assertEqual(ledger.load_forecasts(str(loc))[0]["status"], "resolved")
+            self.assertEqual(ledger.merge_missing_forecasts(str(loc), str(rem)), 0)
+
+
+class ContextSources(unittest.TestCase):
+    def item(self, sources):
+        now = datetime(2026, 12, 7, 9, tzinfo=timezone.utc)
+        return now, {"id": "x", "type": "corporate_action", "targets": ["FAB"], "direction": -1,
+                     "magnitude": 2, "confidence": 0.8, "verified": True, "source_tier": "primary",
+                     "sources": sources, "observed_at": "2026-12-07T08:00:00Z",
+                     "expires_at": "2026-12-14T08:00:00Z", "half_life_days": 7}
+
+    def test_homepages_downgrade_verified(self):
+        now, it = self.item(["https://www.adx.ae", "https://www.anthropic.com/news"])
+        ok, _ = overlays.validate_context_item(it, now)
+        self.assertTrue(ok)
+        self.assertFalse(it["verified"])
+
+    def test_article_url_keeps_verified(self):
+        now, it = self.item(["https://www.adx.ae", "https://www.thenationalnews.com/business/markets/"
+                                                   "2026/12/07/fab-rights-issue/"])
+        ok, _ = overlays.validate_context_item(it, now)
+        self.assertTrue(ok)
+        self.assertTrue(it["verified"])
+
+
+class SentinelClear(unittest.TestCase):
+    def test_all_clear_needs_two_checks(self):
+        alerts = [{"type": "venue_health", "ticker": "BINANCE", "severity": "info", "msg": "back"}]
+        prev = [{"utc": "x", "status": "alert"}, {"utc": "y", "status": "alert"}]
+        self.assertEqual(sentinel.alerts_to_push(alerts, "ok", 0, prev_checks=prev), ([], "alert"))
+        prev.append({"utc": "z", "status": "ok"})
+        out, st = sentinel.alerts_to_push(alerts, "ok", 0, prev_checks=prev)
+        self.assertEqual(st, "ok")
+        self.assertEqual(out, alerts)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=1)

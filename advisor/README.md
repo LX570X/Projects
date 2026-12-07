@@ -4,31 +4,133 @@ A self-updating market advisor:
 
 1. **`.github/workflows/market-data.yml`** runs on GitHub Actions (runners have
    full internet). It fetches daily OHLC history + live quotes for the
-   watchlist and commits the results back to this branch.
+   watchlist, outside data and headlines, computes signals and commits the
+   results back to this branch. It runs when the daily Claude session pushes
+   `advisor/trigger.txt` (about **07:08 UTC once a day**) or on manual
+   dispatch. Its cron entry is inert: GitHub only fires schedules from the
+   default branch, and the job skips itself there.
 2. **`fetch_data.py`** — multi-source fetcher with fallbacks.
    Crypto: Binance public data mirror → Binance.US → Kraken → CoinGecko.
    UAE stocks (ADX / DFM): Yahoo Finance chart API, auto-discovering the
-   right symbol suffix per stock.
-3. **`engine.py`** — pure-Python technical engine: SMA20/50 trend, MACD(12,26,9),
-   RSI14, Bollinger(20,2), ATR14. Produces a composite score from −100 to +100
-   mapped to STRONG BUY / BUY / HOLD / SELL / STRONG SELL, plus suggested
-   stop-loss (2×ATR, capped at the 20-day swing low) and targets (2×/4×ATR).
-   Diffs against the previous run to emit `data/alerts.json`.
-4. A Claude session routine picks up the results hourly, layers on news
-   context, updates the live dashboard artifact, and pushes phone
-   notifications for actionable changes.
+   right symbol suffix per stock, plus the TradingView scanner for ADX names.
+   UAE bars are merged into a persistent store (`data/uae_bars.json`) so
+   settled bars (Fridays included) are never lost when the source rewrites
+   them.
+3. **`engine.py`** — pure-Python technical engine, rated on COMPLETED daily
+   bars only (the unfinished bar feeds a provisional `signal_live`). The score
+   (−100…+100) comes from the core terms — price vs the 50-day average, 20/50
+   structure, 50-day slope, MACD momentum and fresh MACD crosses — mapped to
+   STRONG BUY / BUY / HOLD / SELL / STRONG SELL with a 10-point hysteresis
+   margin. RSI14 and Bollinger(20,2) no longer move the band; they become an
+   `entry_hint`. Stops sit 1–3×ATR(14) below price (the tighter of 2×ATR and
+   the 20-day swing low), target 1 is the nearest real overhead level (capped
+   at 3×ATR), and `buy_allowed` needs reward/risk `rr` ≥ 1.5 and no event gate.
+   Names under an offer are EVENT-PINNED (not rated). Overlays (`overlays.py`)
+   add event gates from the calendar, a regime block, venue health and a
+   shadow-only context score; `ledger.py` appends `signals_history.csv` and
+   writes/resolves/scores `forecasts.jsonl`. Diffs against the previous run to
+   emit `data/alerts.json`.
+4. **The daily Claude session** (see `ADVISOR.md`) runs once a day: it reads
+   the outputs, checks the venue and the news, writes typed context, the event
+   calendar and probability forecasts, updates the dashboard artifact, and
+   pushes phone notifications only when there is something to do.
+5. **`.github/workflows/advisor-sentinel.yml` + `sentinel.py`** — an hourly
+   light check (venue and stablecoin pegs, outside data, headlines) that does
+   NOT run the engine. **It only runs once that workflow file is on the
+   default branch (main)**; until then there are no hourly checks at all.
 
-## Outputs (committed by the workflow)
+Data therefore refreshes when the daily session runs (~07:08 UTC). Nothing is
+hourly unless the sentinel workflow has been copied to main.
 
-- `data/snapshot.json` — raw prices + history per asset
-- `data/signals.json` — scored signals with reasons and levels
-- `data/alerts.json` — material changes since the previous run
-- `reports/latest.md` — human-readable report
+**Ratings are unvalidated.** `data/eval.json` scores past ratings against what
+prices did next; until its verdict for a market is "positive spread", treat a
+band as a trend description, not a prediction. News can veto a buy but never
+trigger one, and the context score is shadow-only.
+
+## Outputs (committed by the workflows)
+
+Daily (`market-data`):
+
+- `data/snapshot.json` — raw prices + history per asset, stablecoin `pegs`,
+  per-asset `data_health` (consecutive fetch failures)
+- `data/uae_bars.json` — persistent settled daily bars for UAE names
+- `data/symbol_map.json` — TradingView symbols re-resolved for names whose
+  watchlist symbol stopped answering (e.g. EAND)
+- `data/signals.json` — scored signals with reasons, levels, `status`,
+  `buy_allowed`, event `gates`, shadow `score_ctx`; top-level `regime`,
+  `venue_health`, `data_health`, `calendar_active`, `context`, `forecasts`
+- `data/alerts.json` — material changes since the previous run (incl.
+  `venue_health`, `data_health`, `event_gate` alerts)
+- `data/external.json` + `data/external_history.csv` — outside data (Fear &
+  Greed, OKX funding / open interest, stablecoin supply, Binance CEX assets,
+  Kraken/Coinbase reference prices, DXY, US10Y, VIX, Brent, S&P 500, DFM/ADX
+  indices, BTC dominance, real yield, BTC ETF flows) with d1/d7/d30 changes
+- `data/news.json` — rolling 7 days of tagged headlines (Binance announcements,
+  crypto newsrooms, Google News searches), each with a source tier
+- `data/signals_history.csv` — one row per asset per run (the measurement record)
+- `data/eval.json` — forward returns by band and market, hit rates, IC, verdict
+- `data/forecasts.jsonl` — probability forecasts (session + automatic
+  baselines), resolved and Brier-scored in place
+- `data/alert_state.json` — push cooldowns and open venue alerts
+- `reports/latest.md`, `reports/dashboard.html` — human-readable report
+
+Hourly, once enabled (`advisor-sentinel`): `data/sentinel.json` (venue status,
+newly flagged headlines, what was pushed) plus refreshed `external.json`,
+`external_history.csv`, `news.json` and `alert_state.json`. It never writes
+`signals.json` or `snapshot.json`.
+
+Written by the daily session (inputs to the engine):
+
+- `data/calendar.json` — scheduled events with gates (`block_new_buys`,
+  `not_rated` with a pinned offer price, `info`)
+- `data/context_signals.json` — typed, sourced, verified context items (no
+  price recaps); feeds the shadow context score only
+- `data/portfolio.json` — holdings, monthly plan, and the `instructions`
+  ledger (what the user was told to do, and whether they confirmed it)
+
+## Measurement tools (run by hand or by the workflow)
+
+- `evaluate.py` — daily workflow step: `signals_history.csv` → `eval.json`.
+- `backfill_history.py` / `uae_store.py seed-git . advisor/data/uae_bars.json`
+  — rebuild `signals_history.csv` and the UAE bar store from git history. The
+  workflow's "Bootstrap history files" step runs both once, when the files are
+  missing.
+- `backtest.py [--engine PATH] [--out FILE]` — replay an engine version on the
+  snapshot's completed bars (flips per 30 days, band spreads, IC, stop/target
+  outcomes). A scoring change should not raise flips or lower the spread/IC
+  beyond the bootstrap interval. `--long` adds BTC/ETH history since 2017
+  (network; cache in `data/backtest_cache`).
+
+## Enabling the hourly sentinel
+
+Copy `.github/workflows/advisor-sentinel.yml` to the default branch (main) as
+is. It checks out `claude/live-trading-advisor-pgvxab`, runs `sentinel.py`
+and pushes only its small files back to that branch. Both workflows share the
+concurrency group `advisor-data`, so they never commit at the same time.
+
+## Phone alerts (optional)
+
+Pushes go out only for a Binance venue alert (and its all-clear) and for a
+stop/target hit on a holding you have confirmed. Messages never contain
+amounts or balances. Without secrets, nothing is sent.
+
+- **ntfy** (simplest): install the ntfy app, subscribe to a long random topic
+  name (24+ characters, e.g. from a password generator — anyone who knows the
+  name can read it), then add it as a repository secret: Settings → Secrets
+  and variables → Actions → New repository secret, name `NTFY_TOPIC`, value
+  the topic name.
+- **Telegram**: create a bot with @BotFather, send it a message, read your
+  chat id from `https://api.telegram.org/bot<token>/getUpdates`, then add the
+  secrets `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
+
+Either, both or neither may be set. The repository is public: keep these in
+secrets only, never in files.
 
 ## Watchlist
 
 Edit `watchlist.json` (crypto pairs + UAE stocks with Yahoo symbol
-candidates) — the next run picks it up automatically.
+candidates; `offer_price` / `offer_close_utc` / `pinned_note` mark names under
+a takeover or compulsory purchase) — the next run picks it up automatically.
 
 ## Disclaimer
 

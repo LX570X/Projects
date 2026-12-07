@@ -1,5 +1,10 @@
 name: market-data
 
+# Full daily pipeline (fetch -> outside data -> news -> engine -> evaluate ->
+# dashboard -> phone alerts). In practice it runs once a day, ~07:08 UTC, when
+# the daily Claude session pushes advisor/trigger.txt (or dispatches it on this
+# branch). The hourly light checks live in advisor-sentinel.yml, which never
+# runs the engine.
 on:
   workflow_dispatch: {}
   push:
@@ -8,20 +13,25 @@ on:
     paths:
       - "advisor/trigger.txt"
   schedule:
-    # hourly at :17 UTC — only effective once this file is on the default branch
-    - cron: "17 * * * *"
+    # GitHub only fires schedules from the DEFAULT branch (main), and a run
+    # started there would check out and push main, where advisor/ does not
+    # live. The job-level `if` below skips such runs, so this entry is
+    # harmless. It has never fired; data does NOT refresh hourly.
+    - cron: "11 7 * * *"
 
 permissions:
   contents: write
 
 concurrency:
-  group: market-data-${{ github.ref }}
+  # shared with advisor-sentinel.yml so the two never commit at the same time
+  group: advisor-data
   cancel-in-progress: false
 
 jobs:
   fetch-and-analyze:
+    if: github.ref == 'refs/heads/claude/live-trading-advisor-pgvxab'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -32,19 +42,73 @@ jobs:
       - name: Probe data sources (only when probe.py exists)
         run: if [ -f advisor/probe.py ]; then python advisor/probe.py; fi
 
+      # One-off: rebuild the two history files from git history when they are
+      # missing (first run after the 2026-12 upgrade). Must run BEFORE
+      # fetch_data.py (which creates uae_bars.json) and engine.py (which appends
+      # to signals_history.csv). A no-op once both files are committed.
+      - name: Bootstrap history files (first run only)
+        continue-on-error: true
+        timeout-minutes: 8
+        run: |
+          if [ -f advisor/data/uae_bars.json ] && [ -f advisor/data/signals_history.csv ]; then
+            echo "history files present"
+            exit 0
+          fi
+          git fetch --quiet --unshallow origin "${GITHUB_REF_NAME}" || true
+          n="$(git rev-list --count HEAD -- advisor/data/signals.json || echo 0)"
+          if [ "${n:-0}" -lt 20 ]; then
+            echo "only ${n} versions of signals.json in history; skipping the bootstrap"
+            exit 0
+          fi
+          if [ ! -f advisor/data/uae_bars.json ]; then
+            python advisor/uae_store.py seed-git . advisor/data/uae_bars.json
+          fi
+          if [ ! -f advisor/data/signals_history.csv ]; then
+            python advisor/backfill_history.py
+          fi
+
       - name: Fetch market data
         run: python advisor/fetch_data.py
 
+      - name: Fetch outside data (external.json)
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python advisor/fetch_external.py
+
+      - name: Fetch headlines (news.json)
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python advisor/news.py
+
       - name: Compute signals
+        env:
+          GITHUB_SHA: ${{ github.sha }}
         run: python advisor/engine.py
+
+      - name: Evaluate signal history (eval.json)
+        continue-on-error: true
+        timeout-minutes: 5
+        run: if [ -f advisor/evaluate.py ]; then python advisor/evaluate.py; fi
 
       - name: Build dashboard
         run: python advisor/build_dashboard.py
+
+      - name: Phone alerts (venue + confirmed holdings only)
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python advisor/run_notify.py
 
       - name: Commit results
         run: |
           git config user.name "advisor-bot"
           git config user.email "advisor-bot@users.noreply.github.com"
+          # advisor/data holds every output: snapshot, signals, alerts, uae_bars,
+          # external(+_history), news, signals_history, eval, forecasts,
+          # alert_state, calendar/context_signals (read-only here)
           git add advisor/data advisor/reports
           if git diff --cached --quiet; then
             echo "no changes"
@@ -52,7 +116,26 @@ jobs:
           fi
           git commit -m "market data update $(date -u +'%Y-%m-%dT%H:%MZ')"
           for i in 1 2 3; do
-            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            # A conflicted rebase must never be left half-done: HEAD would then
+            # sit on the remote tip and the push would "succeed" with nothing.
+            # Retry once with this run's outputs winning the conflicting hunks
+            # (they are the freshly computed data files).
+            if ! git pull --rebase origin "${GITHUB_REF_NAME}"; then
+              git rebase --abort || true
+              if git pull --rebase -X theirs origin "${GITHUB_REF_NAME}"; then
+                # forecasts.jsonl is append-only and also written by the daily
+                # session: put back any of its lines the -X theirs merge dropped.
+                if git show FETCH_HEAD:advisor/data/forecasts.jsonl > "${RUNNER_TEMP}/fc_remote.jsonl" 2>/dev/null; then
+                  python advisor/ledger.py merge-missing advisor/data/forecasts.jsonl "${RUNNER_TEMP}/fc_remote.jsonl" || true
+                  if ! git diff --quiet -- advisor/data/forecasts.jsonl; then
+                    git add advisor/data/forecasts.jsonl
+                    git commit --amend --no-edit
+                  fi
+                fi
+              else
+                git rebase --abort || true
+              fi
+            fi
             git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
             sleep $((i * 3))
           done

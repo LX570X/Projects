@@ -1,0 +1,156 @@
+{
+ "schema": 1,
+ "updated_utc": "2026-12-07T09:00:00Z",
+ "events": [
+  {
+   "id": "fomc-2026-12-09",
+   "type": "macro",
+   "title": "FOMC decision + SEP (25bp hike priced), press conference 19:30Z",
+   "targets": [
+    "*"
+   ],
+   "start_utc": "2026-12-09T19:00:00Z",
+   "end_utc": null,
+   "window_before_h": 24,
+   "window_after_h": 12,
+   "gate": "block_new_buys",
+   "pinned_price": null,
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "id": "us-cpi-2026-12-10",
+   "type": "macro",
+   "title": "US November CPI release (8:30 ET)",
+   "targets": [
+    "crypto"
+   ],
+   "start_utc": "2026-12-10T13:30:00Z",
+   "end_utc": null,
+   "window_before_h": 12,
+   "window_after_h": 12,
+   "gate": "block_new_buys",
+   "pinned_price": null,
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
+  },
+  {
+   "id": "us-shutdown-deadline-2026-12-12",
+   "type": "macro",
+   "title": "US government funding deadline (Fri Dec 11 11:59pm ET; shutdown odds ~20-25%)",
+   "targets": [
+    "crypto"
+   ],
+   "start_utc": "2026-12-12T04:59:00Z",
+   "end_utc": null,
+   "window_before_h": 24,
+   "window_after_h": 24,
+   "gate": "info",
+   "pinned_price": null,
+   "source": "advisor research pass 2026-12-07 (Polymarket/Kalshi odds); context.json upcoming"
+  },
+  {
+   "id": "emaardev-offer",
+   "type": "offer",
+   "title": "Emaar Properties Dh15 cash offer for Emaar Development, intent to delist (closes 3pm Dubai Thu Dec 10, extendable 14 days)",
+   "targets": [
+    "EMAARDEV"
+   ],
+   "start_utc": "2026-11-04T00:00:00Z",
+   "end_utc": "2026-12-10T11:00:00Z",
+   "window_before_h": 0,
+   "window_after_h": 0,
+   "gate": "not_rated",
+   "pinned_price": 15.0,
+   "source": "Emaar Properties / Emaar Development DFM disclosures (https://www.dfm.ae); The National 2026-11-04"
+  },
+  {
+   "id": "adports-compulsory",
+   "type": "offer",
+   "title": "AD Ports compulsory purchase by ADQ/L'imad at AED 6.25, delisting after settlement (~Dec 22)",
+   "targets": [
+    "ADPORTS"
+   ],
+   "start_utc": "2026-08-17T00:00:00Z",
+   "end_utc": "2026-12-22T00:00:00Z",
+   "window_before_h": 0,
+   "window_after_h": 0,
+   "gate": "not_rated",
+   "pinned_price": 6.25,
+   "source": "AD Ports Group ADX disclosures (https://www.adx.ae); context.json asset_notes ADPORTS"
+  },
+  {
+   "id": "fab-rights-2026",
+   "type": "corporate_action",
+   "title": "FAB AED 15bn rights issue at 13.52 - ex-rights gap",
+   "targets": [
+    "FAB"
+   ],
+   "start_utc": "2026-12-07T00:00:00Z",
+   "end_utc": "2026-12-28T00:00:00Z",
+   "window_before_h": 0,
+   "window_after_h": 0,
+   "gate": "block_new_buys",
+   "pinned_price": null,
+   "source": "FAB EGM notice, Mon Dec 7 3pm UAE (ADX disclosure, https://www.adx.ae); second meeting Dec 14 if no quorum"
+  },
+  {
+   "id": "dib-ei-vote-2026-12-19",
+   "type": "corporate_action",
+   "title": "DIB shareholder vote on the all-share Emirates Islamic acquisition (time of day unconfirmed)",
+   "targets": [
+    "DIB"
+   ],
+   "start_utc": "2026-12-19T00:00:00Z",
+   "end_utc": "2026-12-19T23:59:00Z",
+   "window_before_h": 24,
+   "window_after_h": 24,
+   "gate": "block_new_buys",
+   "pinned_price": null,
+   "source": "DIB DFM disclosure (https://www.dfm.ae); context.json asset_notes DIB"
+  },
+  {
+   "id": "deribit-expiry-2026-12-25",
+   "type": "options_expiry",
+   "title": "Deribit quarterly BTC/ETH options expiry (~$10B BTC notional)",
+   "targets": [
+    "crypto"
+   ],
+   "start_utc": "2026-12-25T08:00:00Z",
+   "end_utc": null,
+   "window_before_h": 12,
+   "window_after_h": 12,
+   "gate": "info",
+   "pinned_price": null,
+   "source": "https://www.deribit.com"
+  },
+  {
+   "id": "uae-waters-tanker-strikes",
+   "type": "geopolitical",
+   "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)",
+   "targets": [
+    "uae"
+   ],
+   "start_utc": "2026-12-04T00:00:00Z",
+   "end_utc": "2026-12-11T00:00:00Z",
+   "window_before_h": 0,
+   "window_after_h": 0,
+   "gate": "info",
+   "pinned_price": null,
+   "source": "JMIC / UKMTO advisories Dec 4-6 (https://www.ukmto.org)"
+  },
+  {
+   "id": "adgm-handover-deadline",
+   "type": "venue",
+   "title": "ADGM Courts six-week deadline for third parties to hand Binance-hack-linked assets to Binance",
+   "targets": [
+    "crypto"
+   ],
+   "start_utc": "2027-01-12T00:00:00Z",
+   "end_utc": null,
+   "window_before_h": 48,
+   "window_after_h": 24,
+   "gate": "info",
+   "pinned_price": null,
+   "source": "ADGM Courts hearing 2026-12-01 (Justice Stone), per advisor research 2026-12-02"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "schema": 1,
+ "generated_at_utc": "2026-12-07T09:00:00Z",
+ "items": [
+  {
+   "id": "ctx-2026-12-07-fab-rights",
+   "scope": "asset",
+   "targets": [
+    "FAB"
+   ],
+   "type": "corporate_action",
+   "direction": -1,
+   "magnitude": 2,
+   "confidence": 0.8,
+   "verified": true,
+   "source_tier": "primary",
+   "sources": [
+    "https://www.adx.ae",
+    "https://www.bankfab.com"
+   ],
+   "observed_at": "2026-12-07T08:00:00Z",
+   "expires_at": "2026-12-21T00:00:00Z",
+   "half_life_days": 7,
+   "mechanism": "EGM Dec 7 on an AED 15bn rights issue (~1.11bn new shares at AED 13.52, a 30% discount). The ex-rights price adjustment is a mechanical gap the technical model reads as a breakdown, and new supply overhangs the stock until subscription completes (Q1)."
+  },
+  {
+   "id": "ctx-2026-12-07-emaardev-offer",
+   "scope": "asset",
+   "targets": [
+    "EMAARDEV"
+   ],
+   "type": "structural",
+   "direction": 0,
+   "magnitude": 1,
+   "confidence": 0.95,
+   "verified": true,
+   "source_tier": "primary",
+   "sources": [
+    "https://www.dfm.ae"
+   ],
+   "observed_at": "2026-12-07T08:00:00Z",
+   "expires_at": "2026-12-10T11:00:00Z",
+   "half_life_days": 3,
+   "mechanism": "Emaar Properties' Dh15 cash offer (no minimum acceptance, intent to delist, closes 3pm Dubai Dec 10, extendable 14 days) pins the price to the offer. Technical ratings carry no information until the offer closes; see calendar emaardev-offer."
+  },
+  {
+   "id": "ctx-2026-12-07-ai-ecc-findings",
+   "scope": "class",
+   "targets": [
+    "crypto"
+   ],
+   "type": "structural",
+   "direction": -1,
+   "magnitude": 1,
+   "confidence": 0.5,
+   "verified": true,
+   "source_tier": "primary",
+   "sources": [
+    "https://www.anthropic.com/news",
+    "https://openai.com/news/",
+    "https://www.cisa.gov"
+   ],
+   "observed_at": "2026-12-05T12:00:00Z",
+   "expires_at": "2026-12-14T08:00:00Z",
+   "half_life_days": 3,
+   "mechanism": "AI labs disclosed weaknesses found in some deployed classical (elliptic-curve) cryptography while testing unreleased models, and NSA/CISA/ONCD urged faster post-quantum migration while stating there is no immediate threat. Narrative overhang for coins secured by ECC keys; no effect on a custodial USDT balance."
+  },
+  {
+   "id": "ctx-2026-12-07-uae-waters-tankers",
+   "scope": "class",
+   "targets": [
+    "uae"
+   ],
+   "type": "structural",
+   "direction": -1,
+   "magnitude": 1,
+   "confidence": 0.6,
+   "verified": true,
+   "source_tier": "primary",
+   "sources": [
+    "https://www.ukmto.org",
+    "https://www.mea.gov.in"
+   ],
+   "observed_at": "2026-12-06T12:00:00Z",
+   "expires_at": "2026-12-14T00:00:00Z",
+   "half_life_days": 4,
+   "mechanism": "JMIC confirmed five projectile strikes Dec 4-6 on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land). Raises regional risk premia and shipping/insurance costs; the oil link cuts both ways for UAE equities. Calendar uae-waters-tanker-strikes is info-only."
+  },
+  {
+   "id": "ctx-2026-12-07-fitch-uae-banks",
+   "scope": "asset",
+   "targets": [
+    "FAB",
+    "ADCB",
+    "ADIB",
+    "EMIRATESNBD",
+    "DIB"
+   ],
+   "type": "structural",
+   "direction": 1,
+   "magnitude": 1,
+   "confidence": 0.6,
+   "verified": true,
+   "source_tier": "primary",
+   "sources": [
+    "https://www.fitchratings.com"
+   ],
+   "observed_at": "2026-12-04T08:00:00Z",
+   "expires_at": "2026-12-18T00:00:00Z",
+   "half_life_days": 5,
+   "mechanism": "Fitch raised its 2027 sector outlook for UAE banks to neutral from deteriorating, supporting earnings and asset-quality expectations for the listed UAE banks."
+  }
+ ]
+}

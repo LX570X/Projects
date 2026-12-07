@@ -1066,5 +1066,36 @@
   "Label every UAE 'daily' move with the close it is measured from (Yahoo's previous close can be two or more sessions old) so multi-session moves are not shown as one day.",
   "Flag names under a tender/compulsory-purchase offer (EMAARDEV at Dh15, ADPORTS at AED 6.25) as offer-pinned; suppress technical BUY/SELL on them.",
   "Cross-check the newest UAE bars against an independent close (e.g. Reuters/FXStreet): on 2026-11-13 the feed's 'Wed Nov 11' Emirates NBD bar (33.36) was really Tuesday's close and Wednesday/Thursday were missing, so today's move showed as +5.3% when it was about -2% vs Thursday. Recent bar date stamps cannot be trusted."
+ ],
+ "instructions": [
+  {
+   "id": "2026-11-01-monthly",
+   "issued_at": "2026-11-01",
+   "end_state": [
+    "Buy 600 AED of USDT on Binance (about $163).",
+    "Convert $34 of USDT to BTC, and $34 of USDT to ETH.",
+    "Leave the rest as USDT.",
+    "Keep 400 AED in your bank for UAE stocks."
+   ],
+   "requires_action": false,
+   "pushed_at": "2026-11-01",
+   "confirmed_at": null,
+   "fill": null,
+   "status": "superseded by the 2026-12-01 list (user to say whether November's was done)"
+  },
+  {
+   "id": "2026-12-01-monthly",
+   "issued_at": "2026-12-01",
+   "end_state": [
+    "Buy 600 AED of USDT on Binance (about $163) - official app, AED bank transfer/Aani.",
+    "Convert $34 of USDT to BTC and $34 of USDT to ETH (Convert).",
+    "Leave the rest as USDT.",
+    "Keep 400 AED in your bank for UAE stocks."
+   ],
+   "requires_action": true,
+   "pushed_at": "2026-12-01",
+   "confirmed_at": null,
+   "fill": null
+  }
  ]
 }

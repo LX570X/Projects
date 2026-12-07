@@ -191,6 +191,22 @@ def _class_hit(targets, cls, tickers=()):
 
 # --------------------------------------------------------------------------- calendar
 
+GATE_ALIASES = {"venue_freeze": "block_new_buys", "block": "block_new_buys",
+                "no_new_buys": "block_new_buys", "block_buys": "block_new_buys",
+                "unrated": "not_rated", "pinned": "not_rated"}
+
+
+def _norm_gate(g):
+    """One of GATES. Missing -> 'info'. An unrecognised value fails SAFE to
+    'block_new_buys': a calendar entry exists to restrict, never to allow."""
+    s = str(g or "").strip().lower().replace("-", "_").replace(" ", "_")
+    if not s:
+        return "info"
+    if s in GATES:
+        return s
+    return GATE_ALIASES.get(s, "block_new_buys")
+
+
 def _clean_event(e):
     if not isinstance(e, dict):
         return None
@@ -202,8 +218,9 @@ def _clean_event(e):
     out["id"] = eid
     out["title"] = str(e.get("title") or eid)
     out["targets"] = _targets(e)
-    gate = str(e.get("gate") or "info").strip()
-    out["gate"] = gate if gate else "info"
+    out["gate"] = _norm_gate(e.get("gate"))
+    if out["gate"] != e.get("gate"):
+        out["gate_raw"] = e.get("gate")
     for k in ("window_before_h", "window_after_h"):
         v = _num(e.get(k))
         out[k] = v if v is not None and v >= 0 else 0
@@ -287,6 +304,20 @@ def pinned_price(sig, calendar, now):
 
 # --------------------------------------------------------------------------- context (shadow)
 
+def _is_bare_site(url):
+    """True for a homepage or a bare section index (https://x.com, /news, /news/)."""
+    from urllib.parse import urlparse
+    try:
+        u = urlparse(str(url).strip())
+    except ValueError:
+        return True
+    if not u.scheme or not u.netloc:
+        return False  # not a URL (e.g. a named document); judged elsewhere
+    parts = [p for p in (u.path or "").split("/") if p]
+    return len(parts) == 0 or (len(parts) == 1 and not u.query and len(parts[0]) <= 12
+                               and "." not in parts[0] and not any(ch.isdigit() for ch in parts[0]))
+
+
 def validate_context_item(item, now):
     """(ok, reason). Rejects price_action and unknown types, items without real
     sources, without observed_at/expires_at, living > 14 days, or expired."""
@@ -309,6 +340,11 @@ def validate_context_item(item, now):
             and s.strip().lower() != "advisor data"]
     if not srcs:
         return False, "no sources"
+    if item.get("verified") is True and all(_is_bare_site(u) for u in srcs):
+        # 'verified' must be auditable: a site homepage or section index is not a
+        # citation. Keep the item, at the unverified weight.
+        item["verified"] = False
+        item["verified_note"] = "downgraded: sources are site homepages, not article/filing URLs"
     if not _targets(item):
         return False, "no targets"
     observed = _to_dt(item.get("observed_at"))
@@ -568,6 +604,14 @@ def _peg_level(x):
     return None
 
 
+def _is_binance_source(src):
+    """True for the Binance (global) price feed; False for fallbacks such as
+    binance_us, kraken:* or coingecko, whose price says nothing about Binance."""
+    s = str(src or "").strip().lower()
+    return s == "binance" or (s.startswith("binance") and not s.startswith("binance_us")
+                              and not s.startswith("binanceus") and not s.startswith("binance.us"))
+
+
 def venue_health(snapshot, external, prev_signals, news=_MISSING, now=None):
     """(venue_health dict, alerts list) for Binance, where all user crypto sits.
 
@@ -616,7 +660,7 @@ def venue_health(snapshot, external, prev_signals, news=_MISSING, now=None):
                                                      ("Coinbase", "btc_usd_coinbase"))]
         refs = [(n, v) for n, v in refs if v is not None and v > 0]
         if b_last is not None and b_last > 0 and refs:
-            if b_src and not b_src.startswith("binance"):
+            if b_src and not _is_binance_source(b_src):
                 notes.append(f"BTCUSDT came from {b_src}, not Binance - venue gap not computed")
             else:
                 b_usd = b_last * usdt if usdt and 0.5 < usdt < 1.5 else b_last
@@ -668,6 +712,7 @@ def venue_health(snapshot, external, prev_signals, news=_MISSING, now=None):
             prev_status = prev_signals["venue_health"].get("status")
         if prev_status and prev_status != status and prev_status != "unknown":
             notes.append(f"status changed from {prev_status} to {status}")
+        out["prev_status"] = prev_status  # notify needs 2 consecutive checks to push/clear
 
         reasons = "; ".join(r for _, r in levels)
         if status == "alert":

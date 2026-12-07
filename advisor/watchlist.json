@@ -241,7 +241,10 @@
    "yahoo": [
     "EMAARDEV.AE"
    ],
-   "tv": "DFM:EMAARDEV"
+   "tv": "DFM:EMAARDEV",
+   "offer_price": 15.0,
+   "offer_close_utc": "2026-12-10T11:00:00Z",
+   "pinned_note": "Emaar Properties Dh15 cash offer"
   },
   {
    "ticker": "DU",
@@ -266,7 +269,10 @@
    "name": "AD Ports Group",
    "exchange": "ADX",
    "yahoo": [],
-   "tv": "ADX:ADPORTS"
+   "tv": "ADX:ADPORTS",
+   "offer_price": 6.25,
+   "offer_close_utc": "2026-12-22T00:00:00Z",
+   "pinned_note": "compulsory purchase at AED 6.25, delisting after settlement"
   },
   {
    "ticker": "ADNOCDRILL",

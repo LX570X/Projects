@@ -45,6 +45,7 @@ EVENTS = ("close_up", "close_above", "close_below")
 MIN_BASELINE_SAMPLES = 20
 RELIABILITY_MIN_N = 20
 BASKET_MIN_NAMES = 3
+GIVE_UP_DAYS = 30          # close an open forecast this long after resolve_at if no data
 
 
 # --------------------------------------------------------------------------- helpers
@@ -134,8 +135,15 @@ def _bar_date(b, tz):
         return None
 
 
+def _bar_rank(b):
+    """Preference between two bars for the same date: settled, then traded."""
+    v = _num(b.get("v"))
+    return (b.get("settled") is True, v is not None and v > 0)
+
+
 def _completed_series(asset, ref, crypto):
-    """[(date, close)] of completed bars, ascending, one per date (last wins).
+    """[(date, close)] of completed bars, ascending, one per date (a settled /
+    traded bar beats a placeholder; otherwise the last one wins).
     Stocks: placeholder bars (v == 0 and o == h == l == c == previous close) dropped."""
     bars = asset.get("bars") if isinstance(asset, dict) else None
     if not isinstance(bars, list):
@@ -158,7 +166,9 @@ def _completed_series(asset, ref, crypto):
             done = (settled is True or d < ref_date
                     or (d == ref_date and settled is not False and ref_local.time() >= UAE_SETTLE))
         if done:
-            by_date[d] = b
+            old = by_date.get(d)
+            if old is None or _bar_rank(b) >= _bar_rank(old):
+                by_date[d] = b
     out = []
     prev_c = None
     for d in sorted(by_date):
@@ -282,12 +292,17 @@ def append_signals_history(signals, run_utc, path):
             return 0
         os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
         existing = None
-        content = ""
-        if os.path.exists(path):
+        ends_nl = True
+        if os.path.exists(path) and os.path.getsize(path) > 0:
+            # Only the header line and the last byte are needed to append; the
+            # file grows by ~30 rows per hourly run, so avoid reading it all.
             with open(path, encoding="utf-8", newline="") as f:
-                content = f.read()
-            if content.strip():
-                existing = next(csv.reader(io.StringIO(content)), None)
+                first = f.readline()
+            if first.strip():
+                existing = [h.strip() for h in next(csv.reader(io.StringIO(first)), [])]
+            with open(path, "rb") as f:
+                f.seek(-1, os.SEEK_END)
+                ends_nl = f.read(1) in (b"\n", b"\r")
         if not existing:
             with open(path, "w", encoding="utf-8", newline="") as f:
                 w = csv.DictWriter(f, fieldnames=HISTORY_HEADER, lineterminator="\n")
@@ -297,7 +312,7 @@ def append_signals_history(signals, run_utc, path):
         missing = [k for k in HISTORY_HEADER if k not in existing]
         if not missing:
             with open(path, "a", encoding="utf-8", newline="") as f:
-                if not content.endswith("\n"):
+                if not ends_nl:
                     f.write("\n")
                 w = csv.DictWriter(f, fieldnames=existing, lineterminator="\n",
                                    extrasaction="ignore", restval="")
@@ -305,6 +320,8 @@ def append_signals_history(signals, run_utc, path):
             return len(rows)
         # Older header without some of our columns: rewrite with the union header.
         header = existing + missing
+        with open(path, encoding="utf-8", newline="") as f:
+            content = f.read()
         old = list(csv.DictReader(io.StringIO(content)))
         tmp = path + ".tmp"
         with open(tmp, "w", encoding="utf-8", newline="") as f:
@@ -405,12 +422,32 @@ def _outcome(event, price_at, level, price_end):
     return None
 
 
+def _give_up(fc, now, why):
+    out = dict(fc)
+    out.update(status="resolved", outcome=None, resolved_at=_iso(now),
+               price_at_resolve=None, error=why)
+    return out
+
+
 def _try_resolve(fc, snapshot, ref, now):
-    """Updated copy of an open forecast, or None if it cannot resolve yet."""
+    """Updated copy of an open forecast, or None if it cannot resolve yet.
+    A forecast still unresolvable GIVE_UP_DAYS after resolve_at (target gone
+    from the snapshot, data gap) is closed with outcome None so it stops
+    counting as open; score_forecasts reports it as 'unscorable'."""
     target = str(fc.get("target") or "")
     r_at = _resolve_at(fc)
-    if not target or r_at is None or now < r_at:
+    if not target or r_at is None:
+        return _give_up(fc, now, "unresolvable: missing target or resolve_at/horizon")
+    if now < r_at:
         return None
+    out = _try_resolve_due(fc, snapshot, ref, now, target, r_at)
+    if out is None and now - r_at > timedelta(days=GIVE_UP_DAYS):
+        return _give_up(fc, now, f"unresolvable: no completed close for {target} "
+                                 f"within {GIVE_UP_DAYS} days of resolve_at")
+    return out
+
+
+def _try_resolve_due(fc, snapshot, ref, now, target, r_at):
     tz = _tz_for(target, snapshot)
     r_date = r_at.astimezone(tz).date()
     event = fc.get("event")
@@ -418,10 +455,7 @@ def _try_resolve(fc, snapshot, ref, now):
     price_at = _num(fc.get("price_at"))
     if event not in EVENTS or (event == "close_up" and price_at is None) \
             or (event in ("close_above", "close_below") and level is None):
-        out = dict(fc)
-        out.update(status="resolved", outcome=None, resolved_at=_iso(now),
-                   price_at_resolve=None, error="unresolvable: bad event, level or price_at")
-        return out
+        return _give_up(fc, now, "unresolvable: bad event, level or price_at")
     if target == "DFM_BASKET":
         names = _dfm_series(snapshot, ref)
         if not names or max(s[-1][0] for s in names.values()) < r_date:
@@ -510,8 +544,20 @@ def _reliability(pairs):
 
 
 def _made_date(fc):
+    """UTC date (YYYY-MM-DD) of made_at, or None."""
     m = _to_dt(fc.get("made_at"))
-    return m.date().isoformat() if m else None
+    return m.astimezone(timezone.utc).date().isoformat() if m else None
+
+
+def _is_up_event(fc):
+    """close_up, or close_above at the entry price (the same event)."""
+    ev = fc.get("event")
+    if ev == "close_up":
+        return True
+    if ev == "close_above":
+        lv, pa = _num(fc.get("level")), _num(fc.get("price_at"))
+        return lv is not None and pa is not None and pa > 0 and abs(lv / pa - 1.0) < 1e-6
+    return False
 
 
 def score_forecasts(path):
@@ -519,7 +565,9 @@ def score_forecasts(path):
 
     brier            - session forecasts (the ones being judged), all resolved
     brier_climatology/brier_trend - the baselines on the SAME subset of session
-                       close_up forecasts (same target, horizon, made_at UTC date);
+                       close_up forecasts (same target, horizon, made_at UTC date;
+                       close_above at price_at counts as close_up). Other
+                       session events have no baseline and are left out;
                        matched.* holds n and the session Brier on that subset
     by_source        - {source: {n, brier, mean_p, freq}} over all resolved rows
     reliability      - 10 bins for session forecasts once n >= 20
@@ -554,7 +602,7 @@ def score_forecasts(path):
         for src, name in (("baseline_climatology", "climatology"), ("baseline_trend", "trend")):
             s_pairs, b_pairs = [], []
             for r in session:
-                if r.get("event") != "close_up":
+                if not _is_up_event(r):
                     continue
                 b = base.get((src, r.get("target"), _num(r.get("horizon_days")), _made_date(r)))
                 if b is None:
@@ -628,10 +676,12 @@ def add_baseline_forecasts(signals, snapshot, path, now):
     at 7 and 30 days, at most once per UTC date. Returns the rows added."""
     try:
         now = _now(now)
-        today = now.date().isoformat()
-        for r in load_forecasts(path):
-            if r.get("source") in BASELINE_SOURCES and _made_date(r) == today:
-                return []
+        today = now.astimezone(timezone.utc).date().isoformat()
+        # At most once per UTC date, per (source, target, horizon): a target whose
+        # data was missing on the day's first run is retried on later runs.
+        done = {(r.get("source"), r.get("target"), _num(r.get("horizon_days")))
+                for r in load_forecasts(path)
+                if r.get("source") in BASELINE_SOURCES and _made_date(r) == today}
         ref = _ref_time(snapshot, now)
         sig_by = {s.get("ticker"): s for s in _signals_list(signals)}
         added = []
@@ -658,13 +708,14 @@ def add_baseline_forecasts(signals, snapshot, path, now):
                           "resolve_at": r_at, "status": "open", "outcome": None,
                           "resolved_at": None, "price_at_resolve": None}
                 ups, n = _up_share(series, h)
-                if n >= MIN_BASELINE_SAMPLES:
+                if n >= MIN_BASELINE_SAMPLES and \
+                        ("baseline_climatology", target, float(h)) not in done:
                     fc = dict(common)
                     fc.update(id=f"bl-clim-{target}-{h}d-{today}", p=_laplace(ups, n),
                               source="baseline_climatology",
                               drivers=[f"asof_bar={d0.isoformat()}", f"ups={ups}/{n}"])
                     added.append(fc)
-                if cur is not None:
+                if cur is not None and ("baseline_trend", target, float(h)) not in done:
                     ups_t, n_t = _up_share(series, h, cond=lambda i, cur=cur: states[i] is cur)
                     if n_t >= MIN_BASELINE_SAMPLES:
                         fc = dict(common)
@@ -688,5 +739,29 @@ def add_baseline_forecasts(signals, snapshot, path, now):
         return []
 
 
+def merge_missing_forecasts(local_path, other_path):
+    """Append every forecast line of `other_path` whose id is missing from
+    `local_path`. forecasts.jsonl is append-only and written by both the bot
+    and the daily session; after a conflicted rebase resolved with '-X theirs'
+    the session's lines can drop out of the merged file - this puts them back.
+    Returns the number of lines restored. Never raises."""
+    try:
+        have = {o.get("id") for o in load_forecasts(local_path) if o.get("id")}
+        add, seen = [], set()
+        for o in load_forecasts(other_path):
+            i = o.get("id")
+            if i and i not in have and i not in seen:
+                add.append(o)
+                seen.add(i)
+        _append_lines(local_path, add)
+        return len(add)
+    except Exception as e:  # noqa: BLE001
+        print(f"merge_missing_forecasts failed: {e}", file=sys.stderr)
+        return 0
+
+
 if __name__ == "__main__":
-    print(json.dumps(score_forecasts(os.path.join(DATA_DIR, "forecasts.jsonl")), indent=1))
+    if len(sys.argv) == 4 and sys.argv[1] == "merge-missing":
+        print(f"restored {merge_missing_forecasts(sys.argv[2], sys.argv[3])} forecast line(s)")
+    else:
+        print(json.dumps(score_forecasts(os.path.join(DATA_DIR, "forecasts.jsonl")), indent=1))

@@ -1,25 +1,75 @@
 # Advisor cycle playbook
 
-This file is the operating procedure for the hourly advisor routine
-(followed by the Claude session bound to this branch).
+This file is the operating procedure for the DAILY advisor routine (the Claude
+session bound to this branch, ~07:07 UTC). Data refreshes only when that
+session runs, plus the hourly sentinel checks once
+`.github/workflows/advisor-sentinel.yml` is on the default branch (main).
+
+## Ground rules for every cycle
+
+- **Ratings are UNVALIDATED.** Until `advisor/data/eval.json` shows the verdict
+  `"positive spread"` for a market, a band (BUY / SELL ...) is a drawdown filter
+  and a description of trend, not evidence of an edge. Say so when advising.
+  The verdict counts only ratings published by the current engine (since
+  2026-12-07; the backfilled older history is shown but never validates), so
+  expect "insufficient data" until about 40 dates have a 7-day outcome.
+  "timing only" means the bands time the whole market but do not pick assets;
+  ratings stay unvalidated.
+- **News can VETO, never TRIGGER.** Outside events may block or delay a buy,
+  pin a rating, or stop deposits (see the EVENT RESPONSE TABLE). They never
+  create a buy that the rules would not otherwise make.
+- **The context score is SHADOW-only.** `score_ctx` in signals.json is computed,
+  logged and displayed; it is never added to the band and never moves money.
+- **Cite the files, not memory.** Numbers quoted in the cycle (Fear & Greed,
+  funding, pegs, DXY, yields, Brent, index levels, ETF flows) come from
+  `external.json` with its `asof`; if a feed is `ok: false`, say "unavailable".
 
 ## Each cycle
 
-1. Trigger the `market-data` workflow on this branch
-   (`workflow_dispatch`, ref `claude/live-trading-advisor-pgvxab`) and wait
-   for completion (~1–2 min). If it fails, read the job logs, fix the
-   fetcher, push, retry once.
-2. `git pull` the branch; read `advisor/data/signals.json` and
-   `advisor/data/alerts.json`.
+1. Kick the data run: commit a fresh timestamp to `advisor/trigger.txt` and push
+   it to this branch (that push triggers `market-data`; `workflow_dispatch`
+   with ref `claude/live-trading-advisor-pgvxab` also works). Wait for
+   completion (~3-5 min). If it fails, read the job logs, fix the fetcher,
+   push, retry once.
+2. `git pull` the branch. READ FIRST, in this order:
+   - `advisor/data/sentinel.json` - the last hourly check: `venue_health`,
+     `new_flagged_news`, `pushed`, `daily_run.stale`, `errors` (absent or old
+     until the sentinel workflow is on main - then say "sentinel not running");
+   - `advisor/data/external.json` - outside data (`feeds.<name>.value/d1/d7/d30/
+     asof/ok`);
+   - `advisor/data/news.json` - 7-day tagged headlines with `source_tier`;
+   - `advisor/data/eval.json` - "does the score work?" (`verdict` per market,
+     `by_band`, `ic`, `flips_per_30d`);
+   then `advisor/data/signals.json` (per signal: `status`, `buy_allowed`,
+   `gates`, `entry_hint`, `rr`, `bar_date`, `score_ctx`; top level: `regime`,
+   `venue_health`, `data_health`, `calendar_active`, `context`, `forecasts`)
+   and `advisor/data/alerts.json`.
 3. Judgment layer: for any asset with an `actionable` alert or a
    STRONG BUY / STRONG SELL signal, run a quick news check (WebSearch)
    for company/coin-specific catalysts before advising. Technicals can be
    invalidated by news (earnings, regulation, hacks).
-   VENUE CHECK — EVERY cycle, regardless of alerts: search news from the last
-   48h on Binance (hack, withdrawal suspension, regulatory action, solvency).
-   All of the user's crypto sits there. Added 2026-11-05 after a ~$6.3B
-   Binance hack on 2026-10-29 went unnoticed for six cycles and through the
-   Nov-1 monthly plan, which told the user to deposit there.
+   VENUE CHECK — EVERY cycle, regardless of alerts: first cite
+   `signals.json` `venue_health` (status, usdt_usd_kraken, usdc_usdt_binance,
+   btc_gap_pct, binance_cex_assets_d1, notes) and the latest `sentinel.json`
+   venue status and venue/stablecoin-tagged `new_flagged_news`; then search
+   news from the last 48h on Binance (hack, withdrawal suspension, regulatory
+   action, solvency). All of the user's crypto sits there. Added 2026-11-05
+   after a ~$6.3B Binance hack on 2026-10-29 went unnoticed for six cycles and
+   through the Nov-1 monthly plan, which told the user to deposit there.
+   If `venue_health.status` is `alert`, or `unknown` with no clean search
+   result, no instruction may say "deposit".
+   Then, every cycle:
+   a. Write `advisor/data/context_signals.json` (rules below): typed, sourced
+      items with `verified` set by the confirmation rule - NO price or
+      technical recaps.
+   b. Maintain `advisor/data/calendar.json` (rules below): add scheduled
+      events before they happen, apply the EVENT RESPONSE TABLE gate, extend or
+      close offer windows as disclosed.
+   c. Append the session forecasts to `advisor/data/forecasts.jsonl` (rules
+      below). Never edit past lines.
+   d. Commit and push these files with the daily-cycle commit. Calendar and
+      context changes take effect at the next `market-data` run; if a new
+      gate affects today's advice, apply it by hand today.
 4. Update the dashboard artifact (same file path → same URL) with the
    fresh signals table, levels, and a short "what to do now" plan.
    Artifact URL: https://claude.ai/artifact/E9P37uw1kWFyavyeeFhSZb
@@ -45,6 +95,117 @@ This file is the operating procedure for the hourly advisor routine
    hours stock advice is "prepare for next open", not "act now".
    Crypto is 24/7 — always actionable.
 
+## Automated pushes between cycles (same policy as step 5)
+
+`advisor/notify.py` pushes from GitHub Actions (ntfy / Telegram secrets) only
+two of the step-5 cases: a venue alert (`venue_health` severity `actionable`)
+with its all-clear, and a stop/target hit on a CONFIRMED holding. The daily
+`market-data` run sends them from `alerts.json`; the hourly sentinel sends
+venue alerts only after two consecutive alert checks. Push text never carries
+amounts or balances. Everything else in step 5 stays with this session. Before
+pushing by hand, read `advisor/data/alert_state.json` so the same event is not
+pushed twice. A holding in `portfolio.json` `holdings` counts as CONFIRMED for
+these pushes only when its `fill.state` reads "CONFIRMED by user <date> ..."
+(the style already used by `cash.fill.state`) or it carries `"confirmed": true`.
+After a hand push of a venue or stop/target event, add its key (e.g.
+`venue_health:BINANCE`, `stop_hit:ETHUSDT`) with `last_sent_utc` to
+`alert_state.json` `keys`, so the bot does not push the same event again.
+
+Calendar gates and `buy_allowed` never apply to the core monthly BTC/ETH DCA
+(it is signal-agnostic by design); they gate the opportunity and satellite
+buckets and the UAE pick. A venue alert still blocks deposits under the venue rule.
+
+## EVENT RESPONSE TABLE
+
+Decided in advance; applies only to CONFIRMED events (source rules below).
+Record each one in `calendar.json` (gate) and/or `context_signals.json`.
+
+| Event | Response |
+|---|---|
+| Venue or USDT incident (hack, withdrawal/deposit freeze, insolvency report, USDT/USDC depeg, regulator shutdown) | No new deposits to Binance. Push only if withdrawals are affected or `venue_health.status` is `alert`; push the all-clear when it passes. |
+| Tender offer, rights issue, compulsory purchase or delisting on a watchlist name | Not rated (`gate: not_rated` with `pinned_price` for an offer price) or `block_new_buys` for a rights issue / vote. The technical band is not quoted as advice for that name. |
+| FOMC decision or US CPI within the next 24h | No new lump-sum entries (`gate: block_new_buys`, window before the release). |
+| Geopolitical strike on UAE LAND (not ships at sea, not interceptions elsewhere) | Block new UAE buys (`targets: ["uae"]`, `block_new_buys`). No push: dashboard banner and a context item. A confirmed UAE holding still pushes only on its stop/target (step 5). |
+| Everything else (earnings, macro prints, rating changes, flows, maritime incidents, analyst notes) | Context only: a `context_signals.json` item (shadow score). No change to any instruction. |
+
+## Sources: tiers and confirmation
+
+- primary: the venue / issuer / exchange / regulator / statistics agency itself
+  (Binance announcements or status page, Tether transparency, ADX/DFM
+  disclosures, company IR, Fed/BLS, central banks, rating agencies, UKMTO/JMIC).
+- secondary: established newsrooms (Reuters, Bloomberg, The National, FT, WSJ,
+  CoinDesk, The Block, Cointelegraph, Decrypt).
+- tertiary: aggregators, Google News results, blogs, social media.
+- An event is CONFIRMED (`verified: true`) with one primary source, or two
+  independent secondary sources (different newsrooms, not one copying the
+  other). Only confirmed events may change an instruction or trigger a push.
+  Tertiary-only items stay `verified: false`.
+
+## context_signals.json (written every cycle)
+
+`{"schema":1, "generated_at_utc", "items":[...]}` - rewrite the whole file each
+cycle. The engine ignores the file when it is older than 36h, and rejects
+invalid items.
+
+- Each item: `id` (stable slug, e.g. `ctx-2026-12-07-fab-rights`), `scope`
+  (asset|class|market|venue), `targets` (tickers, or "crypto"/"uae"/"*"),
+  `type` (scheduled_event|structural|corporate_action|venue_incident|
+  positioning|surprise), `direction` (-1|0|1), `magnitude` (1|2|3),
+  `confidence` (0..1), `verified` (bool, per the confirmation rule),
+  `source_tier`, `sources` (article URLs - required), `observed_at`,
+  `expires_at` (at most 14 days after observed_at), `half_life_days`,
+  `mechanism` (one sentence: HOW it moves the asset or what it gates).
+- NO price recaps: nothing whose content is "X rose/fell N%", RSI, trend or
+  levels - those already live in signals.json. Type `price_action` and items
+  without sources are rejected.
+- Carry forward unexpired items that still hold; drop expired or disproven
+  ones. Keep it short (about 10 items or fewer).
+- The resulting `score_ctx` is SHADOW: displayed and logged, never added to the
+  band, never a reason to buy.
+
+## calendar.json (maintained every cycle)
+
+`{"schema":1, "updated_utc", "events":[{id, type, title, targets, start_utc,
+end_utc|null, window_before_h, window_after_h, gate, pinned_price|null,
+source}]}`.
+
+- `type`: macro | corporate_action | offer | venue | geopolitical |
+  options_expiry. `gate`: block_new_buys | not_rated | info (an unknown gate
+  is treated as block_new_buys).
+- Add scheduled events BEFORE they happen: FOMC, CPI, offer deadlines, EGMs and
+  votes, ex-rights dates, options expiries, court/venue deadlines. Gate them
+  per the EVENT RESPONSE TABLE.
+- Offers: `not_rated` with `pinned_price`; when an offer is extended, move
+  `end_utc`. Keep `watchlist.json` `offer_price` / `offer_close_utc` in step.
+- Leave past events a few days, then delete them; ids stay unique.
+
+## forecasts.jsonl (appended every cycle)
+
+One JSON object per line; APPEND only, never edit or delete past lines (the
+workflow resolves and scores them in place and adds the baseline rows itself).
+Each cycle append six session forecasts - targets `BTCUSDT`, `ETHUSDT`,
+`DFM_BASKET` x horizons 7 and 30 days - once per UTC date:
+
+`{"id": "ses-<target>-<h>d-<YYYY-MM-DD>", "made_at": <now ISO UTC>,
+"target", "horizon_days", "event": "close_up", "level": null, "p": <probability
+the close at resolve_at is above price_at>, "price_at": <copied>, "resolve_at":
+<copied>, "source": "session", "drivers": ["asof_bar=<copied>", "<short
+reasons>"], "status": "open", "outcome": null, "resolved_at": null,
+"price_at_resolve": null}`
+
+Copy `price_at`, `resolve_at` and the `asof_bar=` driver from today's
+`bl-trend-<target>-<h>d-<date>` baseline row (the workflow writes it each UTC
+day), so session and baselines are scored on exactly the same outcome. If
+today's baseline row is missing, use the last completed close and `bar_date`
+from signals.json and `resolve_at` = made_at + horizon.
+
+- `p` is a real probability. Stay near the baselines unless a named driver
+  justifies the distance; extreme values (below 0.2 or above 0.8) need an
+  extraordinary reason.
+- Read `signals.json` `forecasts` (Brier vs climatology and trend baselines)
+  every week; if the session forecasts do not beat the baselines, move `p`
+  toward them.
+
 ## Advice style
 
 - Every recommendation must include: entry zone, stop-loss, target(s),
@@ -62,6 +223,14 @@ This file is the operating procedure for the hourly advisor routine
 - Watchlist changes on user request: edit `watchlist.json`.
 - If the user asks to stop: delete the Routine (list_triggers →
   delete_trigger) and stop notifying.
+- Instructions ledger: every instruction the user must act on is an entry in
+  `portfolio.json` `instructions` ({id, issued_at, end_state, requires_action,
+  pushed_at, confirmed_at, fill}). Append one when an instruction is issued;
+  when the user confirms, set `confirmed_at` (date) and `fill` (what they
+  actually did). Never rewrite an earlier entry's `end_state`.
+- Sentinel: `.github/workflows/advisor-sentinel.yml` runs only from the default
+  branch (copy it to main to enable). If `sentinel.json` is older than ~2h
+  while it is enabled, say so on the dashboard.
 
 ## Monthly plan (user-confirmed, 2026-07-17; satellite added 2026-07-19)
 

@@ -1,0 +1,78 @@
+# This file only runs from the default branch; copy it to main to enable.
+#
+# Hourly light check for the advisor (venue / stablecoin pegs / headlines).
+# GitHub fires `schedule` only from the default branch, so this file must sit
+# on main. It then checks out the ADVISOR branch, runs advisor/sentinel.py
+# (never the engine, never signals.json) and pushes the small output files
+# back to that branch - explicitly, never to GITHUB_REF_NAME (which is main).
+# Phone pushes need the repo secrets NTFY_TOPIC and/or TELEGRAM_BOT_TOKEN +
+# TELEGRAM_CHAT_ID (see advisor/README.md); without them nothing is sent.
+name: advisor-sentinel
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  # shared with market-data.yml so the two never commit at the same time
+  group: advisor-data
+  cancel-in-progress: false
+
+env:
+  ADVISOR_BRANCH: claude/live-trading-advisor-pgvxab
+
+jobs:
+  sentinel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/live-trading-advisor-pgvxab
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sentinel check
+        timeout-minutes: 6
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python advisor/sentinel.py
+
+      - name: Commit sentinel files
+        run: |
+          FILES="advisor/data/external.json advisor/data/external_history.csv advisor/data/news.json advisor/data/sentinel.json advisor/data/alert_state.json"
+          SAVE="$(mktemp -d)"
+          for f in $FILES; do
+            if [ -f "$f" ]; then mkdir -p "$SAVE/$(dirname "$f")"; cp "$f" "$SAVE/$f"; fi
+          done
+          git config user.name "advisor-bot"
+          git config user.email "advisor-bot@users.noreply.github.com"
+          for i in 1 2 3 4; do
+            # Re-apply this run's files on top of the branch tip each attempt:
+            # no rebase, so a concurrent commit elsewhere can never conflict.
+            if ! git fetch --depth=1 origin "+refs/heads/$ADVISOR_BRANCH:refs/remotes/origin/$ADVISOR_BRANCH"; then
+              sleep $((i * 5)); continue
+            fi
+            git reset --hard "origin/$ADVISOR_BRANCH"
+            ADD=""
+            for f in $FILES; do
+              if [ -f "$SAVE/$f" ]; then cp "$SAVE/$f" "$f"; ADD="$ADD $f"; fi
+            done
+            [ -n "$ADD" ] && git add -- $ADD
+            if git diff --cached --quiet; then
+              echo "no changes"
+              exit 0
+            fi
+            git commit -q -m "sentinel check $(date -u +'%Y-%m-%dT%H:%MZ')"
+            git push origin "HEAD:$ADVISOR_BRANCH" && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
