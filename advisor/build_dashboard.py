@@ -314,7 +314,7 @@ def row(s, bars_by_ticker, ext=False, unit=True):
     hint = s.get("entry_hint")
     nominal = s.get("rr_basis") == "atr_cap" or str(hint or "").startswith("extended")
     if s.get("buy_allowed") is True and nominal:
-        why_nom = ("reward/risk 1.5 is nominal: no real resistance level within reach, target is the 3xATR cap"
+        why_nom = ("reward/risk is nominal: no real resistance level within reach, so target 1 is just the 3xATR cap"
                    if s.get("rr_basis") == "atr_cap" else "price is extended - better entry on a pullback")
         badge = (f'<span class="chip chip-sm chip-hold" title="Entry rules pass, but {esc(why_nom)}">'
                  f'buy ok · wait</span> ')
@@ -778,6 +778,8 @@ Headlines can pause new buys (venue trouble, de-pegs, offers) but never trigger 
 
 # ----------------------------------------------------------------- does the rating work?
 
+NOTE_MAX_AGE_DAYS = 14  # older asset notes are not shown on the idea cards
+
 VERDICT_CHIP = {"positive spread": "chip-buy", "no evidence of edge": "chip-warn",
                 "timing only": "chip-warn", "insufficient data": "chip-hold"}
 
@@ -1152,8 +1154,21 @@ def main(now=None):
         picks = buys[:4] + sells[:3]
 
         def note_for(s):
-            n = _l(notes.get(s["ticker"]))
-            return _d(n[0]).get("headline") if n else None
+            # newest note only, and only if it is recent: asset_notes is an
+            # append-only log, so its first entry can be months old (a July
+            # "Bitcoin reclaims $65K" headline next to a $48k price).
+            best, best_d = None, None
+            for n in _l(notes.get(s["ticker"])):
+                n = _d(n)
+                try:
+                    d = datetime.fromisoformat(str(n.get("date"))[:10]).replace(tzinfo=timezone.utc)
+                except ValueError:
+                    continue
+                if n.get("headline") and (best_d is None or d >= best_d):
+                    best, best_d = n, d
+            if best is None or (now - best_d).days > NOTE_MAX_AGE_DAYS:
+                return None
+            return f"{best_d:%d %b}: {best.get('headline')}"
         cards = "\n".join(idea_card(s, note_for(s), is_unvalidated(s, verdicts) and "BUY" in s["signal"])
                           for s in picks)
         any_unv = any(is_unvalidated(s, verdicts) and "BUY" in s["signal"] for s in picks)
@@ -1532,7 +1547,7 @@ a {{ color: var(--accent); }}
 <div class="pills">
 <span class="pill"><span class="dot {'dot-open' if open_uae else 'dot-closed'}"></span>UAE market {'OPEN' if open_uae else 'CLOSED'} (Mon–Fri 10:00–15:00 Dubai)</span>
 <span class="pill"><span class="dot dot-open"></span>Crypto 24/7</span>
-<span class="pill">Auto-refreshes hourly</span>
+<span class="pill" title="The hourly schedule cannot run until the workflow is on the default branch; the daily session refreshes it">Updates daily (~11:10 Dubai)</span>
 </div>
 </header>
 {banners_html}

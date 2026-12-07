@@ -394,9 +394,9 @@ def core_terms(closes):
     score, why = 0, []
     if s50 is not None:
         if px > s50:
-            score += 25; why.append(f"price above 50-day average ({s50:.4g}) — uptrend")
+            score += 25; why.append(f"price above 50-day average ({_px(s50)}) — uptrend")
         else:
-            score -= 25; why.append(f"price below 50-day average ({s50:.4g}) — downtrend")
+            score -= 25; why.append(f"price below 50-day average ({_px(s50)}) — downtrend")
     if s20 is not None and s50 is not None:
         sep = abs(s20 / s50 - 1) if s50 else 0
         if sep < MA_DEADBAND:
@@ -477,6 +477,19 @@ def entry_hint(trend, rsi, pct_b):
     if trend == "down" and rsi is not None and rsi < 30:
         return "oversold - downtrend"
     return "neutral"
+
+
+def _px(v):
+    """Readable price for reason text: 69,234 / 1,992 / 12.05 / 0.2401 (never 6.923e+04)."""
+    v = _num(v)
+    if v is None:
+        return "n/a"
+    a = abs(v)
+    if a >= 1000:
+        return f"{v:,.0f}"
+    if a >= 1:
+        return f"{v:.4g}" if a < 100 else f"{v:.1f}"
+    return f"{v:.4g}"
 
 
 def trade_levels(last, atr14, lo20=None, s50=None, hi20=None, hi52=None):
@@ -562,9 +575,9 @@ def analyze_precomputed(ticker, a, ref=None, prev=None):
     why = []
     if s50 is not None:
         if last > s50:
-            score += 25; why.append(f"price above 50-day average ({s50:.4g}) — uptrend")
+            score += 25; why.append(f"price above 50-day average ({_px(s50)}) — uptrend")
         else:
-            score -= 25; why.append(f"price below 50-day average ({s50:.4g}) — downtrend")
+            score -= 25; why.append(f"price below 50-day average ({_px(s50)}) — downtrend")
     if s20 is not None and s50 is not None:
         sep = abs(s20 / s50 - 1) if s50 else 0
         if sep < MA_DEADBAND:
