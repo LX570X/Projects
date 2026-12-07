@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-06T07:55+00:00",
+ "updated": "2026-12-07T08:30+00:00",
  "market_notes": [
   {
-   "market": "Crypto: new low, then a pause",
-   "note": "BTC touched ~$41,000 on Saturday (lowest since Jan 2024) and is ~$43,500 now; ETH ~$1,390. Sentiment hit a record low. Still SELL everywhere - no buying beyond your monthly plan."
+   "market": "Crypto bounces",
+   "note": "BTC ~$48k (+11%), ETH ~$1,500 after AI labs said the encryption weaknesses they found are not an immediate threat. Analysts call it a relief rally in a downtrend - still SELL everywhere."
   },
   {
    "market": "Your USDT is safe",
-   "note": "USDT at $1, Binance working normally. Binance is moving its own Bitcoin to new storage over the next few days - you don't need to do anything. Ignore any message asking you to 'migrate' or 'upgrade' your wallet."
+   "note": "USDT at $1; Binance normal. Its Bitcoin storage move continues - nothing for you to do. Ignore 'migration' messages."
   },
   {
-   "market": "Ships hit in UAE waters",
-   "note": "Tankers anchored off Fujairah and Dibba were hit on Dec 4-5 (crews safe, some injuries). No attack on UAE land. UAE stocks reopen Monday - watch for a reaction."
+   "market": "Tankers hit off UAE coast",
+   "note": "Five tankers at anchor off Fujairah, Khor Fakkan and Dibba were hit Dec 4-6. No attack on land. UAE stocks are steady today."
   },
   {
-   "market": "Big week ahead",
-   "note": "US Fed decision Wed Dec 9 (a rate rise is expected) and US inflation data Thu Dec 10."
+   "market": "Big US week",
+   "note": "Fed decision Wed 23:00 Dubai (rate rise expected), inflation Thu 17:30, possible US government shutdown from Sat. Expect price swings."
   }
  ],
  "asset_notes": {
@@ -2532,7 +2532,7 @@
  },
  "risk_flags": [
   "VENUE/USDT (updated 2026-12-06): no Binance incident Dec 5-6; USDT at peg (small discount narrowing); Tether redemptions orderly. Binance is moving its BTC to new cold-wallet addresses in stages (no user action) - expect 'wallet migration'/'quantum upgrade' phishing. Never move funds or share credentials on such messages. Check binance.com/en/network before any withdrawal.",
-  "UAE WATERS (2026-12-04/05): tankers at anchor off Fujairah and Dibba hit by projectiles - an engine-room fire ~9-10nm east of Fujairah (3 crew hospitalised), a tanker ~15nm east of Dibba, and the Indian state-owned VLCC Desh Viraat at Fujairah anchorage (crew safe). The IRGC claims five tankers exploded east of Hormuz (unverified). First December strikes inside UAE anchorages - a risk for UAE stocks reopening Mon Dec 7. No attack on UAE land.",
+  "UAE WATERS (updated 2026-12-07): JMIC confirms 5 attacks Dec 4-6 on tankers at anchor off Fujairah, Khor Fakkan and Dibba (incl. Vista III 9nm E of Fujairah - crew injured; Desh Viraat at Fujairah anchorage - crew safe; Alexandra off Khor Fakkan). No pollution; threat level 'severe'. The IRGC says the ships used an 'unauthorised route'. No attack on UAE land; no UAE official statement.",
   "CRYPTO CAPITULATION (2026-12-04/05): BTC low $41,666 (Bitstamp, ~23:09 UTC Dec 4), now ~44.9k; ~65% below the Oct 2025 ATH; ~-50% YTD; every watchlist coin SELL (core -75). Liquidations $3.6-3.9B Dec 4 after $2.8B Dec 3. Analyst levels (opinions): $46-49k resistance; $40k, ~$37-38k, $35k support.",
   "CRYPTOGRAPHY (updated 2026-12-06): primary-sourced now - on Dec 5 Anthropic and OpenAI jointly said researchers testing unreleased models found weaknesses in some deployed classical cryptography (the basis of the NSA's Dec 2 warning); no immediate threat; details withheld; unrelated to Anthropic's lattice papers. Chrome will distrust ECDSA P-256 CA keys from Mar 15 2027. Bitcoin uses secp256k1 (not P-256); developers are prioritising post-quantum signatures. Shkreli's P=BQP rumour was denied and walked back. Expect continued headline volatility.",
   "HORMUZ (2026-12-04): a US F-16 went down near the Strait of Hormuz; pilot recovered by an unmanned boat; cause under investigation (an Iranian SAM is suspected, not confirmed). Iran's SNSC secretary repeats that the strait stays closed until Tehran's 'seven conditions' are met.",
@@ -2646,16 +2646,15 @@
  ],
  "research_pass_quality": "2026-12-06: all areas independently checked; three verifiers said 'no action for a USDT holder'. Unconfirmed: the Binance $40,833 print, the 370M USDT Binance outflow, the F-16 friendly-fire reports, the tokenized-securities pause details, IRGC claims.",
  "upcoming": [
-  "UAE markets reopen Mon Dec 7 (after the Fujairah/Dibba tanker strikes)",
-  "FAB rights-issue EGM Mon Dec 7",
-  "FOMC Dec 8-9, decision Wed Dec 9 (25bp hike ~95-98%)",
-  "US November CPI - Thu Dec 10 13:30 UTC",
+  "FAB rights-issue EGM - today Dec 7 3pm",
+  "FOMC decision - Wed Dec 9 23:00 Dubai (25bp hike ~95-98%)",
+  "US November CPI - Thu Dec 10 17:30 Dubai",
   "Emaar Development Dh15 offer closes 3pm Thu Dec 10",
-  "US government stopgap expires Dec 11",
-  "ADGM six-week handover deadline for hack-linked assets - ~Jan 12",
+  "US government funding deadline - Fri Dec 11 11:59pm ET (shutdown odds ~20-40%)",
+  "ADGM six-week handover deadline - ~Jan 12",
   "Colorado TRON-address freeze hearing - Dec 17",
   "DIB shareholder vote on Emirates Islamic deal - Dec 19",
-  "AD Ports squeeze-out settlement ~Dec 22, then delisting",
+  "AD Ports squeeze-out settlement ~Dec 22",
   "Deribit quarterly expiry Dec 25 (~$10B BTC)",
   "Next monthly contribution - Fri Jan 1 2027"
  ]
