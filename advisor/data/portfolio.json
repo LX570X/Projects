@@ -590,11 +590,11 @@
   "why_it_matters": "On a day when every asset on the crypto board fell and four names confirmed trend breaks, the system produced no trade. That is the design: the BTC stop is a single daily close below a fixed level and that level was not touched, and the satellite trigger needed a qualifying name and there was none. Both outcomes were computed, not decided."
  },
  "book_signal_state": {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "for_the_user": "December list stands. Still waiting for 'done'. No notification.",
-  "crypto": "Relief rally: BTC ~48,270 on Binance (+10.8%; other venues ~47k), ETH ~1,496 (+7.7%, MACD bullish cross). Catalyst: the Dec 5 OpenAI/Anthropic joint statement (weaknesses found in some cryptography; NIST PQC unaffected; no immediate threat), after the Dec 2-3 NSA/CISA/ONCD 'not yet an immediate and widespread threat' statement. Mechanics: a weekend short squeeze; BTC ETFs -$1.799B in the week to Dec 4 (2nd-largest weekly outflow). Every coin still SELL/STRONG SELL (most alts SELL -> STRONG SELL as oversold relief came off).",
-  "uae": "Monday session steady despite five tanker strikes off Fujairah/Khor Fakkan/Dibba Dec 4-6 (JMIC; no pollution, no UAE land attack, no UAE official statement). FAB rights-issue EGM today 3pm (AED 15bn at AED 13.52). The user has no broker.",
-  "macro": "FOMC decision Wed Dec 9 23:00 Dubai (25bp to 4.00-4.25% ~95-98% priced; the dots are expected to show ~2 more hikes in 2027). US CPI Thu Dec 10 17:30 Dubai (consensus ~3.7% y/y). US government funding runs out Fri Dec 11 11:59pm ET (shutdown odds ~20-40% by source). DXY back above 105; 10Y ~5.0%. Brent ~$93 (+1.4%) on the Fujairah strikes."
+  "crypto": "All 11 coins STRONG SELL on completed Dec 7 bars (BTC ~47.6k, ETH ~1,449); Fear & Greed 6; funding negative; spot ETFs -$1.8B in the week to Dec 4. No buy allowed: trend down, and the Fed/CPI/funding-deadline gates run Dec 8 19:00 UTC to Dec 12.",
+  "uae": "Mostly STRONG BUY but right under their highs (reward/risk below 1.5) - only EMAAR, AIRARABIA and ADNOCDRILL pass the entry rules, all marked 'wait' (nominal target). EMAARDEV and ADPORTS pinned; FAB paused for its rights issue. The user has no broker.",
+  "macro": "FOMC Wed Dec 9 19:00 UTC (25bp to 4.00-4.25% ~94% priced, Chair Warsh). CPI Thu Dec 10 13:30 UTC. Funding lapse from Sat Dec 12 05:00 UTC if no deal (~20-25%). DXY ~104.7, 10Y ~5.0%, Brent ~$93."
  },
  "bookkeeping_correction": {
   "found": "2026-09-29",
@@ -1057,6 +1057,10 @@
   },
   "status_2026_12_07": {
    "venue_check": "No Binance suspension, outage, hack or regulator action Dec 6-7; USDT ~$0.998-0.999. The BTC cold-wallet migration to never-exposed addresses is under way (first large batch Dec 6, 14:19-17:30 UTC); no customer action needed; a proof-of-reserves update is promised after completion.",
+   "decision": "No venue event - no push."
+  },
+  "status_2026_12_08": {
+   "venue_check": "signals.json venue_health ok (USDT/USD Kraken 0.99923, USDC/USDT 1.00067, BTC gap +0.028%, Binance reserves +0.98% 1d; FDUSD 0.9948 informational); sentinel not running (not on main). News 48h: FSRA reviewing governance/outsourcing/wallet split (Reuters Dec 7) - no order or user restriction; no hack, halt or solvency issue. Dec 1 brief withdrawal pause found in hindsight (fixed same day).",
    "decision": "No venue event - no push."
   }
  },

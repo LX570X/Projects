@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-07T08:30+00:00",
+ "updated": "2026-12-08",
  "market_notes": [
+  {
+   "market": "Big US week",
+   "note": "Fed decision Wed 23:00 Dubai (a rate rise is ~94% expected), US inflation Thu 17:30, US funding deadline Sat 09:00 Dubai. New crypto buys are paused until these pass. Expect swings both ways; don't chase bounces."
+  },
   {
    "market": "Crypto bounces",
    "note": "BTC ~$48k (+11%), ETH ~$1,500 after AI labs said the encryption weaknesses they found are not an immediate threat. Analysts call it a relief rally in a downtrend - still SELL everywhere."
@@ -12,10 +16,6 @@
   {
    "market": "Tankers hit off UAE coast",
    "note": "Five tankers at anchor off Fujairah, Khor Fakkan and Dibba were hit Dec 4-6. No attack on land. UAE stocks are steady today."
-  },
-  {
-   "market": "Big US week",
-   "note": "Fed decision Wed 23:00 Dubai (rate rise expected), inflation Thu 17:30, possible US government shutdown from Sat. Expect price swings."
   }
  ],
  "asset_notes": {
@@ -577,11 +577,17 @@
     "impact": "bearish",
     "date": "2026-12-05",
     "source": "CoinGecko, FinanceFeeds, CryptoSlate, u.today"
+   },
+   {
+    "headline": "Spot BTC ETFs -$1.8B in the week to Dec 4 (IBIT -$1.54B); FOMC hike ~94% priced for Wed; MSCI dropped Strategy after Nov 30 - fewer steady buyers",
+    "impact": "bearish",
+    "date": "2026-12-08",
+    "source": "The Block 2026-12-07; wisevoter/CME FedWatch 2026-12-08; CoinDesk 2026-11-12"
    }
   ],
   "ETHUSDT": [
    {
-    "headline": "Vitalik Buterin unveils 'Lean Ethereum' \u2014 biggest rebuild since the Merge",
+    "headline": "Vitalik Buterin unveils 'Lean Ethereum' — biggest rebuild since the Merge",
     "impact": "bullish",
     "date": "2026-07-05",
     "source": "CoinDesk, The Block, TechTimes, Bankless"
@@ -873,6 +879,12 @@
     "impact": "bearish",
     "date": "2026-12-05",
     "source": "research pass"
+   },
+   {
+    "headline": "Glamsterdam upgrade reaches the Hoodi testnet Dec 15 (no mainnet date); ETF outflows continue",
+    "impact": "neutral",
+    "date": "2026-12-08",
+    "source": "blockchainreporter.net; The Block"
    }
   ],
   "BNBUSDT": [
@@ -1159,6 +1171,12 @@
     "impact": "bullish",
     "date": "2026-12-04",
     "source": "Reuters via Business Recorder"
+   },
+   {
+    "headline": "Price now trades on the Emirates Islamic all-share deal; shareholder meeting date not yet published",
+    "impact": "neutral",
+    "date": "2026-12-08",
+    "source": "Emirates Islamic / The National 2026-11-25"
    }
   ],
   "EMIRATESNBD": [
@@ -1335,7 +1353,7 @@
     "source": "Gulf News, Khaleej Times, Emirates 24/7 (11 Jun 2026); Emaar press release / Economy Middle East (11 May 2026); stockanalysis.com"
    },
    {
-    "headline": "H1 2026 sales of AED 286bn ($77.9bn) \u2014 second-highest half-year on record; prices +6.7% YoY",
+    "headline": "H1 2026 sales of AED 286bn ($77.9bn) — second-highest half-year on record; prices +6.7% YoY",
     "impact": "bullish",
     "date": "2026-07-05",
     "source": "Arabian Business, Economy Middle East, Dubai Chronicle (early Jul 2026)"
@@ -1707,6 +1725,12 @@
     "impact": "bearish",
     "date": "2026-11-11",
     "source": "Reuters via Zawya; The National"
+   },
+   {
+    "headline": "Shareholders approved the AED 15bn rights issue (Dec 7, reported); ex-rights and subscription dates not yet published - new buys paused",
+    "impact": "bearish",
+    "date": "2026-12-08",
+    "source": "EnterpriseAM / TradingView 2026-12-07; FAB press release"
    }
   ],
   "IHC": [
@@ -1829,6 +1853,12 @@
     "impact": "neutral",
     "date": "2026-11-10",
     "source": "WAM, Gulf News"
+   },
+   {
+    "headline": "Rights-issue new shares (~2.9% of capital) start trading Dec 18",
+    "impact": "neutral",
+    "date": "2026-12-08",
+    "source": "Khaleej Times; Zawya"
    }
   ],
   "LINKUSDT": [
@@ -2025,6 +2055,12 @@
     "impact": "neutral",
     "date": "2026-11-30",
     "source": "DFM disclosure via research pass"
+   },
+   {
+    "headline": "Dh15 offer closes 3pm Thu Dec 10; result Dec 11; squeeze-out and delisting if Emaar passes 90%",
+    "impact": "neutral",
+    "date": "2026-12-08",
+    "source": "Emaar IR; Gulf News"
    }
   ],
   "AVAXUSDT": [
@@ -2259,6 +2295,12 @@
     "impact": "neutral",
     "date": "2026-11-11",
     "source": "AGBI"
+   },
+   {
+    "headline": "Suspended from Dec 8 (last trade Dec 7); holders get AED 6.25 cash at settlement ~Dec 22, then delisting",
+    "impact": "neutral",
+    "date": "2026-12-08",
+    "source": "Gulf News; AD Ports IR"
    }
   ],
   "DU": [
@@ -2531,8 +2573,8 @@
   ]
  },
  "risk_flags": [
-  "VENUE/USDT (updated 2026-12-06): no Binance incident Dec 5-6; USDT at peg (small discount narrowing); Tether redemptions orderly. Binance is moving its BTC to new cold-wallet addresses in stages (no user action) - expect 'wallet migration'/'quantum upgrade' phishing. Never move funds or share credentials on such messages. Check binance.com/en/network before any withdrawal.",
-  "UAE WATERS (updated 2026-12-07): JMIC confirms 5 attacks Dec 4-6 on tankers at anchor off Fujairah, Khor Fakkan and Dibba (incl. Vista III 9nm E of Fujairah - crew injured; Desh Viraat at Fujairah anchorage - crew safe; Alexandra off Khor Fakkan). No pollution; threat level 'severe'. The IRGC says the ships used an 'unauthorised route'. No attack on UAE land; no UAE official statement.",
+  "VENUE/USDT (updated 2026-12-08): no Binance hack, halt, regulator order or solvency issue Dec 6-8. Abu Dhabi's FSRA is REVIEWING Binance's governance, outsourcing and hot/cold-wallet split after the Oct 29 hack (Reuters Dec 7) - a review, no restrictions on users. A short withdrawal pause on Dec 1 (fixed the same day, backlog cleared); some outlets tie it to new automatic risk controls that pause withdrawals on sharp swings - expect brief pauses on volatile days. USDT 0.9992 on Kraken. Outside estimates (not Tether disclosures) put Tether's excess-reserve cushion at ~$2-3B, down from $7.95B at Sep 30, as BTC and gold fell; no depeg, redemptions paid. FDUSD 0.9948 - avoid it. The cold-wallet migration (post-quantum programme) continues: big internal transfers are not outflows; ignore any 'migrate your funds' message.",
+  "UAE WATERS (updated 2026-12-08): attacks on tankers off Fujairah/Khor Fakkan and in Hormuz continued Dec 4-7 (IRGC mine claims, UKMTO projectile strikes, an LNG carrier on fire). This has been a persistent pattern since February, not a new step-up. No strike on UAE land in December; the last land strikes were Mar-May 2026 (EGA's Al Taweelah refinery, hit Mar 28, is back at full output). Event table: info only, no UAE buy block.",
   "CRYPTO CAPITULATION (2026-12-04/05): BTC low $41,666 (Bitstamp, ~23:09 UTC Dec 4), now ~44.9k; ~65% below the Oct 2025 ATH; ~-50% YTD; every watchlist coin SELL (core -75). Liquidations $3.6-3.9B Dec 4 after $2.8B Dec 3. Analyst levels (opinions): $46-49k resistance; $40k, ~$37-38k, $35k support.",
   "CRYPTOGRAPHY (updated 2026-12-06): primary-sourced now - on Dec 5 Anthropic and OpenAI jointly said researchers testing unreleased models found weaknesses in some deployed classical cryptography (the basis of the NSA's Dec 2 warning); no immediate threat; details withheld; unrelated to Anthropic's lattice papers. Chrome will distrust ECDSA P-256 CA keys from Mar 15 2027. Bitcoin uses secp256k1 (not P-256); developers are prioritising post-quantum signatures. Shkreli's P=BQP rumour was denied and walked back. Expect continued headline volatility.",
   "HORMUZ (2026-12-04): a US F-16 went down near the Strait of Hormuz; pilot recovered by an unmanned boat; cause under investigation (an Iranian SAM is suspected, not confirmed). Iran's SNSC secretary repeats that the strait stays closed until Tehran's 'seven conditions' are met.",
@@ -2619,15 +2661,16 @@
   "2026-12-04: my earlier advice listed TRC20 among safe USDT withdrawal routes. The verified first reopening phase (Nov 1) covered USDT on ERC20 and BEP20; TRC20's status is unconfirmed. Advice is now: prefer ERC20/BEP20 and check the withdraw screen.",
   "2026-12-04: yesterday's 'no attack on the UAE' was right for UAE territory, but missed that the LNG carrier hit Dec 2 (Glasgow) is reported as ADNOC L&S-managed - a UAE-linked ship.",
   "2026-12-05: yesterday's 'analysts watching $50k, then ~$48k' - BTC went straight through both to $41.7k within ~16 hours. Analyst levels are opinions and were labelled as such; noting the miss.",
-  "2026-12-06: the Dec 4-5 notes said 'no attack on the UAE' - true for land, but tankers were hit inside UAE anchorages off Fujairah/Dibba on Dec 4-5. The cryptography story is now confirmed by an Anthropic/OpenAI joint statement (Dec 5), so it is no longer only a government advisory plus rumour."
+  "2026-12-06: the Dec 4-5 notes said 'no attack on the UAE' - true for land, but tankers were hit inside UAE anchorages off Fujairah/Dibba on Dec 4-5. The cryptography story is now confirmed by an Anthropic/OpenAI joint statement (Dec 5), so it is no longer only a government advisory plus rumour.",
+  "2026-12-08: (1) the Dec 1 list said 'Binance safety check today was clean'; Binance withdrawals paused briefly on Dec 1 (fixed the same day) - the check may have run before it, and nothing was lost. (2) The DIB shareholder vote 'Dec 19' was never confirmed and is a Saturday - removed as a dated gate until the invitation is published. (3) The weekend 'Mubadala/Aldar Al Maryah expansion' headlines restate a plan first announced on 2025-12-08 (works start 2027) - not a new ALDAR catalyst; the 'ADX 24/7 trading', 'Emaar-Alibaba Cloud' and 'ENBD-Macquarie' items were not confirmed. (4) The 'three tankers hit mines Dec 7' item repeats an IRGC claim Reuters reported on Dec 4."
  ],
  "missing": [
-  "GENIUS Act stablecoin final-rules deadline is July 18, 2026 \u2014 TOMORROW: six agencies (OCC, FDIC, NCUA, Treasury, FinCEN, OFAC) must finalize rules one year after enactment; comment periods closed June 9 and there is no statutory fallback if they miss. Direct near-term catalyst/risk for stablecoins (USDC/Coinbase economics \u2014 which the findings themselves cite in the CLARITY yield fight \u2014 and Tether) yet absent from all three crypto findings. (Kraken blog Jul 15, CryptoSlate, OCC Bulletin 2026-3, Chapman tracker.)",
-  "US Q2 earnings season is underway and clusters against the July FOMC: JPMorgan/BofA/Citi/Wells reported July 14-15 (same day as CPI); Alphabet July 22; Microsoft and Meta July 29 \u2014 the same day as the Fed decision; Apple and Amazon July 30; ~$725B of planned 2026 hyperscaler AI capex is the dominant theme. The findings cite 'AI-spending worries' as a crypto risk-off driver but omit the entire US earnings calendar that will set global risk sentiment during the plan's first two weeks. (VaaSBlock, IG, ClaritX previews.)",
-  "OPEC+ supply policy is absent from the UAE macro work: the July 5 virtual meeting approved a fifth consecutive monthly output increase (+188K b/d for August across Saudi/Russia/Iraq/Kuwait/Kazakhstan/Algeria/Oman), and the next meeting is August 2 \u2014 directly material to Brent (which the findings track closely), UAE fiscal backdrop, and ADX energy names. CNBC notes the hike came 'as Hormuz exports start to recover,' a nuance that cuts against the pure supply-fear narrative. (CNBC Jul 5, Bloomberg, Rigzone.)",
+  "GENIUS Act stablecoin final-rules deadline is July 18, 2026 — TOMORROW: six agencies (OCC, FDIC, NCUA, Treasury, FinCEN, OFAC) must finalize rules one year after enactment; comment periods closed June 9 and there is no statutory fallback if they miss. Direct near-term catalyst/risk for stablecoins (USDC/Coinbase economics — which the findings themselves cite in the CLARITY yield fight — and Tether) yet absent from all three crypto findings. (Kraken blog Jul 15, CryptoSlate, OCC Bulletin 2026-3, Chapman tracker.)",
+  "US Q2 earnings season is underway and clusters against the July FOMC: JPMorgan/BofA/Citi/Wells reported July 14-15 (same day as CPI); Alphabet July 22; Microsoft and Meta July 29 — the same day as the Fed decision; Apple and Amazon July 30; ~$725B of planned 2026 hyperscaler AI capex is the dominant theme. The findings cite 'AI-spending worries' as a crypto risk-off driver but omit the entire US earnings calendar that will set global risk sentiment during the plan's first two weeks. (VaaSBlock, IG, ClaritX previews.)",
+  "OPEC+ supply policy is absent from the UAE macro work: the July 5 virtual meeting approved a fifth consecutive monthly output increase (+188K b/d for August across Saudi/Russia/Iraq/Kuwait/Kazakhstan/Algeria/Oman), and the next meeting is August 2 — directly material to Brent (which the findings track closely), UAE fiscal backdrop, and ADX energy names. CNBC notes the hike came 'as Hormuz exports start to recover,' a nuance that cuts against the pure supply-fear narrative. (CNBC Jul 5, Bloomberg, Rigzone.)",
   "Fed HIKE risk is materially understated: post-June-SEP, the median 2026 dot was revised UP to 3.8% (from 3.4%), nine of eighteen members project at least one hike, and CNBC's June-CPI coverage says the Fed is 'broadly expected to raise its benchmark rate in September.' The findings frame July 28-29 almost entirely as hold-vs-cut; a hike-skewed Fed is a different regime for crypto beta and for dirham-pegged UAE funding costs. (CNBC Jul 14, Intellectia, NPR Jun 17.)",
-  "Iran succession is resolved, not open: Ali Khamenei was assassinated February 28, 2026 and Mojtaba Khamenei was announced as supreme leader on March 9 after an Assembly of Experts vote \u2014 important context for regime durability and war trajectory that the UAE findings present as unresolved 'succession uncertainty.' (Wikipedia, CNN, Washington Post, Carnegie.)",
-  "CLARITY Act floor-vote development: Senate Majority Leader Thune has pledged a floor vote before the August recess, with the week of July 20 under active discussion \u2014 a nearer and harder catalyst than the findings' 'no floor vote scheduled' framing. (Coinpedia, KuCoin/Lummis, PYMNTS.)"
+  "Iran succession is resolved, not open: Ali Khamenei was assassinated February 28, 2026 and Mojtaba Khamenei was announced as supreme leader on March 9 after an Assembly of Experts vote — important context for regime durability and war trajectory that the UAE findings present as unresolved 'succession uncertainty.' (Wikipedia, CNN, Washington Post, Carnegie.)",
+  "CLARITY Act floor-vote development: Senate Majority Leader Thune has pledged a floor vote before the August recess, with the week of July 20 under active discussion — a nearer and harder catalyst than the findings' 'no floor vote scheduled' framing. (Coinpedia, KuCoin/Lummis, PYMNTS.)"
  ],
  "data_notes": [
   "2026-10-19: Friday UAE bars are served transiently (visible Sat/Sun) and DELETED when Monday's bar appears. UAE sma20/sma50 therefore omit all Fridays - one session in five, permanently. A UAE 50-day average spans ~12.5 calendar weeks, not 10. Proposed fix: capture Friday bars on the Saturday run and persist them locally; deliberately not built while no UAE position can be opened.",
@@ -2642,20 +2685,24 @@
   "2026-11-28: the Yahoo Thursday Nov 26 bar for ENBD was backfilled to 34.08 (yesterday it showed a 34.82 draft). ENBD has closed at its daily low on three straight bars (Nov 24-26) - possible bar-shift artefact, already covered by pre_uae_trade_fixes. EAND keeps failing on the TradingView scanner ('not in response').",
   "2026-11-30: Monday's Yahoo pull deleted the Friday Nov 27 bar again (known quirk), so the feed's 24h moves for DFM names are measured from Thursday (ENBD shows +8.5%; the real move vs Friday is +5.1%). Monday bars are live intraday (fetched 11:08 Dubai).",
   "2026-12-01: the Yahoo pull now skips BOTH Fri Nov 27 and Mon Nov 30 for DFM names - bars go Nov 26 then a live Dec 1 bar - so the feed's 24h moves (ENBD +8.7%) span three sessions. Monday's real closes come from the 05:48 UTC pre-open fetch (ENBD 37.70, Emaar 14.00, DIB 9.92). Another case for pre_uae_trade_fixes.",
-  "2026-12-04: Yahoo filled the Dec 2-3 UAE holidays with carried-forward placeholder bars (close = Dec 1 close, e.g. ENBD 37.2 three days running). Signal changes on EMAAR/SALIK/DU (Dec 3) and ALDAR/ADNOCGAS (Dec 4) are penalty-relief artefacts on holiday data."
+  "2026-12-04: Yahoo filled the Dec 2-3 UAE holidays with carried-forward placeholder bars (close = Dec 1 close, e.g. ENBD 37.2 three days running). Signal changes on EMAAR/SALIK/DU (Dec 3) and ALDAR/ADNOCGAS (Dec 4) are penalty-relief artefacts on holiday data.",
+  "2026-12-08: second run of engine v2 (completed bars, Friday bars kept, EAND loading again). News tagger fixed: bare FAB/DFM/ADX now need a market or UAE context word (the FAB-3000 bomb, Farnborough airport, the Acura ADX and ADX Energy on the ASX were counted as UAE market news; 72 -> 53 items)."
  ],
- "research_pass_quality": "2026-12-06: all areas independently checked; three verifiers said 'no action for a USDT holder'. Unconfirmed: the Binance $40,833 print, the 370M USDT Binance outflow, the F-16 friendly-fire reports, the tokenized-securities pause details, IRGC claims.",
+ "research_pass_quality": "2026-12-08: 3 research + 3 skeptic verifiers (venue/USDT, crypto macro, UAE); all three verifiers agreed 'no action for a USDT holder'. Confirmed: FOMC/CPI/funding-deadline times, ETF outflows ~$1.8B, Tether Q3 attestation figures, EMAARDEV dates, ADPORTS suspension, ADIB Dec 18, FTSE Dec 18. Unconfirmed: the FSRA review details (Reuters headline in our feed; full text unreadable here), the attribution of the $2-3B Tether estimate to Galaxy, ADPORTS settlement date, the FAB GA result (two tertiary reports), the DIB meeting date. Several hosts (gulfnews.com, kitco.com, emaar.com) could not be fetched in this session.",
  "upcoming": [
-  "FAB rights-issue EGM - today Dec 7 3pm",
-  "FOMC decision - Wed Dec 9 23:00 Dubai (25bp hike ~95-98%)",
+  "FOMC decision - Wed Dec 9 23:00 Dubai (25bp to 4.00-4.25% ~94% priced; press conference 23:30)",
   "US November CPI - Thu Dec 10 17:30 Dubai",
-  "Emaar Development Dh15 offer closes 3pm Thu Dec 10",
-  "US government funding deadline - Fri Dec 11 11:59pm ET (shutdown odds ~20-40%)",
-  "ADGM six-week handover deadline - ~Jan 12",
+  "Emaar Development Dh15 offer closes 3pm Thu Dec 10 (result Dec 11; completion ~Jan 8)",
+  "Nasdaq-100 reconstitution announcement - ~Fri Dec 11 (MSTR watch; unverified)",
+  "US government funding deadline - lapse from Sat Dec 12 09:00 Dubai",
+  "Ethereum Glamsterdam on the Hoodi testnet - Tue Dec 15",
   "Colorado TRON-address freeze hearing - Dec 17",
-  "DIB shareholder vote on Emirates Islamic deal - Dec 19",
-  "AD Ports squeeze-out settlement ~Dec 22",
-  "Deribit quarterly expiry Dec 25 (~$10B BTC)",
-  "Next monthly contribution - Fri Jan 1 2027"
+  "ADIB new shares start trading + FTSE review effective after the Fri Dec 18 close",
+  "AD Ports settlement ~Dec 22 (suspended since Dec 8), then delisting",
+  "Deribit quarterly expiry Fri Dec 25 (holiday-thin)",
+  "Next monthly contribution - Fri Jan 1 2027",
+  "ADGM six-week handover deadline - ~Jan 12",
+  "FAB rights-issue timetable (ex-rights, subscription) - not yet published",
+  "DIB shareholder meeting on Emirates Islamic - date not yet published"
  ]
 }

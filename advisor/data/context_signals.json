@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_utc": "2026-12-07T09:00:00Z",
+ "generated_at_utc": "2026-12-08T08:00:00Z",
  "items": [
   {
    "id": "ctx-2026-12-07-fab-rights",
@@ -15,16 +15,16 @@
    "verified": true,
    "source_tier": "primary",
    "sources": [
-    "https://www.adx.ae",
-    "https://www.bankfab.com"
+    "https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-board-approves-proposed-aed-15-billion-rights-issue",
+    "https://enterpriseam.com/uae/2026/11/12/fab-seeks-aed-15-bn-in-rights-issue/"
    ],
-   "observed_at": "2026-12-07T08:00:00Z",
+   "observed_at": "2026-12-07T11:00:00Z",
    "expires_at": "2026-12-21T00:00:00Z",
    "half_life_days": 7,
-   "mechanism": "EGM Dec 7 on an AED 15bn rights issue (~1.11bn new shares at AED 13.52, a 30% discount). The ex-rights price adjustment is a mechanical gap the technical model reads as a breakdown, and new supply overhangs the stock until subscription completes (Q1)."
+   "mechanism": "AED 15bn rights issue at AED 13.52 (~30% discount; GA approval reported Dec 7): the ex-rights adjustment is a mechanical gap the chart reads as a breakdown, and new supply overhangs the stock until subscription completes (Q1 2027)."
   },
   {
-   "id": "ctx-2026-12-07-emaardev-offer",
+   "id": "ctx-2026-12-08-emaardev-offer",
    "scope": "asset",
    "targets": [
     "EMAARDEV"
@@ -36,12 +36,119 @@
    "verified": true,
    "source_tier": "primary",
    "sources": [
-    "https://www.dfm.ae"
+    "https://www.emaar.com/en/investor-relations/emaar-development-acquisition-offer",
+    "https://gulfnews.com/business/markets/emaar-development-buyout-sets-december-10-deadline-for-shareholders-1.500741441"
    ],
-   "observed_at": "2026-12-07T08:00:00Z",
-   "expires_at": "2026-12-10T11:00:00Z",
+   "observed_at": "2026-12-08T07:00:00Z",
+   "expires_at": "2026-12-22T00:00:00Z",
+   "half_life_days": 7,
+   "mechanism": "Emaar Properties' Dh15 cash offer (closes 3pm Dubai Dec 10, result Dec 11, squeeze-out and delisting if over 90%) pins the price to the offer; the chart carries no information."
+  },
+  {
+   "id": "ctx-2026-12-08-adports-suspended",
+   "scope": "asset",
+   "targets": [
+    "ADPORTS"
+   ],
+   "type": "structural",
+   "direction": 0,
+   "magnitude": 1,
+   "confidence": 0.9,
+   "verified": true,
+   "source_tier": "secondary",
+   "sources": [
+    "https://gulfnews.com/business/markets/adq-to-acquire-remaining-abu-dhabi-ports-shares-and-delist-company-1.500765997",
+    "https://www.adportsgroup.com/en/investors/limad-acquisition-offer"
+   ],
+   "observed_at": "2026-12-08T07:00:00Z",
+   "expires_at": "2026-12-22T00:00:00Z",
+   "half_life_days": 7,
+   "mechanism": "Compulsory purchase at AED 6.25: last trade Dec 7, suspended from Dec 8, settlement ~Dec 22 then delisting - holders receive cash at 6.25; no trading decision exists."
+  },
+  {
+   "id": "ctx-2026-12-08-dib-ei-deal",
+   "scope": "asset",
+   "targets": [
+    "DIB"
+   ],
+   "type": "corporate_action",
+   "direction": 0,
+   "magnitude": 2,
+   "confidence": 0.8,
+   "verified": true,
+   "source_tier": "primary",
+   "sources": [
+    "https://www.emiratesislamic.ae/en/news-and-updates/2026/november/dubai-islamic-bank-pjsc-and-emirates-nbd-bank-pjsc-sign-agreement",
+    "https://thenationalnews.com/business/banking/2026/11/25/dubai-islamic-bank-to-acquire-emirates-islamic-to-form-dh585bn-major/"
+   ],
+   "observed_at": "2026-12-08T07:00:00Z",
+   "expires_at": "2026-12-22T00:00:00Z",
+   "half_life_days": 7,
+   "mechanism": "DIB is buying Emirates Islamic with new DIB shares (AED 585bn combined): the price now trades on deal terms and the pending shareholder vote (date unpublished), not on trend."
+  },
+  {
+   "id": "ctx-2026-12-08-gulf-shipping",
+   "scope": "class",
+   "targets": [
+    "uae"
+   ],
+   "type": "structural",
+   "direction": -1,
+   "magnitude": 1,
+   "confidence": 0.6,
+   "verified": true,
+   "source_tier": "secondary",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+    "https://www.geo.tv/latest/694021-irans-guards-say-five-oil-tankers-explode-catch-fire-near-strait-of-hormuz"
+   ],
+   "observed_at": "2026-12-07T12:00:00Z",
+   "expires_at": "2026-12-15T00:00:00Z",
+   "half_life_days": 5,
+   "mechanism": "Attacks on tankers off Fujairah and in Hormuz continue (persistent since February, not a new step-up; no strike on UAE land since May): a risk premium on energy, logistics and aviation names and on the market's mood, not a buy gate."
+  },
+  {
+   "id": "ctx-2026-12-08-fomc-hike",
+   "scope": "market",
+   "targets": [
+    "*"
+   ],
+   "type": "scheduled_event",
+   "direction": -1,
+   "magnitude": 1,
+   "confidence": 0.5,
+   "verified": true,
+   "source_tier": "secondary",
+   "sources": [
+    "https://wisevoter.com/world/2026/12/08/fed-rate-decision-december-2026",
+    "https://econotimes.com/CME-FedWatch-Pricing-Puts-December-Rate-Hike-Odds-at-92-6-1783390"
+   ],
+   "observed_at": "2026-12-08T07:00:00Z",
+   "expires_at": "2026-12-11T00:00:00Z",
+   "half_life_days": 2,
+   "mechanism": "A 25bp Fed hike (to 4.00-4.25%) is ~94% priced; the risk is in the dot plot and the press conference - a hawkish surprise tightens dollar liquidity for risk assets and the AED-pegged market."
+  },
+  {
+   "id": "ctx-2026-12-07-btc-etf-outflows",
+   "scope": "asset",
+   "targets": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "type": "positioning",
+   "direction": -1,
+   "magnitude": 1,
+   "confidence": 0.7,
+   "verified": true,
+   "source_tier": "secondary",
+   "sources": [
+    "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+    "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147"
+   ],
+   "observed_at": "2026-12-07T12:00:00Z",
+   "expires_at": "2026-12-14T00:00:00Z",
    "half_life_days": 3,
-   "mechanism": "Emaar Properties' Dh15 cash offer (no minimum acceptance, intent to delist, closes 3pm Dubai Dec 10, extendable 14 days) pins the price to the offer. Technical ratings carry no information until the offer closes; see calendar emaardev-offer."
+   "mechanism": "Spot BTC ETFs lost ~$1.8B in the week to Dec 4 (IBIT $1.54B): the main institutional buyer is a net seller, so rallies lack a steady bid."
   },
   {
    "id": "ctx-2026-12-07-ai-ecc-findings",
@@ -54,61 +161,36 @@
    "magnitude": 1,
    "confidence": 0.5,
    "verified": true,
-   "source_tier": "primary",
+   "source_tier": "secondary",
    "sources": [
-    "https://www.anthropic.com/news",
-    "https://openai.com/news/",
-    "https://www.cisa.gov"
+    "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html",
+    "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
    ],
-   "observed_at": "2026-12-05T12:00:00Z",
-   "expires_at": "2026-12-14T08:00:00Z",
+   "observed_at": "2026-12-07T12:00:00Z",
+   "expires_at": "2026-12-14T00:00:00Z",
    "half_life_days": 3,
-   "mechanism": "AI labs disclosed weaknesses found in some deployed classical (elliptic-curve) cryptography while testing unreleased models, and NSA/CISA/ONCD urged faster post-quantum migration while stating there is no immediate threat. Narrative overhang for coins secured by ECC keys; no effect on a custodial USDT balance."
+   "mechanism": "AI labs reported weaknesses in some deployed classical cryptography and the NSA urged a faster post-quantum move; the labs and CISA say there is no immediate threat - a narrative overhang for coins secured by elliptic-curve keys."
   },
   {
-   "id": "ctx-2026-12-07-uae-waters-tankers",
-   "scope": "class",
+   "id": "ctx-2026-12-08-tether-cushion",
+   "scope": "venue",
    "targets": [
-    "uae"
+    "crypto"
    ],
    "type": "structural",
    "direction": -1,
    "magnitude": 1,
-   "confidence": 0.6,
-   "verified": true,
-   "source_tier": "primary",
+   "confidence": 0.3,
+   "verified": false,
+   "source_tier": "tertiary",
    "sources": [
-    "https://www.ukmto.org",
-    "https://www.mea.gov.in"
+    "https://forkast.news/tethers-q3-reserve-buffer-rises-to-7-95b-bdo-assurance-covers-september-30-only/",
+    "https://cointelegraph.com/news/tethers-excess-reserves-nearly-double-to-8b-as-q3-profit-hits-15b"
    ],
-   "observed_at": "2026-12-06T12:00:00Z",
-   "expires_at": "2026-12-14T00:00:00Z",
-   "half_life_days": 4,
-   "mechanism": "JMIC confirmed five projectile strikes Dec 4-6 on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land). Raises regional risk premia and shipping/insurance costs; the oil link cuts both ways for UAE equities. Calendar uae-waters-tanker-strikes is info-only."
-  },
-  {
-   "id": "ctx-2026-12-07-fitch-uae-banks",
-   "scope": "asset",
-   "targets": [
-    "FAB",
-    "ADCB",
-    "ADIB",
-    "EMIRATESNBD",
-    "DIB"
-   ],
-   "type": "structural",
-   "direction": 1,
-   "magnitude": 1,
-   "confidence": 0.6,
-   "verified": true,
-   "source_tier": "primary",
-   "sources": [
-    "https://www.fitchratings.com"
-   ],
-   "observed_at": "2026-12-04T08:00:00Z",
-   "expires_at": "2026-12-18T00:00:00Z",
+   "observed_at": "2026-12-08T07:00:00Z",
+   "expires_at": "2026-12-20T00:00:00Z",
    "half_life_days": 5,
-   "mechanism": "Fitch raised its 2027 sector outlook for UAE banks to neutral from deteriorating, supporting earnings and asset-quality expectations for the listed UAE banks."
+   "mechanism": "Outside estimates (not a Tether disclosure) say Tether's excess-reserve cushion fell from $7.95B (Sep 30 attestation) to ~$2-3B as its BTC and gold holdings fell; no depeg and redemptions are being paid - a tail risk for USDT balances, not an event."
   }
  ]
 }
