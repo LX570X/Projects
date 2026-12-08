@@ -307,9 +307,24 @@ _MACRO = _rx(r"\b(fomc|federal reserve|powell|cpi|inflation|pce|ppi|interest rat
              r"treasury yields?|bond yields?|tariffs?|ecb|bank of japan|boj|opec\+?|central bank|"
              r"stagflation|jackson hole|dot plot|yield curve|us dollar index|dxy)\b")
 _MACRO_CS = _rx(r"\bFed\b", cs=True)
-_UAE = _rx(r"\b(dfm|adx|dubai financial market|abu dhabi securities exchange|"
+_UAE = _rx(r"\b(dubai financial market|abu dhabi securities exchange|"
            r"(?:uae|dubai|abu dhabi|gulf|gcc|emirati) (?:stocks?|shares|equit\w*|markets?|index|"
            r"indices|bourses?|benchmark)|dfmgi|fadgi|dfm general index|adx general index)\b")
+# Bare "DFM"/"ADX" are ambiguous (ADX Energy on the ASX, the Acura ADX, the
+# ADX trend indicator): count them only with a market/UAE context word and
+# none of the known false friends.
+_UAE_AMBIG = _rx(r"\b(DFM|ADX)\b", cs=True)
+_UAE_CTX = _rx(r"\b(uae|dubai|abu dhabi|emirat\w*|gulf|gcc|aed|dirhams?|bourses?|stocks?|shares|"
+               r"equit\w*|index|listings?|listed|ipo|trading|exchange|markets?|investors?|"
+               r"securities|bonds?|sukuk)\b")
+_UAE_NOT = _rx(r"\b(asx|adx energy|acura|macd|rsi|indicator|dmi|trend strength|warrant)\b")
+# Bare "FAB" also means the FAB-3000 bomb, Farnborough airport, the FAB awards...
+_FIN_CTX = _rx(r"\b(banks?|banking|lender|shares?|stocks?|rights|dividends?|profits?|earnings|bonds?|"
+               r"sukuk|loans?|abu dhabi|uae|aed|dh ?\d|capital|investors?|shareholders?|results|"
+               r"ratings?|fitch|moody'?s|q[1-4]|ipo|adx|egm|wealth|mortgages?|deal|acqui\w*|"
+               r"stake|financ\w*|outlook)\b")
+CONTEXT_REQUIRED = {"FAB": (_FIN_CTX, _rx(r"\bFAB[-\s]?\d", cs=True))}
+
 _GULF_DIRECT = _rx(r"\b(fujairah|hormuz|houthis?)\b")
 _GULF_ACT = _rx(r"\b(attack(?:s|ed|ing)?|missiles?|drone (?:attack|strike)s?|airstrikes?|air strikes?|"
                 r"strikes? on|struck|explosions?|blasts?|intercept\w*|military|warships?|naval|"
@@ -416,11 +431,18 @@ def tag_item(title, watchlist):
     tickers, uae_hit = [], False
     for ticker, kind, rx in _aliases(watchlist):
         if any(r.search(t) for r in rx):
+            need = CONTEXT_REQUIRED.get(ticker)
+            if need:
+                # the bare ticker needs a finance/UAE context word; the full
+                # company name ("First Abu Dhabi Bank") needs none
+                full = any(r.search(t) for r in rx if r.pattern != rf"\b{re.escape(ticker)}\b")
+                if not full and (not need[0].search(t) or need[1].search(t)):
+                    continue
             tickers.append(ticker)
             if kind == "uae":
                 uae_hit = True
                 tags.add("uae_market")
-    if _UAE.search(t):
+    if _UAE.search(t) or (_UAE_AMBIG.search(t) and _UAE_CTX.search(t) and not _UAE_NOT.search(t)):
         tags.add("uae_market")
     # a bare 'offer'/'bid' is a corporate action only for a UAE name or with deal words
     if _OFFER_WORD.search(t) and (uae_hit or _DEAL_WORDS.search(t)):

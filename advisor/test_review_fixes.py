@@ -24,6 +24,7 @@ import ledger  # noqa: E402
 import overlays  # noqa: E402
 import sentinel  # noqa: E402
 import uae_store  # noqa: E402
+import news  # noqa: E402
 
 DUBAI = timezone(timedelta(hours=4))
 
@@ -188,6 +189,23 @@ class SentinelClear(unittest.TestCase):
         out, st = sentinel.alerts_to_push(alerts, "ok", 0, prev_checks=prev)
         self.assertEqual(st, "ok")
         self.assertEqual(out, alerts)
+
+
+class NewsFalseFriends(unittest.TestCase):
+    WL = {"uae_stocks": [{"ticker": "FAB", "name": "First Abu Dhabi Bank"}], "crypto": []}
+
+    def test_noise_not_tagged(self):
+        for t in ("Russia hits a school with a FAB-3000 aerial bomb", "Farnborough (FAB) (EGLF) statistics",
+                  "2026 Acura ADX: Our Favorite Features", "What Does a 23% Production Rise Mean for ADX Energy (ASX:ADX)?",
+                  "Dash forecast: bearish momentum with MACD and ADX"):
+            tags, tickers = news.tag_item(t, self.WL)
+            self.assertNotIn("uae_market", tags, t)
+            self.assertEqual(tickers, [], t)
+
+    def test_real_items_tagged(self):
+        for t in ("FAB shareholders approve AED 15 bn rights issue", "First Abu Dhabi Bank opens new branch",
+                  "ADX plans 24 hour trading in selected securities from '27"):
+            self.assertIn("uae_market", news.tag_item(t, self.WL)[0], t)
 
 
 if __name__ == "__main__":
