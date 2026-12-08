@@ -1,167 +1,29 @@
 {
- "generated_at_utc": "2026-12-07T09:25:48+00:00",
+ "generated_at_utc": "2026-12-08T07:09:04+00:00",
  "alerts": [
-  {
-   "ticker": "BTCUSDT",
-   "severity": "info",
-   "type": "signal_change",
-   "msg": "BTCUSDT: SELL -> STRONG SELL (score -45 -> -75) \u2014 first run of the revised engine (completed bars only, RSI/Bollinger no longer scored, band hysteresis): a formula change, not new price action"
-  },
-  {
-   "ticker": "BTCUSDT",
-   "severity": "info",
-   "type": "macd",
-   "msg": "BTCUSDT: MACD bearish cross"
-  },
-  {
-   "ticker": "ETHUSDT",
-   "severity": "info",
-   "type": "signal_change",
-   "msg": "ETHUSDT: SELL -> STRONG SELL (score -40 -> -75) \u2014 first run of the revised engine (completed bars only, RSI/Bollinger no longer scored, band hysteresis): a formula change, not new price action"
-  },
-  {
-   "ticker": "ETHUSDT",
-   "severity": "info",
-   "type": "rsi",
-   "msg": "ETHUSDT: RSI crossed below 30 (now 27.6)"
-  },
-  {
-   "ticker": "ETHUSDT",
-   "severity": "info",
-   "type": "macd",
-   "msg": "ETHUSDT: MACD bearish cross"
-  },
-  {
-   "ticker": "BNBUSDT",
-   "severity": "info",
-   "type": "signal_change",
-   "msg": "BNBUSDT: SELL -> STRONG SELL (score -45 -> -75) \u2014 first run of the revised engine (completed bars only, RSI/Bollinger no longer scored, band hysteresis): a formula change, not new price action"
-  },
-  {
-   "ticker": "BNBUSDT",
-   "severity": "info",
-   "type": "macd",
-   "msg": "BNBUSDT: MACD bearish cross"
-  },
   {
    "ticker": "SOLUSDT",
    "severity": "info",
-   "type": "macd",
-   "msg": "SOLUSDT: MACD bearish cross"
-  },
-  {
-   "ticker": "XRPUSDT",
-   "severity": "info",
-   "type": "macd",
-   "msg": "XRPUSDT: MACD bearish cross"
-  },
-  {
-   "ticker": "LINKUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "LINKUSDT moved +5.3% in the last day (now 7.744 USD)"
-  },
-  {
-   "ticker": "LINKUSDT",
-   "severity": "info",
    "type": "rsi",
-   "msg": "LINKUSDT: RSI crossed below 30 (now 29.3)"
-  },
-  {
-   "ticker": "LINKUSDT",
-   "severity": "info",
-   "type": "macd",
-   "msg": "LINKUSDT: MACD bearish cross"
+   "msg": "SOLUSDT: RSI crossed below 30 (now 29.2)"
   },
   {
    "ticker": "AVAXUSDT",
    "severity": "info",
-   "type": "macd",
-   "msg": "AVAXUSDT: MACD bearish cross"
-  },
-  {
-   "ticker": "GRAMUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "GRAMUSDT moved +5.2% in the last day (now 0.812 USD)"
-  },
-  {
-   "ticker": "GRAMUSDT",
-   "severity": "info",
-   "type": "macd",
-   "msg": "GRAMUSDT: MACD bearish cross"
-  },
-  {
-   "ticker": "LTCUSDT",
-   "severity": "info",
-   "type": "macd",
-   "msg": "LTCUSDT: MACD bearish cross"
-  },
-  {
-   "ticker": "EMIRATESNBD",
-   "severity": "info",
-   "type": "macd",
-   "msg": "EMIRATESNBD: MACD bullish cross"
-  },
-  {
-   "ticker": "AIRARABIA",
-   "severity": "info",
-   "type": "macd",
-   "msg": "AIRARABIA: MACD bullish cross"
-  },
-  {
-   "ticker": "EMAARDEV",
-   "severity": "info",
-   "type": "signal_change",
-   "msg": "EMAARDEV: HOLD -> EVENT-PINNED (pinned near 15) \u2014 not rated while the event is live"
-  },
-  {
-   "ticker": "TECOM",
-   "severity": "info",
-   "type": "macd",
-   "msg": "TECOM: MACD bullish cross"
-  },
-  {
-   "ticker": "FAB",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "FAB moved +2.5% in the last day (now 23.38 AED)"
-  },
-  {
-   "ticker": "FAB",
-   "severity": "info",
    "type": "rsi",
-   "msg": "FAB: RSI crossed above 70 (now 71.1)"
+   "msg": "AVAXUSDT: RSI crossed below 30 (now 29.2)"
   },
   {
-   "ticker": "ADPORTS",
+   "ticker": "EMAAR",
    "severity": "info",
-   "type": "signal_change",
-   "msg": "ADPORTS: BUY -> EVENT-PINNED (pinned near 6.25) \u2014 not rated while the event is live"
+   "type": "big_move",
+   "msg": "EMAAR moved +2.6% in the last day (now 14.28 AED)"
   },
   {
-   "ticker": "*",
+   "ticker": "DIB",
    "severity": "info",
-   "type": "event_gate",
-   "msg": "Event window open: Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land) (uae-waters-tanker-strikes) \u2014 for information for EMAAR, EMIRATESNBD, DIB, SALIK, DEWA, TALABAT +13 more"
-  },
-  {
-   "ticker": "EMAARDEV",
-   "severity": "info",
-   "type": "event_gate",
-   "msg": "Event window open: Emaar Properties Dh15 cash offer for Emaar Development, intent to delist (closes 3pm Dubai Thu Dec 10, extendable 14 days) (emaardev-offer) \u2014 not rated (event-pinned) for EMAARDEV"
-  },
-  {
-   "ticker": "FAB",
-   "severity": "info",
-   "type": "event_gate",
-   "msg": "Event window open: FAB AED 15bn rights issue at 13.52 - ex-rights gap (fab-rights-2026) \u2014 new buys blocked for FAB"
-  },
-  {
-   "ticker": "ADPORTS",
-   "severity": "info",
-   "type": "event_gate",
-   "msg": "Event window open: AD Ports compulsory purchase by ADQ/L'imad at AED 6.25, delisting after settlement (~Dec 22) (adports-compulsory) \u2014 not rated (event-pinned) for ADPORTS"
+   "type": "big_move",
+   "msg": "DIB moved +2.9% in the last day (now 9.96 AED)"
   }
  ]
 }
