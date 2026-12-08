@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-08T07:09:04+00:00",
+ "generated_at_utc": "2026-12-08T07:24:45+00:00",
  "signals": [
   {
    "ticker": "BTCUSDT",
@@ -8,8 +8,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 47593.18,
-   "change24h_pct": -1.404,
+   "last": 47345.99,
+   "change24h_pct": -1.48,
    "score": -65,
    "signal": "STRONG SELL",
    "reasons": [
@@ -27,7 +27,7 @@
    "pct_b": 0.104,
    "atr14": 3908.0792857142865,
    "stop_suggest": 42101.69017857143,
-   "target1": 59317.417857142864,
+   "target1": 59070.22785714286,
    "target2": 63068.22,
    "hi52": 87395.67,
    "lo52": 40832.87,
@@ -36,8 +36,8 @@
    "core_score": -65,
    "prev_close": 47428.06,
    "hi52_bars": 260,
-   "off_52w_high_pct": -45.54,
-   "off_window_high_pct": -45.54,
+   "off_52w_high_pct": -45.83,
+   "off_window_high_pct": -45.83,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 47428.06,
@@ -46,13 +46,22 @@
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "oversold - downtrend",
-   "rr": 2.13,
+   "rr": 2.24,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -1,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance post-quantum cold-wallet migration: large transfers between Binance's own wallets, then a proof-of-reserves update - not outflows; ignore 'migrate your funds' messages"
+    }
+   ],
+   "score_ctx": -6,
    "ctx_items": [
-    "ctx-2026-12-07-ai-ecc-findings"
+    "ctx-2026-12-08-fomc-hike",
+    "ctx-2026-12-07-btc-etf-outflows",
+    "ctx-2026-12-07-ai-ecc-findings",
+    "ctx-2026-12-08-tether-cushion"
    ],
    "stretch_points": 20,
    "band_sessions": 2,
@@ -70,8 +79,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 1448.96,
-   "change24h_pct": -3.122,
+   "last": 1433.42,
+   "change24h_pct": -3.839,
    "score": -75,
    "signal": "STRONG SELL",
    "reasons": [
@@ -90,7 +99,7 @@
    "pct_b": 0.115,
    "atr14": 114.3707142857143,
    "stop_suggest": 1301.1873214285713,
-   "target1": 1777.19,
+   "target1": 1776.5321428571428,
    "target2": 1972.3775999999966,
    "hi52": 2807.34,
    "lo52": 1243.2,
@@ -99,8 +108,8 @@
    "core_score": -75,
    "prev_close": 1442.96,
    "hi52_bars": 260,
-   "off_52w_high_pct": -48.39,
-   "off_window_high_pct": -48.39,
+   "off_52w_high_pct": -48.94,
+   "off_window_high_pct": -48.94,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 1442.96,
@@ -109,13 +118,22 @@
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "oversold - downtrend",
-   "rr": 2.22,
-   "rr_basis": "level",
+   "rr": 2.59,
+   "rr_basis": "atr_cap",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -1,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance post-quantum cold-wallet migration: large transfers between Binance's own wallets, then a proof-of-reserves update - not outflows; ignore 'migrate your funds' messages"
+    }
+   ],
+   "score_ctx": -6,
    "ctx_items": [
-    "ctx-2026-12-07-ai-ecc-findings"
+    "ctx-2026-12-08-fomc-hike",
+    "ctx-2026-12-07-btc-etf-outflows",
+    "ctx-2026-12-07-ai-ecc-findings",
+    "ctx-2026-12-08-tether-cushion"
    ],
    "stretch_points": 20,
    "band_sessions": 2,
@@ -133,8 +151,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 450.33,
-   "change24h_pct": -3.315,
+   "last": 448.33,
+   "change24h_pct": -3.379,
    "score": -65,
    "signal": "STRONG SELL",
    "reasons": [
@@ -151,8 +169,8 @@
    "macd_cross": null,
    "pct_b": 0.07,
    "atr14": 34.22214285714286,
-   "stop_suggest": 416.10785714285714,
-   "target1": 552.9964285714286,
+   "stop_suggest": 414.10785714285714,
+   "target1": 550.9964285714286,
    "target2": 582.71,
    "hi52": 809.99,
    "lo52": 398.65,
@@ -161,8 +179,8 @@
    "core_score": -65,
    "prev_close": 450.27,
    "hi52_bars": 260,
-   "off_52w_high_pct": -44.4,
-   "off_window_high_pct": -44.4,
+   "off_52w_high_pct": -44.65,
+   "off_window_high_pct": -44.65,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 450.27,
@@ -174,10 +192,18 @@
    "rr": 3.0,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -1,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance post-quantum cold-wallet migration: large transfers between Binance's own wallets, then a proof-of-reserves update - not outflows; ignore 'migrate your funds' messages"
+    }
+   ],
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-ai-ecc-findings"
+    "ctx-2026-12-08-fomc-hike",
+    "ctx-2026-12-07-ai-ecc-findings",
+    "ctx-2026-12-08-tether-cushion"
    ],
    "stretch_points": 20,
    "band_sessions": 2,
@@ -195,8 +221,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 59.74,
-   "change24h_pct": -3.816,
+   "last": 59.16,
+   "change24h_pct": -4.534,
    "score": -75,
    "signal": "STRONG SELL",
    "reasons": [
@@ -214,7 +240,7 @@
    "macd_cross": "bearish",
    "pct_b": 0.044,
    "atr14": 5.177142857142859,
-   "stop_suggest": 54.56285714285714,
+   "stop_suggest": 53.982857142857135,
    "target1": 73.64,
    "target2": 82.54999999999984,
    "hi52": 124.95,
@@ -224,8 +250,8 @@
    "core_score": -75,
    "prev_close": 59.15,
    "hi52_bars": 260,
-   "off_52w_high_pct": -52.19,
-   "off_window_high_pct": -52.19,
+   "off_52w_high_pct": -52.65,
+   "off_window_high_pct": -52.65,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 59.15,
@@ -234,13 +260,21 @@
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "oversold - downtrend",
-   "rr": 2.68,
+   "rr": 2.8,
    "rr_basis": "level",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -1,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance post-quantum cold-wallet migration: large transfers between Binance's own wallets, then a proof-of-reserves update - not outflows; ignore 'migrate your funds' messages"
+    }
+   ],
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-ai-ecc-findings"
+    "ctx-2026-12-08-fomc-hike",
+    "ctx-2026-12-07-ai-ecc-findings",
+    "ctx-2026-12-08-tether-cushion"
    ],
    "stretch_points": 20,
    "band_sessions": 2,
@@ -258,8 +292,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.7946,
-   "change24h_pct": -0.301,
+   "last": 0.7894,
+   "change24h_pct": -0.754,
    "score": -65,
    "signal": "STRONG SELL",
    "reasons": [
@@ -286,8 +320,8 @@
    "core_score": -65,
    "prev_close": 0.7875,
    "hi52_bars": 260,
-   "off_52w_high_pct": -53.26,
-   "off_window_high_pct": -53.26,
+   "off_52w_high_pct": -53.56,
+   "off_window_high_pct": -53.56,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 0.7875,
@@ -296,13 +330,21 @@
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "oversold - downtrend",
-   "rr": 2.34,
+   "rr": 2.59,
    "rr_basis": "level",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -1,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance post-quantum cold-wallet migration: large transfers between Binance's own wallets, then a proof-of-reserves update - not outflows; ignore 'migrate your funds' messages"
+    }
+   ],
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-ai-ecc-findings"
+    "ctx-2026-12-08-fomc-hike",
+    "ctx-2026-12-07-ai-ecc-findings",
+    "ctx-2026-12-08-tether-cushion"
    ],
    "stretch_points": 20,
    "band_sessions": 2,
@@ -320,8 +362,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.04871,
-   "change24h_pct": -3.142,
+   "last": 0.04849,
+   "change24h_pct": -3.194,
    "score": -75,
    "signal": "STRONG SELL",
    "reasons": [
@@ -349,8 +391,8 @@
    "core_score": -75,
    "prev_close": 0.04858,
    "hi52_bars": 260,
-   "off_52w_high_pct": -58.93,
-   "off_window_high_pct": -58.93,
+   "off_52w_high_pct": -59.12,
+   "off_window_high_pct": -59.12,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 0.04858,
@@ -359,13 +401,21 @@
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.05,
+   "rr": 2.18,
    "rr_basis": "level",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -1,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance post-quantum cold-wallet migration: large transfers between Binance's own wallets, then a proof-of-reserves update - not outflows; ignore 'migrate your funds' messages"
+    }
+   ],
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-ai-ecc-findings"
+    "ctx-2026-12-08-fomc-hike",
+    "ctx-2026-12-07-ai-ecc-findings",
+    "ctx-2026-12-08-tether-cushion"
    ],
    "stretch_points": 0,
    "band_sessions": 2,
@@ -383,8 +433,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 7.421,
-   "change24h_pct": -3.133,
+   "last": 7.379,
+   "change24h_pct": -3.442,
    "score": -65,
    "signal": "STRONG SELL",
    "reasons": [
@@ -401,8 +451,8 @@
    "macd_cross": null,
    "pct_b": 0.017,
    "atr14": 0.5966428571428574,
-   "stop_suggest": 6.824357142857143,
-   "target1": 9.210928571428573,
+   "stop_suggest": 6.782357142857142,
+   "target1": 9.168928571428571,
    "target2": 9.375,
    "hi52": 15.777,
    "lo52": 6.858,
@@ -411,8 +461,8 @@
    "core_score": -65,
    "prev_close": 7.421,
    "hi52_bars": 260,
-   "off_52w_high_pct": -52.96,
-   "off_window_high_pct": -52.96,
+   "off_52w_high_pct": -53.23,
+   "off_window_high_pct": -53.23,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 7.421,
@@ -424,10 +474,18 @@
    "rr": 3.0,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -1,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance post-quantum cold-wallet migration: large transfers between Binance's own wallets, then a proof-of-reserves update - not outflows; ignore 'migrate your funds' messages"
+    }
+   ],
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-ai-ecc-findings"
+    "ctx-2026-12-08-fomc-hike",
+    "ctx-2026-12-07-ai-ecc-findings",
+    "ctx-2026-12-08-tether-cushion"
    ],
    "stretch_points": 20,
    "band_sessions": 2,
@@ -445,8 +503,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 5.694,
-   "change24h_pct": -1.76,
+   "last": 5.663,
+   "change24h_pct": -2.007,
    "score": -65,
    "signal": "STRONG SELL",
    "reasons": [
@@ -463,8 +521,8 @@
    "macd_cross": null,
    "pct_b": 0.073,
    "atr14": 0.42978571428571427,
-   "stop_suggest": 5.249553571428572,
-   "target1": 6.983357142857143,
+   "stop_suggest": 5.233214285714286,
+   "target1": 6.952357142857143,
    "target2": 7.033,
    "hi52": 12.008,
    "lo52": 5.0,
@@ -473,8 +531,8 @@
    "core_score": -65,
    "prev_close": 5.572,
    "hi52_bars": 260,
-   "off_52w_high_pct": -52.58,
-   "off_window_high_pct": -52.58,
+   "off_52w_high_pct": -52.84,
+   "off_window_high_pct": -52.84,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 5.572,
@@ -483,13 +541,21 @@
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "oversold - downtrend",
-   "rr": 2.9,
+   "rr": 3.0,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -1,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance post-quantum cold-wallet migration: large transfers between Binance's own wallets, then a proof-of-reserves update - not outflows; ignore 'migrate your funds' messages"
+    }
+   ],
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-ai-ecc-findings"
+    "ctx-2026-12-08-fomc-hike",
+    "ctx-2026-12-07-ai-ecc-findings",
+    "ctx-2026-12-08-tether-cushion"
    ],
    "stretch_points": 20,
    "band_sessions": 2,
@@ -507,8 +573,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.1291,
-   "change24h_pct": -0.997,
+   "last": 0.1285,
+   "change24h_pct": -1.381,
    "score": -60,
    "signal": "STRONG SELL",
    "reasons": [
@@ -526,7 +592,7 @@
    "macd_cross": "bearish",
    "pct_b": 0.135,
    "atr14": 0.010071428571428573,
-   "stop_suggest": 0.11902857142857141,
+   "stop_suggest": 0.11842857142857142,
    "target1": 0.1519,
    "target2": 0.17032000000000003,
    "hi52": 0.2887,
@@ -536,8 +602,8 @@
    "core_score": -60,
    "prev_close": 0.1292,
    "hi52_bars": 260,
-   "off_52w_high_pct": -55.28,
-   "off_window_high_pct": -55.28,
+   "off_52w_high_pct": -55.49,
+   "off_window_high_pct": -55.49,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 0.1292,
@@ -546,13 +612,21 @@
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.26,
+   "rr": 2.32,
    "rr_basis": "level",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -1,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance post-quantum cold-wallet migration: large transfers between Binance's own wallets, then a proof-of-reserves update - not outflows; ignore 'migrate your funds' messages"
+    }
+   ],
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-ai-ecc-findings"
+    "ctx-2026-12-08-fomc-hike",
+    "ctx-2026-12-07-ai-ecc-findings",
+    "ctx-2026-12-08-tether-cushion"
    ],
    "stretch_points": 0,
    "band_sessions": 2,
@@ -570,8 +644,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.795,
-   "change24h_pct": -1.242,
+   "last": 0.792,
+   "change24h_pct": -1.615,
    "score": -65,
    "signal": "STRONG SELL",
    "reasons": [
@@ -589,7 +663,7 @@
    "pct_b": 0.13,
    "atr14": 0.07621428571428568,
    "stop_suggest": 0.6689464285714285,
-   "target1": 1.022,
+   "target1": 1.0206428571428572,
    "target2": 1.0750600000000003,
    "hi52": 1.843,
    "lo52": 0.626,
@@ -599,7 +673,7 @@
    "prev_close": 0.793,
    "hi52_bars": 160,
    "off_52w_high_pct": null,
-   "off_window_high_pct": -56.86,
+   "off_window_high_pct": -57.03,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 0.793,
@@ -608,13 +682,21 @@
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.8,
-   "rr_basis": "level",
+   "rr": 1.86,
+   "rr_basis": "atr_cap",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -1,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance post-quantum cold-wallet migration: large transfers between Binance's own wallets, then a proof-of-reserves update - not outflows; ignore 'migrate your funds' messages"
+    }
+   ],
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-ai-ecc-findings"
+    "ctx-2026-12-08-fomc-hike",
+    "ctx-2026-12-07-ai-ecc-findings",
+    "ctx-2026-12-08-tether-cushion"
    ],
    "stretch_points": 0,
    "band_sessions": 2,
@@ -632,8 +714,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 35.91,
-   "change24h_pct": 1.93,
+   "last": 35.64,
+   "change24h_pct": 1.452,
    "score": -65,
    "signal": "STRONG SELL",
    "reasons": [
@@ -651,7 +733,7 @@
    "pct_b": 0.121,
    "atr14": 2.823571428571429,
    "stop_suggest": 31.574107142857144,
-   "target1": 44.380714285714284,
+   "target1": 44.11071428571429,
    "target2": 45.2,
    "hi52": 75.0,
    "lo52": 31.13,
@@ -660,8 +742,8 @@
    "core_score": -65,
    "prev_close": 35.06,
    "hi52_bars": 260,
-   "off_52w_high_pct": -52.12,
-   "off_window_high_pct": -52.12,
+   "off_52w_high_pct": -52.48,
+   "off_window_high_pct": -52.48,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 35.06,
@@ -670,13 +752,21 @@
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.95,
+   "rr": 2.08,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -1,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance post-quantum cold-wallet migration: large transfers between Binance's own wallets, then a proof-of-reserves update - not outflows; ignore 'migrate your funds' messages"
+    }
+   ],
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-ai-ecc-findings"
+    "ctx-2026-12-08-fomc-hike",
+    "ctx-2026-12-07-ai-ecc-findings",
+    "ctx-2026-12-08-tether-cushion"
    ],
    "stretch_points": 0,
    "band_sessions": 2,
@@ -694,8 +784,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:EMAAR.AE",
-   "last": 14.28,
-   "change24h_pct": 2.5862063342883213,
+   "last": 14.24,
+   "change24h_pct": 2.298850014024212,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
@@ -712,9 +802,9 @@
    "macd_cross": null,
    "pct_b": 0.973,
    "atr14": 0.2757142857142854,
-   "stop_suggest": 13.728571428571428,
-   "target1": 15.107142857142856,
-   "target2": 15.658571428571426,
+   "stop_suggest": 13.688571428571429,
+   "target1": 15.067142857142857,
+   "target2": 15.618571428571427,
    "hi52": 17.25,
    "lo52": 10.15,
    "hi20": 14.1,
@@ -722,8 +812,8 @@
    "core_score": 65,
    "prev_close": 14.0,
    "hi52_bars": 260,
-   "off_52w_high_pct": -17.22,
-   "off_window_high_pct": -17.22,
+   "off_52w_high_pct": -17.45,
+   "off_window_high_pct": -17.45,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 14.1,
@@ -739,12 +829,13 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": -1,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
    "stretch_points": -20,
    "band_sessions": 2,
@@ -762,8 +853,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:EMIRATESNBD.AE",
-   "last": 37.26,
-   "change24h_pct": 0.1612882683602601,
+   "last": 37.24,
+   "change24h_pct": 0.10752482860267865,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
@@ -780,7 +871,7 @@
    "macd_cross": null,
    "pct_b": 0.8,
    "atr14": 1.0185717142857145,
-   "stop_suggest": 35.22285657142857,
+   "stop_suggest": 35.202856571428576,
    "target1": 37.700001,
    "target2": 38.0,
    "hi52": 38.0,
@@ -790,8 +881,8 @@
    "core_score": 65,
    "prev_close": 37.02,
    "hi52_bars": 260,
-   "off_52w_high_pct": -1.95,
-   "off_window_high_pct": -1.95,
+   "off_52w_high_pct": -2.0,
+   "off_window_high_pct": -2.0,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 37.080002,
@@ -800,20 +891,20 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.22,
+   "rr": 0.23,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": 0,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers",
-    "ctx-2026-12-07-fitch-uae-banks"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
    "stretch_points": 0,
    "band_sessions": 2,
@@ -831,8 +922,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:DIB.AE",
-   "last": 9.96,
-   "change24h_pct": 2.8925587396366748,
+   "last": 9.97,
+   "change24h_pct": 2.995864521503777,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
@@ -849,7 +940,7 @@
    "macd_cross": null,
    "pct_b": 0.857,
    "atr14": 0.352142857142857,
-   "stop_suggest": 9.255714285714287,
+   "stop_suggest": 9.265714285714287,
    "target1": 10.0,
    "target2": 10.2,
    "hi52": 10.2,
@@ -859,8 +950,8 @@
    "core_score": 65,
    "prev_close": 10.0,
    "hi52_bars": 260,
-   "off_52w_high_pct": -2.35,
-   "off_window_high_pct": -2.35,
+   "off_52w_high_pct": -2.25,
+   "off_window_high_pct": -2.25,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 9.89,
@@ -869,20 +960,26 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "extended - wait",
-   "rr": 0.06,
+   "rr": 0.04,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
+    },
+    {
+     "id": "dib-ei-deal",
+     "gate": "info",
+     "title": "DIB all-share acquisition of Emirates Islamic (signed Nov 25): shareholder meeting date NOT yet published (the Dec 19 date was unconfirmed and is a Saturday) - add a block_new_buys window when the invitation appears"
     }
    ],
-   "score_ctx": 0,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers",
-    "ctx-2026-12-07-fitch-uae-banks"
+    "ctx-2026-12-08-dib-ei-deal",
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
    "stretch_points": -20,
    "band_sessions": 2,
@@ -900,8 +997,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:SALIK.AE",
-   "last": 5.94,
-   "change24h_pct": -1.3289033418601548,
+   "last": 5.93,
+   "change24h_pct": -1.495016299197105,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
@@ -918,9 +1015,9 @@
    "macd_cross": null,
    "pct_b": 0.852,
    "atr14": 0.1278571428571428,
-   "stop_suggest": 5.684285714285715,
+   "stop_suggest": 5.674285714285714,
    "target1": 6.11,
-   "target2": 6.579285714285715,
+   "target2": 6.569285714285714,
    "hi52": 6.78,
    "lo52": 4.96,
    "hi20": 6.11,
@@ -928,8 +1025,8 @@
    "core_score": 65,
    "prev_close": 5.94,
    "hi52_bars": 260,
-   "off_52w_high_pct": -12.39,
-   "off_window_high_pct": -12.39,
+   "off_52w_high_pct": -12.54,
+   "off_window_high_pct": -12.54,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 5.92,
@@ -938,19 +1035,20 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.66,
+   "rr": 0.7,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": -1,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
    "stretch_points": 0,
    "band_sessions": 2,
@@ -968,8 +1066,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:DEWA.AE",
-   "last": 2.92,
-   "change24h_pct": -2.612806282442648e-06,
+   "last": 2.91,
+   "change24h_pct": -0.34246835728296565,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
@@ -986,7 +1084,7 @@
    "macd_cross": null,
    "pct_b": 0.842,
    "atr14": 0.05357142857142864,
-   "stop_suggest": 2.8128571428571427,
+   "stop_suggest": 2.802857142857143,
    "target1": 2.94,
    "target2": 3.15,
    "hi52": 3.15,
@@ -996,8 +1094,8 @@
    "core_score": 65,
    "prev_close": 2.94,
    "hi52_bars": 260,
-   "off_52w_high_pct": -7.3,
-   "off_window_high_pct": -7.3,
+   "off_52w_high_pct": -7.62,
+   "off_window_high_pct": -7.62,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 2.93,
@@ -1006,19 +1104,20 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.19,
+   "rr": 0.28,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": -1,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
    "stretch_points": 0,
    "band_sessions": 2,
@@ -1082,12 +1181,13 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": -1,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
    "stretch_points": 0,
    "band_sessions": 2,
@@ -1151,12 +1251,13 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": -1,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
    "stretch_points": -10,
    "band_sessions": 2,
@@ -1174,12 +1275,12 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:EMAARDEV.AE",
-   "last": 14.78,
-   "change24h_pct": -0.13513642214264543,
+   "last": 14.8,
+   "change24h_pct": -1.2887490519197797e-06,
    "score": 35,
    "signal": "EVENT-PINNED",
    "reasons": [
-    "EVENT-PINNED: pinned near the offer/settlement price 15 (Emaar Properties Dh15 cash offer for Emaar Development, intent to delist (closes 3pm Dubai Thu Dec 10, extendable 14 days)) \u2014 the event sets the price, not the chart; not rated, no stop or targets",
+    "EVENT-PINNED: pinned near the offer/settlement price 15 (Emaar Properties Dh15 cash offer for Emaar Development: closes 3pm Dubai Thu Dec 10 (extendable 14 days), result Dec 11, conditions completion ~Jan 8 2027; compulsory purchase + delisting if Emaar passes 90%) \u2014 the event sets the price, not the chart; not rated, no stop or targets",
     "price above 50-day average (13.64) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "50-day average sloping up",
@@ -1203,8 +1304,8 @@
    "core_score": 35,
    "prev_close": 14.78,
    "hi52_bars": 260,
-   "off_52w_high_pct": -26.47,
-   "off_window_high_pct": -26.47,
+   "off_52w_high_pct": -26.37,
+   "off_window_high_pct": -26.37,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 14.78,
@@ -1220,18 +1321,19 @@
     {
      "id": "emaardev-offer",
      "gate": "not_rated",
-     "title": "Emaar Properties Dh15 cash offer for Emaar Development, intent to delist (closes 3pm Dubai Thu Dec 10, extendable 14 days)"
+     "title": "Emaar Properties Dh15 cash offer for Emaar Development: closes 3pm Dubai Thu Dec 10 (extendable 14 days), result Dec 11, conditions completion ~Jan 8 2027; compulsory purchase + delisting if Emaar passes 90%"
     },
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": -1,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-emaardev-offer",
-    "ctx-2026-12-07-uae-waters-tankers"
+    "ctx-2026-12-08-emaardev-offer",
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
    "stretch_points": -20,
    "band_sessions": 2,
@@ -1240,7 +1342,7 @@
    "prev_band": "EVENT-PINNED",
    "prev_trend_state": "above",
    "trend_state": "above",
-   "stale_runs": 1
+   "stale_runs": 0
   },
   {
    "ticker": "DU",
@@ -1294,12 +1396,13 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": -1,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
    "stretch_points": -20,
    "band_sessions": 2,
@@ -1317,8 +1420,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:TECOM.AE",
-   "last": 3.39,
-   "change24h_pct": -3.094518330470919e-06,
+   "last": 3.4,
+   "change24h_pct": 0.294982147090761,
    "score": 55,
    "signal": "STRONG BUY",
    "reasons": [
@@ -1336,9 +1439,9 @@
    "macd_cross": "bullish",
    "pct_b": 0.678,
    "atr14": 0.08571428571428573,
-   "stop_suggest": 3.218571428571429,
+   "stop_suggest": 3.2285714285714286,
    "target1": 3.55,
-   "target2": 3.818571428571429,
+   "target2": 3.8285714285714287,
    "hi52": 4.15,
    "lo52": 2.96,
    "hi20": 3.55,
@@ -1346,8 +1449,8 @@
    "core_score": 55,
    "prev_close": 3.41,
    "hi52_bars": 260,
-   "off_52w_high_pct": -18.31,
-   "off_window_high_pct": -18.31,
+   "off_52w_high_pct": -18.07,
+   "off_window_high_pct": -18.07,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": 3.42,
@@ -1356,19 +1459,20 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.93,
+   "rr": 0.88,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": -1,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
    "stretch_points": 0,
    "band_sessions": 2,
@@ -1386,28 +1490,28 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ALDAR",
-   "last": 9.62,
-   "change24h_pct": -0.20746887966806016,
+   "last": 9.58,
+   "change24h_pct": -0.6224066390041583,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
-    "price above 50-day average (8.331) \u2014 uptrend",
+    "UAE session in progress: rating held at the 2026-12-07 reading (score 65); live reading STRONG BUY (score 65) is provisional",
+    "price above 50-day average (8.33) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum positive",
     "TradingView technical consensus bullish",
-    "RSI 75 overbought \u2014 pullback risk (timing hint, not scored)"
+    "RSI 73 overbought \u2014 pullback risk (timing hint, not scored)"
    ],
-   "rsi": 74.8,
-   "sma20": 8.8905,
-   "sma50": 8.331,
-   "macd_hist": 0.07231557948542938,
+   "rsi": 73.2,
+   "sma20": 8.8885,
+   "sma50": 8.3302,
+   "macd_hist": 0.06976287293272215,
    "macd_cross": null,
-   "pct_b": 0.96,
-   "atr14": 0.20911392616222252,
-   "stop_suggest": 9.201772147675554,
+   "pct_b": 0.94,
+   "atr14": 0.2098282118765082,
+   "stop_suggest": 9.160343576246984,
    "target1": 9.67,
-   "target2": 10.665569630811111,
+   "target2": 10.62914105938254,
    "hi52": 11.8,
    "lo52": 7.03,
    "hi20": 9.67,
@@ -1415,7 +1519,7 @@
    "core_score": 65,
    "prev_close": 9.64,
    "hi52_bars": null,
-   "off_52w_high_pct": -18.47,
+   "off_52w_high_pct": -18.81,
    "off_window_high_pct": null,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
@@ -1425,19 +1529,20 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "extended - wait",
-   "rr": 0.12,
+   "rr": 0.21,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": -1,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
    "stretch_points": -20,
    "band_sessions": 2,
@@ -1455,29 +1560,29 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:FAB",
-   "last": 23.44,
-   "change24h_pct": -0.2553191489361617,
+   "last": 23.36,
+   "change24h_pct": -0.5957446808510625,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-07 reading (score 65); live reading STRONG BUY (score 65) is provisional",
     "price above 50-day average (20.1) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum positive",
     "TradingView technical consensus bullish",
-    "RSI 71 overbought \u2014 pullback risk (timing hint, not scored)",
-    "new buys blocked by event window: FAB AED 15bn rights issue at 13.52 - ex-rights gap"
+    "RSI 70 neutral",
+    "new buys blocked by event window: FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): GA approval Dec 7 reported; ex-rights, record and subscription dates NOT yet published; completion Q1 2027 - revisit when the timetable is out"
    ],
-   "rsi": 70.9,
-   "sma20": 21.622999999999998,
-   "sma50": 20.1012,
-   "macd_hist": 0.14362721572931758,
+   "rsi": 69.8,
+   "sma20": 21.619,
+   "sma50": 20.0996,
+   "macd_hist": 0.13852180262390312,
    "macd_cross": null,
-   "pct_b": 0.892,
+   "pct_b": 0.877,
    "atr14": 0.5693323172028371,
-   "stop_suggest": 22.301335365594326,
+   "stop_suggest": 22.221335365594324,
    "target1": 23.52,
-   "target2": 26.286661586014187,
+   "target2": 26.206661586014185,
    "hi52": 23.52,
    "lo52": 15.96,
    "hi20": 23.52,
@@ -1485,7 +1590,7 @@
    "core_score": 65,
    "prev_close": 23.5,
    "hi52_bars": null,
-   "off_52w_high_pct": -0.34,
+   "off_52w_high_pct": -0.68,
    "off_window_high_pct": null,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
@@ -1494,29 +1599,29 @@
    "score_live": 65,
    "band_raw": "STRONG BUY",
    "status": "RATED",
-   "entry_hint": "extended - wait",
-   "rr": 0.07,
+   "entry_hint": "neutral",
+   "rr": 0.14,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
-     "id": "fab-rights-2026",
-     "gate": "block_new_buys",
-     "title": "FAB AED 15bn rights issue at 13.52 - ex-rights gap"
-    },
-    {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
+    },
+    {
+     "id": "fab-rights-2026",
+     "gate": "block_new_buys",
+     "title": "FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): GA approval Dec 7 reported; ex-rights, record and subscription dates NOT yet published; completion Q1 2027 - revisit when the timetable is out"
     }
    ],
-   "score_ctx": -4,
+   "score_ctx": -11,
    "ctx_items": [
     "ctx-2026-12-07-fab-rights",
-    "ctx-2026-12-07-uae-waters-tankers",
-    "ctx-2026-12-07-fitch-uae-banks"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
-   "stretch_points": -20,
+   "stretch_points": 0,
    "band_sessions": 2,
    "pinned_price": null,
    "intraday": true,
@@ -1532,28 +1637,27 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADCB",
-   "last": 19.76,
-   "change24h_pct": 0.3045685279188026,
+   "last": 19.56,
+   "change24h_pct": -0.7106598984771617,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-07 reading (score 65); live reading STRONG BUY (score 55) is provisional",
     "price above 50-day average (17.06) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum positive",
-    "TradingView technical consensus bullish",
-    "RSI 76 overbought \u2014 pullback risk (timing hint, not scored)"
+    "RSI 73 overbought \u2014 pullback risk (timing hint, not scored)"
    ],
-   "rsi": 76.0,
-   "sma20": 18.221,
-   "sma50": 17.0604,
-   "macd_hist": 0.1446586777605915,
+   "rsi": 72.7,
+   "sma20": 18.211000000000002,
+   "sma50": 17.0564,
+   "macd_hist": 0.13189514499705968,
    "macd_cross": null,
-   "pct_b": 0.938,
+   "pct_b": 0.891,
    "atr14": 0.5597713152082509,
-   "stop_suggest": 18.6404573695835,
+   "stop_suggest": 18.4404573695835,
    "target1": 19.88,
-   "target2": 22.558856576041258,
+   "target2": 22.358856576041255,
    "hi52": 19.88,
    "lo52": 11.58,
    "hi20": 19.88,
@@ -1561,30 +1665,30 @@
    "core_score": 65,
    "prev_close": 19.7,
    "hi52_bars": null,
-   "off_52w_high_pct": -0.6,
+   "off_52w_high_pct": -1.61,
    "off_window_high_pct": null,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": null,
    "signal_live": "STRONG BUY",
-   "score_live": 65,
+   "score_live": 55,
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "extended - wait",
-   "rr": 0.11,
+   "rr": 0.29,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": 0,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers",
-    "ctx-2026-12-07-fitch-uae-banks"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
    "stretch_points": -20,
    "band_sessions": 2,
@@ -1607,7 +1711,7 @@
    "score": -35,
    "signal": "SELL",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-07 reading (score -35); live reading SELL (score -35) is provisional",
     "price below 50-day average (335.8) \u2014 downtrend",
     "20-day avg below 50-day avg (bearish structure)",
     "MACD momentum positive",
@@ -1648,12 +1752,13 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": -1,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
    "stretch_points": 0,
    "band_sessions": 2,
@@ -1671,27 +1776,27 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ETISALAT",
-   "last": 24.86,
-   "change24h_pct": -0.16064257028112205,
+   "last": 23.66,
+   "change24h_pct": -4.97991967871485,
    "score": 55,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
-    "price above 50-day average (22.05) \u2014 uptrend",
+    "UAE session in progress: rating held at the 2026-12-07 reading (score 55); live reading STRONG BUY (score 55) is provisional",
+    "price above 50-day average (22.02) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum positive",
-    "RSI 80 overbought \u2014 pullback risk (timing hint, not scored)"
+    "RSI 58 neutral"
    ],
-   "rsi": 79.9,
-   "sma20": 23.224,
-   "sma50": 22.046799999999998,
-   "macd_hist": 0.15978447122642014,
+   "rsi": 58.2,
+   "sma20": 23.163999999999998,
+   "sma50": 22.022800000000004,
+   "macd_hist": 0.08320327464522381,
    "macd_cross": null,
-   "pct_b": 0.917,
-   "atr14": 0.46379626656096073,
-   "stop_suggest": 23.93240746687808,
+   "pct_b": 0.636,
+   "atr14": 0.5409391237038178,
+   "stop_suggest": 22.578121752592363,
    "target1": 24.92,
-   "target2": 27.178981332804803,
+   "target2": 26.36469561851909,
    "hi52": 24.92,
    "lo52": 17.6,
    "hi20": 24.92,
@@ -1699,7 +1804,7 @@
    "core_score": 55,
    "prev_close": 24.9,
    "hi52_bars": null,
-   "off_52w_high_pct": -0.24,
+   "off_52w_high_pct": -5.06,
    "off_window_high_pct": null,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
@@ -1708,22 +1813,23 @@
    "score_live": 55,
    "band_raw": "STRONG BUY",
    "status": "RATED",
-   "entry_hint": "extended - wait",
-   "rr": 0.06,
+   "entry_hint": "neutral",
+   "rr": 1.16,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": -1,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
-   "stretch_points": -20,
+   "stretch_points": 0,
    "band_sessions": 2,
    "pinned_price": null,
    "intraday": true,
@@ -1739,27 +1845,27 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADNOCGAS",
-   "last": 3.69,
-   "change24h_pct": 1.6528925619834656,
+   "last": 3.67,
+   "change24h_pct": 1.1019283746556585,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-07 reading (score 65); live reading STRONG BUY (score 65) is provisional",
     "price above 50-day average (3.331) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum positive",
     "TradingView technical consensus bullish",
-    "RSI 82 overbought \u2014 pullback risk (timing hint, not scored)",
+    "RSI 81 overbought \u2014 pullback risk (timing hint, not scored)",
     "price above upper Bollinger band (stretched up; not scored)"
    ],
-   "rsi": 82.0,
-   "sma20": 3.4725,
-   "sma50": 3.3310000000000004,
-   "macd_hist": 0.02104032566960945,
+   "rsi": 81.1,
+   "sma20": 3.4715000000000003,
+   "sma50": 3.3306,
+   "macd_hist": 0.019763972393256557,
    "macd_cross": null,
-   "pct_b": 1.105,
+   "pct_b": 1.067,
    "atr14": 0.05395390545831743,
-   "stop_suggest": 3.5820921890833652,
+   "stop_suggest": 3.5620921890833652,
    "target1": 3.7,
    "target2": 3.76,
    "hi52": 3.76,
@@ -1769,7 +1875,7 @@
    "core_score": 65,
    "prev_close": 3.63,
    "hi52_bars": null,
-   "off_52w_high_pct": -1.86,
+   "off_52w_high_pct": -2.39,
    "off_window_high_pct": null,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
@@ -1779,19 +1885,20 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "extended - wait",
-   "rr": 0.09,
+   "rr": 0.28,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": -1,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
    "stretch_points": -30,
    "band_sessions": 2,
@@ -1809,28 +1916,28 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADIB",
-   "last": 24.9,
-   "change24h_pct": 1.6326530612244872,
+   "last": 24.82,
+   "change24h_pct": 1.3061224489795853,
    "score": 50,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
-    "price above 50-day average (22.89) \u2014 uptrend",
+    "UAE session in progress: rating held at the 2026-12-07 reading (score 50); live reading STRONG BUY (score 50) is provisional",
+    "price above 50-day average (22.88) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum flat (not scored)",
     "TradingView technical consensus bullish",
-    "RSI 63 neutral"
+    "RSI 62 neutral"
    ],
-   "rsi": 63.1,
-   "sma20": 23.954,
-   "sma50": 22.8856539372,
-   "macd_hist": 0.0341617081915464,
+   "rsi": 62.5,
+   "sma20": 23.95,
+   "sma50": 22.8840539372,
+   "macd_hist": 0.029056295086131945,
    "macd_cross": null,
-   "pct_b": 0.771,
+   "pct_b": 0.75,
    "atr14": 0.5861041592088981,
-   "stop_suggest": 23.727791681582204,
+   "stop_suggest": 23.647791681582206,
    "target1": 25.16,
-   "target2": 27.79358152,
+   "target2": 27.75052079604449,
    "hi52": 27.79358152,
    "lo52": 18.17119707,
    "hi20": 25.16,
@@ -1838,7 +1945,7 @@
    "core_score": 50,
    "prev_close": 24.5,
    "hi52_bars": null,
-   "off_52w_high_pct": -10.41,
+   "off_52w_high_pct": -10.7,
    "off_window_high_pct": null,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
@@ -1848,20 +1955,20 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.22,
+   "rr": 0.29,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": 0,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers",
-    "ctx-2026-12-07-fitch-uae-banks"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
    "stretch_points": 0,
    "band_sessions": 2,
@@ -1884,7 +1991,7 @@
    "score": 35,
    "signal": "EVENT-PINNED",
    "reasons": [
-    "EVENT-PINNED: pinned near the offer/settlement price 6.25 (AD Ports compulsory purchase by ADQ/L'imad at AED 6.25, delisting after settlement (~Dec 22)) \u2014 the event sets the price, not the chart; not rated, no stop or targets",
+    "EVENT-PINNED: pinned near the offer/settlement price 6.25 (AD Ports compulsory purchase by ADQ/L'imad at AED 6.25: last trading day Dec 7, suspended from Dec 8; settlement ~Dec 22 (unconfirmed), then delisting) \u2014 the event sets the price, not the chart; not rated, no stop or targets",
     "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
     "price above 50-day average (6.161) \u2014 uptrend",
     "20/50-day averages within 0.24% \u2014 no structural edge (not scored)",
@@ -1927,17 +2034,19 @@
     {
      "id": "adports-compulsory",
      "gate": "not_rated",
-     "title": "AD Ports compulsory purchase by ADQ/L'imad at AED 6.25, delisting after settlement (~Dec 22)"
+     "title": "AD Ports compulsory purchase by ADQ/L'imad at AED 6.25: last trading day Dec 7, suspended from Dec 8; settlement ~Dec 22 (unconfirmed), then delisting"
     },
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": -1,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers"
+    "ctx-2026-12-08-adports-suspended",
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
    "stretch_points": -10,
    "band_sessions": 2,
@@ -1955,29 +2064,28 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADNOCDRILL",
-   "last": 5.94,
-   "change24h_pct": 0.6779661016949268,
+   "last": 5.92,
+   "change24h_pct": 0.3389830508474523,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
-    "price above 50-day average (5.741) \u2014 uptrend",
+    "UAE session in progress: rating held at the 2026-12-07 reading (score 65); live reading STRONG BUY (score 50) is provisional",
+    "price above 50-day average (5.74) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
-    "MACD momentum positive",
+    "MACD momentum flat (not scored)",
     "TradingView technical consensus bullish",
-    "RSI 61 neutral",
-    "price above upper Bollinger band (stretched up; not scored)"
+    "RSI 60 neutral"
    ],
-   "rsi": 60.8,
-   "sma20": 5.8165,
-   "sma50": 5.7408,
-   "macd_hist": 0.00962399825967582,
+   "rsi": 59.6,
+   "sma20": 5.8155,
+   "sma50": 5.740399999999999,
+   "macd_hist": 0.008347644983322217,
    "macd_cross": null,
-   "pct_b": 1.035,
+   "pct_b": 0.969,
    "atr14": 0.08449379730564419,
-   "stop_suggest": 5.771012405388712,
-   "target1": 6.193481391916933,
-   "target2": 6.362468986528222,
+   "stop_suggest": 5.751012405388711,
+   "target1": 5.95,
+   "target2": 6.342468986528221,
    "hi52": 6.67,
    "lo52": 4.51,
    "hi20": 5.95,
@@ -1985,31 +2093,32 @@
    "core_score": 65,
    "prev_close": 5.9,
    "hi52_bars": null,
-   "off_52w_high_pct": -10.94,
+   "off_52w_high_pct": -11.24,
    "off_window_high_pct": null,
    "bar_date": "2026-12-07",
    "session_date": "2026-12-07",
    "bar_close": null,
    "signal_live": "STRONG BUY",
-   "score_live": 65,
+   "score_live": 50,
    "band_raw": "STRONG BUY",
    "status": "RATED",
-   "entry_hint": "extended - wait",
-   "rr": 1.5,
-   "rr_basis": "atr_cap",
-   "buy_allowed": true,
+   "entry_hint": "neutral",
+   "rr": 0.18,
+   "rr_basis": "level",
+   "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)"
+     "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026"
     }
    ],
-   "score_ctx": -1,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-07-uae-waters-tankers"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-08-fomc-hike"
    ],
-   "stretch_points": -10,
+   "stretch_points": 0,
    "band_sessions": 2,
    "pinned_price": null,
    "intraday": true,
@@ -2020,8 +2129,8 @@
   }
  ],
  "portfolio": [],
- "engine_version": "9651cca3864f493e9cba6a18f1bc3fd681d70e5d",
- "data_ref_utc": "2026-12-08T07:08:32+00:00",
+ "engine_version": "6b4df7e87e23e3a8a04bceddc585c955c25ac7b9",
+ "data_ref_utc": "2026-12-08T07:24:13+00:00",
  "regime": {
   "crypto": {
    "state": "risk_off",
@@ -2035,7 +2144,7 @@
     {
      "id": "capitulation",
      "label": "Capitulation",
-     "detail": "Fear & Greed 7 with negative BTC funding -0.0020%/8h - supports the plain DCA, not a buy signal",
+     "detail": "Fear & Greed 7 with negative BTC funding -0.0017%/8h - supports the plain DCA, not a buy signal",
      "kind": "context"
     },
     {
@@ -2068,13 +2177,13 @@
     {
      "id": "gulf_security",
      "label": "Gulf security headlines",
-     "detail": "86 gulf_security headlines in 48h",
+     "detail": "87 gulf_security headlines in 48h",
      "kind": "risk"
     },
     {
      "id": "event_window",
      "label": "Event window",
-     "detail": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)",
+     "detail": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026",
      "kind": "context"
     }
    ],
@@ -2086,238 +2195,254 @@
  },
  "venue_health": {
   "status": "ok",
-  "usdt_usd_kraken": 0.99923,
-  "usdc_usdt_binance": 1.00067,
-  "btc_gap_pct": 0.028,
+  "usdt_usd_kraken": 0.99927,
+  "usdc_usdt_binance": 1.00064,
+  "btc_gap_pct": 0.003,
   "binance_cex_assets_d1": 0.979,
   "notes": [
-   "FDUSD/USDT 0.9948 on Binance (informational)"
+   "FDUSD/USDT 0.9950 on Binance (informational)"
   ],
   "prev_status": "ok"
  },
  "data_health": {
   "BTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ETHUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "binance"
   },
   "BNBUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "binance"
   },
   "SOLUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "binance"
   },
   "XRPUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "binance"
   },
   "DOGEUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LINKUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "binance"
   },
   "AVAXUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ADAUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "binance"
   },
   "GRAMUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "binance"
   },
   "EMAAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "yahoo:EMAAR.AE"
   },
   "EMIRATESNBD": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "yahoo:EMIRATESNBD.AE"
   },
   "DIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "yahoo:DIB.AE"
   },
   "SALIK": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "yahoo:SALIK.AE"
   },
   "DEWA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "yahoo:DEWA.AE"
   },
   "TALABAT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "yahoo:TALABAT.AE"
   },
   "AIRARABIA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "yahoo:AIRARABIA.AE"
   },
   "ALDAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ALDAR"
   },
   "FAB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "tradingview:ADX:FAB"
   },
   "ADCB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADCB"
   },
   "IHC": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "tradingview:ADX:IHC"
   },
   "EAND": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ETISALAT"
   },
   "ADNOCGAS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCGAS"
   },
   "ADIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADIB"
   },
   "EMAARDEV": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "yahoo:EMAARDEV.AE"
   },
   "DU": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "yahoo:DU.AE"
   },
   "TECOM": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "yahoo:TECOM.AE"
   },
   "ADPORTS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADPORTS"
   },
   "ADNOCDRILL": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-08T07:08:32+00:00",
+   "last_ok_utc": "2026-12-08T07:24:13+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCDRILL"
   }
  },
  "calendar_active": [
   {
-   "id": "emaardev-offer",
-   "title": "Emaar Properties Dh15 cash offer for Emaar Development, intent to delist (closes 3pm Dubai Thu Dec 10, extendable 14 days)",
-   "gate": "not_rated",
-   "targets": [
-    "EMAARDEV"
-   ]
-  },
-  {
    "id": "adports-compulsory",
-   "title": "AD Ports compulsory purchase by ADQ/L'imad at AED 6.25, delisting after settlement (~Dec 22)",
+   "title": "AD Ports compulsory purchase by ADQ/L'imad at AED 6.25: last trading day Dec 7, suspended from Dec 8; settlement ~Dec 22 (unconfirmed), then delisting",
    "gate": "not_rated",
    "targets": [
     "ADPORTS"
    ]
   },
   {
+   "id": "emaardev-offer",
+   "title": "Emaar Properties Dh15 cash offer for Emaar Development: closes 3pm Dubai Thu Dec 10 (extendable 14 days), result Dec 11, conditions completion ~Jan 8 2027; compulsory purchase + delisting if Emaar passes 90%",
+   "gate": "not_rated",
+   "targets": [
+    "EMAARDEV"
+   ]
+  },
+  {
+   "id": "uae-waters-tanker-strikes",
+   "title": "Attacks on shipping off Fujairah/Khor Fakkan and in Hormuz continue (Dec 4-7; IRGC mine claims, UKMTO projectile strikes) - persistent since Feb, not UAE land; last land strikes Mar-May 2026",
+   "gate": "info",
+   "targets": [
+    "uae"
+   ]
+  },
+  {
+   "id": "binance-pq-wallet-migration",
+   "title": "Binance post-quantum cold-wallet migration: large transfers between Binance's own wallets, then a proof-of-reserves update - not outflows; ignore 'migrate your funds' messages",
+   "gate": "info",
+   "targets": [
+    "crypto"
+   ]
+  },
+  {
    "id": "fab-rights-2026",
-   "title": "FAB AED 15bn rights issue at 13.52 - ex-rights gap",
+   "title": "FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): GA approval Dec 7 reported; ex-rights, record and subscription dates NOT yet published; completion Q1 2027 - revisit when the timetable is out",
    "gate": "block_new_buys",
    "targets": [
     "FAB"
    ]
   },
   {
-   "id": "uae-waters-tanker-strikes",
-   "title": "Projectile strikes on tankers at anchor off Fujairah, Khor Fakkan and Dibba (UAE waters, not UAE land)",
+   "id": "dib-ei-deal",
+   "title": "DIB all-share acquisition of Emirates Islamic (signed Nov 25): shareholder meeting date NOT yet published (the Dec 19 date was unconfirmed and is a Saturday) - add a block_new_buys window when the invitation appears",
    "gate": "info",
    "targets": [
-    "uae"
+    "DIB"
    ]
   }
  ],
  "context": {
   "stale": false,
-  "generated_at_utc": "2026-12-07T09:00:00Z",
-  "items_used": 5
+  "generated_at_utc": "2026-12-08T08:00:00Z",
+  "items_used": 9
  },
  "forecasts": {
-  "open": 24,
+  "open": 30,
   "resolved": 0,
   "brier": null,
   "brier_climatology": null,

@@ -1,29 +1,29 @@
 {
- "generated_at_utc": "2026-12-08T07:09:04+00:00",
+ "generated_at_utc": "2026-12-08T07:24:45+00:00",
  "alerts": [
   {
    "ticker": "SOLUSDT",
    "severity": "info",
-   "type": "rsi",
-   "msg": "SOLUSDT: RSI crossed below 30 (now 29.2)"
+   "type": "big_move",
+   "msg": "SOLUSDT moved -4.5% in the last day (now 59.16 USD)"
   },
   {
-   "ticker": "AVAXUSDT",
-   "severity": "info",
-   "type": "rsi",
-   "msg": "AVAXUSDT: RSI crossed below 30 (now 29.2)"
-  },
-  {
-   "ticker": "EMAAR",
+   "ticker": "EAND",
    "severity": "info",
    "type": "big_move",
-   "msg": "EMAAR moved +2.6% in the last day (now 14.28 AED)"
+   "msg": "EAND moved -5.0% in the last day (now 23.66 AED)"
+  },
+  {
+   "ticker": "*",
+   "severity": "info",
+   "type": "event_gate",
+   "msg": "Event window open: Binance post-quantum cold-wallet migration: large transfers between Binance's own wallets, then a proof-of-reserves update - not outflows; ignore 'migrate your funds' messages (binance-pq-wallet-migration) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
   },
   {
    "ticker": "DIB",
    "severity": "info",
-   "type": "big_move",
-   "msg": "DIB moved +2.9% in the last day (now 9.96 AED)"
+   "type": "event_gate",
+   "msg": "Event window open: DIB all-share acquisition of Emirates Islamic (signed Nov 25): shareholder meeting date NOT yet published (the Dec 19 date was unconfirmed and is a Saturday) - add a block_new_buys window when the invitation appears (dib-ei-deal) \u2014 for information for DIB"
   }
  ]
 }
