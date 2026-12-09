@@ -590,11 +590,11 @@
   "why_it_matters": "On a day when every asset on the crypto board fell and four names confirmed trend breaks, the system produced no trade. That is the design: the BTC stop is a single daily close below a fixed level and that level was not touched, and the satellite trigger needed a qualifying name and there was none. Both outcomes were computed, not decided."
  },
  "book_signal_state": {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "for_the_user": "December list stands. Still waiting for 'done'. No notification.",
-  "crypto": "All 11 coins STRONG SELL on completed Dec 7 bars (BTC ~47.6k, ETH ~1,449); Fear & Greed 6; funding negative; spot ETFs -$1.8B in the week to Dec 4. No buy allowed: trend down, and the Fed/CPI/funding-deadline gates run Dec 8 19:00 UTC to Dec 12.",
-  "uae": "Mostly STRONG BUY but right under their highs (reward/risk below 1.5) - only EMAAR and AIRARABIA pass the entry rules (ADNOCDRILL did at 07:09 UTC, not at 07:24), all marked 'wait' (nominal target). EMAARDEV and ADPORTS pinned; FAB paused for its rights issue. The user has no broker.",
-  "macro": "FOMC Wed Dec 9 19:00 UTC (25bp to 4.00-4.25% ~94% priced, Chair Warsh). CPI Thu Dec 10 13:30 UTC. Funding lapse from Sat Dec 12 05:00 UTC if no deal (~20-25%). DXY ~104.7, 10Y ~5.0%, Brent ~$93."
+  "crypto": "All 11 coins STRONG SELL on completed Dec 8 bars (BTC ~48.0k, ETH ~1,427); Fear & Greed 5; funding ~flat; ETF outflows slowing. No buy allowed: downtrend, and the FOMC window is open (CPI Thu, funding deadline Sat).",
+  "uae": "Mostly STRONG BUY but just under their highs - no name passes the entry rules today (FOMC window also blocks). EMAARDEV offer closes tomorrow 3pm; ADPORTS suspended; FAB paused (rights issue approved). No UAE land strike. The user has no broker.",
+  "macro": "FOMC tonight 19:00 UTC: 25bp to 4.00-4.25% ~95% priced; Jan hike ~65-70%. CPI Thu 13:30 UTC (consensus -0.1% m/m, core +0.2%). No funding deal; lapse from Sat 05:00 UTC. DXY ~104.9, 10Y ~5.0%, Brent ~$88 (-3%)."
  },
  "bookkeeping_correction": {
   "found": "2026-09-29",
@@ -1061,6 +1061,10 @@
   },
   "status_2026_12_08": {
    "venue_check": "signals.json venue_health ok (USDT/USD Kraken 0.99923, USDC/USDT 1.00067, BTC gap +0.028%, Binance reserves +0.98% 1d; FDUSD 0.9948 informational); sentinel not running (not on main). News 48h: FSRA reviewing governance/outsourcing/wallet split (Reuters Dec 7) - no order or user restriction; no hack, halt or solvency issue. Dec 1 brief withdrawal pause found in hindsight (fixed same day).",
+   "decision": "No venue event - no push."
+  },
+  "status_2026_12_09": {
+   "venue_check": "signals.json venue_health ok (USDT/USD Kraken 0.99921, USDC/USDT 1.00068, Binance reserves +0.1% 1d). BTC gap read -0.74% - a timing artefact (quotes ~45 s apart during a fast move), fixed in the fetcher. Sentinel not running. News 48h: no hack, halt, order or solvency issue; FSRA review unchanged; 'Binance freezes assets' headline = Oct 30 story.",
    "decision": "No venue event - no push."
   }
  },

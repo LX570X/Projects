@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "market_notes": [
   {
    "market": "Big US week",
-   "note": "Fed decision Wed 23:00 Dubai (a rate rise is ~94% expected), US inflation Thu 17:30, US funding deadline Sat 09:00 Dubai. New crypto buys are paused until these pass. Expect swings both ways; don't chase bounces."
+   "note": "Fed decision tonight 23:00 Dubai: a rate rise is ~95% expected; the surprise is in the 2027 outlook (could be a relief either way). US inflation Thu 17:30 Dubai. US funding deadline Sat 09:00 Dubai, still no deal. New crypto buys stay paused until these pass."
   },
   {
    "market": "Crypto bounces",
@@ -583,6 +583,12 @@
     "impact": "bearish",
     "date": "2026-12-08",
     "source": "The Block 2026-12-07; wisevoter/CME FedWatch 2026-12-08; CoinDesk 2026-11-12"
+   },
+   {
+    "headline": "Fed expected to raise rates tonight (~95%); Strategy bought only 500 BTC last week (most new equity went to preferred buybacks); ETF outflows slowed to -$15.9M on Dec 8",
+    "impact": "bearish",
+    "date": "2026-12-09",
+    "source": "FedWatch/Kalshi; 247wallst 2026-12-08; Farside"
    }
   ],
   "ETHUSDT": [
@@ -1675,6 +1681,12 @@
     "impact": "bullish",
     "date": "2026-11-17",
     "source": "Reuters via Devdiscourse; FXStreet"
+   },
+   {
+    "headline": "Aldar Capital (with Mubadala) launched a $1B real-estate fund with $400M anchors; buying two seed assets from Aldar for $219M",
+    "impact": "neutral",
+    "date": "2026-12-09",
+    "source": "The National 2026-12-08"
    }
   ],
   "FAB": [
@@ -1731,6 +1743,12 @@
     "impact": "bearish",
     "date": "2026-12-08",
     "source": "EnterpriseAM / TradingView 2026-12-07; FAB press release"
+   },
+   {
+    "headline": "Shareholders approved the AED 15bn rights issue (Dec 7); Mubadala takes up in full; awaiting CBUAE/CMA approval, completion mid-March - new buys paused",
+    "impact": "bearish",
+    "date": "2026-12-09",
+    "source": "gazewire / Economy Middle East 2026-12-08"
    }
   ],
   "IHC": [
@@ -2573,8 +2591,8 @@
   ]
  },
  "risk_flags": [
-  "VENUE/USDT (updated 2026-12-08): no Binance hack, halt, regulator order or solvency issue Dec 6-8. Abu Dhabi's FSRA is REVIEWING Binance's governance, outsourcing and hot/cold-wallet split after the Oct 29 hack (Reuters Dec 7) - a review, no restrictions on users. A short withdrawal pause on Dec 1 (fixed the same day, backlog cleared); some outlets tie it to new automatic risk controls that pause withdrawals on sharp swings - expect brief pauses on volatile days. USDT 0.9992 on Kraken. Outside estimates (not Tether disclosures) put Tether's excess-reserve cushion at ~$2-3B, down from $7.95B at Sep 30, as BTC and gold fell; no depeg, redemptions paid. FDUSD 0.9948 - avoid it. The cold-wallet migration (post-quantum programme) continues: big internal transfers are not outflows; ignore any 'migrate your funds' message.",
-  "UAE WATERS (updated 2026-12-08): attacks on tankers off Fujairah/Khor Fakkan and in Hormuz continued Dec 4-7 (IRGC mine claims, UKMTO projectile strikes, an LNG carrier on fire). This has been a persistent pattern since February, not a new step-up. No strike on UAE land in December; the last land strikes were Mar-May 2026 (EGA's Al Taweelah refinery, hit Mar 28, is back at full output). Event table: info only, no UAE buy block.",
+  "VENUE/USDT (updated 2026-12-09): no new Binance incident Dec 8-9 - no hack, halt, regulator order or solvency issue. The FSRA review (governance, outsourcing, hot/cold-wallet split; Reuters Dec 7) is unchanged: no order, no user restrictions. A Dec 8 'Binance freezes assets' headline is the Oct 30 story resurfacing (that freeze was of stolen funds). Hack-linked wallets keep moving ETH (laundering; no user impact). USDT 0.9992 on Kraken (briefly 0.9984 on Dec 4); outside estimates put Tether's excess-reserve cushion at ~$2-3B (from $7.95B at Sep 30); a Tether-Ethena investment report is unconfirmed. Keep USDT in Spot/Funding (not locked Earn) with 2FA and the withdrawal whitelist on. FDUSD - avoid.",
+  "UAE WATERS (updated 2026-12-09): JMIC Update 120 - five tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6, crew injured on two. Dec 7: Qatari LNG carrier Umm Salal hit near Khasab; on Dec 8 the UAE MoFA condemned it as a 'hostile Iranian attack' (sharper tone). A Houthi drone hit a Saudi gas station. No strike on UAE land since May. Event table: info only, no UAE buy block.",
   "CRYPTO CAPITULATION (2026-12-04/05): BTC low $41,666 (Bitstamp, ~23:09 UTC Dec 4), now ~44.9k; ~65% below the Oct 2025 ATH; ~-50% YTD; every watchlist coin SELL (core -75). Liquidations $3.6-3.9B Dec 4 after $2.8B Dec 3. Analyst levels (opinions): $46-49k resistance; $40k, ~$37-38k, $35k support.",
   "CRYPTOGRAPHY (updated 2026-12-06): primary-sourced now - on Dec 5 Anthropic and OpenAI jointly said researchers testing unreleased models found weaknesses in some deployed classical cryptography (the basis of the NSA's Dec 2 warning); no immediate threat; details withheld; unrelated to Anthropic's lattice papers. Chrome will distrust ECDSA P-256 CA keys from Mar 15 2027. Bitcoin uses secp256k1 (not P-256); developers are prioritising post-quantum signatures. Shkreli's P=BQP rumour was denied and walked back. Expect continued headline volatility.",
   "HORMUZ (2026-12-04): a US F-16 went down near the Strait of Hormuz; pilot recovered by an unmanned boat; cause under investigation (an Iranian SAM is suspected, not confirmed). Iran's SNSC secretary repeats that the strait stays closed until Tehran's 'seven conditions' are met.",
@@ -2662,7 +2680,8 @@
   "2026-12-04: yesterday's 'no attack on the UAE' was right for UAE territory, but missed that the LNG carrier hit Dec 2 (Glasgow) is reported as ADNOC L&S-managed - a UAE-linked ship.",
   "2026-12-05: yesterday's 'analysts watching $50k, then ~$48k' - BTC went straight through both to $41.7k within ~16 hours. Analyst levels are opinions and were labelled as such; noting the miss.",
   "2026-12-06: the Dec 4-5 notes said 'no attack on the UAE' - true for land, but tankers were hit inside UAE anchorages off Fujairah/Dibba on Dec 4-5. The cryptography story is now confirmed by an Anthropic/OpenAI joint statement (Dec 5), so it is no longer only a government advisory plus rumour.",
-  "2026-12-08: (1) the Dec 1 list said 'Binance safety check today was clean'; Binance withdrawals paused briefly on Dec 1 (fixed the same day) - the check may have run before it, and nothing was lost. (2) The DIB shareholder vote 'Dec 19' was never confirmed and is a Saturday - removed as a dated gate until the invitation is published. (3) The weekend 'Mubadala/Aldar Al Maryah expansion' headlines restate a plan first announced on 2025-12-08 (works start 2027) - not a new ALDAR catalyst; the 'ADX 24/7 trading', 'Emaar-Alibaba Cloud' and 'ENBD-Macquarie' items were not confirmed. (4) The 'three tankers hit mines Dec 7' item repeats an IRGC claim Reuters reported on Dec 4."
+  "2026-12-08: (1) the Dec 1 list said 'Binance safety check today was clean'; Binance withdrawals paused briefly on Dec 1 (fixed the same day) - the check may have run before it, and nothing was lost. (2) The DIB shareholder vote 'Dec 19' was never confirmed and is a Saturday - removed as a dated gate until the invitation is published. (3) The weekend 'Mubadala/Aldar Al Maryah expansion' headlines restate a plan first announced on 2025-12-08 (works start 2027) - not a new ALDAR catalyst; the 'ADX 24/7 trading', 'Emaar-Alibaba Cloud' and 'ENBD-Macquarie' items were not confirmed. (4) The 'three tankers hit mines Dec 7' item repeats an IRGC claim Reuters reported on Dec 4.",
+  "2026-12-09: (1) the venue check read a -0.74% Binance-vs-Kraken BTC gap this morning; it was a timing artefact (Binance quote taken ~45 s earlier during a fast move) - fixed, all three quotes are now fetched at the same moment. (2) A research agent wrote 'FOMC 25bp cut'; it is a HIKE (~95% priced) - the verifier caught it; nothing published used the wrong word. (3) January hike odds are ~65-70%, not 75%."
  ],
  "missing": [
   "GENIUS Act stablecoin final-rules deadline is July 18, 2026 — TOMORROW: six agencies (OCC, FDIC, NCUA, Treasury, FinCEN, OFAC) must finalize rules one year after enactment; comment periods closed June 9 and there is no statutory fallback if they miss. Direct near-term catalyst/risk for stablecoins (USDC/Coinbase economics — which the findings themselves cite in the CLARITY yield fight — and Tether) yet absent from all three crypto findings. (Kraken blog Jul 15, CryptoSlate, OCC Bulletin 2026-3, Chapman tracker.)",
@@ -2689,13 +2708,14 @@
   "2026-12-08: second run of engine v2 (completed bars, Friday bars kept, EAND loading again). News tagger fixed: bare FAB/DFM/ADX now need a market or UAE context word (the FAB-3000 bomb, Farnborough airport, the Acura ADX and ADX Energy on the ASX were counted as UAE market news; 72 -> 53 items).",
   "2026-12-08: clerical fix - today's six session forecasts and context_signals/calendar were first stamped 08:00-08:05 UTC (a clock slip; written ~07:21 UTC). The timestamps were corrected to 07:21 before any resolution; probabilities unchanged."
  ],
- "research_pass_quality": "2026-12-08: 3 research + 3 skeptic verifiers (venue/USDT, crypto macro, UAE); all three verifiers agreed 'no action for a USDT holder'. Confirmed: FOMC/CPI/funding-deadline times, ETF outflows ~$1.8B, Tether Q3 attestation figures, EMAARDEV dates, ADPORTS suspension, ADIB Dec 18, FTSE Dec 18. Unconfirmed: the FSRA review details (Reuters headline in our feed; full text unreadable here), the attribution of the $2-3B Tether estimate to Galaxy, ADPORTS settlement date, the FAB GA result (two tertiary reports), the DIB meeting date. Several hosts (gulfnews.com, kitco.com, emaar.com) could not be fetched in this session.",
+ "research_pass_quality": "2026-12-09: 3 research + 3 skeptic verifiers on what changed since Dec 8. Verifiers caught one wrong word (an agent wrote FOMC 'cut' - it is a hike) and trimmed overstated support (Jan-hike odds, unverified Strategy/SOL-ETF items). Confirmed: FAB GA approval, UAE MoFA statement on the Qatari tanker, JMIC Update 120, CPI consensus, no funding deal. Unconfirmed: Tether-Ethena investment, the 3,940 ETH hack-wallet move, DIB meeting date, ADPORTS settlement date. gulfnews.com, wam.ae, devdiscourse.com and sec.gov could not be fetched in this session.",
  "upcoming": [
-  "FOMC decision - Wed Dec 9 23:00 Dubai (25bp to 4.00-4.25% ~94% priced; press conference 23:30)",
-  "US November CPI - Thu Dec 10 17:30 Dubai",
+  "FOMC decision - TODAY Wed Dec 9 23:00 Dubai (25bp to 4.00-4.25% ~95% priced; press conference 23:30)",
+  "US November CPI - Thu Dec 10 17:30 Dubai (consensus -0.1% m/m headline, +0.2% core)",
   "Emaar Development Dh15 offer closes 3pm Thu Dec 10 (result Dec 11; completion ~Jan 8)",
   "Nasdaq-100 reconstitution announcement - ~Fri Dec 11 (MSTR watch; unverified)",
-  "US government funding deadline - lapse from Sat Dec 12 09:00 Dubai",
+  "US government funding deadline - lapse from Sat Dec 12 09:00 Dubai (no deal yet)",
+  "Strategy weekly 8-K - Mon Dec 14 (habit)",
   "Ethereum Glamsterdam on the Hoodi testnet - Tue Dec 15",
   "Colorado TRON-address freeze hearing - Dec 17",
   "ADIB new shares start trading + FTSE review effective after the Fri Dec 18 close",
@@ -2703,7 +2723,7 @@
   "Deribit quarterly expiry Fri Dec 25 (holiday-thin)",
   "Next monthly contribution - Fri Jan 1 2027",
   "ADGM six-week handover deadline - ~Jan 12",
-  "FAB rights-issue timetable (ex-rights, subscription) - not yet published",
-  "DIB shareholder meeting on Emirates Islamic - date not yet published"
+  "FAB rights-issue timetable (ex-rights, subscription) - after CBUAE/CMA approval; completion mid-March",
+  "DIB shareholder meeting on Emirates Islamic - date not yet published ('Dec 19' unconfirmed)"
  ]
 }

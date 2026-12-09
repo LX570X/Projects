@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_utc": "2026-12-08T07:21:00Z",
+ "generated_at_utc": "2026-12-09T07:19:24Z",
  "items": [
   {
    "id": "ctx-2026-12-07-fab-rights",
@@ -15,13 +15,13 @@
    "verified": true,
    "source_tier": "primary",
    "sources": [
-    "https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-board-approves-proposed-aed-15-billion-rights-issue",
-    "https://enterpriseam.com/uae/2026/11/12/fab-seeks-aed-15-bn-in-rights-issue/"
+    "https://gazewire.com/economy/fab-shareholders-back-aed15-billion-rights-issue-for-growth",
+    "https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-board-approves-proposed-aed-15-billion-rights-issue"
    ],
    "observed_at": "2026-12-07T11:00:00Z",
    "expires_at": "2026-12-21T00:00:00Z",
    "half_life_days": 7,
-   "mechanism": "AED 15bn rights issue at AED 13.52 (~30% discount; GA approval reported Dec 7): the ex-rights adjustment is a mechanical gap the chart reads as a breakdown, and new supply overhangs the stock until subscription completes (Q1 2027)."
+   "mechanism": "AED 15bn rights issue at AED 13.52 (~30% discount), approved Dec 7, Mubadala taking up in full: the ex-rights adjustment is a mechanical gap the chart reads as a breakdown, and new supply overhangs the stock until subscription completes (mid-March 2027)."
   },
   {
    "id": "ctx-2026-12-08-emaardev-offer",
@@ -97,15 +97,15 @@
    "magnitude": 1,
    "confidence": 0.6,
    "verified": true,
-   "source_tier": "secondary",
+   "source_tier": "primary",
    "sources": [
-    "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
-    "https://www.geo.tv/latest/694021-irans-guards-say-five-oil-tankers-explode-catch-fire-near-strait-of-hormuz"
+    "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf",
+    "https://www.wam.ae/en/article/c3ncy8v-uae-strongly-condemns-hostile-iranian-attack"
    ],
-   "observed_at": "2026-12-07T12:00:00Z",
-   "expires_at": "2026-12-15T00:00:00Z",
+   "observed_at": "2026-12-09T07:00:00Z",
+   "expires_at": "2026-12-16T00:00:00Z",
    "half_life_days": 5,
-   "mechanism": "Attacks on tankers off Fujairah and in Hormuz continue (persistent since February, not a new step-up; no strike on UAE land since May): a risk premium on energy, logistics and aviation names and on the market's mood, not a buy gate."
+   "mechanism": "Attacks on tankers at UAE east-coast anchorages (Dec 4-6) and on a Qatari LNG carrier (Dec 7, which the UAE blamed on Iran) keep a risk premium on energy, logistics and aviation names and on market mood; no strike on UAE land since May - not a buy gate."
   },
   {
    "id": "ctx-2026-12-08-fomc-hike",
@@ -114,41 +114,19 @@
     "*"
    ],
    "type": "scheduled_event",
-   "direction": -1,
+   "direction": 0,
    "magnitude": 1,
    "confidence": 0.5,
    "verified": true,
    "source_tier": "secondary",
    "sources": [
-    "https://wisevoter.com/world/2026/12/08/fed-rate-decision-december-2026",
-    "https://econotimes.com/CME-FedWatch-Pricing-Puts-December-Rate-Hike-Odds-at-92-6-1783390"
+    "https://www.frenzycap.com/fedwatch/2026-12-09",
+    "https://kalshi.com/economics/fed-rate-odds"
    ],
-   "observed_at": "2026-12-08T07:00:00Z",
+   "observed_at": "2026-12-09T07:00:00Z",
    "expires_at": "2026-12-11T00:00:00Z",
    "half_life_days": 2,
-   "mechanism": "A 25bp Fed hike (to 4.00-4.25%) is ~94% priced; the risk is in the dot plot and the press conference - a hawkish surprise tightens dollar liquidity for risk assets and the AED-pegged market."
-  },
-  {
-   "id": "ctx-2026-12-07-btc-etf-outflows",
-   "scope": "asset",
-   "targets": [
-    "BTCUSDT",
-    "ETHUSDT"
-   ],
-   "type": "positioning",
-   "direction": -1,
-   "magnitude": 1,
-   "confidence": 0.7,
-   "verified": true,
-   "source_tier": "secondary",
-   "sources": [
-    "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-    "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147"
-   ],
-   "observed_at": "2026-12-07T12:00:00Z",
-   "expires_at": "2026-12-14T00:00:00Z",
-   "half_life_days": 3,
-   "mechanism": "Spot BTC ETFs lost ~$1.8B in the week to Dec 4 (IBIT $1.54B): the main institutional buyer is a net seller, so rallies lack a steady bid."
+   "mechanism": "A 25bp hike to 4.00-4.25% is ~95% priced; the market move comes from the 2027 dots and Warsh's January signal (Jan hike ~65-70% priced) - more than one more hike is hawkish, fewer is a relief, so the risk is two-sided."
   },
   {
    "id": "ctx-2026-12-07-ai-ecc-findings",
@@ -191,6 +169,48 @@
    "expires_at": "2026-12-20T00:00:00Z",
    "half_life_days": 5,
    "mechanism": "Outside estimates (not a Tether disclosure) say Tether's excess-reserve cushion fell from $7.95B (Sep 30 attestation) to ~$2-3B as its BTC and gold holdings fell; no depeg and redemptions are being paid - a tail risk for USDT balances, not an event."
+  },
+  {
+   "id": "ctx-2026-12-09-cpi",
+   "scope": "market",
+   "targets": [
+    "crypto"
+   ],
+   "type": "scheduled_event",
+   "direction": 0,
+   "magnitude": 1,
+   "confidence": 0.5,
+   "verified": true,
+   "source_tier": "secondary",
+   "sources": [
+    "https://www.morningstar.com/economy/falling-gas-prices-seen-driving-november-cpi-down-core-inflation-remains-elevated",
+    "https://admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026"
+   ],
+   "observed_at": "2026-12-09T07:00:00Z",
+   "expires_at": "2026-12-11T00:00:00Z",
+   "half_life_days": 1,
+   "mechanism": "November CPI Thu 13:30 UTC: consensus headline -0.1% m/m (3.7% y/y), core +0.2% m/m (2.9% y/y); a hot core print would firm the January-hike pricing and weigh on crypto, a soft one eases it."
+  },
+  {
+   "id": "ctx-2026-12-09-strategy-buying",
+   "scope": "asset",
+   "targets": [
+    "BTCUSDT"
+   ],
+   "type": "positioning",
+   "direction": -1,
+   "magnitude": 1,
+   "confidence": 0.4,
+   "verified": false,
+   "source_tier": "secondary",
+   "sources": [
+    "https://247wallst.com/investing/2026/12/08/michael-saylors-strategy-is-now-mostly-buying-back-preferred-stock-as-bitcoin-tumbles/",
+    "https://trendandticker.com/news/markets/software/2026-12-08/strategy-mstr-stock-sale-funds-strc-buybacks-not-bitcoin"
+   ],
+   "observed_at": "2026-12-09T07:00:00Z",
+   "expires_at": "2026-12-16T00:00:00Z",
+   "half_life_days": 4,
+   "mechanism": "Strategy bought only 500 BTC last week and sent ~92% of new equity to preferred-share buybacks after its MSCI exit: the largest corporate BTC buyer has nearly stopped, removing a steady bid."
   }
  ]
 }
