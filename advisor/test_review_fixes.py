@@ -208,5 +208,28 @@ class NewsFalseFriends(unittest.TestCase):
             self.assertIn("uae_market", news.tag_item(t, self.WL)[0], t)
 
 
+class VenueGapSameMoment(unittest.TestCase):
+    def test_prefers_synchronous_binance_quote(self):
+        snap = {"assets": {"BTCUSDT": {"last": 47974.14, "source": "binance"}}}
+        ext = {"feeds": {"usdt_usd_kraken": {"value": 0.99921, "ok": True},
+                         "btc_usd_kraken": {"value": 48295.4, "ok": True},
+                         "btc_usd_coinbase": {"value": 48336.58, "ok": True},
+                         "btc_usdt_binance": {"value": 48330.0, "ok": True}}}
+        v, _ = overlays.venue_health(snap, ext, {})
+        self.assertEqual(v["btc_gap_basis"], "same-moment quotes")
+        self.assertLess(abs(v["btc_gap_pct"]), 0.2)
+        ext["feeds"]["btc_usdt_binance"]["ok"] = False      # falls back to the snapshot
+        v, _ = overlays.venue_health(snap, ext, {})
+        self.assertIn("timing", v["btc_gap_basis"])
+        self.assertLess(v["btc_gap_pct"], -0.6)
+
+    def test_parse_binance_price(self):
+        import fetch_external
+        self.assertEqual(fetch_external.parse_binance_price({"symbol": "BTCUSDT", "price": "47974.14"})["value"],
+                         47974.14)
+        with self.assertRaises(ValueError):
+            fetch_external.parse_binance_price({"code": -1121})
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

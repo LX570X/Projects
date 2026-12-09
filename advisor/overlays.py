@@ -626,7 +626,7 @@ def venue_health(snapshot, external, prev_signals, news=_MISSING, now=None):
     previous venue_health status (doc form) drives the all-clear note.
     """
     out = {"status": "unknown", "usdt_usd_kraken": None, "usdc_usdt_binance": None,
-           "btc_gap_pct": None, "binance_cex_assets_d1": None, "notes": []}
+           "btc_gap_pct": None, "btc_gap_basis": None, "binance_cex_assets_d1": None, "notes": []}
     alerts = []
     try:
         now = _now(now)
@@ -656,6 +656,14 @@ def venue_health(snapshot, external, prev_signals, news=_MISSING, now=None):
         btc = assets.get("BTCUSDT") if isinstance(assets.get("BTCUSDT"), dict) else {}
         b_last = _num(btc.get("last"))
         b_src = str(btc.get("source") or "")
+        # Prefer the Binance quote fetched at the same moment as Kraken/Coinbase
+        # (fetch_external btc_usdt_binance); the snapshot's last is 30-60 s older.
+        b_sync = _feed(external, "btc_usdt_binance")
+        if b_sync is not None and b_sync > 0:
+            b_last, b_src = b_sync, "binance"
+            out["btc_gap_basis"] = "same-moment quotes"
+        elif b_last is not None:
+            out["btc_gap_basis"] = "snapshot last vs later quotes (timing gap possible)"
         refs = [(n, _feed(external, k)) for n, k in (("Kraken", "btc_usd_kraken"),
                                                      ("Coinbase", "btc_usd_coinbase"))]
         refs = [(n, v) for n, v in refs if v is not None and v > 0]

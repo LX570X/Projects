@@ -438,7 +438,7 @@ def venue_ext(usdt=1.0002, kraken=50020.0, coinbase=50010.0, cex_d1=-1.0):
 
 class VenueHealthTest(TmpDir):
     KEYS = {"status", "usdt_usd_kraken", "usdc_usdt_binance", "btc_gap_pct",
-            "binance_cex_assets_d1", "notes", "prev_status"}
+            "binance_cex_assets_d1", "notes", "prev_status", "btc_gap_basis"}
 
     def vh(self, snap=None, ext=None, prev=None, news=None):
         return overlays.venue_health(snap if snap is not None else venue_snapshot(),

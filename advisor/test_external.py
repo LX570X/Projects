@@ -206,6 +206,8 @@ def fake_external_net(fail=()):
                         else kraken_payload("XXBTZUSD", 47792.9))
         if "coinbase" in url:
             return body(coinbase_payload())
+        if "binance.vision" in url and "ticker/price" in url:
+            return body({"symbol": "BTCUSDT", "price": "47800.10"})
         if "finance.yahoo" in url:
             if "TNX" in url:
                 return body(yahoo_payload("^TNX", start=4.0, step=0.01, scale=10.0))

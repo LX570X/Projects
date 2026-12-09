@@ -48,7 +48,7 @@ DAY = 86400
 FEEDS = (
     "fng", "btc_funding_okx", "eth_funding_okx", "btc_oi_okx",
     "stablecoin_supply_usd", "binance_cex_assets_usd",
-    "usdt_usd_kraken", "btc_usd_kraken", "btc_usd_coinbase",
+    "usdt_usd_kraken", "btc_usd_kraken", "btc_usd_coinbase", "btc_usdt_binance",
     "dxy", "us10y", "vix", "brent", "spx", "dfmgi", "fadgi",
     "btc_dominance", "real_yield_10y", "btc_etf_flow_usd_m",
 )
@@ -59,6 +59,7 @@ UNITS = {
     "fng": "index_0_100", "btc_funding_okx": "rate_per_8h", "eth_funding_okx": "rate_per_8h",
     "btc_oi_okx": "BTC", "stablecoin_supply_usd": "USD", "binance_cex_assets_usd": "USD",
     "usdt_usd_kraken": "USD", "btc_usd_kraken": "USD", "btc_usd_coinbase": "USD",
+    "btc_usdt_binance": "USDT",
     "dxy": "index", "us10y": "percent", "vix": "index", "brent": "USD/bbl", "spx": "index",
     "dfmgi": "index", "fadgi": "index", "btc_dominance": "percent",
     "real_yield_10y": "percent", "btc_etf_flow_usd_m": "USD_m",
@@ -77,6 +78,7 @@ URLS = {
     "binance_cex": "https://api.llama.fi/protocol/binance-cex",
     "kraken": "https://api.kraken.com/0/public/Ticker?pair={pair}",
     "coinbase": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
+    "binance_btc": "https://data-api.binance.vision/api/v3/ticker/price?symbol=BTCUSDT",
     "yahoo": "https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=3mo&interval=1d",
     "tv": "https://scanner.tradingview.com/uae/scan",
     "coingecko": "https://api.coingecko.com/api/v3/global",
@@ -695,7 +697,7 @@ def fetch_kraken(now_ts):
         url = URLS["kraken"].format(pair=pair)
         try:
             p = parse_kraken_ticker(get_json(url))
-            out[name] = record(name, p["value"], source=url, asof=iso(now_ts))
+            out[name] = record(name, p["value"], source=url, asof=iso(int(time.time())))
         except Exception as e:  # noqa: BLE001
             out[name] = failed(name, url, e)
     return out
@@ -705,7 +707,45 @@ def fetch_coinbase(now_ts):
     url = URLS["coinbase"]
     p = parse_coinbase_ticker(get_json(url))
     return {"btc_usd_coinbase": record("btc_usd_coinbase", p["value"], source=url,
-                                       asof=iso(p.get("asof_ts") or now_ts))}
+                                       asof=iso(p.get("asof_ts") or int(time.time())))}
+
+
+def parse_binance_price(payload):
+    """data-api.binance.vision /ticker/price {"symbol": "BTCUSDT", "price": "47974.14"}."""
+    if not isinstance(payload, dict) or payload.get("price") is None:
+        raise ValueError("binance: no price")
+    v = _f(payload.get("price"))
+    if v is None or v <= 0:
+        raise ValueError("binance: bad price")
+    return {"value": v}
+
+
+def fetch_binance_btc(now_ts=None):
+    url = URLS["binance_btc"]
+    p = parse_binance_price(get_json(url))
+    return {"btc_usdt_binance": record("btc_usdt_binance", p["value"], source=url,
+                                       asof=iso(int(time.time())))}
+
+
+def fetch_venue_quotes(now_ts):
+    """Binance BTCUSDT, Kraken (USDT/USD, BTC/USD) and Coinbase BTC/USD fetched AT
+    THE SAME MOMENT. The venue check compares Binance with the others; until
+    2026-12-09 the Binance price came from the market-data step 30-60 s earlier,
+    which read as a -0.74% 'gap' while BTC was moving fast."""
+    jobs = {"binance": lambda: fetch_binance_btc(now_ts), "kraken": lambda: fetch_kraken(now_ts),
+            "coinbase": lambda: fetch_coinbase(now_ts)}
+    out = {}
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        futs = {k: ex.submit(fn) for k, fn in jobs.items()}
+        for k, f in futs.items():
+            try:
+                out.update(f.result() or {})
+            except Exception as e:  # noqa: BLE001
+                names = {"binance": ["btc_usdt_binance"], "kraken": ["usdt_usd_kraken", "btc_usd_kraken"],
+                         "coinbase": ["btc_usd_coinbase"]}[k]
+                for n in names:
+                    out[n] = failed(n, URLS.get("binance_btc" if k == "binance" else k, ""), e)
+    return out
 
 
 def fetch_yahoo(name):
@@ -800,9 +840,8 @@ def _tasks(now_ts):
         (["btc_oi_okx"], URLS["okx_oi"], lambda: fetch_btc_oi(now_ts)),
         (["stablecoin_supply_usd"], URLS["stablecoins"], fetch_stablecoins),
         (["binance_cex_assets_usd"], URLS["binance_cex"], fetch_binance_cex),
-        (["usdt_usd_kraken", "btc_usd_kraken"], URLS["kraken"].format(pair="USDTZUSD,XBTUSD"),
-         lambda: fetch_kraken(now_ts)),
-        (["btc_usd_coinbase"], URLS["coinbase"], lambda: fetch_coinbase(now_ts)),
+        (["usdt_usd_kraken", "btc_usd_kraken", "btc_usd_coinbase", "btc_usdt_binance"],
+         URLS["kraken"].format(pair="USDTZUSD,XBTUSD"), lambda: fetch_venue_quotes(now_ts)),
         (["dfmgi", "fadgi"], URLS["tv"], lambda: fetch_uae_indices(now_ts)),
         (["btc_dominance"], URLS["coingecko"], lambda: fetch_coingecko(now_ts)),
         (["real_yield_10y"], URLS["fred"], fetch_fred),
