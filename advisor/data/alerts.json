@@ -1,29 +1,23 @@
 {
- "generated_at_utc": "2026-12-08T07:24:45+00:00",
+ "generated_at_utc": "2026-12-09T07:09:08+00:00",
  "alerts": [
   {
-   "ticker": "SOLUSDT",
+   "ticker": "GRAMUSDT",
    "severity": "info",
    "type": "big_move",
-   "msg": "SOLUSDT moved -4.5% in the last day (now 59.16 USD)"
+   "msg": "GRAMUSDT moved -5.3% in the last day (now 0.752 USD)"
   },
   {
    "ticker": "EAND",
    "severity": "info",
-   "type": "big_move",
-   "msg": "EAND moved -5.0% in the last day (now 23.66 AED)"
+   "type": "rsi",
+   "msg": "EAND: RSI crossed above 70 (now 73.3)"
   },
   {
    "ticker": "*",
    "severity": "info",
    "type": "event_gate",
-   "msg": "Event window open: Binance post-quantum cold-wallet migration: large transfers between Binance's own wallets, then a proof-of-reserves update - not outflows; ignore 'migrate your funds' messages (binance-pq-wallet-migration) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
-  },
-  {
-   "ticker": "DIB",
-   "severity": "info",
-   "type": "event_gate",
-   "msg": "Event window open: DIB all-share acquisition of Emirates Islamic (signed Nov 25): shareholder meeting date NOT yet published (the Dec 19 date was unconfirmed and is a Saturday) - add a block_new_buys window when the invitation appears (dib-ei-deal) \u2014 for information for DIB"
+   "msg": "Event window open: FOMC decision + SEP (Chair Warsh): 25bp hike to 4.00-4.25% ~94% priced, 50bp ~6% (CME FedWatch via secondary outlets, Dec 8); press conference 19:30Z (fomc-2026-12-09) \u2014 new buys blocked for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +24 more"
   }
  ]
 }

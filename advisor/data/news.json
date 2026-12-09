@@ -1,6 +1,2514 @@
 {
- "generated_at_utc": "2026-12-08T07:24:44+00:00",
+ "generated_at_utc": "2026-12-09T07:09:07+00:00",
  "items": [
+  {
+   "id": "4875c0fac680",
+   "title": "Binance Will Support Scheduled Upgrade for U.S. Stock Trading Services - 2026-12-12",
+   "link": "https://www.binance.com/en/support/announcement/4759b364ff3e4872b8b326d6b13a0b3d",
+   "source": "Binance",
+   "source_tier": "primary",
+   "published_utc": "2026-12-09T07:00:06+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "binance_announcements",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00",
+   "catalog": "Maintenance Updates"
+  },
+  {
+   "id": "d3b91b41fb16",
+   "title": "Emirates NBD targets Dh30 billion in blue finance by 2035 to boost water security",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOTc5bXltOENYQ0lVOHZvOU94VUFlS3RqVU9vSTl0Nk4xd3RWWE82a29MX3E2QXhObkhoeW1XU0RWRHRsZm5tRmxDUWlWeVlfOWtueGJwY1BTWHFMYU1LY1RZSTZrSnlYaGRNUDduM3dlVExXb0E4SERtLTlNQThwZVpTR3hkTUlxYk5URVY0Y2JGUzB3eU5hQU5Mb0g2S3lLcThBNTA4dWs0VEpGNVlBbk95RXJybDRuMkRxVlFscUZDU3g5Y3NkZ09tWdIB3gFBVV95cUxOY2hLZG1BVVJ2XzhncWlZZ1U5NVFqck9QNHltQ3NTSktaNzZWZThYRG1RUzhkMDV3SW13YmpNcUZpSXZhMGw5WHRNVzhYYXFEZjd2ZGo4OWhlbC1nRzVKMWpzOGotZXAwellvcV9PQmN0WkJUMUhkT0w1anBrMmlzNEpjQV8yaDdmdWd6cFlPcE0zYTBXcU5EUjN2Um8wdGtuXzNPYUJDZHlvRVlOMmtnYW9OVm9vMERrcnM5eF82R0hTaDZRTnF2dW1jUVh6NUdJd19IVktzWjV6SkJjZFE?oc=5",
+   "source": "Gulf News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T06:54:51+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "EMIRATESNBD"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "f118321cef35",
+   "title": "FAB Shareholders Approve $4.08B Rights Issue To Fuel Growth",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ2RZdmpXclhoVElOOUlkdWpjQVdJS3pZNG5rOFRZeW9yUjNZcWZNYUdxQXhvNS02THo1M3F2U2l2OXlJWV9jMUMxd3lvdVZHZVhYVTAzODNSS0FCRFhKNmt1U250amljMkFjVGVIenNBRUJFMEdIb1FUUHlKRHFKYmxwdHdxajlPeC03N0pheEZCbG5TaXMzZnVnRGJQbDVqU2d1SWhOdkpITmhnM2NxUGFGQWt4cDl2?oc=5",
+   "source": "Forbes Middle East",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T06:52:31+00:00",
+   "tags": [
+    "uae_market",
+    "offer_delisting"
+   ],
+   "tickers": [
+    "FAB"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "d09472f5b2c7",
+   "title": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUYxcHFySVd4MkgtbDVMeDFNOWhMR09NdVpURHdPVXdvTDhmVnNvc1BHc1daeFFPQWdiUmh1M2VqTjFCVEpkQS0zTE8xT0k5LXVNYXpDNnh2bjNBazJOWlg3Y0oyOU8wa0gxRzZDNGdPRmhKVlZrN2IwQmxkbXBYaVM5a0ZORl9PeUY2ZU5Fb2lWaXBFNXU0?oc=5",
+   "source": "thenationalnews.com",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T06:48:28+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "465a5709fa0c",
+   "title": "Dubai's Emirates NBD to mobilise Dh30 billion for water security and marine protection",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN002ZlYzU1p5QVo0VFZJS1lOaEVqUjFWU0lZV2JBWWN6eGpJUWg5NVFOd0hFOTRjS0dqVGtadngtemY3b3hQQ1c0V25RQmx2dkZsMjVFR2xFZmhfQngxUGNVTkVTMFNjX0VtTUQzUU9QTXhYYWFoM3FpRHc3VWZnZFVUbVhWcmpfYVFQU1ZQUHNVNWJtRHZKaG1KSjRORUZOc1lnaGhfTEVxMzYxNy1VUEhQM3hfZHhic0I0aXFKaUrSAcgBQVVfeXFMT1dkM3lkbXpURW1qNnBOVkFrdUZtM2tXdEY4Mi04OTk5a1daNXF5bjJqQlpiaEdtM3BjbUZJYjM5UFlNQnRXdUhKMEVxZmswa0NXNFNJTi1PS0V0a3BPOHNwNWlKbDJ4Mk1idTcxMW52Mjd1ZVV5UWI0VklOd3lueFRDU1dZRlhzZVhqTjc3cURPeDNDVXNkLVFWQTFoV2pxLWpqaG9KQTUyUjhoUU5ILWVwMm1fYzJYcHpsZFVoY3ZPQVZRWnY4c2s?oc=5",
+   "source": "Khaleej Times",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T06:41:30+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "EMIRATESNBD"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "713250d8bbcc",
+   "title": "Binance-Linked Wallet Sells 17,321 Ether Worth $24.8 Million",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hcHhyTzQ3eHptQmFuUnlfU204MTNIQnpva2M0dndvQ21neUNVZ2prUGJnOWhxU3NjZUp3dlZEeTc1TGk0Y3BqQUdnUW1ONTFGOUhQZ05mRzZiQQ?oc=5",
+   "source": "www.tokenpost.com",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T06:25:28+00:00",
+   "tags": [],
+   "tickers": [
+    "ETHUSDT"
+   ],
+   "feed": "gnews_binance",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "b6886d0bf212",
+   "title": "Japan’s HTL To Back Tata’s Chip Fab As India Pushes Local Equipment Production",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3g4b2QySXRWbG1DNkV5VFBESVlFZmdBd0dDM2V6a042eHFKckRFVGNscWNCRnpROXQwMk1DTi1jNkhUdkRXZFZqMzNiQTVjMU1VZy1hcnZ4U0wzbG1aODNqQzVNLXAzREZsTzNpRG1qODY2cUVELXE2eFNhbEJtb0UwMmZIQXBUX051eUJGOUtSeXpNektzR0VmRnJlMlEwcV9FMXpwc1FyaGF2X2U1ZkZMVDhGX0Vsb0o0Vm4xcw?oc=5",
+   "source": "BW Businessworld",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T06:01:02+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "5acc94bf7ea8",
+   "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
+   "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-09T05:44:07+00:00",
+   "tags": [],
+   "tickers": [
+    "ETHUSDT"
+   ],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "387868c76ba4",
+   "title": "Fab ERP Launches FabCut, an AI-Assisted Tool Converting Logos, Photos, and Artwork into Laser-Cutting Vector Files",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTHp4WVFIOU9ndXhvSnBiT0RWeE5ESFZFWDhVajFaOWlaR0QtVWdueF8yTDRhNXd4Q0phMnFrbEhlcVQxcFZmZ1RDYTZUTDljNFdfWlNQZWRlOE5zVTBVZ3JmejJoaVE0OUhvOG0wb19UeWpSNEYwU0t6cmhUcUZ2NlRBeGt0WDFBU2hjLWJjZjVRRmxOYU9GVDg0ak9PWnpFR1EyRmY2cjNXS1ZmMUZ4dVczN3hySWc?oc=5",
+   "source": "The National Law Review",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T05:41:11+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "a94db0f568f6",
+   "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-09T05:25:00+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "92508e4f148c",
+   "title": "Sehome’s ‘Fab Four’ complete historic cross country career at Nike Cross Nationals",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZVd5bllfWEw5aUc3akNlRENoZ2VReVVKcldtTy1xbF9lcDQxakdkWkI2S2F0cGtNMTFQaFNiQ1g0dWdrdGFsMmNTOUtpVE90a2VGOFhlSmk0US1xdkVReHJhNjh4QW40VGVpc2p0NDN0QzFUVkpiOXl1QUZYT2hCcFIyZVNRUmYtcEpiQ1kweUxCSXVGUi02ZXBWeXRUSU9hd0dQMmxmQ3luTGo4Y0JWNFJmOFQ5eUdRMFhLdmpZOA?oc=5",
+   "source": "Cascadia Daily News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T05:10:01+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "32f91543eb12",
+   "title": "Solidigm abandons plans for $45 billion NAND factories in New York State",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZmF5UjRZQURRZmRfYUM3Qm92ajNaTFZkeS1sZVgya2d2XzZYX2RxUmg5amNSb09CcktaT2RCbGJ5YU5kWlh6VElDMWZNYUYxWk9oU04tNmlncDctWkJLSGk1ME5aSWFwZ24xV3l5MU5mUTJjS3BibEpBckFZSGdWQ2lNNVU1Mm1LQTh1Vg?oc=5",
+   "source": "igor´sLAB",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T05:00:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "7dfa84eafa21",
+   "title": "L&K Engineering Subsidiary Wins $522 Million Order for UMC Singapore Fab Expansion",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4ycTd0bnVhZnFhS005ZzZoWmRDNFlBVHRUS04yV0o1aFZndkpnd2VVN2NjRC13NUhXdnhPWGZOMFhtM011bnVTTmhDeDUyY2gwSURCbEFEcXJkOENja25oQmVjZGp0dHRvcElvMmMtRGlXQ0FmTUE?oc=5",
+   "source": "BigGo Finance",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T04:25:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "a9c2a09041aa",
+   "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+   "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-09T04:14:28+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "85bd9479dc3b",
+   "title": "Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-09)",
+   "link": "https://www.binance.com/en/support/announcement/f9f1ad60297c42bd8e01fe35ba4b536a",
+   "source": "Binance",
+   "source_tier": "primary",
+   "published_utc": "2026-12-09T04:00:09+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "binance_announcements",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00",
+   "catalog": "Latest Binance News"
+  },
+  {
+   "id": "e6381f19ec7d",
+   "title": "Applied Materials hires 1,000 service staff a quarter as fab build-out stretches support teams",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOE1QbUFmZzUxaTB1LU5tMm1iZnh4Zzk5bnhlZlZFRm9TeU1xZG9RWU1kM2tVck95Nm01TThoSFBXWmdDa3dWbFNwZmh2RGFtc1lIbVRQMDlOaUJjcWlHYnpIV0FsZTZQcWM5aEV2ZGlBU0t4dWFRUjJwNzVxbmJlRU5zUlZrNE9MLVNrb0NzaHREaDd1cm4tQlhBbVVuams?oc=5",
+   "source": "digitimes",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T03:45:48+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "42da4acf6236",
+   "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
+   "link": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-09T03:29:33+00:00",
+   "tags": [
+    "regulation"
+   ],
+   "tickers": [],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "a50abe88e520",
+   "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
+   "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-09T03:20:41+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "7bb8c8ed3957",
+   "title": "Tether Is Buying DeFi Distribution Through Ethena While Its Own Supply Falls",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4ySm5qSmJEbDc0Vk1ZYmYzVFVfc3EtUm9UZVdOazI2R1U0WmEtRm40MlFUMmVjQW93TTBjSjRlMXpoMXg3X2pVUF9WUkhvX3E5ak9PaA?oc=5",
+   "source": "Cryptonews.net",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T02:41:00+00:00",
+   "tags": [
+    "stablecoin"
+   ],
+   "tickers": [],
+   "feed": "gnews_tether",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "1db11d8078f1",
+   "title": "Podcast: The days of excessive DFM fees are numbered",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX1ZyandYU1ZXN0lXN0dTTjVnYTl5bE92VVJFcmk3VHo4R2FnTTZxdTZOTGUxQnR2dVRSNDRVWm5WRHU3YzhHZlFOdXZVTmtRTkk0M2JMY2JIa2JyM3J2M09zM2lLSkxpQUpaUXduX1NjLW9JVnd5RnhkdGRKMEpHWUUzTjhVd2tHZ2VzbTVCZXd0bU0?oc=5",
+   "source": "Citywire",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T02:28:14+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "5ee49577ba2b",
+   "title": "DMW aids five Filipino seafarers injured in UAE drone attacks",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONlVaQ2pUdkVfaFdySWpRUTJweHY5WUM0ckJSRzRDcF90d1lGb3RiUFRKak0wUGVFNEIyanYwZXBMUG1VTDdqWmhtcUFjUVpLYl9sZjVjdGpBYWhPSDVuQXQwWjVBaXNSVXNORUUxYmNPYXNkbTdVSUl0TzBIZ3pURmp4emlNV2t0a0piTTRjTTh5b1B4blpNSWg5TQ?oc=5",
+   "source": "Daily Tribune",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T02:25:22+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "3e2c6916134a",
+   "title": "Africa Mobile Money Buy Crypto — Enjoy Zero Fee this Year-End",
+   "link": "https://www.binance.com/en/support/announcement/dac02c6618d94057b46cceb12199a949",
+   "source": "Binance",
+   "source_tier": "primary",
+   "published_utc": "2026-12-09T02:00:57+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "binance_announcements",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00",
+   "catalog": "Latest Activities"
+  },
+  {
+   "id": "ad3df028445c",
+   "title": "[SMM Stainless Steel Flash] Taiwan (PoC)'s YC INOX logs sixth straight month of y/y revenue growth on fab pipe demand",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPUmJiUk8yXzVJRVFKX3VOQ1RfX29kNEViNlhWTWFDQmJvTkNLelJWZW5QaDFLb3ZBbS11ZlBtYmt6LWN0alNIczhPRmJsdTMyc19VaVdmekd4dnBoS1EtWHBIVVc0M1Y2YUZkb3RFMVpMbTUtNC1SU2NCZ1NWV2VtQXFSSy1kaVJqR3JZR2U1TjZHbWo1aHkzM29pcktuM3huMF92eDJjdTU1eDRIVlZGdVUyc2tsY1QzU0htS1lVZVF4X01zT2FyX3BKNFFlRk91TVNTd1lYMFpJOWFrY2UzM0hGZlhMcklpRzZFRV9tamxQdV9DMmJDa0NjeXcxWmtFYVR1U0NEbm5LeGtaQnQ3a21xWndnVFY1?oc=5",
+   "source": "Shanghai Metals Market",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T01:38:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "f33689cc385b",
+   "title": "Iran attacks Gulf tankers, US tightens sanctions: Five reasons why ending the war is proving so difficult",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbFQ0TV96eWhraUlPUUIxbm81OGNIb1NEbjFteHpPZU1QVWNwWEtfUzZQd1dibVlKRFlUU25tVk5kTVV2MXZaVmdodnN3ckNrc2JGZ2hJeUdhY29Obno4LW5mZEdSdFRZVzdKVUMyWVZfRDNfX05hM3ZvZE1oODFUOTdfQkdPVXl2SldxbjdFdjd5Y21qek4xWUhTdUttNkxSWmx3NDhjV1I3UWZxMTR6N05uQWJpSDJkTVRXTjVwVTJXMkI5X3drdVczY084Qm5nZEgwZHMxTjRCRWk3QlM5StIB8wFBVV95cUxQNFVCZDFkRXpNQUg3cHYtMGpXTXNfb0dfcnRMUU05cUF0dDltYjZtZEZvdmVseDZQSzdDRC1RRUUtS3lfZ2Npd090TERQRDlIdXdNSWhkU0t6Q0M0LUg5clpxa3hBX3UzNEJlLTFpWVhMX1RBMmRZSV9MSFVrbG45V2Q3aDEwdE9RWkgwNy1TWXdTOVpkRmR0bGJPUTFQSmN1RzB0cHdlT3J0QWZqNmw1ajBfUTI5QjdHQ21meXUzMS1fV3F0UHM2RGVTRllDbUVrN2hZS2xmRlN6NDFRT29LOER3VjFBVEpFdTdld05kdGZvTkE?oc=5",
+   "source": "Gulf News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T01:37:00+00:00",
+   "tags": [
+    "regulation",
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "9828de93e91c",
+   "title": "Anthropic restricts frontier AI models from code-breaking research",
+   "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-09T01:27:31+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "dd5f87703674",
+   "title": "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3h6R0VBdDJ6c09BQWNmWWhIN0VQTkl3cmhkY1dBcmVhVDZ6MEVrR1VTT0FNNDF2T3B0bXVUV21venZIV3o5cWdCNXVlbzRYZGpPVURmbk9nVDU1ckxnRkFzUjVkNWFMekhGbjE1bG9VVk1NOFB3Y0R1NlU5NHEwa1IxYnJxSHZmSGVxcHBvUlozclo3WXo4dnhhbm5FMVNYMDRHeHhISVppbllzeWtBZHVMdkY?oc=5",
+   "source": "Bloomberg.com",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T01:00:00+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "41fac316239c",
+   "title": "Japan’s HTL to set-up facility in India for Tata’s Dholera fab: Ashwini Vaishnaw",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRVFBd2xZbU9TM1piREtBby12RVVXZ3Y3Y1c1Q0lPai0wNktSQmpaTGlOWnA5V05BdGpzNEN1ZVNrbUhFMWF6NFo2djN5aHZRRVpDUzg5Sng0eDRiTS1ES2s1TTNGUHF6VDBvUEQzY2l3OV9GSkhqVUZobXBBNUliWFlZT1FNYTJ3OFFMNWdWZ2dKVU4ydlFJWDBuYV92am5HVnBZeWczbDBTSGlZYVRLLVNtUm5NM1FCMnBpVV92bDdYWkhWd2FBUW9KN25GLUg5QzF3Um5DblRnS1cxaHphT3NhMEk1V2FjWkQ4MjZR0gH4AUFVX3lxTE12UzFicDFsb3FqNnpaMEF3MGtxQW5QSkhLUm5hSDlzM0w2ay0xTTBac3BtTnBNYU90LTBMU2lHZzJYOUV6ODd6TVh5aG1LWjNMWTdJWkVIM0xlNU5VWFZlWldKVEotTWJZekZ2ZGl3RW0yZDEtcmpmMTc0cmRmbUthRU5OSExvemZvQVNLa0pPdjk1Yk1NX25SX2plZ3FPdGktb3hzbjF6SGFXS2lDSkk0bEdESktreG9BZDlKZEdMMjc4NXFNeUVwUnNsZHhfUmpVQjZQMW91ZGI5anlTSVcyREhwRW8yN3AxcENabWpKNFNvQVZNdXlo?oc=5",
+   "source": "electronics.economictimes.indiatimes.com",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-09T00:54:14+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "bf47b2f0fbf2",
+   "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+   "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T23:35:03+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "a4f8e15f04ae",
+   "title": "Qatari vessel catches fire after Hormuz attack",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX3FxUUg4RC1JWHdFQmxBSG9SaXpJRnFCODlidms4b2VJQnhrZ0pSUUJGYTZLZjJidVRhRzBaZDdieW9WeWRzTk5BTm5wVEFzQXNtbHJiOUwyT3Zxc21OY3dvUTdDVXMyU2VWaW1YUVNQUjR1M3B0WXJhaUo5X1lrUkVLeEpYSG5pOTNrUlNEQkk5N20yWXNLdGU1SzFvRHNSV2g4TlhSODBXQW8?oc=5",
+   "source": "The Star",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T23:20:38+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "90214a958bd0",
+   "title": "Bonehead Composites Introduces ADX Flight Helmet",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM3d2VHpKX05OUlhMSG5id2o5RG9wNEhuTVViSFo3VHJmTjJJWDFvcjRzbFZxa1dtX1FQLXRjQ3hjcUl6RHdLQ0U0NG1xWkpXMUdOdkxzNHdEWWhGU2pqcnZjNHNWRWpVTmFYa2d1Z3ZfNTgtalZqMVF0RUdBeTBjMV9ReEtTMERxQ2tTSWR4dzNSbXE2ZTYw?oc=5",
+   "source": "General Aviation News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T23:00:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "1ebd0ad75f19",
+   "title": "Thousands visit Sacramento's Fab 40s for holiday lights as neighbors try to ease traffic",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUTBJZFFHSTJLa0NkT01kd2NUUG9Ua0VvcEx3NUwxVklCM3BUT1BEWDNCM191YUpjR2FwNE9kcEdCVUZCcDMwdW10cjFPN3pFQ2loZk93Y0ZLcjlhSWxVdnJVYlFfSlAtUDVORjdXaVd3VXRjWEs0X19sQU9PeVBPNHZrelNaV3huUDM2dQ?oc=5",
+   "source": "Yahoo",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T22:23:35+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "70378e80ebdf",
+   "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+   "link": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T22:16:53+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "e2e13c5385cb",
+   "title": "Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
+   "link": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T22:04:15+00:00",
+   "tags": [
+    "stablecoin"
+   ],
+   "tickers": [],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "024df9cdd16f",
+   "title": "Aldar Capital lines up USD 400 mn for inaugural USD 1 bn real estate fund",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZnNYTkJzcHp1SXhyYUMyaDUtRFRYSlNVLXJmaS01b1hGaXNTQVozaVdoNnROeDFZYlh2X0JKVnVFeDdxTDVYWWJpVDhKeF9Zc3Q1MEFIU0tySXV6eHE0bEpUSFp4R09zY0dvRVdlb09DMXRHSVlmdXhLVklzb3hUOV9MOVFWbF8yTmppQXlNOUVIcUM3TnRYaE1jOEExN0FvOWVxeEFMZ1lOeDZ2VG40Q2dXYXM?oc=5",
+   "source": "EnterpriseAM",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T22:00:00+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "ALDAR"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "332d4c3468b5",
+   "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+   "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+   "source": "Decrypt",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T21:46:03+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "decrypt",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "16bbfb11b5da",
+   "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
+   "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T21:19:13+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "ed725b0da49b",
+   "title": "Photos: No. 15 Midland faces No. 3 Missouri Baptist in NAIA Fab Four",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWkFnaVhwcm1WZ0syNVh6bDdtbmhmMHl2S25PVUVHVWRYREdDQjRPT01GSXRFQk8zLXBkWWNHdk1QaW5fQVF6RnNKbFcyZjhOVDlXTUdfVkFadGd3am8yNXhaYU5qVllvRnZkT2ZSQzZWcVY1OTdDSy1tVVZVaWs3U1VxY0N6Q1FBYzNoZ2lldEdiSEtmai1NWU51TVFWYkRNdHU4bQ?oc=5",
+   "source": "Fremont Tribune",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T21:15:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "a6f461590e85",
+   "title": "ADX To List First Crypto ETFs With $6.7B In Assets",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb1ZNS2JnVnlnN2RMRzBFM19GMUs2ZUktTGlrNUpNNVlhWjNBcF9OMUEzN3JmSVdkWnVuSkg1cnp1OFhLWjRuTGNwUWotdFlHbEdVSXgtcHcwX015aVlvdi1QTlVmUldHeDIxQjFpTTBqLTJwUlpMdWVrQXpDRTlOUm8wSjhlTl84anp3dzlzUDhBV3N1QmNKcVVJRVpXdmhQT2ZnR3UyTkJ5RjFXTW9TM1lyN3ZwQWhSSmJBOEk1ZVdpbFgxc1Y4cUo0LUJtdUwzdnJUSA?oc=5",
+   "source": "Forbes Middle East",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T21:08:33+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "9e7d9307cdf1",
+   "title": "UAE condemns Houthi attack on gas station in Saudi Khamis Mushait",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3VWNGZDc2WExTRmhPX0NYWmE0WUQzVHRybFZvbE8wVTFLdURCZHdndzg3T3ZCdDZqZ2h5aHZmUEhUcmprYW03VXl0RkR2a0NUV0RtRk1aYUl0OXNwb3Nr?oc=5",
+   "source": "Sharjah24",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T20:56:42+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "ced0a27571d2",
+   "title": "Aldar Estates Expands Autonomous Technology Programme Across Abu Dhabi Assets",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN1gxZ256UlU5c3o1SHd0eG9pemxnZkFZWXUzTThFQzAwQW5OQ0tRM1hmYlg0Y3lVczFGYnZKMW1YLXh1S09pam9ET2lmd3prNkd3M1NISmZTSjY3X3dpekVEa3B6TGo4MXdVWmV5OGZHOUQ4QzBZd0VqQnlZT21BVDRnNkxGY0w5aWxJTDNfVmIzZ1VpeGhKSmRvX3hsbGdnWDNPam9aUFFmcE0?oc=5",
+   "source": "IndexBox",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T20:51:14+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "ALDAR"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "a08961961f5e",
+   "title": "Applied Materials Sees 8 Quarters of Visibility, More Fab Capacity Coming",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZWlaTlg0clMwNXFCYnRxbWZQY18tQ2xlOWVfd255Vk9HR0FQeUQ5MmxjM3RlcXllUWxDN1d3UV9BMXhmbkJJbC0zemx4OS1zakpUaDFEVW1YZUhHbE1lRHdaeUZ0UFBLeElON21lVWhjcFI0RmFlem5FbjlaRnViRWdkaWY2RGM5dXZEdVk2UGtFYVlIVHZfbWJQYW00bDR3cERKejhZZGlTLXNB?oc=5",
+   "source": "RealMoney Pro",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T20:37:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "f4ed1bd2a7fa",
+   "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+   "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+   "source": "Decrypt",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T20:36:02+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "decrypt",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "0d992a331af4",
+   "title": "Gov’t says pre-fab homes at Trelawny Stadium not donated by China",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYjMwQkhaaWZWb0I4WkozRTg2RnR1eG9rdmU0ZXNIQlNDb1hOTWVJSjBnUDlQVm1TWTluSnNWZXRGelI1bmVDcGV6YWRKWHVta3BaTV8ydVFxNmU5OFN2UWFKVHVxbHl4TTAxblVGSlMxMXR0ejAxNkFyOFZjTDNJYlJ3RzE4NV93VElHTUJqUUs4UkRKZThJdTV6MA?oc=5",
+   "source": "nationwideradiojm.com",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T20:16:21+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "c986e76fc152",
+   "title": "Iran live updates: Qatar condemns attack on LNG tanker in Strait of Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdGRfS0xSYV9XTEwxUU5nWC1YR0pQODRjUjI5b1lGcmIyalFZT3JLOUlpdWZ6c2ZvVG5iVWNSR29GTElXeWFKX3NTUlJHZ2JhWHdaaENoOUViTnNmOHRnYnpjbUZnb1loaGYtb1dFcDNvRU1OSHpYUU52aWpDdGZhSU16UWJFWmI5MDlFR1hR?oc=5",
+   "source": "Yahoo",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T20:07:21+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "bcb9a0f973b5",
+   "title": "UAE condemns hostile Iranian attack on Qatari LNG tanker",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcm1zZWFWeDNJWHRSRk5uS2dycFBSdUE1TXhaRlFkRngzTWE2Mk5ubVVWYjY0RnRudkVjd1lDeno5X2k2aXdiS1lTdkRkeGhTMDgtdXJsbzlhVlB0U3pkTXVOVlZCSkdnd0dxU0FFVEtrRUM1cEVIRHRscFMtOXJYUGM1LVEzTmFvb2YyaC1IbDVobWlaSXE4dnQxNjliZw?oc=5",
+   "source": "Dubai Eye 103.8",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T20:02:57+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "1d0c20639899",
+   "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
+   "link": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
+   "source": "Decrypt",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T19:46:03+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "decrypt",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "b986d3491dba",
+   "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+   "link": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T19:38:12+00:00",
+   "tags": [
+    "regulation"
+   ],
+   "tickers": [],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "e39c7cd75cad",
+   "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+   "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T19:36:24+00:00",
+   "tags": [
+    "stablecoin"
+   ],
+   "tickers": [],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "bc2bf981a242",
+   "title": "Tanker Attacks Spread Beyond the Strait of Hormuz to UAE Anchorages",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcVp4NjdvWkw4aTU2eVE0YjE4X1VHTTRsbVg5aFZxWU1jZHFBaDlkZ25qLWxzaUNISGRXSHVSOGNHV0Etai10UVl1MkY5Sktfc2FuYW91RV9jSnhOS3BSWGNhMEhHc3pQcnFvUHdNYUszdkJRbWZNblFXNmVlWElmdXhZbDdBUkVzVkVtWjU3Q0V1MWx2VEtRTA?oc=5",
+   "source": "Windward",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T19:17:14+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "f70e40288036",
+   "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+   "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
+   "source": "Decrypt",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T19:16:03+00:00",
+   "tags": [
+    "macro_event"
+   ],
+   "tickers": [],
+   "feed": "decrypt",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "ea3f57dd34a7",
+   "title": "Visiting Sacramento’s Fab 40s Christmas lights? Neighbors want drivers to try this route",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLWR3akYyRjNxUGFicW9MWnBZa3hVQ20zM0FkWXM0bzc3M3pfTl9nYUdseE43V0Y3Umd4UnNGaEtaZXg5UC1ia1NWc1Zwd3ZnRVpyYUVOS2NLS0dTM0hYSDJOc3pSZjJCeXNmcTB1QVNwVExoS3EwNlZkNUpRUmNwOGQtM1ZwcWtZQTF3Y1N0TQ?oc=5",
+   "source": "Yahoo",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T19:15:35+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "caf91500b342",
+   "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+   "link": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T19:14:01+00:00",
+   "tags": [
+    "regulation"
+   ],
+   "tickers": [],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "941e6d6d3a7b",
+   "title": "Sacramento’s Fab 40s test voluntary traffic loop for holiday crowds",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZUNHTU5sd1l3Q1RYXzRuYTl6YkoxRF94STMwS0J5VzNHWVZBOUpMaGJDOWVmNzhBNkkyM0ZSZDNYVHdkdW83bVR1SGFwYm80OXdRMFRma3V6ZlFiWHdNZm51WTl6SGNlOW5xaU9fQkIwNzNXNk9ZR2ZHM1lnZTBRWlJiSGlsYVhOMlp1RDZLa01UalJtYnFQN0xFanNkODNPRFR3RkFwMzFRUElITHdfc1F6bUY0RjFucDh4YV9la21ZTlVjcnlhRHhoLXgzSDB3VXRZSVFya20tYlFiMEp0QUtBQQ?oc=5",
+   "source": "ABC10",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T19:10:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "fe63631ca8a2",
+   "title": "Egypt, UAE, Kuwait denounce Houthi attack on Saudi petrol station",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRkN5cUllQVJHVDdaenVGNmhRSXlXajVQS25wY3ZwY2ljZDdMRWphMkYzNHdObXVTcWhyR21TbmVZNDFVSnV5VkhGSHFnR1BOaHEyZWIxcmhSX1ctd3lyY0ZuengzM1hqOHlXazVMeGRibUc1bFlhNUt0MTJPcE54QWJFSGs2VjR0c25uQW8xY2J2RTVKeGFIcWM0OS1SS2VCdzJuRllaRm90TkY5bEdZcU8zMVA?oc=5",
+   "source": "Middle East Eye",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T18:57:00+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "a6c949ec4b23",
+   "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T18:56:21+00:00",
+   "tags": [],
+   "tickers": [
+    "SOLUSDT"
+   ],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "961544a6bbde",
+   "title": "TSMC Breaks Ground on Fifth Arizona Semiconductor Fab",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc1JoWGJDdU5mNk01R0tmV0xERXFGVXhsZHp4cEVMU25PVk1pNFFuSjdPeDJEQ3czbVhZenl3YlhEbjZNekNkaldmT1BvLU5xTVBSdndvTWFwbG9TeXBOVVMxeWVURW9DMG9XdFJnYkN0ZEJSSDRHT1g0ekZtV0NiVWl1bWU5S2JJdzc4MXpTWk0xUXhhNkN4MkJnTXNLWl960gGgAUFVX3lxTE5zUmhYYkN1TmY2TTVHS2ZXTERFcUZVeGxkenhwRUxTbk9WTWk0UW5KN094MkRDdzNtWFl6eXdiWERuNk16Q2RqV2ZPUG8tTnFNUFJ2d29NYXBsb1N5cE5VUzF5ZVRFb0Mwb1d0UmdiQ3RkQlJINEdPWDR6Rm1XQ2JVaXVtZTlLYkl3NzgxelNaTTFReGE2Q3gyQmdNc0taX3o?oc=5",
+   "source": "ConstructConnect News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T18:54:45+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "62e694f4925a",
+   "title": "Tether’s Safety Buffer Has Shrunk 68%. Is USDT Now at Risk?",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00aE9tSVBPT2hGU1NQbFZ2S3EtVTBGdmhDdUNMcldnekk1Y1R3WVdTYzhTNkpXdlpWTGFRSXB0al9McElyM3pyU0JiRk5QcUN0aVhPTzFzbTFRVG93UEtxQ0Jxajk5WHJEQ0ZhSm44c0VOU0xsTHh2YmF2NA?oc=5",
+   "source": "BeInCrypto",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T18:53:51+00:00",
+   "tags": [
+    "stablecoin"
+   ],
+   "tickers": [],
+   "feed": "gnews_tether",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "00f638a46c53",
+   "title": "UAE Strongly Condemns Houthi Attack on Khamis Mushait Gas Station",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11QUI5cmJ4RkdCNm1Pc20yT0RMTHdRX0dJQkNoRW91SDJfX1FHOUtBd1MxVEIzQno2bFBzNDZNM0RXMlUxbndqRlJn?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T18:52:42+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "d000bfff4bf2",
+   "title": "Crypto exchange Binance freezes assets after $6.3 billion security breach",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEMwQkJBWWtONVVDaWN6cndJVEg3NW5BNU02d1BsV29FLWkzZC1mNUdFSVJ3cmZRSS1sMzh1anFaUnVaYU9lQVhxRE84VjRlUjJ1Rk1tSUxuUm9WNmliVURNWk1CR1FmVjNSaHhSSDZ0VDYyWlpwWUxRZzg5dTJCZkZWQ2VSVTUtWm81RUpBLXYxTjBBczYxVDRwcGRNU3c?oc=5",
+   "source": "DD News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T18:45:42+00:00",
+   "tags": [
+    "venue"
+   ],
+   "tickers": [],
+   "feed": "gnews_binance",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "301d5c37b567",
+   "title": "‘Unacceptable’: India condemns attack on UAE’s Fujairah oil hub, calls for immediate halt to hostilities",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaWlqbUxFSXlBT1k2VllBdDVsUktuTV9tVlpRbUMxRTFzcDM0WE1oOGgyQUlrQ3Atb1ZsSVZnaHVhUm1rOTREVkpuMTJCNXYtR3ZfTTlEUF92NmlFU21zcGg1R2RVZ21fU2FLbF9WdWVNWG9UR2NpWUwzTlYzMU1MbE5JcTVGa2czV3BUQVQtUks1V29ZaloxTUVvalBrTFpOcFRxdVoyOWU2SGg2ZlNidXBPRVZwUnlwRzA4QnhUcnZHSVk?oc=5",
+   "source": "DD News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T18:42:27+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "6ddc2ff33ca5",
+   "title": "Iran has attacked Saudi Arabia’s Jubail petrochemical complex: IRGC",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVkV1X3Z0Nlk3eVRRNVFubmpaVDBrbEFnekpoMFdZQTNhSVE3cUQwQ0JBM193S3F2empiZm1JTDlKNWdKMkFsM20ySlpUeXZESFFCdnZkUDZaWDJJNVdRSlhjMlpTU1RqdHM3Q2RfYWJJaGptbF9MN3Yxa1ZNTnMtN18waUZoUVl0dHltUW8yWEdyZ1F2c3c?oc=5",
+   "source": "DD News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T18:39:20+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "8b1e2b83e1b1",
+   "title": "Microsoft Wants Governments to Put Legal Limits on AI Development",
+   "link": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development",
+   "source": "Decrypt",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T18:36:03+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "decrypt",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "8a2dc0a60395",
+   "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+   "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T18:14:25+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "7530bbfb64b1",
+   "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+   "link": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T18:09:18+00:00",
+   "tags": [],
+   "tickers": [
+    "SOLUSDT"
+   ],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "111a0ecb302f",
+   "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+   "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+   "source": "Decrypt",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T17:54:43+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT",
+    "ETHUSDT"
+   ],
+   "feed": "decrypt",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "67c57fddc6bc",
+   "title": "UAE residents' updates: US sanctions on Iran, Saudi gas station attack, Qatar tanker strike",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTmNvbGx0ZTRZM3BJY3ZDdVdzUUVaaG5rVGFfSV9CdXo0NWJJZ1Jobjl1dk5FVGwycFA1dkl1S1FsMkhDVTMyNFJXZDV6Szg3M0gyZEc5Vk1ocThxS1JLb1U5Y25QRkx2QXU2UElONnFLY0lfSDRhUjVMb1BlWFZIbDJyblFlNzA3QnJwM3RDaEtTWW9WSk10MnN6dlJBV3FtdmQzS2Z4QUdObGFDWW5WeGhLWjZJbUxDbDVpSENDOXk0Z9IB1AFBVV95cUxPNER0Z2hocUxrSWc0OTVKemxKVUp4QnVDSjI1NVpRU2xiRWJzV2ZHb3Q2SzFoaGZ0Qm5Oajg2OElRYS11eTFtVDNCMFFlbWgxdnh6LWIybEpXX3pJLXNCek0xMXBkVVZzSlNBMjJLVE1SYzFPcElIRmhyWmZ3OEdqaTVhaUg1Z2I3dW9hbmdqellhWnlPTWlZenAzUWwxazRwQVhOdVctc2NKajNMb2R6Q1ZSblRjZ19JbUJ3OU1LZ2JUeWtDQ2VGRDZfb2h6NGNNUXBfag?oc=5",
+   "source": "Gulf News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T17:39:23+00:00",
+   "tags": [
+    "regulation",
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "489d7d6bed28",
+   "title": "UAE Condemns Iranian Attack on Qatari LNG Carrier Umm Slal",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOXFraDdGcF90blFQY25ENGlNdm55ZjBjR1Y2LXJVSlM3SXRXb1I0ZlROblI0WXlKTXZKZ2JZMUpKNEhmNVJqU3F0N3lLV09aWHk0WmgtYXhRT0F4NVZuNUZaZUotb200QXA0amdCbWx1MWo5YWRIeE9mNTBSRWxwUWtmclJHbWJPMDVjMmVHTE0wcmVocnMxU081QTE?oc=5",
+   "source": "Fana News -",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T17:37:48+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "b1a78aa12f27",
+   "title": "FAB commits $100M to ALTÉRRA climate fund chasing $1.6B target",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGtzN01Za2xkdDFrNmpUQUpjMllNOEw0TUhweVd2RzhjREhOUkpJdTQ1RlNIaHdzVUdBR0h2dmlrN0JTWkVQUG1NNGZINkRkUWZuMHIxS0FYWWtyM1c3LTZya2ZpcjRLMGl3aGdiR2Y0dThWNmx1MTBOTTNMNS1iRlU0cmhnYXVOMFlXLTBnVkVqT1FqQTF4S3ln?oc=5",
+   "source": "Dealroom",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T17:37:44+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "a8d98725d06e",
+   "title": "Oil tanker burns after mine strike in Strait of Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWNrTEE2ZHRqa3haQms0Z1UwRGl3dzdZVkJyZWJnUU9nd0RjSDlCNjNfM2szbFBUVTJ5SXRkNi1ZU1l0ZDR2aVZPSGNtYVU5ZnlnSTkzR2kxVUFweUJxelVWaFdJUHJUaTNkaXBVc1ZZV2dfbWk3YzkwWkh6enBfSWhrQVg1eWRiblFOamZtdVBiRjlF?oc=5",
+   "source": "Mehr News Agency",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T17:35:00+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "17c07134ff43",
+   "title": "UAE condemns hostile Iranian attack on Qatari LNG tanker",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDQzYXlSYVlsSkw4TFFMUVdZaVI0THM0NUU0Qk1yaU9jRlk4MlJrTklKTTRXVVg4SVJKZEpmMmlKRHVsQ3RSMkRzWkxaZmhFcHlUN2RwaThUTjFGMkc4cHVYcEJVb195eXltSUpra0Mxbnp4VFhKaGpmdzEzbF8yMjg1NF9iTmMxWnhZZXhiRmlrbk1ad1gtWFhIYw?oc=5",
+   "source": "ARN News Centre",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T17:22:52+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "2cec187a571a",
+   "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+   "link": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T17:21:09+00:00",
+   "tags": [
+    "regulation"
+   ],
+   "tickers": [],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "78193dee935a",
+   "title": "Binance’s chief regulator ‘reviewing exchange’s governance after hack’",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOakFVWDRFUjFfT25CeHVPRFcxTW4zSDlPQmRiNUluSTNBVjdWOWhKVEt6STBldkRRdmN0dWhNTHp0T0JURzh4bkptd0tWQ3FJdWhqb1c5MGg2VDM5aWJOaWVxaWphRmNya2dDRXIxNl93NVJ4bnpsTFRReGVGem1YLV9BRXpyM3NvOWVpVDU0WHZLbjhmOVY1RDd0c1ZJVWNxUFNBWnZmSQ?oc=5",
+   "source": "FStech",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T17:12:58+00:00",
+   "tags": [
+    "venue",
+    "regulation"
+   ],
+   "tickers": [],
+   "feed": "gnews_binance",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "64ef943ca9f0",
+   "title": "UAE condemns Iranian attack on Qatar-owned LNG tanker",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1BOE42LWF3VkdJQUdSdWwzMWlLMUY5N3dyQmVkYVR3cEVCeHQ0NnlDNlBOTkVwY1BTeEVwWXg4QWsxNUhvelM2WTl2RWw0aE0yNFRUZll6cmRlamI0ckE?oc=5",
+   "source": "Sharjah24",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T17:10:50+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "3ac8001c7263",
+   "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yYUxnWnE4a19qdzBzMXhMU1pWSS1qZlh1eWFCemZfN0tYeFQwVlc4c0NYcENhWDFDMlJXLU0zRmNfNzNKRWlhOGs5UHA5OTlXN3FnUTRscThBdzUxeTlDQUhUR1EzMlNiYTN3ZF91NVpvOERmU25XV09B?oc=5",
+   "source": "The New York Times",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T17:06:07+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "e62ec6ca56af",
+   "title": "Citi Sets NT$4,000 Target on TSMC, Sees 77% Upside After Arizona Fab 5 Groundbreaking",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiNXRzVWtDOHRaa21BZHNIcHhQSmhjRWtycmxwc1g4OXlUMk11MlVYVVNBbmJLVDVpOEt2Y2RYRXM1MWJrbThORU0wRXRZa0ZneG5PTmIyMTRtcHFYUFpVU1RFVzJ1Y1pPYmcxY2IxOXBuSDVhcUE?oc=5",
+   "source": "BigGo Finance",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T17:05:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "e93200ee084d",
+   "title": "Netanyahu, Katz seeking Iran war to remain in office: Report",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVFhjRFNUZ0FBdlFaaGhSekc1dk8wOWJOdVVDYmlGSXF3eHJHZ0h6Y2NMT0pNc0JUTl9GbU5kUWhFazh1MWpVM0N1UFZLOFdWTTRuRmpzdDEyNjQyOG1QMG9wZFVVRzJ6bUVrcHNfZzY0QTRibllMNGhiSDJBekpjY1VxaFpMbktTc21veWk5Z0ozTmdxbDlGLUhJWFNXOE5ZaHJxdE5wekgwbklHczRyWGdQbk1LRk0?oc=5",
+   "source": "The Express Tribune",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T17:03:45+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "818ef68b4c46",
+   "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+   "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T17:01:59+00:00",
+   "tags": [
+    "macro_event"
+   ],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "ef005140a82c",
+   "title": "Qatar blames Iran for LNG tanker attack in Strait of Hormuz as exports lag",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMFc4NUREZFhocE5XamtTR2JCVE9HS210NGZIc2h1Wlh4ZTJNeHY5UTlUMHA5QzVrS1J0N1Q5dExwaU41ZXNpZU5Md0tTc2ZQdEZkc3JHVEhPZEl2akNZNFN3WDJNLTlkN0VHU2N2Mk4xVVJFQlVRb3llU1VpVk5CTGVmNlowSERES0FobDVROVFBcUhrYUR0aGxFcUs1bzkxNjR0YjloemFndw?oc=5",
+   "source": "Al-Monitor",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T16:59:28+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "693a1e5869e3",
+   "title": "ADX depository joins Euroclear to ease foreign access to Abu Dhabi markets",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS2c3RmFpendDZTI4STM0S2RvRTFWVXdRRXNOVkNzSGYtcHBQcnVIVmpvYnMzTmRSWHNCY3UwNmtYeTE2bmw3elNXYUhlLXQ0SDhnc2xINFFqQl9MZHNXdFFoUjRBamJxNC0teEc3TG41bllxQXkxVkIxclZvSnFTMzdSejVlZG0zd1dmR01FenVKLWhnUzRPNVZBUjZZcEdNOVRHVzdUM0dnRHlvd0pXM0dTeXdVX3ZtWjBzT2VOUkY2TS1idUE?oc=5",
+   "source": "The National",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T16:49:15+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "e6cc2f11e52e",
+   "title": "The UAE condemns the targeting of a Qatari gas tanker and reiterates its solidarity with Doha.",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOVGZhaFBCcnNNSkd6RmZjSF9OQWNERkVwTUhMYlBBa1RwRnVuODc1SFBXcWhUem83ZkRjVHVzQm9KYUYwU1lPWi1wV3NFRlhXLWJ3NVQwN21zR2xTcjZobW9Ia2V3cGtKVGE1ckY5OHk5WFNQNUs3ejNrZnJKNUlGUm9VNHFueUJEX21rLWJxOXJ0VElCMFV0ZVFZcWVmOHFDLU1ZYVRZMlcyaEIwVTN6LWtoWkdoX1VkOHJ4RUcySnJQR1V0b2U3dHppbllNSnlRY28yNkRWd3RVQWczQVZvUmdfenczUHNZU245WkR4UHFPLUh0Nk8zZkJELW9RcHVPZHRPVw?oc=5",
+   "source": "صوت الإمارات",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T16:40:26+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "fdfdf31f8bda",
+   "title": "Stepping back in time with the Fab Four",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTUxTclI2c01oZkU4S3BxZF9VSzZxRVZRbkZ0QXB6aE9hTlVNRmoxNy15R2M2cmlFdTNQdFQ4bkxtaVcwX1lDSGlic1hVczM1ejBMS3p4S0dRUkZwU2h6ZFo4YTJ4ZlJ3VENlcElfMnFOSXZYVEFRelZwWTE5bndlbXk0Ykd4eFU?oc=5",
+   "source": "www.dailyuw.com",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T16:37:33+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "ea57b5388448",
+   "title": "Most common players on eliminated teams from Week 13 in Yahoo Fantasy Death leagues — plus FAB waiver wire advice",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNHp6MVppMEJ5WmlEazMxQ2dmUFMxdzB5bHN4LVFXZW5DeXRZUUNXN2toV29FRjFJWnBYdjVFZ2lnb09ZcnZJeDltS2xSSU90NXN5SjRJa25aUXJQa05QVmdBU1Zoakl0TDlta0FKOVM4Um54TVRaam1Ec2JJNFlPUmZFTTdyRWN0ZWl0dXdGbnhtUi1Ed3d3ZkNfSGxuRGh0VGd1Zm90eV9QV014SUFQTlctMExFNGR6MDVPN2pQRXhpTnZZeDN0RzRWQnZ6SW9QX0NBZDQtZXdQeDVhUmktTWxITG9pNTJrWlJENEJYdnlnQkxJeTc5QzNTRFY?oc=5",
+   "source": "Yahoo Sports",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T16:37:21+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "e7af1e3ff6cc",
+   "title": "Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T16:35:39+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "e3aacb0a1929",
+   "title": "UAE strongly condemns Houthi drone strike on gas station in Saudi Arabia",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWJSWHVVd3pNNTRsbUFvM3FDWVY4bTV4WEQzcWVrWVRHSkdodVdSZXhsMklGc09JWXkxVjlFN184QVRjc3dmb0UtWlV1NVhOXzVyd1pVUTBPY1BQWjJ3Y1IyeWlkZzY2YzNvLW56YVZSTVJNU0JNejNjaklfNUVjbVN2aDlJM3ltQmJ1Q0ltNUpwYTlPZlFnRF9EbnppWXRzM1F3Nk41dXnSAbABQVVfeXFMTnF3ZGxwRTd1M1o0VVJEeTZLS1RBRGtwZ29CTTg3TldFcWpZTW1idU44Zkg4aWxTb3I3QXdNYjhBQmVnZE9pcHQzZHhMLTdrVW9ZYnk1bmVQQ21NY2JLZTVJUnNBN3VEdlBVYXpmeGpqMFlUcFJuR0tTeTVqYnQ4Zy1zcnN4dGlZS1pRUHV2cWw4VE1weU9MczdEMzVCQTFfSE1BZWFRODVocTh2TjhiaVU?oc=5",
+   "source": "Khaleej Times",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T16:22:49+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "54a8a6710432",
+   "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+   "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T16:18:59+00:00",
+   "tags": [
+    "regulation"
+   ],
+   "tickers": [],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "4e08ed6109cf",
+   "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
+   "link": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T16:18:00+00:00",
+   "tags": [
+    "regulation"
+   ],
+   "tickers": [],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "ae4ea39c097d",
+   "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+   "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+   "source": "Decrypt",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T16:17:19+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "decrypt",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "2a33983a31ab",
+   "title": "FAB shareholders approve $4.08bln rights issue",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY1R2TWpObjNPTWozWDdjQXNUbTFFaFl5d0FtWDNlal96S1E1a2R2X3daVlBWODZXVkJtRFQ2OUxVaW82Vm5UamlFSjJURFV5akNTdXBhallkZ3U0MTZza3JvdV9LRkY1cHpNbkt5cEtLOUxscnZRcEM3WEYzbkxQam9wWFloTWQ2WUpTUGU5bGE4Y2RUR00tYXloUGg?oc=5",
+   "source": "Zawya",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T16:15:00+00:00",
+   "tags": [
+    "uae_market",
+    "offer_delisting"
+   ],
+   "tickers": [
+    "FAB"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "897308fa5fdd",
+   "title": "UAE strongly condemns hostile Iranian attack targeting Qatar Gas Transport Company’s LNG tanker",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNVdZRWlYSjNNSFhISWZPNFBNQW91OG9BaDBldFA2eXAybFliSDZTY0I2V1dndUh2bVFkZVpfZEVoODRIT3FyTXM5eDVhTWJzYndMYlIwSGVpVmVibWdDZ196N3VKTnJURDJtQ1lkd3lhaHpkR2ZtcGNmdGJyWnhxT0dTcE8tS0xoeFNUVDZUNHh0eWFCeFd3aXlmUEJlYjVfUzRFeHl6TnhtdExybGZwNHBjdUNFVnRkaUQ2Rm44UGhiVWtpYy1LZThXbHRVeDhNOUFsMTZqYWU3OVpjMzFWYktaVkhDd9IB5gFBVV95cUxNNVdZRWlYSjNNSFhISWZPNFBNQW91OG9BaDBldFA2eXAybFliSDZTY0I2V1dndUh2bVFkZVpfZEVoODRIT3FyTXM5eDVhTWJzYndMYlIwSGVpVmVibWdDZ196N3VKTnJURDJtQ1lkd3lhaHpkR2ZtcGNmdGJyWnhxT0dTcE8tS0xoeFNUVDZUNHh0eWFCeFd3aXlmUEJlYjVfUzRFeHl6TnhtdExybGZwNHBjdUNFVnRkaUQ2Rm44UGhiVWtpYy1LZThXbHRVeDhNOUFsMTZqYWU3OVpjMzFWYktaVkhDdw?oc=5",
+   "source": "Emirates 24|7",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T16:08:00+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "cb717165a598",
+   "title": "UAE strongly condemns Iranian attack on Qatari LNG tanker Umm Salal",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlYyV09ZdkpuTGRGUHRTTXc1R3F6VEt2M1U5cWlBQUl3MVpYbWxCbWhtakp4bGRpOGxlTk9IaTZjTDNTTVhIUmdHaURZM0VINHY5OW1BNHJzMUZfal81bU1EcVBubnd1S1BfTi16QUJMMVlWZ1BfblpTaXBkcFRDcE9SVG1Fd0tnN1JYX3JPbFNSM3NFanZZVG9CNnhWY3BPZG54MWtiTW5BZ1M5N21SVmhweFpsd9IByAFBVV95cUxPRW83ek1WSjJaTkhYZThiazgtR1NnVU1HMWJGTERKdGFvYXB3bnNRVXoydEZQVTNfVXM5bnQyTXRsWm91Rkp0RzU5WEZpY3FOUFh2VUxTTWRqN3RreFQtTUowV3ctcFM5Zk1wcWNiQjRkUkhyRzluZldnODJWdHRUeG1oZFJkc295dHhZWTRrMUNZVGVWMUpjRjcyUHZmVTdGZHFtUEZSclN6T3IwckZnN1Bsd2ZDemhaeVhkY2g2M25xSEEzSkpaOA?oc=5",
+   "source": "Gulf News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T15:59:06+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "23df37f933ad",
+   "title": "UAE condemns Iranian attack on Qatari LNG tanker in Strait of Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU3E1NHlCQV9RRzVtVFE5bWFsWkl2MUJGRnZOSjhSV3lIZTFrdEExX3RoZzZHSDB0VXFjcFNmNkFoUWFROE5nRzFTZWJLV3daZkFuRlNGX3B2LUg2STRhMDVubUJQSlNia0lCQ1ZMb0NIOWRmOTJaZXNDTnNlZVNEQnBYenJVSEJIV2dwWW5B0gGWAUFVX3lxTE9Ga3ZYNWZFeVVWenpPenVJYzBuQlNNSjlnUFpHMWx1a2hYbk1WX3g1eWNpU214RFhyaDF6WmdrRzJuRDFMNzhvUG1sVkNVdWg1UTU2TW5LUHA2MVhybUNyZVJWSWR6Z2FpV1BVQjZXNDd6UmNZMkFaYktqQU1NMC1jeU5sNEs1WndlTTlVSWhuQ3dYS3VOQQ?oc=5",
+   "source": "Khaleej Times",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T15:57:00+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "f90b64a1cce3",
+   "title": "UAE strongly condemns hostile Iranian attack targeting Qatar Gas Transport Company’s LNG tanker",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSkNaN21JdFFWUXcxNzkxLVlpNDNFcm1vTElVNEV2aUpoTXZTTF92Qk8xQ0M4ZTNVS0ZUMWl0ZUFLSmVrbUU2U1AzU3l0T2pjOW9sdk5tdmp2MVlUOWRLQy1EcE9MdDQwWkhPZ2d3Uk1xVmkwVExCSnRKN1R6TmRsekV6N3ZIUHdQQXc?oc=5",
+   "source": "www.wam.ae",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T15:52:50+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "27483f66245c",
+   "title": "Alibaba Cloud wins contract for Emaar Properties AI transformation",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGJJY0lQY1Rqd29nTVFHdldVaENJR3dFOHpPM0lTM3JodWE3blhzQ0ZDTWRlQVI4MTVtUm1hbzl3MS1vNktfa21KbGs2UnNCMjhORXFmaVFhQkp5bFlFSHFXaXYyVC1OeWx4MlJYS3h1eFhMSTFyM18zSjJXUjhYYTBMdFBTUURpa05WbnpWZG8wSFh3YXBKcVhyYTUwa0tTeVZkdndmb21Jc05TZlE?oc=5",
+   "source": "Telecompaper",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T15:50:05+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "EMAAR"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "ccc5dcc69205",
+   "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+   "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T15:43:28+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "ef7004c9dcaa",
+   "title": "US-Iran war not over, experts say, as Hormuz attacks continue",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqM3NBNjVrM19ZeG5JNWFZX09aUlF1dGpjc1Y1OE1mWThWYUlYUXJPS3EyZnJFdXp5UVk5NHVMd3J3Y2tiY0FfWVM3QUJsdEVUelE3VmtvVE5hVW1kOWxUTXc1TVRFQUw5blE?oc=5",
+   "source": "The Jerusalem Post",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T15:42:22+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "27e96e5b7718",
+   "title": "UAE condemns Houthi attack on Saudi gas station",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRjNxLVB2YjVmNXh5a1JLdE9IdE1McVMxN3I5RnVVMnkxTUJzSXNNY1JxQ256S0ZoWEJjUG1zOUZkbWR5ZEhTclNoX0o0d1NXRlhPS1dva0RzaUdmM2VIaG12RUkzNUczdHFQSXJLa2lUTmFzRVRPYk9lMVdrN0NaR3V1d1VIeVlSaFo3SGFybDh1MU5jdGxlTURZSdIBrgFBVV95cUxObEtyT3NpN3o5MDR4S0VEQTdWQm14ZmZaSWZsOUxYX1FIblo4NGFaVzJTNVlXNzNFUW5rYlY0NDM2Xy1oTXFvbWpNR09DY19pcmozNUJTcUt0dEx0cVg0UlVzcWJwX0k4cGF2VlVoTmlJcUw4NlNNNXFhSUxFV3ZERDdCN3VSdjJQZGpOZUo1QXhnMDZJMjBkUjRXcW53eFJfbUJ2TlY0VFF4dmI0UGc?oc=5",
+   "source": "Gulf News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T15:32:15+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "e2a967d96597",
+   "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+   "link": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T15:29:27+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "abcb390907c7",
+   "title": "Abu Dhabi Regulator Questions Binance Cold Wallet Ratio After Record Hack Drained Hot Wallets",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTEY4b2VGNUZPUzR6ZHZROGphYV9CVFNNMEtvUHVib3Rid2hZS2tfQXlXRU85bnFjdXlTbXBiam94VmxmVklrRWZNQ1dWYWpKLXVBamJra2lncWdaWFYwbEVRNEpZc3ptci1SUDN0VnFrVlplbWRwTWZHRXR4bGUtclNOb1BrdHhsSFBlcDlZbkdmeE5YV2N2ZlRmQ0ZONnYtUF9iemdWVlFNS1ZnQ3h3X2F6TmVZaHJrSFI2WHhwZk9hTWF2OHFRa3RGSUJSSFhjNkFPTWNuWm8wM291dU9RRTFB?oc=5",
+   "source": "Tech Times",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T15:22:23+00:00",
+   "tags": [
+    "venue",
+    "regulation"
+   ],
+   "tickers": [],
+   "feed": "gnews_binance",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "a68ad55a2659",
+   "title": "Qatar Condemns Iranian LNG Tanker Attack in Strait of Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1VnU2ejlRcVMzT1RGX25uMnR2WTN0dkRPM1VWbldnS3Y4Q0dNQzZ2OFotMjFyUkhkVlk4RkJxMXR2cnp3Q0E2SnEtXzNSQ21BaTJDTXBNZ0FMc2M0a3lMNWQ0dnN0TWxSTmtPYURxcTI?oc=5",
+   "source": "Demokratis.co.id",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T15:15:06+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "a8c008f0101e",
+   "title": "Tanker attacks risk holding up oil trade shuttles in Gulf",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEMkdtdUdnUVBlZnplc243cWZTNGhCc0p6UWpMRktKY040X3JHLXgwQy1nU2JtdzZDQnF6RjRmZDIxSDhqRjFua29qNXJGMF9vaVBHd1AxdW5sR1hXRDB4S1NtN0Q4eVByUjg0?oc=5",
+   "source": "Transport Topics",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T15:04:13+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "db7a36438897",
+   "title": "Bybit CEO Ben Zhou opens up about the emotional toll of the $1.5B hack",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SLXNkVG1SRVJVSFZYLVNCR0ZUSEp4ZUY3eHh4UE51SFU3bGJTMkNabGVKaWd5NUtocG9KbDdIT1ZFUFF6UTlBZEZfNEtrLVlnVjNhYVFLMDAxMWQxbWRPMFRHc1d6WG5qM0huZENscjkyVDZD?oc=5",
+   "source": "Crypto Briefing",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T14:57:12+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_binance",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "a5bce7977cdd",
+   "title": "Celebrate Christmas with Twinqo: Unlock a 150% Bonus at a Crypto Casino Without KYC",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQ1AySEtDV2NrSnJ5TUl5Z2cwWHh5bkhaOE9ZbTJnbXVZSlNxbUtoS3VOd05JSFh6LUtoMlBKWGxIdDRMckJPWTFuOURlVEdjWERqaWxXQWctTEJjRmtBTXRtRTIxZ1JoQi0tWWU3TGZmNjh2cXlMVjlDZHpQanN4Z242dFBfRGZ5ZjVvMEJuNzVTWlJ3ODRZdGl0ZmR1b2hScHJuVzBZM2VhbEJ5RkdpMWthZWJFYVE2Rm00WHlkd3UzYzhGcW1xZWtXQW4wV3dlM0hTN0w3MnpuVnRueEtFemNYUlVvdU96TzhJ0gHwAUFVX3lxTFB1bmp3NXhsR3lQLTBMOVdreFBUWnItaVhWd0JLcFY3cldUaHVBYkU3NjBhOW9iZkFpY2p2MGpPaXdfLUlRMHRzYkZUNHVxVTNIc1JsZG5IMVR6OHFLZkhBM2NwMWkxUkRObnIyNnA3dm5taFhTVUhnTWNXQjQ4aHZJTE85bzBQeHBCdUxyV1NMaVZUOXZLZDVYdEhBVGN1djdzczZxS2JTQXlkMHNPanhFa01zTmZHUW5rbW9QbXNhZTNlTkxzcFJmMGdBbWZMOUl6Qy1fcTBwRVhKbXJnaFQ4ZnpCRVV6SWRyNlByX2hLUA?oc=5",
+   "source": "The Manila Times",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T14:48:22+00:00",
+   "tags": [
+    "regulation"
+   ],
+   "tickers": [],
+   "feed": "gnews_tether",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "16fa77879ac8",
+   "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
+   "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T14:43:16+00:00",
+   "tags": [
+    "stablecoin"
+   ],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "6bc840ea9b3f",
+   "title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
+   "link": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T14:31:14+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "7644a2eb90df",
+   "title": "Fab 40s residents craft holiday traffic strategy for cars, horses. ‘Takes a village’",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yYWVXcmM4aEVhbDF0UFlQMTZyRG9xd3U3RkJ3c0VkYTN0T2FSQm5XS3Bfd3Y1S1B3U1dRMG54aUVza3ZNVlo0VVhXMXJvZzB2bzR0SGktVnFUc25lZ3RlT3V2LWlHUdIBZkFVX3lxTE9kNXlob2VtTUlKVkEyT2xyT1FPT0RNYjZCb1dSQkdqY2FqbUpsay1LcGdvUGpPbmVxOFVGZGQtS1Ziak8tVHVhdHNFQ0JxZTZZbUN2NnhvZlhPd1lQU1Zpd0xnVFpyUQ?oc=5",
+   "source": "Sacramento Bee",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T14:30:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "6d80dcb6495e",
+   "title": "Tether plans investment in Ethena Labs to expand USDT and USAT adoption",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOFJ0SHFoemp6Z09rWmYyV1hPUnBjRFByVmlLSmFib0ZGZEkyalQzUERaSmZ0RElUTTJMWXk1WjhmWlFWRUkwdUtxVFNKd0I1Y0lPYzVIME1mWlVtMUJlTFlGelNFY1pDdWtuWGs4el9aUDJZN3ItX09zZlREbXdzOEx5MHJTRzEwbTRlRFlTTzBDRGJ1b2dN?oc=5",
+   "source": "Crypto.news",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T14:29:35+00:00",
+   "tags": [
+    "stablecoin"
+   ],
+   "tickers": [],
+   "feed": "gnews_tether",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "3769e5d26176",
+   "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
+   "link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T14:20:01+00:00",
+   "tags": [
+    "macro_event"
+   ],
+   "tickers": [],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "89c5a8de5a23",
+   "title": "Tether Targets DeFi Expansion With Planned Investment in Ethena Labs",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM2xlX0VsX0xTUktjdzNyWmZrOVQzV2ZJb05jZ3h1MDhMZk9tWV8zMnRuOHJXODEwSUFWVjNaa282a0dxMTBtY3NFMDluZmVQNVRxYUJ0aHYwQmN5NHltdG1wd1JXNUczTm9WazhueEdrck52bzdYRmRCdy0xSXc0YVZKczJZenEyQ0NBWmI2QmczbTFIWlhN?oc=5",
+   "source": "Blockonomi",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T14:14:14+00:00",
+   "tags": [
+    "stablecoin"
+   ],
+   "tickers": [],
+   "feed": "gnews_tether",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "162de49dde54",
+   "title": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVRqY09mRE90SU5sVFV4OTdwakVvUlA4dkIwRUtzaXlTTkZqX3pYaFVycjV1RFFMS2lXSUJTaVc1cloxV0daN05GaFo3QS1uWE1Mcm9KZG1OSlN2WUxTaHdrbUx2Vk9jNTYzbWNNQ3VSS3RJWXBZVTE1UTNxaVJOMzdtWDQ1YkxzOVJodVJkSlZPYzhvd2J0aGZURUdSdG1OVnQ5dDVUZlhjdWY5QW1TcTlvQWplZw?oc=5",
+   "source": "WSJ",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T14:05:00+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "a64e0062bf23",
+   "title": "AD Depository Joins Euroclear To Expand Abu Dhabi’s Access To Global Capital Markets - ADX",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZ3AxTUZYQTBrRjNTWW94OW00QWp6OHMtVnJvZUstWFAzWHFlR3k4Z1FIRUlqazRVSEZSMlZ4cGRCV3d5dGloSzFDbFMwMGdHLThnUl9BMU5TSXZjb1h4TGhJVGtYbVdkWkI3ck9BUFFnUEM4VzJRUzIxVUZldmdobXpWcU8xR1dHOFFhUUNMVkJzRzMyWFlCbVhoUkp3ZFhLaTRXa0QzQU9scVliQWRaZ3A3UTc0Ti1xYXdZWmJfZDhqN1RwRElZeXVSdWNla2ZtNkE1ZGtyTlN1cGxkbXg4ZjhrS1lRRVFZcG9CUUZrdw?oc=5",
+   "source": "TradingView",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T14:03:13+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "75ee1370b529",
+   "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+   "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
+   "source": "Decrypt",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T14:01:02+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "decrypt",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "325aa28f8242",
+   "title": "Tether plans investment in Ethena Labs to expand DeFi liquidity",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45bC1Qa2NoNnZ1bXE2LW9tTUxfaTZidGNud2ZvWTdHUWJMd0pkZ2hQWEZVOWotVVMtYWFSZW42cmQ4YXhjcDI0WjRKSWFwT0FKd2lLUA?oc=5",
+   "source": "Cryptonews.net",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T13:49:09+00:00",
+   "tags": [
+    "stablecoin"
+   ],
+   "tickers": [],
+   "feed": "gnews_tether",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "4a8931b71260",
+   "title": "Zcash poll sees near-unanimous support for quantum security measures",
+   "link": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T13:43:40+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "299560517a48",
+   "title": "A wallet moved 3,940 ETH in stolen funds betwee...",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWnZNeXJVaVV5U1B0aE5JMUxoR2tiSnlqbjR2LWdpOEQtSTUwaWRwbm5PSDB2Nk5ZN0JQdXhoVzN6RVAzbWpkOGYyUnpMblI5NURzYVBpUkpuZWZIRjlnYk5STV9PdlhOZFprcXBuZ1dzbDVPVW41N282WlJ2SlZ0Nl95c2lxajZhdDZB?oc=5",
+   "source": "Pluang",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T13:34:26+00:00",
+   "tags": [],
+   "tickers": [
+    "ETHUSDT"
+   ],
+   "feed": "gnews_binance",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "3858601dc21e",
+   "title": "Bluprynt opens Explorer registry to show what sits behind tokenized products",
+   "link": "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T13:31:02+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "09aad9f7e715",
+   "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T13:30:00+00:00",
+   "tags": [
+    "macro_event"
+   ],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "a08c50e9a923",
+   "title": "Wallet moves 3,940 ETH tied to Binance hack 2026",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9paUpDS0xwM0ZFYmlZMlZqR01YUkxTamp1aU55bFRKM25adXRmVzZtdGFTSDZqRzFaczlHUUduM1IzNHJsazZIN3pKV3VJTWRkRzhpVTd1WFkta3h4SncwNENVSGVidFhySktMdnYzSkVNWXBEUlE?oc=5",
+   "source": "Crypto Briefing",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T13:21:26+00:00",
+   "tags": [
+    "venue"
+   ],
+   "tickers": [
+    "ETHUSDT"
+   ],
+   "feed": "gnews_binance",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "8282061033a3",
+   "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
+   "source": "Decrypt",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T13:18:00+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "decrypt",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "c57225977764",
+   "title": "Block’s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs",
+   "link": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T13:12:08+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "f3cc9dae172e",
+   "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+   "link": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T13:10:21+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "518c7e799ee5",
+   "title": "Residents agree on holiday traffic plan in Sacramento’s Fab 40s neighborhood",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93b0E2am9fXzhmblo0RlV2bGxyWWprRFVZZWszY0MwdVM0amxFZzY4cXhjUENEN0t0ekE1empOWkZURjlHZS1ncnRZZjhMYWFfeXpxRWxPM2V4VGY5SkJDSlZSWk1UNUpabWFPcFBUcVlUZ3M?oc=5",
+   "source": "Abridged – PBS KVIE",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T13:01:26+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "2d9ce83c85a4",
+   "title": "Aldar Capital secures initial $400m for debut UAE real estate fund",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcXAtWTRIODJWOGFpeXFuWHFpWUtQNElqc3QwVVhRYUgwM3hpMkZZU1FHY0FTVndmRHpBcFAzVExUWDhsdS04QlRtQ25sOTYtNjR0eS13dXZaM0dfUG40UDc3WTE0SWIxbUlhMlNRb0NCbHRma044Wno2anlROC11Tmt2TE1ZV2JxNVZzYnU4aDJySjUzZFBXNWM0WFRXa3RfSS1xWnF1Z254b3RlXzNoT3J5VFM?oc=5",
+   "source": "IPE Real Assets",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T12:54:36+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "ALDAR"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "116e518d44d9",
+   "title": "Hong Kong-flagged oil tanker struck by unknown projectile off UAE, all 23 Indian crew safe",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSlo1TGFjTGt0NTNmRXJCN0JEMWZVbzNfdENob0ZsRS1FVU9xaEdRb1Zncm5rSmVQcVJuOWJ5VEFwOFVoRXl1a0ZqOTM2czlqODR1QlM2emV3bk5YUndET0REZUpCbGs5LWJBbGgyNkV3SEViWkFtYlBGOVhaQWhwcW9mMWtoRXFWdEV3QS1sTXRiQmh2OV9sRXFPeFZqM28xamFxZ0FpMkNXRE5tT0lpTmNiX3dFcVNqQmJmMnl0WThxQm9FYnZxUXB4Qk82TTQ2LWc?oc=5",
+   "source": "Deccan Herald",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T12:50:20+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "dc027bc9c1c0",
+   "title": "Oil tanker hits naval mine in Strait of Hormuz, IRGC claims",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUFvb2w1Qm1iYV8zZEVPSDQ2YXJGWUVxWW1iS042ME9WSEZHVmRVcTllTjQyLXUtc0NPaE54ZU85U0RiSnF0NkdVU0hKbjY2OVVyRTAwbUtKcDhkZEM5OFVJNFR3MjRDeENqc0V3N1dPOC1kRndrS3ViNTlka2prYzlCeEk1eFNqbzBacDd1ZmtTWExSdFE5NWdjY2stMzZBdzlZ?oc=5",
+   "source": "Quantum Commodity Intelligence",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T12:47:07+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "073196c94615",
+   "title": "ADX lists humanoid robotics ETF",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15WXNrZm9La2hUZFFiaGdJdk5YOHRkcUFLR0QwSWRGZk05R1BoVlpVX2p2UGIzc1JROXB3ZjlUN3RpY3ZXcjVoRTgtZC1SSU5TR01qRDdyQlZOOWt3QlRCUDFjVnluaVkyNmFGeXNPTXFDeFpJcXNDZA?oc=5",
+   "source": "www.wam.ae",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T12:34:43+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "e4f9aa669f9c",
+   "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+   "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T12:33:11+00:00",
+   "tags": [
+    "stablecoin"
+   ],
+   "tickers": [
+    "ETHUSDT"
+   ],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "383a021529b0",
+   "title": "Qatar condemns Iran’s attacks on gas carrier ‘Umm Slal’",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTFFCbHY4N2s5REZxaVlPN0RFYURFSllXQmJqZGdfNTBJQWdyYnlPbllGb2Znb0Y3TzN4bFRaWHk5ak5wRlJQa2REY2psUXBUTVZkZnB1WUlTQlZQTE1yMEs1M01IMkgxYzFfd1VpZ0dlQzhlOTh4Yk1Ia1FlUHEwRHc0OXdybnNBLU1oLVhwSENudVpmUjJjNzIzdG5DZ9IBowFBVV95cUxQeVlMbHpmUmZaQUZDRjlWejlLWEtzOF9adGNkZF9SYnFfcWEwY1huZ0NVWU5aTVMwS0NEUnBTQU9MdER2dDVndDYzTnRiSGRvSEIxMWJzWGpPc1JrTGRQU0Z6QVFKc3ZEMGVHV1ZucFRZUThySjNGeHNPOERUUnYyVmg0SFJEbjlnd05uNE45cndkRk1aWGNlSElkSng0UnBGVi0w?oc=5",
+   "source": "Al Jazeera",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T12:23:52+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "2e7b4e3ba6f4",
+   "title": "Aldar Capital Raises $400M for $1B UAE Real Estate Fund - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQmxFU2dldE1vUXZ6MUl5VFpDalJCcjl2cmJ6UDM0bDZrc2NmQVBOaFU2OTdXZ0x6ZUxKVV9MYjVyOUk1eEh2bzB5Y2dMX1g5SVNaTXdUN1J2ZzNUZ2VVNUNzaDNyeWFWTHh2QmE0THJfZWNnVEQ0TkZSTWt0QWVVcUZEYlZsSXZIY3M2Nk1laUJNM3lNaVBJNGloYjFuWm5DMDBEVDlDWHVFZHMxSGUwWmdEcXl0ZTlN?oc=5",
+   "source": "IndexBox",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T12:21:11+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "ALDAR"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "8661e05ebb9b",
+   "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+   "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T12:11:06+00:00",
+   "tags": [
+    "regulation"
+   ],
+   "tickers": [],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "e20626fdb045",
+   "title": "Aldar Capital launches $400 million real estate fund with initial asset buys",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNldHVlphdTZWTmpUbXBSTXJ5STdtQ0hhaUVpMkR6LU5pTXFhTnlPR1hWeWVlQk82Y3VKd3VPNHdKRmZQS3pBUTJPRGdQY0xQSDVpZy1rT0s3QnJvRlE2elYxajlkbUIzSmVXYkJadk1JdnFsNVhPWlF6dVBtbXV0TXA4WGFmaHRFLXdNUXJBODVMWDJRazlELWVKSmVSS3VKVEI3dktWU3hkZWVwanhJMWpaeUtta2JTSDFZ?oc=5",
+   "source": "Construction Week Online",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T12:07:56+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "ALDAR"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "6c0cce4ff140",
+   "title": "European gas surges after Hormuz mines and LNG tanker strike",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObTZ5T1hzV0w3YWE0TXRLcDA2OFRBdjZORnVFWVZUcERYUVZHS05pTldFcHpaS3JRcWIxSDhFRlBaUjM1YmNhNzYtZjVUYU5sSTBYOEVKWlBRTlYtbnZLaFFqX25WNlNMQnRSN0hUSWdfSjh5RHNtREM5WTltNFhZNFpIUTd5QWNnR2pvVUdBX0ZBMFJfeXNNV29faG1EZVpYajZiX014Zld2OThkam00TUNxZHBEVFE?oc=5",
+   "source": "Investing.com",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T12:03:46+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "d74107b92329",
+   "title": "Introducing Strategy Hub on Binance AI Pro",
+   "link": "https://www.binance.com/en/support/announcement/03177aaff93747d1ab3bcb61cfc45c13",
+   "source": "Binance",
+   "source_tier": "primary",
+   "published_utc": "2026-12-08T12:00:02+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "binance_announcements",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00",
+   "catalog": "Latest Binance News"
+  },
+  {
+   "id": "5cf75c7ec2d2",
+   "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+   "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+   "source": "Decrypt",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T11:59:29+00:00",
+   "tags": [
+    "regulation"
+   ],
+   "tickers": [],
+   "feed": "decrypt",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "97c46c763c68",
+   "title": "Four injured in Houthi drone attack on Saudi gas station; UAE condemns strike",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTEZFeVZmVm5od3M3TGc4VGJYMzEyOWQycnQxdTJkV3BuSFRQcVpLTVJTRmN3RTloaV9mRVNCaVc2Y0pjQzdUa2h2akNyWkg3a0VqNEdkMzBvSFlFbEhFTmpQaGlDLURVWmZkWWNHR3hLZDdGTldieFlranEwdG0xWm9wYWNYVmJla3lITXdUWVp3OXRKUEVCSm5mNjNZNEdNOTJQOG9xamkzUXBqT0ZORUhZSdIByAFBVV95cUxNNzBFVndQbndaRFZmblFCdGpYUkM4dXotME9lN1BTQkc4WGJLa08tdjZZWW9lTzI3RFdDZFJaQzl0TnB2aC1qbVdoN1hBc3NybUNHV2VZM2JPeGpsem5YR21yU1VKOVRzelIzTm1VV1dJa1NSb2l3cXYwSVdpX3pLM1UzTENqcEdsSjcxcS0wTFg3anJRMDBLNl9BSEpNTkxXbUJONjNIUGxSSXNMaFdzallZUW12ZUlaZk90bmwwZ3BRa0xGMld1aw?oc=5",
+   "source": "Gulf News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T11:55:08+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "33ddc43e7dc0",
+   "title": "Abu Dhabi Regulator Reviews Binance’s Governance and Wallet Security Following $6.3 Billion Hack",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVzhDemZSNkUxaWF3ZERNNzBBOWRwWW1LQy03ZTZsR2dKXzlQT1U0OGVyeEQxeklibGpXQmNzLWlKa29uQXo0RHYzMlZ5UFVUZDk0WUlLZmczY2tyTkU4QnFnQXRyTm5udFlmZG9vWVRpSHZIbnVDaWpnNThZZmpxdmdJUHJmN21MbmtUcE1BdW1tMWFPZTczNHlCX2FkMjgwaS1LX1dFWXFnV1h1V2NoMEpQNjNoR3NQdUpMMw?oc=5",
+   "source": "FinanceFeeds",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T11:30:36+00:00",
+   "tags": [
+    "venue",
+    "regulation"
+   ],
+   "tickers": [],
+   "feed": "gnews_binance",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "167421274160",
+   "title": "FAB Commits $100M To Alterra Opportunity Fund To Scale Global Climate Investment",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNd2JUU08tMGFxYmxvbDZDUlFQZHdxS2ZLSTVGNzU5VjJ5MEQwcnhmSE16V1Zzc2k1RVZ0Z195dVZsRS1jRDFDLUJrSjRZcTNqcXFHYWRHUVdzRGh0em1palRTblBGcDlhWkRVclFVUWRyd05nNFZFNTk5ZFBjaEpQSGZ5THdXMVhRdzFKWmZBdHlyTkFfaHRwOURwTEVHQ1VTT2RKZ1N2Vk1XMDB4S3VreDlOTFF6V1FvVEd2VUl6S1l6VGQxLVY1R0hOX2cydjBTWkQtNDUwUkQ1Rll1emN0OGY2cw?oc=5",
+   "source": "Forbes Middle East",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T11:23:05+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "688a65ffe518",
+   "title": "Fifth TSMC semiconductor fab begins construction in Arizona",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aVHpWYXBqMVdEeC1zbVY4NWh1XzVpZTRDd2JKZzZ0SWN2dXNLWTM1eXZRSGRXS3p3NzFJNFllcXl5ODRpazlXbjdINExZQ09NR3c2Y1VXQzJHQzFMblhTZWJhNkFiaXg3eUF2Qy02N2JIS3plMm9NZUQ0aw?oc=5",
+   "source": "Digital Watch Observatory",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T11:16:02+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "c3325d89368c",
+   "title": "LNG tanker catches fire following attack in Strait of Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV1NUaExBM3VoX2FBWldjdElwak9aUU15bHBBZ2VkNzFaZlRWSXZEclU2bGFRLUh6ZEdKbmRTUUZGRnpPVnlhVnNIQUN0M2JUMUNpSjEzQWFtOEo2ckhELTBiYjI4WGR6NFFPRTdld2JxS0loVVVKV0hFQnREcEtRQm5BZHREQjhFY2R1Sw?oc=5",
+   "source": "safety4sea",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T11:03:37+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "e59b90965d3b",
+   "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+   "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T11:00:47+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "1564a933d167",
+   "title": "Binance Alpha Trading Competition: Trade Billions Network (BILL) and Share $200K Worth of Rewards (2026-12-08)",
+   "link": "https://www.binance.com/en/support/announcement/f15413555fda493e897364e5082fabb7",
+   "source": "Binance",
+   "source_tier": "primary",
+   "published_utc": "2026-12-08T11:00:02+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "binance_announcements",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00",
+   "catalog": "Latest Activities"
+  },
+  {
+   "id": "a94546751209",
+   "title": "Binance to Delist GLMR, GNS, HEI and MOVR Across Trading and Investment Services",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbm5vRmJsTjZ3M3ZCc3RuQ09MOUc5QjNjTHR2R20zenJoN1k1RTdEYm1VUU5EWWdtWUU2ODVPLXZJVUlNWEpxSE5UcjROUkYydGZsZFlBZWlvV3NyTmlLcEpXRXUtMGYzR1dGcWxmcDNPUi1BLVdJT1g3NGJrSnpQYVRRcw?oc=5",
+   "source": "Hokanews",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T10:59:00+00:00",
+   "tags": [
+    "offer_delisting"
+   ],
+   "tickers": [],
+   "feed": "gnews_binance",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "0f10d730bb91",
+   "title": "Gulf tankers under attack from Iran: Is the war entering a dangerous new phase?",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcjJxM0p0T0hyRGU3NHVDSjgtLTdMc2VjelI4elpwMTA4NmdfV2dqSnZfS05GR3VIeXF6dnZrcmRsZHFUNUpmdjhBa1FkcW1mek5ZdVNvRFI4eE9TeTdNbjdZeHV5WnBZaEpDMnUzT2M1cnVVS2x0dmhiVUcwYWpKQTNEbERVQVR1ZVNrckFXZDRQTWdONHRIMGU2bWd0eTVNMmkwRmh3ekw1NlU3b0U2LThB0gHHAUFVX3lxTE5DNXRIcXp2MGl1STR4c0FwbUYxYnBRZG93bVJ6VmZxaWJkUVhFdUNNaTFUam94Z2hEbTI1S05JbmNqVExfd1pHU3BTb2QxbUlaVElLSzNGeGxxUzdtQm1UR3g5ZDJBOWtjcHlEUERzSEF1TzRUdEJVTTdIX19Cdl9wYzBlZ3BoWUI4eWwxWDE5VG9jVWs0R3JFZXVQRFk2OXBGQnNKd0dERmJTdFA1Q081bWtzSk1fbXMzMHBPbEs5Y3R6VWNCMkE?oc=5",
+   "source": "Gulf News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T10:56:45+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "abbc28a732ae",
+   "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
+   "source": "Decrypt",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T10:52:16+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "decrypt",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "0bc24e2a5fd2",
+   "title": "Nakilat LNG carrier struck in Gulf attack, owner reveals",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR09KZFY5U1NWUWxwM3VjMVF5QmlmOUFQTUplWGt0bFNQQ2lqQkRKS2NMb0NpMHl4YThCbm9veEVJWFNDWVhsTEJNdGVEYjliWlEzYTV4RmZpblAyVGhwOTVBcDlzZGFZNXBieDI2N2lFM2pEQTB0YXRwNUpuYmhZRmZ0VFd4c0trVktrTF9WYW5Pb1FOaS1xbkE3c3hsdW1pb25ncg?oc=5",
+   "source": "TradeWinds News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T10:43:54+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "7bfb4f01c9a9",
+   "title": "Abu Dhabi Regulator Reviews Binance Governance Following Major Cryptocurrency Hack",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLVBkUzVVNnV6c3ZiS3NKQlg1ODhjajlpeWllQXo1Ym1PYURGcTlSNFZicHRNQUE1NVh2MEIzazJ6dXpGTXEtbVJwT1ROT0prdm9DZ1E4aVlWZm9xVFhLcHBwT01FcnVldGZyb3NuTjNvSHRuMGJ3OEJrOU93dHdBTEVBUU44QWt4SUhZR0hoWDNLS2oxZWg00gGWAUFVX3lxTE1YNmswT3N1YUpzNHdWNWl4VXJoU2VQYXJrbE93QXRsY3pfbjdPM09ib01GMUdUMlhmNlBGcHlZYXI5VmUwak51RjVrZVNVTHlPZm1kVzMybUJndlFmUGo1WG56bU1PMUYtc1RaTU1ENE5mM25JQUliQ2pLaDBKNjlRRTg1amdVQVVBTzdDaXdtZzAwNVZqdw?oc=5",
+   "source": "Modern Ghana",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T10:36:00+00:00",
+   "tags": [
+    "venue",
+    "regulation"
+   ],
+   "tickers": [],
+   "feed": "gnews_binance",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "ca03e48a6277",
+   "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
+   "link": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T10:31:57+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "eb62f5e91250",
+   "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+   "link": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T10:31:52+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "6ffbe1d13a39",
+   "title": "Shafaq News..Qatar condemns LNG tanker attack, Iran reports mine blasts",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObWI1Z2xaQXI2azU0NnBUT2hGYzZwdVdlekVJQTdNMjhDNzZSLXR3NFR3SktZTEpRdDU1cy1iU3JHQ3dmWl9BUnR0a3VmOE9zSFV3THgxbmgxbXNISF9MUnFjWmdGampwRWdld29mVDVCZ1FXcHVpQmNhSUs1cU1hOU00Vmd6MTlBU3NmdFlhNVlCZm5WeFE?oc=5",
+   "source": "شفق نيوز",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T10:20:23+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "e73901e7ec50",
+   "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+   "link": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+   "source": "Decrypt",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T10:12:57+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "decrypt",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "f7b1591a8976",
+   "title": "Mubadala and Aldar plan $16.3bn Al Maryah Island expansion",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRnd6cE1VRDBNa3MxRVRUcXFBcWREd2VlWUJ3VS1BODZib2poUVJyYWZLTjNkSnIzSmpITGRfMXhBckxVN2YyaUQtcFpBZGJnMG1DeDZ5cE5vTzlBMENIQjdheFJPYXNPVjRKemdCZTlVQlF2WC11NDJRSHVpNWZhZ3o3RWZvcG1YS2hMdnJSVzJmX3RmMHVQb3FyYTYtY1IxOTFOMVlJX2ZESGtLY2RBN21kQQ?oc=5",
+   "source": "https://www.facilitiesmanagement-now.com/",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T10:11:30+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "ALDAR"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "05cf21aab84e",
+   "title": "Emaar signs Alibaba Cloud deal to speed AI and cloud overhaul",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUnJBUWFNLTBhVW5pSk9mLUZJcWw1ajFVVlV6TktDRkwtMUJnOWhUUE40UmdqVTNCVzBodWFGNTdPNzFxMGtWeXJuZ2FyYl9BQlZ2R1FKSlREM2h4aVAzT2lMOWFXQ05KdTN5SEZnbUtrWk9ULU5ETkhnc0NLNmZLTHpTZElvcTI1RjliMFNZNXZVaEQ5WmhkSWRCbjRCeTNhRmJoRTBHbXUwTTVOYWxrb09hNXdnVTJR?oc=5",
+   "source": "https://www.facilitiesmanagement-now.com/",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T10:11:30+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "EMAAR"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "e117de6ebbad",
+   "title": "Aldar Capital Secures $400M In Commitments For Its $1B Real Estate Fund",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWWg1bnZyd2cyaGRqaFVBWndiN016RE13YmQwLUExZDU4OEhCbF9SdldGbmRaMEpXVlVnd2drejkzRFZUZENBRV9kYnlxQ1dBUk51SlBwRnhPVUlnU1o4V0VpWnJmRVZpR0NBa2pVQlhtRExqN3pua196dXowWlROSVFITTlqaVNydmtKYjVoX2VOc3R4LWI0OEI4dGV5V2t2OGwtbGM4YWlmLU1JTXBlbFNFYzhLdEIyNmpB?oc=5",
+   "source": "Forbes Middle East",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T10:11:28+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "ALDAR"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "8ad17eb36cea",
+   "title": "Aldar Capital secures $400m commitments for inaugural real estate fund",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSk9JN0Z5OUVfUlE3VTJtUnp2OGFTUjhVYU5maXZRM0pjRGIyczhQN2tjdV9ydVZWc1NmY0FuVURqMUFNNlJUR3ZlN2djazFXaUtCcnI1bFRvbVp6YzZRU084UGdKaTY3dFVHVk85WnlIeTRQaFBsZ2xoSGxVX2cxNEIyTlZXeWNRaUdIWHBoR2NpWjNGUVVqM2ZvWkRpOWxVazhrN2dzeFJEb2xaM0RKRERWTWhtc0E2Nl93RlhfWGZfZGdMMHV6SFV2dw?oc=5",
+   "source": "The National",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T10:10:21+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "ALDAR"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "6e7f8af880de",
+   "title": "Early Warning Hack Detection With the Arkham API: Binance Exchange Case Study",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3FLeWhueXhaSkZsRmtnNk9HSnBYOWZ6d1MydjFSNzB0d1dWYWVLY1J6WTgwcVJHZXhKSUVsUy1XY3Q1RzN6VXZwbFBVd3NCbDJidUp4Sm41cDd2dWdjZUduYTNTeEFFeFhFOXluYW1veEdRaTdsbmxZeEFqUnI0V0d4SlM4MlVJSHpFS0ZFanBmbndLXzUwbg?oc=5",
+   "source": "Arkham",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T10:06:56+00:00",
+   "tags": [
+    "venue"
+   ],
+   "tickers": [],
+   "feed": "gnews_binance",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "77e889e00695",
+   "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T10:03:06+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "f665c18f9951",
+   "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
+   "link": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T09:48:52+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "c946adced57d",
+   "title": "Abu Dhabi reviews Binance controls after US$6.3bn hack",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRDRCYmNyRHZtdU9xMldkblFUTExBTGlsTUdLTmMtTy01UUpFYm5fRlJycWNLcGU0NjNmOGYtd00yMXhkQTFkbmU2Zzlzb1NPWW1JRnU2bng1b1czb2JMWjFGQlRWTGtVcnBuZW9DUkprek0yQ3pWTUV5d2V6Ni1vcGhHUGlfQQ?oc=5",
+   "source": "NewsGhana",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T09:45:00+00:00",
+   "tags": [
+    "venue"
+   ],
+   "tickers": [],
+   "feed": "gnews_binance",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "30face39bf94",
+   "title": "Aldar Capital Unveils $400M In Commitments For Real Estate Fund",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSHp5cHEwWVRKTUxIdm1QVVpPUU1VdkpqTnhRbWFLM2prb2pJamo5XzBKcGFieHU1NTRTeHVfS19Id0wxeG9rRHQ3RE5uSGNPVk9SazRuLTB4cENPSE5EeWEweG15dEJMTUJnandDX3Brbk1wcmIyWE5qVFRzUmFqeng3RXk0b3ZfRE9jd0cxemlhR1Q5d1BQdV9vZFYtcTU0blh6d1hhcm9SUXVvZ2FCeGtJd2pFaGdUN2QzRG1JMWE?oc=5",
+   "source": "Forbes Middle East",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T09:42:26+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "ALDAR"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "d7e1c81b10be",
+   "title": "LNG Carrier Catches Fire After Being Struck by Projectile in the Strait of Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM25TSm1qT0VyV3cwR3oxOEF0RkI5Nlk1NXY5dEJISTJoazdhNkR0ZXhYMWhKNldESm5hNUNHTnM0ZjFFWk1nYnRrWDBJaUtIM0JTQWMyUVljMmdZeG9lWVRDVWw4Y0Qyb1F6MmpqbUhNRDBSNF9Za3IydThmNFUxZDRldXJuUlR2c09GZ3dMYnN0QVh3TUI4dlo5NXNBbFV3Ry13N0NLZEdmMHFqSEFqLWdjRU9PWGdMTVRrTHBqN2xTdnI1VURF?oc=5",
+   "source": "Data Portuaria",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T09:35:44+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "feeac178321d",
+   "title": "Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09",
+   "link": "https://www.binance.com/en/support/announcement/f06c83e4cb8c49b49920120335584004",
+   "source": "Binance",
+   "source_tier": "primary",
+   "published_utc": "2026-12-08T09:30:05+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "binance_announcements",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00",
+   "catalog": "New Cryptocurrency Listing"
+  },
+  {
+   "id": "c702e7b0af07",
+   "title": "High school basketball Fab 15. Pike and Fishers on top, plenty of shuffling after",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc1FkbzVLLWxZZW5SbXFsQXdpN0NqVmNuemhqcjFTR1RNZnRTbjRWbW91TFNqWHhnVnppTERUWENocGNUUEF1ZHpRUFlRbUVQTjFfQ1VnT2EzdVBQNW1PX0Rsbm9ybl9EaXkxTlphTnh0eEVWMUpyWjdscVZqbzc2SGpsQnpaZVFzMTNGU013cXhQMVVhQ1gwRzdWS0VmVU5HMVRyWllSMWtHXzhiSXI3eURqX094eU03eGNVMHlKRXdsS0lvcDVRXzJlbGdVRjlzREExa0ZDUmEtYnRH?oc=5",
+   "source": "IndyStar",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T09:27:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "97b8f588fda6",
+   "title": "LNG Carrier Attacked with Missile or Drone in the Strait of Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEpSM3FtWldJcHc5VzYwcklJbUYwQTRJZ3otbjZqMk45dzZjMm4wZHRXZmNncEhEREtHbmowN3hPTlBzaFA4VTNGWTBwazVITGxGeWE3OVY0WXR1eDBGY0t5MTQ3WnJrMERKNHdPdzNkNVozLWx3Q2lZWHZZOGtvNU1NeFZtekZEN2lBVnI5YWZ5NFIxVkVIbnFUZDluUks0cWgzemlUZ0hTd0VyZXRRY1FuNA?oc=5",
+   "source": "Data Portuaria",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T09:25:20+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "a834ada2d21c",
+   "title": "Middle East war: 9 things UAE residents need to know today, December 8",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQkFVRjZoS05JQV9pTEdfeWhzaXNKRTRVal9MTnU5TVIwWFlBcmVfRmJjNXJ0bzJzU2x5eUtJMVU2SUIweUlMOFB6WURNYy1LQ3ZZem5OajFUYUhHQlR6MUQ2Zng4djB5aFZaSWRDUXhadzZKQzVmR29ObG11S3JXeFUxRE4tVUw4WkpwWTBiclRQZExscngyRlpQZ2VGSHQ0ZFdrMko0UzB2QU5RSDUtdEl30gHEAUFVX3lxTE5nckZPTE9xU0JWazhESEo2SnZSTFpLSmZLNXUtMThqT2ZFRm5sQTlyZ1JtNjZMYmItSGtpcWZfSUhPSEZEZUFNcGhweWtqTEQzMkpLT3VfZ1NmVHZKaS1XVGw4ZXBwZWR3WlRnc284QjlvWnJDZHBqU2FJVzhFd2RReUFya1BNTWJacnZiVFItTHdEU3R4Rnh6VEtyQXNrb3FseWx0T3VabHdnTlZLbXZfZ09xOG01VzBmYWJJVEtieDg5QUE?oc=5",
+   "source": "Gulf News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T09:20:37+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "3feccc5533ba",
+   "title": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTVkS0RPSHd3RE81OHJXX1MzTVp5ZTZhZWVoZUQtU2xZR1ZwV3c1Z1lIS0pEZXpTeTJZc2ZzMjFoWWV6Yy03NnZsTk5DMnFRTXJIRUJST1d4T0Q0bEdZS2VfTldlaHEyUVhHOGxiMFlUYWQtWjFGTUpRUVVGV3lxZVJJeTBJVzY1TGtoVjZXVzdPdFlDT0p4aWhRRUpobHIwME5XRmx5OWx6Y0N0TXpZT0V4SdIBuAFBVV95cUxNT0hlOVZTZDV2NkZSTnZIOWJtTjhiOVE0M29rUEx3YUFyOGIzWkxPcHgzc2dlVDB0VWFUSFFiSHlyekdwNC02TkUyeGVobGtLZndMVGlNSXRtYU9ub2pwVGc2YTlWSG9QNmtoendQNmNvNnlnZWJUNm1ZZGxndGU5MlJLcWdIdkRUeG1RM2xoMW9SazBJb2U4Mk5lbWJvbjNtZXdmaEhSRUNzSTZjcVNXbXpsQTZvLUNF?oc=5",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T09:15:00+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "5c9083c20f6d",
+   "title": "Qatar calls attack on LNG carrier Umm Slal a ‘dangerous escalation’",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZnBBSUozSlQ1aE0xYy1idm9TblE3ZEV0YU9FYzlFeUdzQVEwREZPMHdFSXRYOExqb09VYzhJTVR2OGRxWVlhMkx5VzBzczIwdHVOQ2VrVmdpQ0gwSHp6UXFxaS02WGdoVjlLWE5RZFJ2VmZvTE9YNFl3MDVPcnhpV195Ymg1QXQ5R1ctVDAzbjczcHRTLTlWN1dnVjJhajlZN1k5dUoxbGhFUDJubWc?oc=5",
+   "source": "Seatrade Maritime News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T09:13:32+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "0589be5f522d",
+   "title": "UAE faced up to 250,000 cyberattacks a day targeting Abu Dhabi F1",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV1o4MVFfeEsxOVhiMjZncHo0RXY1a2xndVVTbkNkQ1JGZ3lzbWd4VFFzYmZjNTdtMWJ0UU9MSjZRbGtVSHI0Y2NTU09nRG9nenBnX29jYm55SlVGdkRUOE5jX0k0S2pkSDE1S2xaNjRnLTE5elMyS0VYUFJ3aTY4VF9RZTdUSkN0S3VfZ1VtWlMxcmY4YTB5TmZOWXpmMFNxSWpOdVI5QVgzTXlvNzJ6Q9IBwAFBVV95cUxNVDJuZGhaMlB3NDBIWnZUQnZ1d1VLZHZGQ1BJM2YzZjFHNEZqZEJMb3hnN1lXWGRDeExmUmYxNVVRSnFBY3VQTDhYN3hILXJvOTVnR0JXVkRiMk5WY3NmcW5nT3hHT2dwZnRfSjZjY2pJSlNkLVBhUHJjMFh4RkljTlNWOE5LaXcwVGlKSTNxelpOSGFacHpaT0wwS3VCZlg1NV9LUEJHVExROThia0diVmE5UXBDM3V0VGRQVjRya0M?oc=5",
+   "source": "Gulf News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T09:09:05+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "a943b6bc6c9f",
+   "title": "Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09",
+   "link": "https://www.binance.com/en/support/announcement/153f84a0fadc4700aa48f1725ad164f9",
+   "source": "Binance",
+   "source_tier": "primary",
+   "published_utc": "2026-12-08T09:00:03+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "binance_announcements",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00",
+   "catalog": "New Cryptocurrency Listing"
+  },
+  {
+   "id": "f30e89b9d67c",
+   "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+   "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T08:31:57+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "20355e17f86e",
+   "title": "Xinde Daily Brief | LNG Carrier Hit in Hormuz; Boxship Orderbook Reaches 50% of Fleet; Saudi PIF Launches $13.2bn Ports Platform",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LYkpMdVNrRnB2LXJjYjBYcnNsOWZJZFZJQ3hPNmVXeS1oTFIwYWptU2x0azBnSDMxU01Ya2tnTFJqdlB6NDhDTzd0VnNUdUNhNWotOTZYcUxQTmRSNWptYVhHU2syWXM?oc=5",
+   "source": "Xinde Marine News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T08:23:46+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "9208c9be1850",
+   "title": "Altérra Says FAB Commits $100M To Altérra Opportunity Fund To Scale Global Climate Investment",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY051dGI2OFNudFpJRUZ1R2owTHE4NFhxSGtIU0FuOWRxRzBtM1BiZDNHV3lTdnFrUDJNU3VuOF9aWGJCemdqYzJOeFdMMU43aHl5cjNRUUplZkJmcU9KV0NJMTBsZEh6OGpib2R2LXhPOFJNeE5HYjd0QlUzazF1dDA1clo1MW9YeEZJM3h2UmdTUXRWTGhYVm5jUjdXOVluN21PcEpUeU5NYzB6YVdjOVpESjhSY3E4ZE5iaTJuR3d1NWpkLWhjWnE2WXJpX1JYbUZMWEdtUjVvSlcyTXp2d1RBZjl2STZLR3dhaFJuM05IZ2hr?oc=5",
+   "source": "TradingView",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T08:22:30+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "4051a7f61bba",
+   "title": "DBS launches tokenized physical gold from as little as 1 gram",
+   "link": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+   "source": "The Block",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T08:15:56+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "theblock",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "a668b9f5328b",
+   "title": "ADX lists Humanoid Robotics ETF, expanding access to the physical-AI supply chain",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN0h6dnZxQ1pGMjU3VmcxQ3J4Q2ZpeWtJWXlEUGk5THdzTXdzaGh2NUlKT3UzcW5iX2NBSjlSTDZFZnpNNFMwOWRnbDV4Nnh2bGtXb2lGTWl3RjRBYThqU195cmJQdDBhc2VmNjNkaDlJT2RlSnNQbG9tbDFuWG92X2VNcDFaVWtPeDlseTRYS1BhZmhBaWhoMjBSUFRPNGRhSkVLUERsWHlpUVpPUG05cGE5ZXQzTng4WDUyRmJIQXA3VDN0Vm95UXQ1WTdVMTk3NVc5Z3Y5NVV0QQ?oc=5",
+   "source": "Zawya",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T08:15:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "e75f2ae59725",
+   "title": "UAE Regulator Reviews Binance’s Governance and Outsourcing After October Hack",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM09kN205NDBMeVJjcF9qLUJHdHliV184VXFObnpiNWxHbm1PVTRXdVNBWGtUMU43VUVkcjlzelBWTHNFRTVfelFlWXl0REN5aWNrQW9OeGR0cF9tNWxScUFBNlFjMU54LXlCUHRfMGJBWU53Zm81MmRMWXl4RktMU2gtZHI5M2s3WlZwemltQU1ubWpmRVlNMEhndXltT0lwZFdXczZSbU9NVWZqaUlqOG9EanPSAboBQVVfeXFMUHd5eG1mTHk4VUJIMTcwWGp3dG1mVjRJSTQ5czFPSFBFcjR6d3QtTGxvbmpGM1dJcHNLWEVTWlYtMUg4cFRITXB0TU1hOFZaRG1Pa1Jxc2Z3NmkwZVdUdmhPNzUxVlc4TS1TdXdXTWZJQVVTeGpJX1RkWTJMYm1CTWRXSDVGWG9Fc2ttOTcyd0tzZXRkWWhZZHRGSWRzdmV5T3IxdkpzSHZJLTYxVjZXaTV0UlQzdDdsd3Zn?oc=5",
+   "source": "Investors King",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T08:05:45+00:00",
+   "tags": [
+    "venue",
+    "regulation"
+   ],
+   "tickers": [],
+   "feed": "gnews_binance",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "b16368614c11",
+   "title": "Binance Margin and Loans Delisting of GLMR and PORTO Postponed to 2026-12-14",
+   "link": "https://www.binance.com/en/support/announcement/94d1122c75c741aca623fb9aebf68c72",
+   "source": "Binance",
+   "source_tier": "primary",
+   "published_utc": "2026-12-08T08:00:01+00:00",
+   "tags": [
+    "offer_delisting"
+   ],
+   "tickers": [],
+   "feed": "binance_announcements",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00",
+   "catalog": "Delisting"
+  },
+  {
+   "id": "d31f741a74c4",
+   "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83TVlKT0t6Z2M4OXNjY1BRemN5X0NkbFBQV0p6ZWxOZTgzclg3VjFxdmh2RklkNG9fNEJ5R2w1RWliTEpFRlFibVRoRHVBY2swRmJveDdleE5IcWJkRUk3emhXLVRjbDNhcWxOLUZZNNIBdEFVX3lxTE9rMlBpQWF6UjdvT1lySDNrRE9YbF9TaS01MWEzUkpaRVpNWW1uaWVMUmlQY1Z2U1d5TFhrZWNocGpycVo0ckJKRVpjaTdla0dEUWRLRlBWUlpxSUJPWFVNWERYYV9ZNjdZU2x6U0xUVVRrR0c2?oc=5",
+   "source": "CNBC",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T07:53:49+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "90cd6924aedb",
+   "title": "LNG tanker catches fire after strike in Strait of Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcVppWnFjeFN0dkhFV1BLd1RzMHFRcllpY28ydERnRHBnUDYtVk5zVGFfeTlJc1NTYmNiR25qUlVJN015YThWVGNqMWtqRUhnN1F2SjMwYzZmUnRQYjZyT0cwNGJ4eUt4dlFudmk0QUtFcEtmeVdodE1lMjhWME9aQXhXVmtBVTQwN1lUNmhYalJXbnNwbVE?oc=5",
+   "source": "PRESS Insider",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T07:50:00+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "8a8cc93a1dfe",
+   "title": "Why a Taiwan chip-fab battery recycler is expanding into lithium",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM2tVYkFXSjVvSlBJb1A2RUVwb2R4WVVrQTJ6b2hpVDBHZXgtV3cwdS1lN3VvZktlNEh4R0JXVmxyZ3hDU19pcHRZSWM1OWt0MUk1QXNYV1N1c2U5OWVxbE1TUEZXODBNZ2FLdnlzTEctUXNOdlQzbnlxZXQ5WWNIZDRlMXEzYld0LTNXZWpjWXo?oc=5",
+   "source": "digitimes",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T07:45:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "7209b4e3257d",
+   "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+   "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-08T07:43:49+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "6d11a22e1883",
+   "title": "Sacramento's Fab 40s neighborhood plans volunteer traffic team as holiday crowds grow",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWEpqZ19tNTFUNWp0bEN0WTJhZDFZRzNGMmhQd0VGa0Rxby1tLWw1czQwNUVtemxKZGN1cWhuNU1zcUpHckFGNl9aS3VfT0JzR1Yyd1RuZ3BJb0M0X0FBMDJVcXV0WGVKa0FDTTR2MF9WOG95MUpRZ05SR2xZWFVFTnA5V01Pd2dOZnIyakNGNHNnNDRhT2VWVGdaOFd6MDUtWTB4eWZIUm13M2ZmenBPY2xMM0tsREhUbFF3Zy1iVTNHOGc?oc=5",
+   "source": "CBS News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T07:39:06+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "687fee6bf477",
+   "title": "LNG Tanker Fire: 2 Hormuz Ships Hit",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02YkxCUmQ4bXYxTnVfT2FIV0l5WkRNYWJUMlZVNXpaSm1YSzRHT3dZOV8xbWFIT1VjQlNRUnVza2RabVNPT0trcmNuNXJHZnk2emxtWGZ4NTRFUHQyajQ4clF6VGttRllIUkwwTGpDeFA1eUs3OEt6Z3JZZw?oc=5",
+   "source": "Oil & Gas Middle East",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T07:37:03+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "eb5d7f7e34c0",
+   "title": "Sacramento's Fab 40's neighbors try a new approach to reduce holiday traffic problem",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQazJNd3UwU1BfblNnXzJNbVotLVhyVlhRX3FTcUJvUV8tdUhWVUlQeWJweWhMdjl3clNaNGFqQkdwZmlFUjhkdHh2ZFUweGxwdnVfTlRuX2Z0SUdjYjV2Z05PblRiR01KQW0xTGZTTE9UZndWNWRYWHI3am9lVEVzSi1jM1BfZGJHOER2VnlFc2g2aEtWemtkaWY1eF9qaFR5WUpmdXVXOWdzdlE2U0hLdHlKZ3BkZDFXT2pYTkhZTzY2OGFxbWdBLWhnWmR3eDNDWk1NQ0RwYlU3WWRxdzBoNjkycndvZ0E2emJtZVJiWnJtNFhsNEpHQW5UakZDVkpIcUJsUQ?oc=5",
+   "source": "ABC10",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T07:34:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "71df552e86db",
+   "title": "Sacramento's Fab 40's neighbors try a new approach to reduce holiday traffic problem",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNTRkZE1YOGhrekRrYVFWbHlGbkRvSVRVbDFwNGYzV3V2ZDBhRXdfakZqejRMZnAxVzR6NXZzMXFsdy1PTzV0b3RDTzF3RlBnRUQ5SWFVRlBzbnVyTU5TZjdYWWRoQ2FDdS1hLUVTb3NfNXRNU1ZEbEVtLTVsU2Fkb0d4TkIxU3E2YUNn?oc=5",
+   "source": "Yahoo",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T07:34:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "eda368d4d3ca",
+   "title": "Sacramento's Fab 40's turn to a voluntary traffic loop as holiday crowds grow",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV0hUdDZ6Z0RTZGxKMDRlYnp4TWNTNTFQaFRSNXltcElISnc1RFF3N1NpTHZsZlNGNHBPZ1FYbDVBNjk5VUs3aEZ6SkZxcEVUTzVrUmgzM2NkOVVjeXdMY0lkbFZRLTZiOTN6ZzRrNnZxZHRDNUs2Z3pyRUx4MnNrN3VCRGpwTDBRd0dONVZmbmJzSWdlZ2ZWa3JJMkZuWjA?oc=5",
+   "source": "ABC10",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T07:33:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "2b4472ec71fc",
+   "title": "Oil supertankers bound for Fujairah U-turn after recent attacks",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQamVnVzMyTmJrTmFJUW1Bc2k4T243ekhwUFhmQ3hzUzRYNlY5eVZsZ0Y3ZFA0VUk2aDdWTnRvMnNTYklzTXVuZEk1RWROU3lHQ2w1RWlRbFhwc0NoSmpOSFVtRElJcURqNGZKaTN3R2J0UEpTQUsyY1Y1YTlrU005c2tqV2ZFbW1STVFhRWhabWMwZHJUQ1BNbTdSd0VMc1FYaEZpWmEyNjQ?oc=5",
+   "source": "The Edge Singapore",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T07:26:58+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
   {
    "id": "03745605f20f",
    "title": "Abu Dhabi FSRA Binance Review: Wallet Controls Under Scrutiny",
@@ -30,6 +2538,34 @@
    "first_seen_utc": "2026-12-08T07:24:44+00:00"
   },
   {
+   "id": "d954a6f73b17",
+   "title": "ADX Says Units Of Boreas Vettafi Humanoid Robots UCITS ETF Will Be Listed On ADX On Dec 08",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPN1p0OXotYzZfWUsta3c5TG1IekdqQzFRbzNTUlp1UGxRM2NlOHFZdEx0UWtsYlBRTEVOOG01cENCYWUwQUMwRjhQZnh4ZTAxOHowYkNVVmxSNDNtbmhQd2FkTDJiS0QwYVlCaWlLTmpVLVJYa0piRDZQN1JWTDM4MEhFNE00UDZvMzNwd2hJQ2Q1QTVRbm0zTGVDNDQtZlVtcEFHZUlsZ0JLSlk1T0xHZks4a2Y1R1dPTS1URVlJVFlYdV9nT1FjWHprY0lIZVlhanNiY0NvMG1JM0hCaWhmanlsVjZYVVA5Y0M1QnItMTI3UQ?oc=5",
+   "source": "TradingView",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T07:02:00+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "068b75adda81",
+   "title": "Qatari LNG tanker caught fire in Strait of Hormuz after attack",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWJpRXBIal9qT1ptbzlQOWhMWWhENFM4SjB6RzR3cThBWS1sdlJ0TDVTSVNNRk44anpLSEFEdGZ1cjR5blJWemFpRlFMcExablFhdEY1djdGS2J3Uk1DMUFPTmNTbUR6a2tBOTZ2eU5sS1NrakdwX0c5VHJSdndlZlJSNXpEaE04M1ZpdHZJU0M5djRWNU04Yk9kc05GdFdMc2t1c21n?oc=5",
+   "source": "Moneyweb",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T07:00:16+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
    "id": "6d1e6fae167a",
    "title": "Binance Will Support the Fusionist (ACE) BEP20 Contract Swap",
    "link": "https://www.binance.com/en/support/announcement/25cb0c060ed04bd5b535b8c747116a06",
@@ -55,6 +2591,22 @@
    "tickers": [],
    "feed": "gnews_gulf",
    "first_seen_utc": "2026-12-08T07:09:03+00:00"
+  },
+  {
+   "id": "e3d4caaa0970",
+   "title": "Aldar Properties, Mubadala Capital JV Forms Real Estate Fund",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFU5NGZ5ZWFLc3NqTUtDb2ZlY1NlbmhJdGlGTlB5WTg3LWdMc1E4QUhLczR5R3RpNWlXTnYxODVwUGVLSU5VSVI2X0tzdW5YaDAwN0FZWmM1UlJ3OUpCQzdYXzNFWENjLXhMaXptVll0YWRGNFZGb3VNaWxZLXc2M0plZW1NeFlWdGh5RW1sQkY5SktuWEJaTmxscXlOWkpFZnM1dTh4MHhVcEswOGVqUFBB?oc=5",
+   "source": "www.marketscreener.com",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T06:42:21+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "ALDAR"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
   },
   {
    "id": "8f898c862778",
@@ -129,6 +2681,18 @@
    "first_seen_utc": "2026-12-08T07:09:03+00:00"
   },
   {
+   "id": "edf7776d00e9",
+   "title": "East Sacramento neighbors weigh holiday traffic plan in the Fab 40s",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWGRHa0psU2YxRlczUVd5YVMzanVEMEVqZXpnbmFyU1BhZl8xOHA4cUo3R0d0WHF5UTkyZFp2dXdqajlDVWszTFJRVjRDX1k5N1pQWTNRR0Z1U0hOODJjNk43RHM2WFBhZFlFcGRhZTFlNS1BRFh5UVZNMlN5eERseTNqbG14LUZjVE1jLVltQXE3Zw?oc=5",
+   "source": "Yahoo",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T06:12:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
    "id": "8369a31c00a9",
    "title": "Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-12-09)",
    "link": "https://www.binance.com/en/support/announcement/09f67956f86949e886ab5f0d56c70050",
@@ -154,6 +2718,36 @@
    ],
    "feed": "cointelegraph",
    "first_seen_utc": "2026-12-08T07:09:03+00:00"
+  },
+  {
+   "id": "847854f8d4bf",
+   "title": "Aldar Capital Announces Inaugural Real Estate Fund With $400 Mln In Agreed Anchor Commitments",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORDFmX3dlMlJCaDlKUGZxVEE4RnB3YkE1bmtMT3FiNkxSMGpxSFlJTGFEVmltM1JYOVVOS1M1Q21FSXZKcGJUYy1sd2xla0VOVnl5THI4MUo0dTJBUGhQNmJFM2gzMjdNTUxLaXNrb3pYcl9vaV9IVUZ3enBxWXNtcXBtU1NGanl6b2cxbmxGdzM5NXRkTDhhYUxTclRUQ0tiSTMxRUVqVkFlVlBUbzNfc3JpOVk0VjR6UnV5ZjNXWWNabzZnc05jWGxpdm9kQUt3djIyRko2Ymg1V0hJRWY5NV8yUHVtSlB4Q0RZQVBJX091X2No?oc=5",
+   "source": "TradingView",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T05:50:00+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "ALDAR"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
+   "id": "62c6cba5e7e6",
+   "title": "Iran-Linked Attacks Hit Five Tankers Off UAE, Injuring Six Crew Members",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM3lRSU9QNzlhRUJoS1EzaUhxdFJxYkpfRmdaeGg3ei1vcEhGT3hsSHhORUZlVzFpaGtJTzdzLWpnM2JVUEhvekQwX2toQlNBcFdqNjAyc0VtSzNrYWUzTnNmbkdDUjBJZ0E0NDFTTUFyTGh6Qko1OGRnd2dvSklVVU54bmt6TWhfYXVwd1YwQktUVUdNdjBQNlVUeTAxWjk0amc?oc=5",
+   "source": "Ships & Ports",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T05:44:18+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
   },
   {
    "id": "d50ae7e54394",
@@ -198,6 +2792,22 @@
    ],
    "feed": "gnews_uae",
    "first_seen_utc": "2026-12-08T07:09:03+00:00"
+  },
+  {
+   "id": "07d8b71b48c5",
+   "title": "Mubadala, Aldar to launch Dhs60b Al Maryah Island expansion in ’27 | Gulf Today - newspaper",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbVNFSlExN3ZvbFZXeTU3dEs3Z1lPMmF2dVRGV1dCTkFnbnR1VFEyUThzYUROUTdsOW1UbV9fbFVFOGtjWnN5S3JrTnNYSlBzLVliY1llXzE5dXM5djRRVDZxUVVWUE00cVd1clVQNkFSWFhxamNIZHpvUnIwbk10eEwtM25wbHhPX1RIeXpYUnRNUDZnZDl0Mk85czJXNWZBc1NXQm5ZVU5Nd0RUbzBaWXRrZXl3dEk4?oc=5",
+   "source": "Magzter",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T05:14:03+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "ALDAR"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
   },
   {
    "id": "0e3d0b15df40",
@@ -370,6 +2980,20 @@
    "tickers": [],
    "feed": "gnews_binance",
    "first_seen_utc": "2026-12-08T07:09:03+00:00"
+  },
+  {
+   "id": "1520f06fecfa",
+   "title": "The UAE condemns the Houthi attack on Riyadh, Saudi Arabia",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xY2plX3FVOU43c2VMU3I2R09JUnRlRjc5UjBJUVNOcC1GVUtEeGRucFVTQzFiWm9sN1JqYlkxUDEycUhBY0FMOTlVaWZHdVVldWc?oc=5",
+   "source": "Yemen Online",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-08T03:07:37+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
   },
   {
    "id": "b46bd4c36534",
@@ -903,6 +3527,20 @@
    ],
    "feed": "cointelegraph",
    "first_seen_utc": "2026-12-08T07:09:03+00:00"
+  },
+  {
+   "id": "a395e713a0e4",
+   "title": "India-flagged oil tanker targeted in projectile attack near UAE's Fujairah, all 33 crew members safe",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMzVpTm5hS2p6cFo0em84WGUwYzdKeTk0azYteXVaYVVremVVOU1NVUFkNVF4RXh0TnZlOFM3dmlDSFhPRjNZNVkyMmc3LTVrYXVTeW5VQ2pOTWRFSHZLLUlYaXFGZ2xGNkRvZzBEU3NhZFlTblkyWnVBUjBYRVB5SDJzdkp3dzJhVEFZdE5sRV90djk5WkppN2pSdXRBbk5XR3YxcTlCMmZGcXM1NUZtRTduMi0tT3BpRHUwSjZwcnhiem5mMEw4aS0zMVlRb1pkZlJMNHl1S1dBRFJOSHBJeW51aXlWVGRQT3Vkb2tNUWVPLUZvTUpkMEN30gH_AUFVX3lxTE5zQk1RbWNHTmY3NHRJNWRrNDlvZzRRRlRiMXpVZEluWmFqUFlXcGM0MFN5eENNU01lTGFkVGZYT0docThlZFlTdEJrOHFvQjBidXJ2MTR5clhCTmFSOFZHOWNJTDhtcWxhdFk0LVgyd25PVW1JLXQ5S0FoY29vZ1ktNFVMUE8tbHFiYkdVeXYyeEZ3c2E2TXV3Q0hVNVJvd3lwSXlQbHQ3UVJsZ01oQWgydUNhN0s0U1NtNnBieEdZbmdpdnpSMFVqX2JlckNuY3Q3cExsZTRZQjBzd1Jabl95WDctRGFncDAwY0pzR1Z6eXhjaFE0MGppdGlzSGZPMA?oc=5",
+   "source": "The Times of India",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-07T19:56:00+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
   },
   {
    "id": "30d442291412",
@@ -1585,6 +4223,18 @@
    "first_seen_utc": "2026-12-08T07:09:03+00:00"
   },
   {
+   "id": "3b3e1adf308d",
+   "title": "Solidigm Cancel Plans for US$45 Billion NAND Fab in New York",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZDJEN24ySVpuYzMzd2QzaTIwQUx3NlJYcm1pSTA1c2I2WDhzQXBILXgxOHFFYm43aW5wUmVJLXZJei1NM3Rkd2QwRlljaG5wZzZsa0xaMERObkVDVWpDcmw4TlMtNW5Kcm9tVGRfdU1TaHlTTUFFdTRtNzVBVUhYcU9HVWk0YWNFaTduQUVVNnhOQkRuYjRqUmtQdlFFLWpmX25HZ9IBpAFBVV95cUxQZDJEN24ySVpuYzMzd2QzaTIwQUx3NlJYcm1pSTA1c2I2WDhzQXBILXgxOHFFYm43aW5wUmVJLXZJei1NM3Rkd2QwRlljaG5wZzZsa0xaMERObkVDVWpDcmw4TlMtNW5Kcm9tVGRfdU1TaHlTTUFFdTRtNzVBVUhYcU9HVWk0YWNFaTduQUVVNnhOQkRuYjRqUmtQdlFFLWpmX25HZw?oc=5",
+   "source": "TechPowerUp",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-07T15:49:37+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
    "id": "3f84bc7614df",
    "title": "Russia destroyed an underground school in Komyshuvakha with a FAB-3000 aerial bomb – expert analysis",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbkpQLU5rZXFfVEJuU2ZSU21KNDFPRWcxWUlqWUVTZkc1XzlJUXZYTk9vN01ZR01iM3lUTl9KbkFWU2h6OFh0T1RjMHlzSHl4LXM0ZnhqZzhxS2U1MjM0SWxOdmhTMzVDWHBQZlFKc2dkZWpwZWp1ZWU2X3ZtUkhJVnFFaWV1NnNUM1F3YWNpTDlQYWFJTlNNdEFiN0hoelBHcmtvLU5yRnJzakVaOWw1MjBqTnM0Vm0xM25OblY3djdVSjE0YlVXdENVUV_SAdIBQVVfeXFMUFZLNFFZWER3MHZ5am9DdVFlZEN1Q0F6dnNaNEdfLUM4bnlkQW9VMlI4V1dybUQ5Zy1yME1JdFVpNGRxNW1BOGZOSk43eHFwT2RYM0VZNDZRVnM3WnZtQ0hpcTROY2pobVh4cTNXa0g3RXBxdGVMQWo2LXJYRl9Tc19qbWsyX3Q1anFoV043dkxubl9idjVJckFidGVlT0Z0RnJyLWFNN0FRNzNaNHRvOHp2Qk10MFVTdlU3TnlDYVp0eVNhX2tySi1PYzJGa2xvc0V3?oc=5",
@@ -1784,6 +4434,23 @@
    "first_seen_utc": "2026-12-08T07:09:03+00:00"
   },
   {
+   "id": "d63b60229194",
+   "title": "FAB Shareholders Approve Increase In Issued Share Capital By Way Of Rights Issue",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUW01czlwNnJiWk10MTVKRXExbVdfbXhrOHJwQVIzeUpDY3c3dzU1Q3RaU3YzRVNrYkotd2Q3MUR3MWNCOHpTNDduQ2hvT3A1dmRoQzdQMnBwdVI0UDJoMkRXakJMN1ZLYVlfSm81Q291dGdPTm9wRlRBdzlMTnd3TlBpZkFNc002OHNYdks4aGlubGl5cmxGVWxOYWFBM3gxLU1KM1JtVHhobm1WYWtuVEhudmNaeWR3a1ZKNGgyOE16NTBIRXNVY1RTeEhTQ2dvVHdEV0NqcWl6LU9UVzlKTTdSZGc?oc=5",
+   "source": "TradingView",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-07T14:15:25+00:00",
+   "tags": [
+    "uae_market",
+    "offer_delisting"
+   ],
+   "tickers": [
+    "FAB"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
    "id": "762c14652c8e",
    "title": "Oil prices climb after tanker attacks off UAE coast renew supply concerns",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NbGJPQk16Q0dOOVRKclRVaG1FOW1nRHdSN0J4cDJXVHc2Tzl5Z1U5ZUFhMlVkMDhaY183ZkhCdGZiOHVmMkE3V0VJeDNCVjhVOXVHOWJxRUtwQm5tY1MxS1RVV3Z3ZzZILW5lVHkyNy1yZw?oc=5",
@@ -1941,6 +4608,20 @@
    ],
    "feed": "cointelegraph",
    "first_seen_utc": "2026-12-08T07:09:03+00:00"
+  },
+  {
+   "id": "51dce13aa8e9",
+   "title": "Tether's Reserve Cushion May Have Shrunk by Two-Thirds",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUQ1S1JUSzZQYUpoenE3R1psY1RFOUZ3Uk1oejlYZmg4dVJlUExlV2Z6TjNmMk1zQ3dQemxFdEl4VnU1dlhvLTFYYzNCTjZrcmRBaUotcDZBbzFHcGhXcHN1ODRJLXF5Nm1La01aX2dzdjhQNTRjc1ltZjB5aHVpOTN6TVUtRzBGZHBwQUZRZzNyak9u?oc=5",
+   "source": "Blockhead",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-07T13:08:35+00:00",
+   "tags": [
+    "stablecoin"
+   ],
+   "tickers": [],
+   "feed": "gnews_tether",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
   },
   {
    "id": "38601e36efa7",
@@ -2102,6 +4783,20 @@
    "first_seen_utc": "2026-12-08T07:09:03+00:00"
   },
   {
+   "id": "01ca262b5623",
+   "title": "Oil Prices Climb After Tanker Attacks Near Hormuz Strait",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xZ0ttT2R0LWFUZjZYeFZoS0hIVWZDbmlpVFc5N1hMWnZlRThLZU5jWGxIaDB3NWVzTVpwSWpkRmExQzBRbFNRSVMzYzV2aHgzdUlkcWhfVTF6NVF4T05RNTJmWGpFSXJ6ZGFJ?oc=5",
+   "source": "Limapagi",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-07T12:14:09+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
    "id": "17b2d2ca8c7d",
    "title": "Mubadala and Aldar to Commence AED 60+ Billion Mixed-Use Expansion of Al Maryah Island in 2027",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONHZiaS1YTWQ3MnhrOGN6NFZvbXExX1F5Z2l1R0hSVXg2ZUFYclZQM2xIU2RDbzZSS25zWDFOLVRQczhMNjRyR3d0T1hQUFllZk9BVTlWWVVUMnZuemRpSUdpVmU4NWhETV9ndnJxS0c5MWhsOHZ3SXZPM3RPOHdfU25KNEVHb2cwdU83T1RRQU56bjgzN2RQXy1tWFJNTkJsNWh2Vk5wUTZxRWJJUXRrZVRTeV9CWVNIdzVDdVJTUXNaMmgz?oc=5",
@@ -2116,6 +4811,20 @@
    ],
    "feed": "gnews_uae",
    "first_seen_utc": "2026-12-08T07:09:03+00:00"
+  },
+  {
+   "id": "567772485b3e",
+   "title": "Frozen Assets in USDT: Number of Wallet Freezes Surges",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcWxWSXJsWkdpVVlvdUlyeFBYWlJmQVdaVzhsS0h2T2c1RUxxNkRUaGF6azJDOUVsN0VEdHZja0RpOTd5M0ZBRVZqQ1V6UkxxUHcxVXdWWDA0d1JRRHh5YzZMZUxtN050RU0waFh5NmdWUTNlU0JySndmWnZEdHhvU0JIa1ZwenlLS3BJc1VhT2drUQ?oc=5",
+   "source": "CoinSpot.io",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-07T12:07:04+00:00",
+   "tags": [
+    "stablecoin"
+   ],
+   "tickers": [],
+   "feed": "gnews_tether",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
   },
   {
    "id": "5e4ec66278ff",
@@ -2160,6 +4869,20 @@
    "tickers": [],
    "feed": "gnews_gulf",
    "first_seen_utc": "2026-12-08T07:09:03+00:00"
+  },
+  {
+   "id": "3fcf5f2919e5",
+   "title": "Indian Tanker With 33 Seafarers On Board Hit By Unknown Projectile At UAE's Fujairah Anchorage",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONnNCZ2YxbTZocUttTDNTc0pLQnFBWmVOTGlVaVI1NmgxQ1F3YS1POEd0MXFDMXJFcUhobllNUV81d3J3OHZfRHIyaWQ3NENJYmR3TTZMdThhUTV3NDhmeFZWSnBnaE1WRkd3WWRSZXIwQXg1Rk9yTXZBT0ZGMC05VV85bXNJRDBOVjBXMg?oc=5",
+   "source": "Marine Insight",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-07T11:41:10+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
   },
   {
    "id": "1d8e5c22eab8",
@@ -2319,6 +5042,20 @@
    "first_seen_utc": "2026-12-08T07:09:03+00:00"
   },
   {
+   "id": "a7fa100c90c2",
+   "title": "Bitcoin Community Divided on Freezing Satoshi’s BTC Wallet Over Quantum Threats",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOExMWU1KLUJPOVRBdVhYMnYyVmpZV0toMkE3c2V5a1FmaWQxN0YtbkJPempUejl0OV9vVWd5c1JxQ2x0bDJJdjh3V2xCWmF5Z1dHMVZlQXZWQ0pRdFFQNXFvNU9MSzdkVHNabzlMNzFYdFdZd3l3N2w0d2dabzlzZDQ2aUlNdnJYSHZIY1JCYWpyNzdyRmg0bERrV1I5N29MYVV4Unlub2dQR3ZONDV1bmt3a25HOEpa?oc=5",
+   "source": "The Crypto Times",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-07T11:15:54+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "gnews_tether",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
    "id": "3bfe69032df0",
    "title": "Mubadala, Aldar to start Abu Dhabi finance center expansion",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcFUwcVlYZmJ1U0hGemRWVkMxck9kemhBNFdVM3A5QVNudTc5VEwzX2NURWtJZlA3bkhkOEs1ZnJtOHh0czdNTThvN2I4bFR3cTBKRnVjckRPem1PcjdxcVpIRS1SVVBaZXd5UHRHWk1KX2tjVlZzS1gxdEtfbG5xdTJDYURSdEpiMG13QzVtM0poOVBTZnpwdw?oc=5",
@@ -2359,6 +5096,22 @@
    "tickers": [],
    "feed": "gnews_uae",
    "first_seen_utc": "2026-12-08T07:09:03+00:00"
+  },
+  {
+   "id": "a26fa9601f2d",
+   "title": "Mubadala, Aldar To Begin $16.3B Al Maryah Island Expansion In 2027",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFdCeHRRQlRHcVpGcHlWcF9GWDhZNXg0eVJmUTVla2Fid2F3R0w2OFJ5UHg1WUxWMUd1dTFhX00xSFBnSC1ZM1Izbkw4VTRqOUNwLVE4OWZRakpUR09HRGpRVHlvSFMyRGRvVGlkMzV4VmxXRGdjZEF5cVZianp2a1czLS12ck1rTmZHdThFOVNoNDNIUGE3cU5CdVgyYUc2YTM2TEdqV1g1OUtHT0NlNnZiakRJbk51VHc?oc=5",
+   "source": "Forbes Middle East",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-07T11:01:42+00:00",
+   "tags": [
+    "uae_market"
+   ],
+   "tickers": [
+    "ALDAR"
+   ],
+   "feed": "gnews_uae",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
   },
   {
    "id": "3f48bda38846",
@@ -2645,6 +5398,20 @@
    "first_seen_utc": "2026-12-08T07:09:03+00:00"
   },
   {
+   "id": "0bbe7f584672",
+   "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV1gzWTE3Q3FUSlgwTEpfaW9LLU9GeHRFSlpIOWNaYzVrSnZzbGFkZVJJR29nN0U4b054TFJzal84SlloVWF5TGtyNldnYTUtckg1ZmxOTjRZNzFlQzhQQTRmam9QZWVQamxKLWRyTE5PbHlSTlZnSzhoMGZvSVlBVGl5QVMtODhQOGROM1pyNA?oc=5",
+   "source": "gCaptain",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-07T09:08:40+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
    "id": "489fbb8da3d5",
    "title": "Ledger VP says Bybit got serious about security after its hack",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85R3F3czJmUjBOZVYyQkNOaHNWeEoyQ3liVE1GMTc2ZkhFQkIzV2FiX21yVDJKY0NKVmM4TWJBb2M1S2lMTXQzRzJ6d0ZqQkJIRm1jbXZRd2lndGlUSE5OSmpqakRiZUhDajdvMmE2elM5c2hZ?oc=5",
@@ -2721,6 +5488,20 @@
    "first_seen_utc": "2026-12-07T09:25:47+00:00"
   },
   {
+   "id": "6ae1ec2ae646",
+   "title": "Dubai and Middle East flight disruption: the latest airline route suspensions following more attacks on Riyadh",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQalV5U3M4dVNMRW1PcTcwVVpSR0NnejZacllOenBYZUdHT0ZIX2hjcU9CSlVLSGQzTkUzMjVlZlppQWhzOWdhNUxCci1tQ29RdlQ5QkNTM3UzMXprYkk5RkJwVW0zRkRKVEYySUh4OXQ2cEZTaHUzcTgwNld6WjM3NWhYMlRCUGhOMVVYaEs3YkJyMGZMdjFPTFM4WmhueXQ3cEZSdnVQcy1YbEptSE9vdzRmeHM3NDhCMXFCN19XNmZYc2VmTG5wNkFKZ1hHX2lhTVBmd016bTIzTlg3c1E?oc=5",
+   "source": "Condé Nast Traveller Middle East",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-07T08:44:01+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
+  },
+  {
    "id": "d5336c891cd2",
    "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
    "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2776,6 +5557,20 @@
    "tickers": [],
    "feed": "gnews_gulf",
    "first_seen_utc": "2026-12-08T07:09:03+00:00"
+  },
+  {
+   "id": "6dffb801e356",
+   "title": "BigTime｜USDT Safety Cushion Shrinks to About $2.6 Billion: After Bitcoin's Sharp Drop and Gold's Rebound, How Much Vola…",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTTFDSlN3QWQ3WWNZZDJwbWwwa0E1ZHFXcXhOY05TbWYwSHk2TGtoY0QwUkhPSWxpNFRQSTQ1ejViUnV6cG0wWmRtMVY1bXpIeGZrWWNuNTBUS1Y3ODJ4NmtVT2V0VHpReGpMNThNcF9tb1JyYWFNNEZGSllsaTk5VXVGTTl3clBCMU1LVmRHRHhVQU4zOGpFZ1hudm95bTQ?oc=5",
+   "source": "深潮TechFlow",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-07T08:29:17+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "gnews_tether",
+   "first_seen_utc": "2026-12-09T07:09:07+00:00"
   },
   {
    "id": "914d39814d43",
@@ -7664,71 +10459,6 @@
    "feed": "binance_announcements",
    "first_seen_utc": "2026-12-07T09:25:47+00:00",
    "catalog": "Latest Binance News"
-  },
-  {
-   "id": "7042ff7803dd",
-   "title": "Binance Will List Monad (MON) with Seed Tag Applied",
-   "link": "https://www.binance.com/en/support/announcement/05eeda9d94484204b67d2fb8dd7ebd38",
-   "source": "Binance",
-   "source_tier": "primary",
-   "published_utc": "2026-12-02T06:52:55+00:00",
-   "tags": [],
-   "tickers": [],
-   "feed": "binance_announcements",
-   "first_seen_utc": "2026-12-07T09:25:47+00:00",
-   "catalog": "New Cryptocurrency Listing"
-  },
-  {
-   "id": "19907aefda32",
-   "title": "Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-02)",
-   "link": "https://www.binance.com/en/support/announcement/9b89d42e3f954eb9a42adb205becdae9",
-   "source": "Binance",
-   "source_tier": "primary",
-   "published_utc": "2026-12-02T04:00:02+00:00",
-   "tags": [],
-   "tickers": [],
-   "feed": "binance_announcements",
-   "first_seen_utc": "2026-12-07T09:25:47+00:00",
-   "catalog": "Latest Binance News"
-  },
-  {
-   "id": "ff122be6d1a3",
-   "title": "Important Updates on Funding Rate Calculation of TradFi Perpetual Contracts During Off-Hours Trading Period (2026-12-03)",
-   "link": "https://www.binance.com/en/support/announcement/bdd7d1dc164844eeabcda225b709a9d1",
-   "source": "Binance",
-   "source_tier": "primary",
-   "published_utc": "2026-12-01T13:31:13+00:00",
-   "tags": [],
-   "tickers": [],
-   "feed": "binance_announcements",
-   "first_seen_utc": "2026-12-07T09:25:47+00:00",
-   "catalog": "Latest Binance News"
-  },
-  {
-   "id": "7dad9eb114fa",
-   "title": "Introducing the Redesigned Tokenized Stocks Page on Binance Wallet Website",
-   "link": "https://www.binance.com/en/support/announcement/33e196efa0214de0a0e3274eae0f6567",
-   "source": "Binance",
-   "source_tier": "primary",
-   "published_utc": "2026-12-01T11:00:17+00:00",
-   "tags": [],
-   "tickers": [],
-   "feed": "binance_announcements",
-   "first_seen_utc": "2026-12-07T09:25:47+00:00",
-   "catalog": "Latest Binance News"
-  },
-  {
-   "id": "8b1f987574ab",
-   "title": "Update on the Collateral Ratio Under Cross Margin and Portfolio Margin (2026-12-04)",
-   "link": "https://www.binance.com/en/support/announcement/8942ca923eba46439382bc389f9d3667",
-   "source": "Binance",
-   "source_tier": "primary",
-   "published_utc": "2026-12-01T09:00:10+00:00",
-   "tags": [],
-   "tickers": [],
-   "feed": "binance_announcements",
-   "first_seen_utc": "2026-12-07T09:25:47+00:00",
-   "catalog": "Latest Binance News"
   }
  ],
  "feeds": {
@@ -7744,22 +10474,22 @@
   },
   "theblock": {
    "ok": true,
-   "count": 19,
+   "count": 20,
    "error": null
   },
   "decrypt": {
    "ok": true,
-   "count": 36,
+   "count": 37,
    "error": null
   },
   "gnews_binance": {
    "ok": true,
-   "count": 34,
+   "count": 32,
    "error": null
   },
   "gnews_tether": {
    "ok": true,
-   "count": 8,
+   "count": 12,
    "error": null
   },
   "gnews_uae": {
@@ -7769,7 +10499,7 @@
   },
   "gnews_gulf": {
    "ok": true,
-   "count": 88,
+   "count": 100,
    "error": null
   }
  }
