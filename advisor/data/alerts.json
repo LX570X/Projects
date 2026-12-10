@@ -1,11 +1,11 @@
 {
- "generated_at_utc": "2026-12-10T07:20:02+00:00",
+ "generated_at_utc": "2026-12-10T07:23:12+00:00",
  "alerts": [
   {
    "ticker": "BINANCE",
    "severity": "info",
    "type": "venue_health",
-   "msg": "BINANCE venue warning: 2 venue headlines from 2 sources in 6h."
+   "msg": "BINANCE venue checks back to normal (was warn)."
   }
  ]
 }
