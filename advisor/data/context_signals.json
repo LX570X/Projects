@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_utc": "2026-12-09T07:19:24Z",
+ "generated_at_utc": "2026-12-10T07:17:45Z",
  "items": [
   {
    "id": "ctx-2026-12-07-fab-rights",
@@ -108,27 +108,6 @@
    "mechanism": "Attacks on tankers at UAE east-coast anchorages (Dec 4-6) and on a Qatari LNG carrier (Dec 7, which the UAE blamed on Iran) keep a risk premium on energy, logistics and aviation names and on market mood; no strike on UAE land since May - not a buy gate."
   },
   {
-   "id": "ctx-2026-12-08-fomc-hike",
-   "scope": "market",
-   "targets": [
-    "*"
-   ],
-   "type": "scheduled_event",
-   "direction": 0,
-   "magnitude": 1,
-   "confidence": 0.5,
-   "verified": true,
-   "source_tier": "secondary",
-   "sources": [
-    "https://www.frenzycap.com/fedwatch/2026-12-09",
-    "https://kalshi.com/economics/fed-rate-odds"
-   ],
-   "observed_at": "2026-12-09T07:00:00Z",
-   "expires_at": "2026-12-11T00:00:00Z",
-   "half_life_days": 2,
-   "mechanism": "A 25bp hike to 4.00-4.25% is ~95% priced; the market move comes from the 2027 dots and Warsh's January signal (Jan hike ~65-70% priced) - more than one more hike is hawkish, fewer is a relief, so the risk is two-sided."
-  },
-  {
    "id": "ctx-2026-12-07-ai-ecc-findings",
    "scope": "class",
    "targets": [
@@ -165,10 +144,10 @@
     "https://forkast.news/tethers-q3-reserve-buffer-rises-to-7-95b-bdo-assurance-covers-september-30-only/",
     "https://cointelegraph.com/news/tethers-excess-reserves-nearly-double-to-8b-as-q3-profit-hits-15b"
    ],
-   "observed_at": "2026-12-08T07:00:00Z",
-   "expires_at": "2026-12-20T00:00:00Z",
+   "observed_at": "2026-12-10T07:00:00Z",
+   "expires_at": "2026-12-22T00:00:00Z",
    "half_life_days": 5,
-   "mechanism": "Outside estimates (not a Tether disclosure) say Tether's excess-reserve cushion fell from $7.95B (Sep 30 attestation) to ~$2-3B as its BTC and gold holdings fell; no depeg and redemptions are being paid - a tail risk for USDT balances, not an event."
+   "mechanism": "Outside estimates put Tether's excess-reserve cushion at ~$2-3B (from $7.95B at Sep 30) as its BTC and gold fell; Tether reportedly says 'just over $6B' and fully backed (date unverified). No depeg; higher US rates raise its interest income - a tail risk for USDT balances, not an event."
   },
   {
    "id": "ctx-2026-12-09-cpi",
@@ -189,7 +168,7 @@
    "observed_at": "2026-12-09T07:00:00Z",
    "expires_at": "2026-12-11T00:00:00Z",
    "half_life_days": 1,
-   "mechanism": "November CPI Thu 13:30 UTC: consensus headline -0.1% m/m (3.7% y/y), core +0.2% m/m (2.9% y/y); a hot core print would firm the January-hike pricing and weigh on crypto, a soft one eases it."
+   "mechanism": "November CPI today 13:30 UTC: consensus headline -0.1% m/m (3.7% y/y), core +0.2% m/m (FactSet; Dow Jones 0.3%), 2.9% y/y. A firm core print would push January-hike pricing up and undo the post-Fed drop in yields."
   },
   {
    "id": "ctx-2026-12-09-strategy-buying",
@@ -211,6 +190,48 @@
    "expires_at": "2026-12-16T00:00:00Z",
    "half_life_days": 4,
    "mechanism": "Strategy bought only 500 BTC last week and sent ~92% of new equity to preferred-share buybacks after its MSCI exit: the largest corporate BTC buyer has nearly stopped, removing a steady bid."
+  },
+  {
+   "id": "ctx-2026-12-10-fed-cbuae-hike",
+   "scope": "market",
+   "targets": [
+    "*"
+   ],
+   "type": "surprise",
+   "direction": -1,
+   "magnitude": 1,
+   "confidence": 0.6,
+   "verified": true,
+   "source_tier": "primary",
+   "sources": [
+    "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+    "https://www.wam.ae/en/article/3d0njx1h-cbuae-raises-base-rate-basis-points"
+   ],
+   "observed_at": "2026-12-10T07:00:00Z",
+   "expires_at": "2026-12-20T00:00:00Z",
+   "half_life_days": 5,
+   "mechanism": "The Fed hiked to 4.00-4.25% and the 2027 dots now show ~two more hikes (median 4.6%); the CBUAE matched (Base Rate 4.15%). Tighter dollar liquidity is a headwind for crypto and UAE real estate, mildly positive for UAE bank margins; the press conference was softer than the dots."
+  },
+  {
+   "id": "ctx-2026-12-10-binance-notification-flaw",
+   "scope": "venue",
+   "targets": [
+    "crypto"
+   ],
+   "type": "venue_incident",
+   "direction": 0,
+   "magnitude": 1,
+   "confidence": 0.7,
+   "verified": true,
+   "source_tier": "secondary",
+   "sources": [
+    "https://www.thecoinrepublic.com/2026/12/09/binance-news-binance-fixes-notification-flaw-that-exposed-live-user-trades/",
+    "https://cryptobriefing.com/binance-patches-push-notification-flaw"
+   ],
+   "observed_at": "2026-12-10T07:00:00Z",
+   "expires_at": "2026-12-20T00:00:00Z",
+   "half_life_days": 5,
+   "mechanism": "Binance patched a push-notification flaw that exposed ~63k live alerts (orders, trades, deposits, withdrawals, security) - no funds lost, but exposed users face targeted phishing; no change to prices or to custody risk."
   }
  ]
 }

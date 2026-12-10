@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_utc": "2026-12-09T07:19:24Z",
+ "updated_utc": "2026-12-10T07:17:45Z",
  "events": [
   {
    "id": "adports-compulsory",
@@ -20,7 +20,7 @@
   {
    "id": "emaardev-offer",
    "type": "offer",
-   "title": "Emaar Properties Dh15 cash offer for Emaar Development: closes 3pm Dubai Thu Dec 10 (extendable 14 days), result Dec 11, conditions completion ~Jan 8 2027; compulsory purchase + delisting if Emaar passes 90%",
+   "title": "Emaar Properties Dh15 cash offer for Emaar Development: closes 3pm Dubai TODAY Dec 10 (no extension reported), result Dec 11, conditions completion ~Jan 8 2027; compulsory purchase + delisting if Emaar passes 90%",
    "targets": [
     "EMAARDEV"
    ],
@@ -95,7 +95,7 @@
   {
    "id": "fomc-2026-12-09",
    "type": "macro",
-   "title": "FOMC decision + SEP (Chair Warsh): 25bp hike to 4.00-4.25% ~94% priced, 50bp ~6% (CME FedWatch via secondary outlets, Dec 8); press conference 19:30Z",
+   "title": "FOMC Dec 9 (done): hiked 25bp to 4.00-4.25%, unanimous; 2027 dot median 4.6% (~2 more hikes); Warsh gave no January guidance. CBUAE followed: Base Rate 4.15% from Dec 10",
    "targets": [
     "*"
    ],
@@ -105,7 +105,7 @@
    "window_after_h": 12,
    "gate": "block_new_buys",
    "pinned_price": null,
-   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm; https://wisevoter.com/world/2026/12/08/fed-rate-decision-december-2026"
+   "source": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf; https://www.wam.ae/en/article/3d0njx1h-cbuae-raises-base-rate-basis-points"
   },
   {
    "id": "us-cpi-2026-12-10",
@@ -140,7 +140,7 @@
   {
    "id": "us-shutdown-deadline-2026-12-12",
    "type": "macro",
-   "title": "US government funding deadline: stopgap expires Fri Dec 11 11:59pm ET (lapse from 05:00 UTC Sat Dec 12). No deal as of Dec 9: the Senate postponed its Dec 7 test vote (CR to Mar 19 package), the House GOP has a rival CR",
+   "title": "US funding deadline: lapse from 05:00 UTC Sat Dec 12. House passed a stopgap to Mar 19 (344-74) on Dec 9; the Senate package failed 45-50 and the Senate is expected to take up the House bill from Dec 10",
    "targets": [
     "crypto"
    ],
@@ -150,7 +150,7 @@
    "window_after_h": 24,
    "gate": "info",
    "pinned_price": null,
-   "source": "https://news.bgov.com/bloomberg-government-news/senate-punts-test-vote-on-stopgap-as-shutdown-deadline-nears"
+   "source": "https://www.washingtontimes.com/news/2026/dec/9/house-passes-stopgap-spending-bill-avert-government-shutdown-senate/; https://www.thefiscaltimes.com/2026/12/09/House-Passes-Bill-Avert-Shutdown-Senate-Megabill-Fails-Advance"
   },
   {
    "id": "strategy-8k-2026-12-14",
@@ -241,6 +241,21 @@
    "gate": "info",
    "pinned_price": null,
    "source": "ADGM Courts hearing 2026-12-01 (Justice Stone), per advisor research 2026-12-02"
+  },
+  {
+   "id": "fomc-2027-01-27",
+   "type": "macro",
+   "title": "FOMC decision Jan 27 2027, 19:00 UTC (no projections; markets lean to another 25bp hike - odds unconfirmed)",
+   "targets": [
+    "*"
+   ],
+   "start_utc": "2027-01-27T19:00:00Z",
+   "end_utc": null,
+   "window_before_h": 24,
+   "window_after_h": 12,
+   "gate": "block_new_buys",
+   "pinned_price": null,
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   },
   {
    "id": "tether-q4-attestation",
