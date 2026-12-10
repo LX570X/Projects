@@ -1,4 +1,65 @@
 {
- "generated_at_utc": "2026-12-09T07:20:56+00:00",
- "alerts": []
+ "generated_at_utc": "2026-12-10T07:09:05+00:00",
+ "alerts": [
+  {
+   "ticker": "ETHUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "ETHUSDT moved +4.4% in the last day (now 1490.23 USD)"
+  },
+  {
+   "ticker": "ETHUSDT",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "ETHUSDT: STRONG SELL -> SELL (score -65 -> -25)"
+  },
+  {
+   "ticker": "ETHUSDT",
+   "severity": "info",
+   "type": "macd",
+   "msg": "ETHUSDT: MACD bullish cross"
+  },
+  {
+   "ticker": "LINKUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "LINKUSDT moved +4.0% in the last day (now 7.507 USD)"
+  },
+  {
+   "ticker": "AVAXUSDT",
+   "severity": "info",
+   "type": "macd",
+   "msg": "AVAXUSDT: MACD bullish cross"
+  },
+  {
+   "ticker": "ADAUSDT",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "ADAUSDT: STRONG SELL -> SELL (score -50 -> -25)"
+  },
+  {
+   "ticker": "ADAUSDT",
+   "severity": "info",
+   "type": "macd",
+   "msg": "ADAUSDT: MACD bullish cross"
+  },
+  {
+   "ticker": "LTCUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "LTCUSDT moved +4.4% in the last day (now 36.29 USD)"
+  },
+  {
+   "ticker": "ADIB",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "ADIB: STRONG BUY -> BUY (score 40 -> 25)"
+  },
+  {
+   "ticker": "*",
+   "severity": "info",
+   "type": "event_gate",
+   "msg": "Event window open: US November CPI release (8:30 ET) (us-cpi-2026-12-10) \u2014 new buys blocked for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
+  }
+ ]
 }
