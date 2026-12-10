@@ -593,7 +593,7 @@
   "as_of": "2026-12-10",
   "for_the_user": "December list stands. Still waiting for 'done'. No notification.",
   "crypto": "After the Fed: BTC ~48.9k (STRONG SELL), ETH ~1,490 and ADA up to SELL (still below falling 50-day averages); BTC ETFs +$177M Dec 9. New buys paused for CPI (today 13:30 UTC) and the funding deadline (Sat 05:00 UTC).",
-  "uae": "Mostly STRONG BUY just under highs; DEWA and ADNOCDRILL pass the entry rules on nominal reward/risk (ADNOCDRILL 'extended - wait'); ADIB down to BUY. EMAARDEV offer closes 3pm today; ADPORTS suspended; FAB paused. CBUAE Base Rate 4.15%. The user has no broker.",
+  "uae": "Mostly STRONG BUY just under highs; EMAAR, DEWA, EAND and ADNOCDRILL pass the entry rules at the 07:23 run, mostly on nominal reward/risk with 'extended - wait' hints; ADIB down to BUY. EMAARDEV offer closes 3pm today; ADPORTS suspended; FAB paused. CBUAE Base Rate 4.15%. The user has no broker.",
   "macro": "Fed 4.00-4.25% (unanimous), 2027 dots 4.6%. CPI today (consensus -0.1% m/m, core +0.2-0.3%). House passed a stopgap to Mar 19; Senate next. DXY ~104.6, 10Y ~4.94%, Brent ~$88."
  },
  "bookkeeping_correction": {
@@ -1068,7 +1068,7 @@
    "decision": "No venue event - no push."
   },
   "status_2026_12_10": {
-   "venue_check": "signals.json venue_health ok (USDT/USD Kraken 0.99947, USDC/USDT 1.00049, BTC gap 0.00% on same-moment quotes, Binance reserves +1.5% 1d). Sentinel not running. News 48h: no hack, halt, order or solvency issue; Binance patched a push-notification flaw exposing ~63k alerts (no funds lost) - phishing risk only; FSRA review unchanged.",
+   "venue_check": "signals.json venue_health ok (USDT/USD Kraken 0.99947, USDC/USDT 1.00049, BTC gap 0.00% on same-moment quotes, Binance reserves +1.5% 1d). Sentinel not running. News 48h: no hack, halt, order or solvency issue; Binance patched a push-notification flaw exposing ~63k alerts (no funds lost) - phishing risk only; FSRA review unchanged. A 07:20 'warn' came from two retrospective hack headlines (tagger fixed; 07:23 run 'ok').",
    "decision": "No venue event under the event table (no withdrawal impact, venue_health ok) - no push; security steps shown on the dashboard."
   }
  },
