@@ -291,6 +291,16 @@ _VENUE_ROUTINE = _rx(r"\b(network upgrade|upgrade|hard ?fork|maintenance|token s
                      r"migration|redenomination|airdrop|trading pairs?|trading bots?|margin|futures|"
                      r"contracts?|delist\w*|earn|convert|launchpool|megadrop|simple earn|"
                      r"perpetual|options|copy trading)\b")
+# Follow-ups to the KNOWN Oct 29 2026 hack (~$6.3B) are not a new incident:
+# retrospectives, remediation, the hacker moving or selling coins, court and
+# regulator follow-ups. Two such headlines in 6 h set venue_health to 'warn' on
+# 2026-12-10 (staff-laptop rules "after $6.3B hack"). A headline that ALSO says
+# halt/suspend/freeze/new/again stays a venue incident.
+_KNOWN_INCIDENT = _rx(r"(\$\s?6\.3\d?\s?(?:b|bn|billion)\b|\b6\.3\d?\s?(?:b|bn|billion)\b|october hack|oct(?:ober)? 29|"
+                      r"binance hack(?:er|ers)?\b|hack-linked|tied to (?:the )?binance hack|after (?:the |its |record )?"
+                      r"(?:\$?6\.3\d?\s?(?:b|bn|billion) )?(?:crypto )?hack)")
+_NEW_INCIDENT = _rx(r"\b(again|new|fresh|another|second|latest|now)\b")
+
 _STABLE_ENTITY = _rx(r"\b(tether|stablecoins?|depeg\w*|de-peg\w*|usdc|fdusd|first digital|usde|ethena|paxos)\b")
 _STABLE_CS = _rx(r"\b(Circle|DAI|PYUSD)\b", cs=True)
 _USDT_SOLO = _rx(r"(?<![/\w])usdt\b(?!\s*/)")
@@ -417,7 +427,10 @@ def tag_item(title, watchlist):
     tags = set()
     if _BINANCE.search(t) and (_VENUE_STRONG.search(t) or (_VENUE_WEAK.search(t)
                                                           and not _VENUE_ROUTINE.search(t))):
-        tags.add("venue")
+        follow_up = _KNOWN_INCIDENT.search(t) and not (
+            (_VENUE_WEAK.search(t) and not _VENUE_ROUTINE.search(t)) or _NEW_INCIDENT.search(t))
+        if not follow_up:
+            tags.add("venue")
     if _STABLE_ENTITY.search(t) or _STABLE_CS.search(t) or (_USDT_SOLO.search(t) and _STABLE_RISK.search(t)):
         tags.add("stablecoin")
     if _REG.search(t) or _REG_CS.search(t):

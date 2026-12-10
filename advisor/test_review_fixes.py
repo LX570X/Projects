@@ -231,5 +231,21 @@ class VenueGapSameMoment(unittest.TestCase):
             fetch_external.parse_binance_price({"code": -1121})
 
 
+class KnownIncidentFollowUps(unittest.TestCase):
+    WL = {"uae_stocks": [], "crypto": [{"symbol": "BNBUSDT", "name": "BNB"}]}
+
+    def test_follow_ups_are_not_incidents(self):
+        for t in ("Binance locks down staff devices following $6.3B October hack",
+                  "Binance Hacker Sells 17,321 Ethereum (ETH) Worth $24.8M in 24 Hours"):
+            self.assertNotIn("venue", news.tag_item(t, self.WL)[0], t)
+
+    def test_new_incidents_still_count(self):
+        for t in ("Binance halts withdrawals again weeks after $6.3B hack",
+                  "Binance suffers new hack, suspends withdrawals",
+                  "Binance hacked: $200M drained from hot wallet",
+                  "Binance patches notification leak that exposed users' live trades"):
+            self.assertIn("venue", news.tag_item(t, self.WL)[0], t)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)
