@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_utc": "2026-12-10T07:17:45Z",
+ "generated_at_utc": "2026-12-11T07:19:55Z",
  "items": [
   {
    "id": "ctx-2026-12-07-fab-rights",
@@ -36,34 +36,13 @@
    "verified": true,
    "source_tier": "primary",
    "sources": [
-    "https://www.emaar.com/en/investor-relations/emaar-development-acquisition-offer",
-    "https://gulfnews.com/business/markets/emaar-development-buyout-sets-december-10-deadline-for-shareholders-1.500741441"
+    "https://www.khaleejtimes.com/business/emaar-closes-in-on-full-ownership-of-emaar-development",
+    "https://www.emaar.com/en/investor-relations/emaar-development-acquisition-offer"
    ],
-   "observed_at": "2026-12-08T07:00:00Z",
-   "expires_at": "2026-12-22T00:00:00Z",
+   "observed_at": "2026-12-11T07:00:00Z",
+   "expires_at": "2026-12-25T00:00:00Z",
    "half_life_days": 7,
-   "mechanism": "Emaar Properties' Dh15 cash offer (closes 3pm Dubai Dec 10, result Dec 11, squeeze-out and delisting if over 90%) pins the price to the offer; the chart carries no information."
-  },
-  {
-   "id": "ctx-2026-12-08-adports-suspended",
-   "scope": "asset",
-   "targets": [
-    "ADPORTS"
-   ],
-   "type": "structural",
-   "direction": 0,
-   "magnitude": 1,
-   "confidence": 0.9,
-   "verified": true,
-   "source_tier": "secondary",
-   "sources": [
-    "https://gulfnews.com/business/markets/adq-to-acquire-remaining-abu-dhabi-ports-shares-and-delist-company-1.500765997",
-    "https://www.adportsgroup.com/en/investors/limad-acquisition-offer"
-   ],
-   "observed_at": "2026-12-08T07:00:00Z",
-   "expires_at": "2026-12-22T00:00:00Z",
-   "half_life_days": 7,
-   "mechanism": "Compulsory purchase at AED 6.25: last trade Dec 7, suspended from Dec 8, settlement ~Dec 22 then delisting - holders receive cash at 6.25; no trading decision exists."
+   "mechanism": "The Dh15 offer closed with ~97% ownership: the remaining shares will be compulsorily bought at Dh15 and the stock delisted - the price is fixed at the offer; there is no trade."
   },
   {
    "id": "ctx-2026-12-08-dib-ei-deal",
@@ -108,27 +87,6 @@
    "mechanism": "Attacks on tankers at UAE east-coast anchorages (Dec 4-6) and on a Qatari LNG carrier (Dec 7, which the UAE blamed on Iran) keep a risk premium on energy, logistics and aviation names and on market mood; no strike on UAE land since May - not a buy gate."
   },
   {
-   "id": "ctx-2026-12-07-ai-ecc-findings",
-   "scope": "class",
-   "targets": [
-    "crypto"
-   ],
-   "type": "structural",
-   "direction": -1,
-   "magnitude": 1,
-   "confidence": 0.5,
-   "verified": true,
-   "source_tier": "secondary",
-   "sources": [
-    "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html",
-    "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
-   ],
-   "observed_at": "2026-12-07T12:00:00Z",
-   "expires_at": "2026-12-14T00:00:00Z",
-   "half_life_days": 3,
-   "mechanism": "AI labs reported weaknesses in some deployed classical cryptography and the NSA urged a faster post-quantum move; the labs and CISA say there is no immediate threat - a narrative overhang for coins secured by elliptic-curve keys."
-  },
-  {
    "id": "ctx-2026-12-08-tether-cushion",
    "scope": "venue",
    "targets": [
@@ -148,27 +106,6 @@
    "expires_at": "2026-12-22T00:00:00Z",
    "half_life_days": 5,
    "mechanism": "Outside estimates put Tether's excess-reserve cushion at ~$2-3B (from $7.95B at Sep 30) as its BTC and gold fell; Tether reportedly says 'just over $6B' and fully backed (date unverified). No depeg; higher US rates raise its interest income - a tail risk for USDT balances, not an event."
-  },
-  {
-   "id": "ctx-2026-12-09-cpi",
-   "scope": "market",
-   "targets": [
-    "crypto"
-   ],
-   "type": "scheduled_event",
-   "direction": 0,
-   "magnitude": 1,
-   "confidence": 0.5,
-   "verified": true,
-   "source_tier": "secondary",
-   "sources": [
-    "https://www.morningstar.com/economy/falling-gas-prices-seen-driving-november-cpi-down-core-inflation-remains-elevated",
-    "https://admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026"
-   ],
-   "observed_at": "2026-12-09T07:00:00Z",
-   "expires_at": "2026-12-11T00:00:00Z",
-   "half_life_days": 1,
-   "mechanism": "November CPI today 13:30 UTC: consensus headline -0.1% m/m (3.7% y/y), core +0.2% m/m (FactSet; Dow Jones 0.3%), 2.9% y/y. A firm core print would push January-hike pricing up and undo the post-Fed drop in yields."
   },
   {
    "id": "ctx-2026-12-09-strategy-buying",
@@ -213,7 +150,70 @@
    "mechanism": "The Fed hiked to 4.00-4.25% and the 2027 dots now show ~two more hikes (median 4.6%); the CBUAE matched (Base Rate 4.15%). Tighter dollar liquidity is a headwind for crypto and UAE real estate, mildly positive for UAE bank margins; the press conference was softer than the dots."
   },
   {
-   "id": "ctx-2026-12-10-binance-notification-flaw",
+   "id": "ctx-2026-12-11-cpi-hawkish",
+   "scope": "market",
+   "targets": [
+    "*"
+   ],
+   "type": "surprise",
+   "direction": -1,
+   "magnitude": 1,
+   "confidence": 0.5,
+   "verified": true,
+   "source_tier": "secondary",
+   "sources": [
+    "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+    "https://247wallst.com/investing/2026/12/10/november-cpi-inflation-sticks-at-3-7-as-the-feds-interest-rate-battle-gets-tougher/"
+   ],
+   "observed_at": "2026-12-11T07:00:00Z",
+   "expires_at": "2026-12-18T00:00:00Z",
+   "half_life_days": 4,
+   "mechanism": "November CPI was in line (core 2.9% y/y, up from 2.6%) but gave no relief after the hike; markets raised January-hike odds (reported ~74-80%, unverified) - tighter dollar liquidity for crypto and the AED-pegged market."
+  },
+  {
+   "id": "ctx-2026-12-11-equity-risk-off",
+   "scope": "market",
+   "targets": [
+    "crypto"
+   ],
+   "type": "surprise",
+   "direction": -1,
+   "magnitude": 1,
+   "confidence": 0.5,
+   "verified": true,
+   "source_tier": "secondary",
+   "sources": [
+    "https://www.bloomberg.com/news/articles/2026-12-10/us-stocks-slide-amid-ai-rate-hike-worries-wall-street-reacts",
+    "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+   ],
+   "observed_at": "2026-12-11T07:00:00Z",
+   "expires_at": "2026-12-16T00:00:00Z",
+   "half_life_days": 3,
+   "mechanism": "US stocks fell ~2.9% (all sectors; VIX 26) on rates plus AI-financing fears; crypto is trading as a high-beta risk asset, so equity stress spills into BTC and alts."
+  },
+  {
+   "id": "ctx-2026-12-11-nasdaq100-mstr",
+   "scope": "asset",
+   "targets": [
+    "BTCUSDT"
+   ],
+   "type": "scheduled_event",
+   "direction": 0,
+   "magnitude": 1,
+   "confidence": 0.4,
+   "verified": true,
+   "source_tier": "primary",
+   "sources": [
+    "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual",
+    "https://www.nacionale.com/en/articles/will-nasdaq-sp-drop-strategy-mstr-after-msci-nasdaq-100-december-review"
+   ],
+   "observed_at": "2026-12-11T07:00:00Z",
+   "expires_at": "2026-12-22T00:00:00Z",
+   "half_life_days": 5,
+   "mechanism": "The Nasdaq-100 list comes after the US close today (effective Dec 21): a Strategy (MSTR) deletion after its MSCI exit would force index selling of the biggest corporate BTC holder's stock and weigh on BTC sentiment; retention would remove that risk."
+  },
+  {
+   "id": "ctx-2026-12-11-binance-ops",
    "scope": "venue",
    "targets": [
     "crypto"
@@ -223,15 +223,15 @@
    "magnitude": 1,
    "confidence": 0.7,
    "verified": true,
-   "source_tier": "secondary",
+   "source_tier": "primary",
    "sources": [
-    "https://www.thecoinrepublic.com/2026/12/09/binance-news-binance-fixes-notification-flaw-that-exposed-live-user-trades/",
-    "https://cryptobriefing.com/binance-patches-push-notification-flaw"
+    "https://x.com/binance/status/2130991668203598177",
+    "https://www.thecoinrepublic.com/2026/12/09/binance-news-binance-fixes-notification-flaw-that-exposed-live-user-trades/"
    ],
-   "observed_at": "2026-12-10T07:00:00Z",
-   "expires_at": "2026-12-20T00:00:00Z",
+   "observed_at": "2026-12-11T07:00:00Z",
+   "expires_at": "2026-12-21T00:00:00Z",
    "half_life_days": 5,
-   "mechanism": "Binance patched a push-notification flaw that exposed ~63k live alerts (orders, trades, deposits, withdrawals, security) - no funds lost, but exposed users face targeted phishing; no change to prices or to custody risk."
+   "mechanism": "Binance is moving funds out of the hot wallet breached on Oct 29 and migrating cold wallets to new addresses (reserve trackers can show drops that are not outflows), and patched a notification flaw that exposed ~63k user alerts (no funds lost; phishing risk). No custody or price effect."
   }
  ]
 }

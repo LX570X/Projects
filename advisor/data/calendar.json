@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "updated_utc": "2026-12-10T07:17:45Z",
+ "updated_utc": "2026-12-11T07:19:55Z",
  "events": [
   {
    "id": "adports-compulsory",
    "type": "offer",
-   "title": "AD Ports compulsory purchase by ADQ/L'imad at AED 6.25: last trading day Dec 7, suspended from Dec 8; settlement ~Dec 22 (unconfirmed), then delisting",
+   "title": "AD Ports compulsory purchase at AED 6.25: suspended since Dec 8; settlement Dec 22 per the ADX notice summary (Enterprise AM said funds by Dec 14), then delisting",
    "targets": [
     "ADPORTS"
    ],
@@ -15,22 +15,22 @@
    "window_after_h": 0,
    "gate": "not_rated",
    "pinned_price": 6.25,
-   "source": "https://gulfnews.com/business/markets/adq-to-acquire-remaining-abu-dhabi-ports-shares-and-delist-company-1.500765997; https://www.adportsgroup.com/en/investors/limad-acquisition-offer"
+   "source": "https://apigateway.adx.ae/adx/cdn/1.0/content/download/5531775; https://gulfnews.com/business/markets/adq-to-acquire-remaining-abu-dhabi-ports-shares-and-delist-company-1.500765997"
   },
   {
    "id": "emaardev-offer",
    "type": "offer",
-   "title": "Emaar Properties Dh15 cash offer for Emaar Development: closes 3pm Dubai TODAY Dec 10 (no extension reported), result Dec 11, conditions completion ~Jan 8 2027; compulsory purchase + delisting if Emaar passes 90%",
+   "title": "Emaar Development: Emaar Properties' Dh15 offer closed Dec 10 with 16.83% acceptances -> ~97% (Zawya, Khaleej Times); payment within ~3 business days (~Dec 15); compulsory acquisition of the rest at Dh15 within 60 days of settlement, then DFM delisting (date TBA)",
    "targets": [
     "EMAARDEV"
    ],
    "start_utc": "2026-11-04T00:00:00Z",
-   "end_utc": "2027-01-15T00:00:00Z",
+   "end_utc": "2027-02-28T00:00:00Z",
    "window_before_h": 0,
    "window_after_h": 0,
    "gate": "not_rated",
    "pinned_price": 15.0,
-   "source": "https://www.emaar.com/en/investor-relations/emaar-development-acquisition-offer; https://gulfnews.com/business/markets/emaar-development-buyout-sets-december-10-deadline-for-shareholders-1.500741441"
+   "source": "https://www.khaleejtimes.com/business/emaar-closes-in-on-full-ownership-of-emaar-development; https://www.emaar.com/en/investor-relations/emaar-development-acquisition-offer"
   },
   {
    "id": "uae-waters-tanker-strikes",
@@ -50,7 +50,7 @@
   {
    "id": "binance-pq-wallet-migration",
    "type": "venue",
-   "title": "Binance post-quantum cold-wallet migration: large transfers between Binance's own wallets, then a proof-of-reserves update - not outflows; ignore 'migrate your funds' messages",
+   "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message",
    "targets": [
     "crypto"
    ],
@@ -60,7 +60,7 @@
    "window_after_h": 0,
    "gate": "info",
    "pinned_price": null,
-   "source": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security"
+   "source": "https://x.com/binance/status/2130991668203598177; https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security"
   },
   {
    "id": "fab-rights-2026",
@@ -110,7 +110,7 @@
   {
    "id": "us-cpi-2026-12-10",
    "type": "macro",
-   "title": "US November CPI release (8:30 ET)",
+   "title": "US November CPI (done Dec 10): headline -0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y - in line, read hawkish (January hike odds rose)",
    "targets": [
     "crypto"
    ],
@@ -120,27 +120,27 @@
    "window_after_h": 12,
    "gate": "block_new_buys",
    "pinned_price": null,
-   "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
+   "source": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
   },
   {
    "id": "nasdaq100-recon-2026-12-11",
    "type": "macro",
-   "title": "Nasdaq-100 annual reconstitution announcement (MSTR membership watch; date inferred, unverified)",
+   "title": "Nasdaq-100 annual reconstitution: list after the US close Fri Dec 11, effective before the open Mon Dec 21 (index funds rebalance at the Dec 18 close); Anthropic joins via Fast Entry; Strategy (MSTR) status pending - a deletion would weigh on BTC sentiment",
    "targets": [
     "BTCUSDT"
    ],
    "start_utc": "2026-12-11T21:00:00Z",
-   "end_utc": null,
+   "end_utc": "2026-12-21T14:30:00Z",
    "window_before_h": 0,
    "window_after_h": 24,
    "gate": "info",
    "pinned_price": null,
-   "source": "https://www.mexc.com/crypto-pulse/article/strategy-leaves-msci-on-november-30-194734"
+   "source": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
   },
   {
    "id": "us-shutdown-deadline-2026-12-12",
    "type": "macro",
-   "title": "US funding deadline: lapse from 05:00 UTC Sat Dec 12. House passed a stopgap to Mar 19 (344-74) on Dec 9; the Senate package failed 45-50 and the Senate is expected to take up the House bill from Dec 10",
+   "title": "US funding deadline: lapse from 05:00 UTC Sat Dec 12. The Senate votes Fri Dec 11 on the House stopgap (to Mar 19); without unanimous consent the final vote slips to Saturday - a brief weekend lapse is the realistic downside",
    "targets": [
     "crypto"
    ],
@@ -150,7 +150,7 @@
    "window_after_h": 24,
    "gate": "info",
    "pinned_price": null,
-   "source": "https://www.washingtontimes.com/news/2026/dec/9/house-passes-stopgap-spending-bill-avert-government-shutdown-senate/; https://www.thefiscaltimes.com/2026/12/09/House-Passes-Bill-Avert-Shutdown-Senate-Megabill-Fails-Advance"
+   "source": "https://www.washingtontimes.com/news/2026/dec/10/senate-take-house-passed-stopgap-spending-bill-avert-shutdown/; https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
   },
   {
    "id": "strategy-8k-2026-12-14",

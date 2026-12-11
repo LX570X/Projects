@@ -590,11 +590,11 @@
   "why_it_matters": "On a day when every asset on the crypto board fell and four names confirmed trend breaks, the system produced no trade. That is the design: the BTC stop is a single daily close below a fixed level and that level was not touched, and the satellite trigger needed a qualifying name and there was none. Both outcomes were computed, not decided."
  },
  "book_signal_state": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "for_the_user": "December list stands. Still waiting for 'done'. No notification.",
-  "crypto": "After the Fed: BTC ~48.9k (STRONG SELL), ETH ~1,490 and ADA up to SELL (still below falling 50-day averages); BTC ETFs +$177M Dec 9. New buys paused for CPI (today 13:30 UTC) and the funding deadline (Sat 05:00 UTC).",
-  "uae": "Mostly STRONG BUY just under highs; EMAAR, DEWA, EAND and ADNOCDRILL pass the entry rules at the 07:23 run, mostly on nominal reward/risk with 'extended - wait' hints; ADIB down to BUY. EMAARDEV offer closes 3pm today; ADPORTS suspended; FAB paused. CBUAE Base Rate 4.15%. The user has no broker.",
-  "macro": "Fed 4.00-4.25% (unanimous), 2027 dots 4.6%. CPI today (consensus -0.1% m/m, core +0.2-0.3%). House passed a stopgap to Mar 19; Senate next. DXY ~104.6, 10Y ~4.94%, Brent ~$88."
+  "crypto": "Risk-off after CPI: BTC ~46.8k (-4.1%), SOL -5.5%, LINK -6.4%; ETH, ADA, AVAX SELL, the rest STRONG SELL. BTC ETFs -$86M Dec 10. New buys paused through the funding deadline (Sat 05:00 UTC); Nasdaq-100 (MSTR) list tonight.",
+  "uae": "DFM index flat through the US sell-off. EMAAR, DEWA and TECOM pass the entry rules (EMAAR/DEWA on nominal reward/risk, 'wait' hints); FAB down to BUY (paused for its rights issue); EMAARDEV offer done (~97%); ADPORTS suspended. The user has no broker.",
+  "macro": "CPI: -0.1% m/m headline, core +0.2% (2.9% y/y) - in line, read hawkish. S&P -2.9%, VIX 26.2, DXY 105.6, 10Y 4.93%, Brent $87. Senate votes on the stopgap Fri; a brief weekend lapse is possible."
  },
  "bookkeeping_correction": {
   "found": "2026-09-29",
@@ -1070,6 +1070,10 @@
   "status_2026_12_10": {
    "venue_check": "signals.json venue_health ok (USDT/USD Kraken 0.99947, USDC/USDT 1.00049, BTC gap 0.00% on same-moment quotes, Binance reserves +1.5% 1d). Sentinel not running. News 48h: no hack, halt, order or solvency issue; Binance patched a push-notification flaw exposing ~63k alerts (no funds lost) - phishing risk only; FSRA review unchanged. A 07:20 'warn' came from two retrospective hack headlines (tagger fixed; 07:23 run 'ok').",
    "decision": "No venue event under the event table (no withdrawal impact, venue_health ok) - no push; security steps shown on the dashboard."
+  },
+  "status_2026_12_11": {
+   "venue_check": "signals.json venue_health ok (USDT/USD Kraken 0.99909, USDC/USDT 1.00076, BTC gap +0.008% same-moment, Binance reserves -3.57% 1d). Sentinel not running. News 48h: no hack, general halt, order or solvency issue; Binance began moving funds from the breached hot wallet to new wallets (its own X post, Dec 10) and the cold-wallet migration continues - the likely cause of the reserve dip with the ~5% price fall.",
+   "decision": "No venue event - no push."
   }
  },
  "pre_uae_trade_fixes": [
