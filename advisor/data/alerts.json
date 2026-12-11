@@ -1,11 +1,83 @@
 {
- "generated_at_utc": "2026-12-10T07:23:12+00:00",
+ "generated_at_utc": "2026-12-11T07:10:59+00:00",
  "alerts": [
   {
-   "ticker": "BINANCE",
+   "ticker": "BTCUSDT",
    "severity": "info",
-   "type": "venue_health",
-   "msg": "BINANCE venue checks back to normal (was warn)."
+   "type": "big_move",
+   "msg": "BTCUSDT moved -4.1% in the last day (now 46822.3 USD)"
+  },
+  {
+   "ticker": "SOLUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "SOLUSDT moved -5.5% in the last day (now 57.63 USD)"
+  },
+  {
+   "ticker": "XRPUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "XRPUSDT moved -4.4% in the last day (now 0.7824 USD)"
+  },
+  {
+   "ticker": "XRPUSDT",
+   "severity": "info",
+   "type": "macd",
+   "msg": "XRPUSDT: MACD bullish cross"
+  },
+  {
+   "ticker": "LINKUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "LINKUSDT moved -6.4% in the last day (now 7.021 USD)"
+  },
+  {
+   "ticker": "LINKUSDT",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "LINKUSDT: RSI crossed below 30 (now 29.5)"
+  },
+  {
+   "ticker": "AVAXUSDT",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "AVAXUSDT: STRONG SELL -> SELL (score -40 -> -25)"
+  },
+  {
+   "ticker": "ADAUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "ADAUSDT moved -4.7% in the last day (now 0.1248 USD)"
+  },
+  {
+   "ticker": "SALIK",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "SALIK moved +2.5% in the last day (now 6.04 AED)"
+  },
+  {
+   "ticker": "DEWA",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "DEWA: RSI crossed above 70 (now 72.4)"
+  },
+  {
+   "ticker": "ALDAR",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "ALDAR: RSI crossed above 70 (now 70.9)"
+  },
+  {
+   "ticker": "FAB",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "FAB: STRONG BUY -> BUY (score 50 -> 25)"
+  },
+  {
+   "ticker": "*",
+   "severity": "info",
+   "type": "event_gate",
+   "msg": "Event window open: US funding deadline: lapse from 05:00 UTC Sat Dec 12. House passed a stopgap to Mar 19 (344-74) on Dec 9; the Senate package failed 45-50 and the Senate is expected to take up the House bill from Dec 10 (us-shutdown-deadline-2026-12-12) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
   }
  ]
 }
