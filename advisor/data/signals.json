@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-12T07:10:26+00:00",
+ "generated_at_utc": "2026-12-12T07:21:44+00:00",
  "signals": [
   {
    "ticker": "BTCUSDT",
@@ -8,8 +8,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 47574.37,
-   "change24h_pct": 1.611,
+   "last": 47690.93,
+   "change24h_pct": 1.788,
    "score": -65,
    "signal": "STRONG SELL",
    "reasons": [
@@ -27,7 +27,7 @@
    "pct_b": 0.217,
    "atr14": 3974.2871428571425,
    "stop_suggest": 42085.13821428571,
-   "target1": 59497.23142857143,
+   "target1": 59613.79142857143,
    "target2": 61271.08,
    "hi52": 87395.67,
    "lo52": 40832.87,
@@ -36,8 +36,8 @@
    "core_score": -65,
    "prev_close": 46962.88,
    "hi52_bars": 260,
-   "off_52w_high_pct": -45.56,
-   "off_window_high_pct": -45.56,
+   "off_52w_high_pct": -45.43,
+   "off_window_high_pct": -45.43,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 46962.88,
@@ -46,7 +46,7 @@
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.17,
+   "rr": 2.13,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -58,22 +58,20 @@
     {
      "id": "nasdaq100-recon-2026-12-11",
      "gate": "info",
-     "title": "Nasdaq-100 annual reconstitution: list after the US close Fri Dec 11, effective before the open Mon Dec 21 (index funds rebalance at the Dec 18 close); Anthropic joins via Fast Entry; Strategy (MSTR) status pending - a deletion would weigh on BTC sentiment"
+     "title": "Nasdaq-100 reconstitution (announced Dec 11, effective before the open Mon Dec 21; funds rebalance at the Dec 18 close): adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; removes Alnylam, CoreWeave, DexCom, Microchip, Old Dominion - Strategy (MSTR) and Coinbase stay"
     },
     {
      "id": "us-shutdown-deadline-2026-12-12",
      "gate": "info",
-     "title": "US funding deadline: lapse from 05:00 UTC Sat Dec 12. The Senate votes Fri Dec 11 on the House stopgap (to Mar 19); without unanimous consent the final vote slips to Saturday - a brief weekend lapse is the realistic downside"
+     "title": "US funding deadline (passed): the Senate passed the House stopgap 82-14 on Dec 11 before the deadline - no shutdown; funding to Mar 19, 2027"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-09-strategy-buying",
     "ctx-2026-12-10-fed-cbuae-hike",
     "ctx-2026-12-11-cpi-hawkish",
-    "ctx-2026-12-11-equity-risk-off",
-    "ctx-2026-12-11-nasdaq100-mstr",
     "ctx-2026-12-11-binance-ops"
    ],
    "stretch_points": 0,
@@ -92,8 +90,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 1461.85,
-   "change24h_pct": 1.009,
+   "last": 1464.59,
+   "change24h_pct": 1.046,
    "score": -25,
    "signal": "SELL",
    "reasons": [
@@ -121,8 +119,8 @@
    "core_score": -25,
    "prev_close": 1449.66,
    "hi52_bars": 260,
-   "off_52w_high_pct": -47.93,
-   "off_window_high_pct": -47.93,
+   "off_52w_high_pct": -47.83,
+   "off_window_high_pct": -47.83,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 1449.66,
@@ -131,7 +129,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.63,
+   "rr": 1.59,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -143,15 +141,14 @@
     {
      "id": "us-shutdown-deadline-2026-12-12",
      "gate": "info",
-     "title": "US funding deadline: lapse from 05:00 UTC Sat Dec 12. The Senate votes Fri Dec 11 on the House stopgap (to Mar 19); without unanimous consent the final vote slips to Saturday - a brief weekend lapse is the realistic downside"
+     "title": "US funding deadline (passed): the Senate passed the House stopgap 82-14 on Dec 11 before the deadline - no shutdown; funding to Mar 19, 2027"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-10-fed-cbuae-hike",
     "ctx-2026-12-11-cpi-hawkish",
-    "ctx-2026-12-11-equity-risk-off",
     "ctx-2026-12-11-binance-ops"
    ],
    "stretch_points": 0,
@@ -170,8 +167,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 448.9,
-   "change24h_pct": 1.967,
+   "last": 449.93,
+   "change24h_pct": 2.087,
    "score": -65,
    "signal": "STRONG SELL",
    "reasons": [
@@ -188,8 +185,8 @@
    "macd_cross": null,
    "pct_b": 0.207,
    "atr14": 33.251428571428576,
-   "stop_suggest": 415.6485714285714,
-   "target1": 548.6542857142857,
+   "stop_suggest": 416.67857142857144,
+   "target1": 549.6842857142857,
    "target2": 565.92,
    "hi52": 809.99,
    "lo52": 398.65,
@@ -198,13 +195,13 @@
    "core_score": -65,
    "prev_close": 445.79,
    "hi52_bars": 260,
-   "off_52w_high_pct": -44.58,
-   "off_window_high_pct": -44.58,
+   "off_52w_high_pct": -44.45,
+   "off_window_high_pct": -44.45,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 445.79,
    "signal_live": "STRONG SELL",
-   "score_live": -65,
+   "score_live": -50,
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "oversold - downtrend",
@@ -220,15 +217,14 @@
     {
      "id": "us-shutdown-deadline-2026-12-12",
      "gate": "info",
-     "title": "US funding deadline: lapse from 05:00 UTC Sat Dec 12. The Senate votes Fri Dec 11 on the House stopgap (to Mar 19); without unanimous consent the final vote slips to Saturday - a brief weekend lapse is the realistic downside"
+     "title": "US funding deadline (passed): the Senate passed the House stopgap 82-14 on Dec 11 before the deadline - no shutdown; funding to Mar 19, 2027"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-10-fed-cbuae-hike",
     "ctx-2026-12-11-cpi-hawkish",
-    "ctx-2026-12-11-equity-risk-off",
     "ctx-2026-12-11-binance-ops"
    ],
    "stretch_points": 20,
@@ -247,8 +243,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 57.92,
-   "change24h_pct": 0.503,
+   "last": 58.09,
+   "change24h_pct": 0.711,
    "score": -65,
    "signal": "STRONG SELL",
    "reasons": [
@@ -265,7 +261,7 @@
    "macd_cross": null,
    "pct_b": 0.134,
    "atr14": 5.11357142857143,
-   "stop_suggest": 52.80642857142857,
+   "stop_suggest": 52.97642857142857,
    "target1": 72.57,
    "target2": 78.85279999999983,
    "hi52": 124.95,
@@ -275,8 +271,8 @@
    "core_score": -65,
    "prev_close": 57.33,
    "hi52_bars": 260,
-   "off_52w_high_pct": -53.65,
-   "off_window_high_pct": -53.65,
+   "off_52w_high_pct": -53.51,
+   "off_window_high_pct": -53.51,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 57.33,
@@ -285,7 +281,7 @@
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.86,
+   "rr": 2.83,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -297,15 +293,14 @@
     {
      "id": "us-shutdown-deadline-2026-12-12",
      "gate": "info",
-     "title": "US funding deadline: lapse from 05:00 UTC Sat Dec 12. The Senate votes Fri Dec 11 on the House stopgap (to Mar 19); without unanimous consent the final vote slips to Saturday - a brief weekend lapse is the realistic downside"
+     "title": "US funding deadline (passed): the Senate passed the House stopgap 82-14 on Dec 11 before the deadline - no shutdown; funding to Mar 19, 2027"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-10-fed-cbuae-hike",
     "ctx-2026-12-11-cpi-hawkish",
-    "ctx-2026-12-11-equity-risk-off",
     "ctx-2026-12-11-binance-ops"
    ],
    "stretch_points": 0,
@@ -324,8 +319,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.7793,
-   "change24h_pct": -0.383,
+   "last": 0.7818,
+   "change24h_pct": 0.0,
    "score": -40,
    "signal": "STRONG SELL",
    "reasons": [
@@ -336,7 +331,7 @@
     "fresh MACD bullish cross (last 3 sessions)",
     "RSI 30 neutral",
     "score -40 is within the 10-point hysteresis margin of STRONG SELL \u2014 band held (raw SELL)",
-    "live (unfinished bar at 0.7793): would read SELL (score -25) if the session closed here \u2014 provisional, not the rating"
+    "live (unfinished bar at 0.7818): would read SELL (score -25) if the session closed here \u2014 provisional, not the rating"
    ],
    "rsi": 30.4,
    "sma20": 0.86821,
@@ -355,8 +350,8 @@
    "core_score": -40,
    "prev_close": 0.7747,
    "hi52_bars": 260,
-   "off_52w_high_pct": -54.16,
-   "off_window_high_pct": -54.16,
+   "off_52w_high_pct": -54.01,
+   "off_window_high_pct": -54.01,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 0.7747,
@@ -365,7 +360,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.93,
+   "rr": 2.77,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -377,15 +372,14 @@
     {
      "id": "us-shutdown-deadline-2026-12-12",
      "gate": "info",
-     "title": "US funding deadline: lapse from 05:00 UTC Sat Dec 12. The Senate votes Fri Dec 11 on the House stopgap (to Mar 19); without unanimous consent the final vote slips to Saturday - a brief weekend lapse is the realistic downside"
+     "title": "US funding deadline (passed): the Senate passed the House stopgap 82-14 on Dec 11 before the deadline - no shutdown; funding to Mar 19, 2027"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-10-fed-cbuae-hike",
     "ctx-2026-12-11-cpi-hawkish",
-    "ctx-2026-12-11-equity-risk-off",
     "ctx-2026-12-11-binance-ops"
    ],
    "stretch_points": 0,
@@ -404,8 +398,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.04775,
-   "change24h_pct": 1.294,
+   "last": 0.04789,
+   "change24h_pct": 1.505,
    "score": -65,
    "signal": "STRONG SELL",
    "reasons": [
@@ -432,8 +426,8 @@
    "core_score": -65,
    "prev_close": 0.04733,
    "hi52_bars": 260,
-   "off_52w_high_pct": -59.74,
-   "off_window_high_pct": -59.74,
+   "off_52w_high_pct": -59.62,
+   "off_window_high_pct": -59.62,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 0.04733,
@@ -442,7 +436,7 @@
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.76,
+   "rr": 2.64,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -454,15 +448,14 @@
     {
      "id": "us-shutdown-deadline-2026-12-12",
      "gate": "info",
-     "title": "US funding deadline: lapse from 05:00 UTC Sat Dec 12. The Senate votes Fri Dec 11 on the House stopgap (to Mar 19); without unanimous consent the final vote slips to Saturday - a brief weekend lapse is the realistic downside"
+     "title": "US funding deadline (passed): the Senate passed the House stopgap 82-14 on Dec 11 before the deadline - no shutdown; funding to Mar 19, 2027"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-10-fed-cbuae-hike",
     "ctx-2026-12-11-cpi-hawkish",
-    "ctx-2026-12-11-equity-risk-off",
     "ctx-2026-12-11-binance-ops"
    ],
    "stretch_points": 0,
@@ -481,8 +474,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 7.276,
-   "change24h_pct": 3.617,
+   "last": 7.28,
+   "change24h_pct": 3.63,
    "score": -65,
    "signal": "STRONG SELL",
    "reasons": [
@@ -499,8 +492,8 @@
    "macd_cross": null,
    "pct_b": 0.157,
    "atr14": 0.5664285714285715,
-   "stop_suggest": 6.7095714285714285,
-   "target1": 8.975285714285715,
+   "stop_suggest": 6.713571428571429,
+   "target1": 8.979285714285714,
    "target2": 9.375,
    "hi52": 15.777,
    "lo52": 6.858,
@@ -509,8 +502,8 @@
    "core_score": -65,
    "prev_close": 7.231,
    "hi52_bars": 260,
-   "off_52w_high_pct": -53.88,
-   "off_window_high_pct": -53.88,
+   "off_52w_high_pct": -53.86,
+   "off_window_high_pct": -53.86,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 7.231,
@@ -531,15 +524,14 @@
     {
      "id": "us-shutdown-deadline-2026-12-12",
      "gate": "info",
-     "title": "US funding deadline: lapse from 05:00 UTC Sat Dec 12. The Senate votes Fri Dec 11 on the House stopgap (to Mar 19); without unanimous consent the final vote slips to Saturday - a brief weekend lapse is the realistic downside"
+     "title": "US funding deadline (passed): the Senate passed the House stopgap 82-14 on Dec 11 before the deadline - no shutdown; funding to Mar 19, 2027"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-10-fed-cbuae-hike",
     "ctx-2026-12-11-cpi-hawkish",
-    "ctx-2026-12-11-equity-risk-off",
     "ctx-2026-12-11-binance-ops"
    ],
    "stretch_points": 0,
@@ -558,8 +550,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 5.898,
-   "change24h_pct": 5.699,
+   "last": 5.882,
+   "change24h_pct": 5.393,
    "score": -25,
    "signal": "SELL",
    "reasons": [
@@ -587,8 +579,8 @@
    "core_score": -25,
    "prev_close": 5.684,
    "hi52_bars": 260,
-   "off_52w_high_pct": -50.88,
-   "off_window_high_pct": -50.88,
+   "off_52w_high_pct": -51.02,
+   "off_window_high_pct": -51.02,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 5.684,
@@ -597,7 +589,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.39,
+   "rr": 1.45,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -609,15 +601,14 @@
     {
      "id": "us-shutdown-deadline-2026-12-12",
      "gate": "info",
-     "title": "US funding deadline: lapse from 05:00 UTC Sat Dec 12. The Senate votes Fri Dec 11 on the House stopgap (to Mar 19); without unanimous consent the final vote slips to Saturday - a brief weekend lapse is the realistic downside"
+     "title": "US funding deadline (passed): the Senate passed the House stopgap 82-14 on Dec 11 before the deadline - no shutdown; funding to Mar 19, 2027"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-10-fed-cbuae-hike",
     "ctx-2026-12-11-cpi-hawkish",
-    "ctx-2026-12-11-equity-risk-off",
     "ctx-2026-12-11-binance-ops"
    ],
    "stretch_points": 0,
@@ -636,8 +627,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.1256,
-   "change24h_pct": 0.56,
+   "last": 0.1259,
+   "change24h_pct": 0.801,
    "score": -25,
    "signal": "SELL",
    "reasons": [
@@ -655,7 +646,7 @@
    "macd_cross": "bullish",
    "pct_b": 0.177,
    "atr14": 0.009328571428571427,
-   "stop_suggest": 0.11627142857142857,
+   "stop_suggest": 0.11657142857142859,
    "target1": 0.1486,
    "target2": 0.16288400000000003,
    "hi52": 0.2887,
@@ -665,8 +656,8 @@
    "core_score": -25,
    "prev_close": 0.1251,
    "hi52_bars": 260,
-   "off_52w_high_pct": -56.49,
-   "off_window_high_pct": -56.49,
+   "off_52w_high_pct": -56.39,
+   "off_window_high_pct": -56.39,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 0.1251,
@@ -675,7 +666,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.47,
+   "rr": 2.43,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -687,15 +678,14 @@
     {
      "id": "us-shutdown-deadline-2026-12-12",
      "gate": "info",
-     "title": "US funding deadline: lapse from 05:00 UTC Sat Dec 12. The Senate votes Fri Dec 11 on the House stopgap (to Mar 19); without unanimous consent the final vote slips to Saturday - a brief weekend lapse is the realistic downside"
+     "title": "US funding deadline (passed): the Senate passed the House stopgap 82-14 on Dec 11 before the deadline - no shutdown; funding to Mar 19, 2027"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-10-fed-cbuae-hike",
     "ctx-2026-12-11-cpi-hawkish",
-    "ctx-2026-12-11-equity-risk-off",
     "ctx-2026-12-11-binance-ops"
    ],
    "stretch_points": 0,
@@ -714,8 +704,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.763,
-   "change24h_pct": 2.554,
+   "last": 0.764,
+   "change24h_pct": 2.688,
    "score": -65,
    "signal": "STRONG SELL",
    "reasons": [
@@ -733,7 +723,7 @@
    "pct_b": 0.255,
    "atr14": 0.0735,
    "stop_suggest": 0.6696249999999999,
-   "target1": 0.9835,
+   "target1": 0.9844999999999999,
    "target2": 0.99,
    "hi52": 1.843,
    "lo52": 0.626,
@@ -743,7 +733,7 @@
    "prev_close": 0.782,
    "hi52_bars": 164,
    "off_52w_high_pct": null,
-   "off_window_high_pct": -58.6,
+   "off_window_high_pct": -58.55,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 0.782,
@@ -752,7 +742,7 @@
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.36,
+   "rr": 2.34,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -764,15 +754,14 @@
     {
      "id": "us-shutdown-deadline-2026-12-12",
      "gate": "info",
-     "title": "US funding deadline: lapse from 05:00 UTC Sat Dec 12. The Senate votes Fri Dec 11 on the House stopgap (to Mar 19); without unanimous consent the final vote slips to Saturday - a brief weekend lapse is the realistic downside"
+     "title": "US funding deadline (passed): the Senate passed the House stopgap 82-14 on Dec 11 before the deadline - no shutdown; funding to Mar 19, 2027"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-10-fed-cbuae-hike",
     "ctx-2026-12-11-cpi-hawkish",
-    "ctx-2026-12-11-equity-risk-off",
     "ctx-2026-12-11-binance-ops"
    ],
    "stretch_points": 0,
@@ -791,8 +780,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 38.53,
-   "change24h_pct": 5.158,
+   "last": 38.43,
+   "change24h_pct": 4.828,
    "score": -25,
    "signal": "SELL",
    "reasons": [
@@ -810,7 +799,7 @@
    "macd_cross": "bullish",
    "pct_b": 0.443,
    "atr14": 2.8621428571428575,
-   "stop_suggest": 32.80571428571429,
+   "stop_suggest": 32.705714285714286,
    "target1": 45.2,
    "target2": 46.55580000000007,
    "hi52": 75.0,
@@ -820,8 +809,8 @@
    "core_score": -25,
    "prev_close": 38.67,
    "hi52_bars": 260,
-   "off_52w_high_pct": -48.63,
-   "off_window_high_pct": -48.63,
+   "off_52w_high_pct": -48.76,
+   "off_window_high_pct": -48.76,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 38.67,
@@ -830,7 +819,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.17,
+   "rr": 1.18,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -842,15 +831,14 @@
     {
      "id": "us-shutdown-deadline-2026-12-12",
      "gate": "info",
-     "title": "US funding deadline: lapse from 05:00 UTC Sat Dec 12. The Senate votes Fri Dec 11 on the House stopgap (to Mar 19); without unanimous consent the final vote slips to Saturday - a brief weekend lapse is the realistic downside"
+     "title": "US funding deadline (passed): the Senate passed the House stopgap 82-14 on Dec 11 before the deadline - no shutdown; funding to Mar 19, 2027"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-10-fed-cbuae-hike",
     "ctx-2026-12-11-cpi-hawkish",
-    "ctx-2026-12-11-equity-risk-off",
     "ctx-2026-12-11-binance-ops"
    ],
    "stretch_points": 0,
@@ -1343,11 +1331,12 @@
      "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -4,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping",
     "ctx-2026-12-10-fed-cbuae-hike",
-    "ctx-2026-12-11-cpi-hawkish"
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-12-oil-deescalation-airarabia"
    ],
    "stretch_points": 0,
    "band_sessions": 6,
@@ -1370,7 +1359,7 @@
    "score": 35,
    "signal": "EVENT-PINNED",
    "reasons": [
-    "EVENT-PINNED: pinned near the offer/settlement price 15 (Emaar Development: Emaar Properties' Dh15 offer closed Dec 10 with 16.83% acceptances -> ~97% (Zawya, Khaleej Times); payment within ~3 business days (~Dec 15); compulsory acquisition of the rest at Dh15 within 60 days of settlement, then DFM delisting (date TBA)) \u2014 the event sets the price, not the chart; not rated, no stop or targets",
+    "EVENT-PINNED: pinned near the offer/settlement price 15 (Emaar Development: Dh15 offer closed Dec 10 with 16.83% acceptances -> Emaar >97%; settlement expected Dec 22; compulsory acquisition of the remaining ~3% at Dh15, then DFM delisting (date TBA)) \u2014 the event sets the price, not the chart; not rated, no stop or targets",
     "price above 50-day average (13.76) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "50-day average sloping up",
@@ -1411,7 +1400,7 @@
     {
      "id": "emaardev-offer",
      "gate": "not_rated",
-     "title": "Emaar Development: Emaar Properties' Dh15 offer closed Dec 10 with 16.83% acceptances -> ~97% (Zawya, Khaleej Times); payment within ~3 business days (~Dec 15); compulsory acquisition of the rest at Dh15 within 60 days of settlement, then DFM delisting (date TBA)"
+     "title": "Emaar Development: Dh15 offer closed Dec 10 with 16.83% acceptances -> Emaar >97%; settlement expected Dec 22; compulsory acquisition of the remaining ~3% at Dh15, then DFM delisting (date TBA)"
     },
     {
      "id": "uae-waters-tanker-strikes",
@@ -1987,11 +1976,12 @@
      "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -8,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping",
     "ctx-2026-12-10-fed-cbuae-hike",
-    "ctx-2026-12-11-cpi-hawkish"
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-12-oil-deescalation-energy"
    ],
    "stretch_points": 0,
    "band_sessions": 6,
@@ -2204,11 +2194,12 @@
      "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -8,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping",
     "ctx-2026-12-10-fed-cbuae-hike",
-    "ctx-2026-12-11-cpi-hawkish"
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-12-oil-deescalation-energy"
    ],
    "stretch_points": -30,
    "band_sessions": 6,
@@ -2221,8 +2212,8 @@
   }
  ],
  "portfolio": [],
- "engine_version": "dae7660b73ddd765e755be19b48e12a3c6261d95",
- "data_ref_utc": "2026-12-12T07:09:54+00:00",
+ "engine_version": "e49972323bbce2fe230b3d0540d149be35b09bcb",
+ "data_ref_utc": "2026-12-12T07:21:11+00:00",
  "regime": {
   "crypto": {
    "state": "risk_off",
@@ -2236,7 +2227,7 @@
     {
      "id": "capitulation",
      "label": "Capitulation",
-     "detail": "Fear & Greed 7 with negative BTC funding -0.0004%/8h - supports the plain DCA, not a buy signal",
+     "detail": "Fear & Greed 7 with negative BTC funding -0.0005%/8h - supports the plain DCA, not a buy signal",
      "kind": "context"
     },
     {
@@ -2260,7 +2251,7 @@
     {
      "id": "event_window",
      "label": "Event window",
-     "detail": "Nasdaq-100 annual reconstitution: list after the US close Fri Dec 11, effective before the open Mon Dec 21 (index funds rebalance at the Dec 18 close); Anthropic joins via Fast Entry; Strategy (MSTR) status pending - a deletion would weigh on BTC sentiment; US funding deadline: lapse from 05:00 UTC Sat Dec 12. The Senate votes Fri Dec 11 on the House stopgap (to Mar 19); without unanimous consent the final vote slips to Saturday - a brief weekend lapse is the realistic downside",
+     "detail": "Nasdaq-100 reconstitution (announced Dec 11, effective before the open Mon Dec 21; funds rebalance at the Dec 18 close): adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; removes Alnylam, CoreWeave, DexCom, Microchip, Old Dominion - Strategy (MSTR) and Coinbase stay; US funding deadline (passed): the Senate passed the House stopgap 82-14 on Dec 11 before the deadline - no shutdown; funding to Mar 19, 2027",
      "kind": "context"
     }
    ],
@@ -2281,7 +2272,7 @@
     {
      "id": "gulf_security",
      "label": "Gulf security headlines",
-     "detail": "48 gulf_security headlines in 48h",
+     "detail": "51 gulf_security headlines in 48h",
      "kind": "risk"
     },
     {
@@ -2299,9 +2290,9 @@
  },
  "venue_health": {
   "status": "ok",
-  "usdt_usd_kraken": 0.99936,
-  "usdc_usdt_binance": 1.00054,
-  "btc_gap_pct": -0.018,
+  "usdt_usd_kraken": 0.99935,
+  "usdc_usdt_binance": 1.00053,
+  "btc_gap_pct": -0.012,
   "btc_gap_basis": "same-moment quotes",
   "binance_cex_assets_d1": 0.828,
   "notes": [],
@@ -2310,181 +2301,181 @@
  "data_health": {
   "BTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ETHUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "binance"
   },
   "BNBUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "binance"
   },
   "SOLUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "binance"
   },
   "XRPUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "binance"
   },
   "DOGEUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LINKUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "binance"
   },
   "AVAXUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ADAUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "binance"
   },
   "GRAMUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "binance"
   },
   "EMAAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "yahoo:EMAAR.AE"
   },
   "EMIRATESNBD": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "yahoo:EMIRATESNBD.AE"
   },
   "DIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "yahoo:DIB.AE"
   },
   "SALIK": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "yahoo:SALIK.AE"
   },
   "DEWA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "yahoo:DEWA.AE"
   },
   "TALABAT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "yahoo:TALABAT.AE"
   },
   "AIRARABIA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "yahoo:AIRARABIA.AE"
   },
   "ALDAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ALDAR"
   },
   "FAB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "tradingview:ADX:FAB"
   },
   "ADCB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADCB"
   },
   "IHC": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "tradingview:ADX:IHC"
   },
   "EAND": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ETISALAT"
   },
   "ADNOCGAS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCGAS"
   },
   "ADIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADIB"
   },
   "EMAARDEV": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "yahoo:EMAARDEV.AE"
   },
   "DU": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "yahoo:DU.AE"
   },
   "TECOM": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "yahoo:TECOM.AE"
   },
   "ADPORTS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADPORTS"
   },
   "ADNOCDRILL": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-12T07:09:54+00:00",
+   "last_ok_utc": "2026-12-12T07:21:11+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCDRILL"
   }
@@ -2500,7 +2491,7 @@
   },
   {
    "id": "emaardev-offer",
-   "title": "Emaar Development: Emaar Properties' Dh15 offer closed Dec 10 with 16.83% acceptances -> ~97% (Zawya, Khaleej Times); payment within ~3 business days (~Dec 15); compulsory acquisition of the rest at Dh15 within 60 days of settlement, then DFM delisting (date TBA)",
+   "title": "Emaar Development: Dh15 offer closed Dec 10 with 16.83% acceptances -> Emaar >97%; settlement expected Dec 22; compulsory acquisition of the remaining ~3% at Dh15, then DFM delisting (date TBA)",
    "gate": "not_rated",
    "targets": [
     "EMAARDEV"
@@ -2540,7 +2531,7 @@
   },
   {
    "id": "nasdaq100-recon-2026-12-11",
-   "title": "Nasdaq-100 annual reconstitution: list after the US close Fri Dec 11, effective before the open Mon Dec 21 (index funds rebalance at the Dec 18 close); Anthropic joins via Fast Entry; Strategy (MSTR) status pending - a deletion would weigh on BTC sentiment",
+   "title": "Nasdaq-100 reconstitution (announced Dec 11, effective before the open Mon Dec 21; funds rebalance at the Dec 18 close): adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; removes Alnylam, CoreWeave, DexCom, Microchip, Old Dominion - Strategy (MSTR) and Coinbase stay",
    "gate": "info",
    "targets": [
     "BTCUSDT"
@@ -2548,7 +2539,7 @@
   },
   {
    "id": "us-shutdown-deadline-2026-12-12",
-   "title": "US funding deadline: lapse from 05:00 UTC Sat Dec 12. The Senate votes Fri Dec 11 on the House stopgap (to Mar 19); without unanimous consent the final vote slips to Saturday - a brief weekend lapse is the realistic downside",
+   "title": "US funding deadline (passed): the Senate passed the House stopgap 82-14 on Dec 11 before the deadline - no shutdown; funding to Mar 19, 2027",
    "gate": "info",
    "targets": [
     "crypto"
@@ -2557,11 +2548,11 @@
  ],
  "context": {
   "stale": false,
-  "generated_at_utc": "2026-12-11T07:19:55Z",
+  "generated_at_utc": "2026-12-12T07:20:00Z",
   "items_used": 11
  },
  "forecasts": {
-  "open": 94,
+  "open": 100,
   "resolved": 2,
   "brier": null,
   "brier_climatology": null,

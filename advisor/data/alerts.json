@@ -1,47 +1,4 @@
 {
- "generated_at_utc": "2026-12-12T07:10:26+00:00",
- "alerts": [
-  {
-   "ticker": "AVAXUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "AVAXUSDT moved +5.7% in the last day (now 5.898 USD)"
-  },
-  {
-   "ticker": "LTCUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "LTCUSDT moved +5.2% in the last day (now 38.53 USD)"
-  },
-  {
-   "ticker": "LTCUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "LTCUSDT: STRONG SELL -> SELL (score -65 -> -25)"
-  },
-  {
-   "ticker": "LTCUSDT",
-   "severity": "info",
-   "type": "macd",
-   "msg": "LTCUSDT: MACD bullish cross"
-  },
-  {
-   "ticker": "DU",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "DU moved +4.0% in the last day (now 16 AED)"
-  },
-  {
-   "ticker": "IHC",
-   "severity": "info",
-   "type": "rsi",
-   "msg": "IHC: RSI crossed below 30 (now 29.1)"
-  },
-  {
-   "ticker": "BTCUSDT",
-   "severity": "info",
-   "type": "event_gate",
-   "msg": "Event window open: Nasdaq-100 annual reconstitution: list after the US close Fri Dec 11, effective before the open Mon Dec 21 (index funds rebalance at the Dec 18 close); Anthropic joins via Fast Entry; Strategy (MSTR) status pending - a deletion would weigh on BTC sentiment (nasdaq100-recon-2026-12-11) \u2014 for information for BTCUSDT"
-  }
- ]
+ "generated_at_utc": "2026-12-12T07:21:44+00:00",
+ "alerts": []
 }
