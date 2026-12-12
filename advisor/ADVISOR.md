@@ -205,6 +205,11 @@ from signals.json and `resolve_at` = made_at + horizon.
 - Read `signals.json` `forecasts` (Brier vs climatology and trend baselines)
   every week; if the session forecasts do not beat the baselines, move `p`
   toward them.
+- Known limitation (2026-12-12): `price_at` is the last COMPLETED close, so the
+  first hours of every window (crypto since 00:00 UTC; a UAE session already
+  under way at cycle time) are visible when the session forecast is made. Do
+  not lean `p` on today's intraday move, and read any session "skill" over the
+  baselines with this head start in mind.
 
 ## Advice style
 

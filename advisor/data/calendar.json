@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_utc": "2026-12-11T07:19:55Z",
+ "updated_utc": "2026-12-12T07:20:00Z",
  "events": [
   {
    "id": "adports-compulsory",
@@ -20,7 +20,7 @@
   {
    "id": "emaardev-offer",
    "type": "offer",
-   "title": "Emaar Development: Emaar Properties' Dh15 offer closed Dec 10 with 16.83% acceptances -> ~97% (Zawya, Khaleej Times); payment within ~3 business days (~Dec 15); compulsory acquisition of the rest at Dh15 within 60 days of settlement, then DFM delisting (date TBA)",
+   "title": "Emaar Development: Dh15 offer closed Dec 10 with 16.83% acceptances -> Emaar >97%; settlement expected Dec 22; compulsory acquisition of the remaining ~3% at Dh15, then DFM delisting (date TBA)",
    "targets": [
     "EMAARDEV"
    ],
@@ -93,39 +93,9 @@
    "source": "https://www.emiratesislamic.ae/en/news-and-updates/2026/november/dubai-islamic-bank-pjsc-and-emirates-nbd-bank-pjsc-sign-agreement"
   },
   {
-   "id": "fomc-2026-12-09",
-   "type": "macro",
-   "title": "FOMC Dec 9 (done): hiked 25bp to 4.00-4.25%, unanimous; 2027 dot median 4.6% (~2 more hikes); Warsh gave no January guidance. CBUAE followed: Base Rate 4.15% from Dec 10",
-   "targets": [
-    "*"
-   ],
-   "start_utc": "2026-12-09T19:00:00Z",
-   "end_utc": null,
-   "window_before_h": 24,
-   "window_after_h": 12,
-   "gate": "block_new_buys",
-   "pinned_price": null,
-   "source": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf; https://www.wam.ae/en/article/3d0njx1h-cbuae-raises-base-rate-basis-points"
-  },
-  {
-   "id": "us-cpi-2026-12-10",
-   "type": "macro",
-   "title": "US November CPI (done Dec 10): headline -0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y - in line, read hawkish (January hike odds rose)",
-   "targets": [
-    "crypto"
-   ],
-   "start_utc": "2026-12-10T13:30:00Z",
-   "end_utc": null,
-   "window_before_h": 12,
-   "window_after_h": 12,
-   "gate": "block_new_buys",
-   "pinned_price": null,
-   "source": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-  },
-  {
    "id": "nasdaq100-recon-2026-12-11",
    "type": "macro",
-   "title": "Nasdaq-100 annual reconstitution: list after the US close Fri Dec 11, effective before the open Mon Dec 21 (index funds rebalance at the Dec 18 close); Anthropic joins via Fast Entry; Strategy (MSTR) status pending - a deletion would weigh on BTC sentiment",
+   "title": "Nasdaq-100 reconstitution (announced Dec 11, effective before the open Mon Dec 21; funds rebalance at the Dec 18 close): adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; removes Alnylam, CoreWeave, DexCom, Microchip, Old Dominion - Strategy (MSTR) and Coinbase stay",
    "targets": [
     "BTCUSDT"
    ],
@@ -135,12 +105,12 @@
    "window_after_h": 24,
    "gate": "info",
    "pinned_price": null,
-   "source": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+   "source": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
   },
   {
    "id": "us-shutdown-deadline-2026-12-12",
    "type": "macro",
-   "title": "US funding deadline: lapse from 05:00 UTC Sat Dec 12. The Senate votes Fri Dec 11 on the House stopgap (to Mar 19); without unanimous consent the final vote slips to Saturday - a brief weekend lapse is the realistic downside",
+   "title": "US funding deadline (passed): the Senate passed the House stopgap 82-14 on Dec 11 before the deadline - no shutdown; funding to Mar 19, 2027",
    "targets": [
     "crypto"
    ],
@@ -150,7 +120,7 @@
    "window_after_h": 24,
    "gate": "info",
    "pinned_price": null,
-   "source": "https://www.washingtontimes.com/news/2026/dec/10/senate-take-house-passed-stopgap-spending-bill-avert-shutdown/; https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
+   "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
   },
   {
    "id": "strategy-8k-2026-12-14",
@@ -228,6 +198,21 @@
    "source": "https://www.deribit.com"
   },
   {
+   "id": "senate-psi-records-2027-01-04",
+   "type": "venue",
+   "title": "Senate PSI (Sen. Blumenthal) deadline for Binance, Tether, WLF and others to hand over records on Iran-linked transfers and sanctioned use of USDT (voluntary; subpoenas threatened)",
+   "targets": [
+    "crypto"
+   ],
+   "start_utc": "2027-01-04T00:00:00Z",
+   "end_utc": null,
+   "window_before_h": 0,
+   "window_after_h": 24,
+   "gate": "info",
+   "pinned_price": null,
+   "source": "https://cointelegraph.com/news/binance-tether-wlfi-senate-crypto-investigation-records-deadline"
+  },
+  {
    "id": "adgm-handover-deadline",
    "type": "venue",
    "title": "ADGM Courts six-week deadline for third parties to hand Binance-hack-linked assets to Binance",
@@ -271,6 +256,21 @@
    "gate": "info",
    "pinned_price": null,
    "source": "https://forkast.news/tethers-q3-reserve-buffer-rises-to-7-95b-bdo-assurance-covers-september-30-only/"
+  },
+  {
+   "id": "us-funding-deadline-2027-03-19",
+   "type": "macro",
+   "title": "Next US funding deadline: the stopgap expires end of Fri Mar 19, 2027 (ET)",
+   "targets": [
+    "crypto"
+   ],
+   "start_utc": "2027-03-20T04:59:00Z",
+   "end_utc": null,
+   "window_before_h": 0,
+   "window_after_h": 24,
+   "gate": "info",
+   "pinned_price": null,
+   "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
   }
  ]
 }

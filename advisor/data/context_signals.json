@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_utc": "2026-12-11T07:19:55Z",
+ "generated_at_utc": "2026-12-12T07:20:00Z",
  "items": [
   {
    "id": "ctx-2026-12-07-fab-rights",
@@ -97,15 +97,15 @@
    "magnitude": 1,
    "confidence": 0.3,
    "verified": false,
-   "source_tier": "tertiary",
+   "source_tier": "secondary",
    "sources": [
-    "https://forkast.news/tethers-q3-reserve-buffer-rises-to-7-95b-bdo-assurance-covers-september-30-only/",
-    "https://cointelegraph.com/news/tethers-excess-reserves-nearly-double-to-8b-as-q3-profit-hits-15b"
+    "https://forklog.com/en/tethers-excess-reserves-decline-amid-crypto-market-downturn/",
+    "https://forkast.news/tethers-q3-reserve-buffer-rises-to-7-95b-bdo-assurance-covers-september-30-only/"
    ],
-   "observed_at": "2026-12-10T07:00:00Z",
-   "expires_at": "2026-12-22T00:00:00Z",
+   "observed_at": "2026-12-12T07:00:00Z",
+   "expires_at": "2026-12-24T00:00:00Z",
    "half_life_days": 5,
-   "mechanism": "Outside estimates put Tether's excess-reserve cushion at ~$2-3B (from $7.95B at Sep 30) as its BTC and gold fell; Tether reportedly says 'just over $6B' and fully backed (date unverified). No depeg; higher US rates raise its interest income - a tail risk for USDT balances, not an event."
+   "mechanism": "Tether told The Information its excess reserves are 'above $6B' (from ~$8B at Sep 30) after BTC and gold fell - unaudited; outside estimates $2-3B. USDT supply eased ~0.5% Dec 1-9 (orderly). A Senate subcommittee wants Binance/Tether records by Jan 4. A thinner cushion is a tail risk for USDT balances, not an event."
   },
   {
    "id": "ctx-2026-12-09-strategy-buying",
@@ -171,48 +171,6 @@
    "mechanism": "November CPI was in line (core 2.9% y/y, up from 2.6%) but gave no relief after the hike; markets raised January-hike odds (reported ~74-80%, unverified) - tighter dollar liquidity for crypto and the AED-pegged market."
   },
   {
-   "id": "ctx-2026-12-11-equity-risk-off",
-   "scope": "market",
-   "targets": [
-    "crypto"
-   ],
-   "type": "surprise",
-   "direction": -1,
-   "magnitude": 1,
-   "confidence": 0.5,
-   "verified": true,
-   "source_tier": "secondary",
-   "sources": [
-    "https://www.bloomberg.com/news/articles/2026-12-10/us-stocks-slide-amid-ai-rate-hike-worries-wall-street-reacts",
-    "https://cnbc.com/2026/12/10/stock-market-today-live-updates.html"
-   ],
-   "observed_at": "2026-12-11T07:00:00Z",
-   "expires_at": "2026-12-16T00:00:00Z",
-   "half_life_days": 3,
-   "mechanism": "US stocks fell ~2.9% (all sectors; VIX 26) on rates plus AI-financing fears; crypto is trading as a high-beta risk asset, so equity stress spills into BTC and alts."
-  },
-  {
-   "id": "ctx-2026-12-11-nasdaq100-mstr",
-   "scope": "asset",
-   "targets": [
-    "BTCUSDT"
-   ],
-   "type": "scheduled_event",
-   "direction": 0,
-   "magnitude": 1,
-   "confidence": 0.4,
-   "verified": true,
-   "source_tier": "primary",
-   "sources": [
-    "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual",
-    "https://www.nacionale.com/en/articles/will-nasdaq-sp-drop-strategy-mstr-after-msci-nasdaq-100-december-review"
-   ],
-   "observed_at": "2026-12-11T07:00:00Z",
-   "expires_at": "2026-12-22T00:00:00Z",
-   "half_life_days": 5,
-   "mechanism": "The Nasdaq-100 list comes after the US close today (effective Dec 21): a Strategy (MSTR) deletion after its MSCI exit would force index selling of the biggest corporate BTC holder's stock and weigh on BTC sentiment; retention would remove that risk."
-  },
-  {
    "id": "ctx-2026-12-11-binance-ops",
    "scope": "venue",
    "targets": [
@@ -232,6 +190,49 @@
    "expires_at": "2026-12-21T00:00:00Z",
    "half_life_days": 5,
    "mechanism": "Binance is moving funds out of the hot wallet breached on Oct 29 and migrating cold wallets to new addresses (reserve trackers can show drops that are not outflows), and patched a notification flaw that exposed ~63k user alerts (no funds lost; phishing risk). No custody or price effect."
+  },
+  {
+   "id": "ctx-2026-12-12-oil-deescalation-energy",
+   "scope": "asset",
+   "targets": [
+    "ADNOCGAS",
+    "ADNOCDRILL"
+   ],
+   "type": "surprise",
+   "direction": -1,
+   "magnitude": 1,
+   "confidence": 0.5,
+   "verified": true,
+   "source_tier": "secondary",
+   "sources": [
+    "https://www.aol.com/articles/oil-price-falls-lowest-since-131902000.html",
+    "https://startupfortune.com/oil-falls-to-its-lowest-since-august-as-the-house-votes-to-rein-in-the-iran-war/"
+   ],
+   "observed_at": "2026-12-12T07:00:00Z",
+   "expires_at": "2026-12-19T00:00:00Z",
+   "half_life_days": 4,
+   "mechanism": "Brent fell ~5-6% on Dec 11 to its lowest since August on de-escalation hopes (House war-powers vote 213-208; a new Israeli government) - no ceasefire and Hormuz still ~80% below normal; lower oil weighs on Abu Dhabi energy names."
+  },
+  {
+   "id": "ctx-2026-12-12-oil-deescalation-airarabia",
+   "scope": "asset",
+   "targets": [
+    "AIRARABIA"
+   ],
+   "type": "surprise",
+   "direction": 1,
+   "magnitude": 1,
+   "confidence": 0.4,
+   "verified": true,
+   "source_tier": "secondary",
+   "sources": [
+    "https://www.aol.com/articles/oil-price-falls-lowest-since-131902000.html",
+    "https://startupfortune.com/oil-falls-to-its-lowest-since-august-as-the-house-votes-to-rein-in-the-iran-war/"
+   ],
+   "observed_at": "2026-12-12T07:00:00Z",
+   "expires_at": "2026-12-19T00:00:00Z",
+   "half_life_days": 4,
+   "mechanism": "Lower jet-fuel costs and any easing of Gulf airspace risk help airlines; the de-escalation is hope, not a ceasefire."
   }
  ]
 }
