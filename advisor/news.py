@@ -288,7 +288,7 @@ _VENUE_WEAK = _rx(r"\b(suspend(?:s|ed|ing)?|suspension|halt(?:s|ed|ing)?|paus(?:
                   r"freez(?:e|es|ing)|froze|frozen|withdrawals? (?:delay|disrupt|issue|problem)\w*|"
                   r"(?:delay|disrupt)\w* (?:to |of |in )?withdrawals?)\b")
 _VENUE_ROUTINE = _rx(r"\b(network upgrade|upgrade|hard ?fork|maintenance|token swap|swap|rebrand\w*|"
-                     r"migration|redenomination|airdrop|trading pairs?|trading bots?|margin|futures|"
+                     r"migration|redenomination|airdrop|trading pairs?|trading bots?|margin|futures|conversions?|"
                      r"contracts?|delist\w*|earn|convert|launchpool|megadrop|simple earn|"
                      r"perpetual|options|copy trading)\b")
 # Follow-ups to the KNOWN Oct 29 2026 hack (~$6.3B) are not a new incident:
@@ -300,6 +300,16 @@ _KNOWN_INCIDENT = _rx(r"(\$\s?6\.3\d?\s?(?:b|bn|billion)\b|\b6\.3\d?\s?(?:b|bn|b
                       r"binance hack(?:er|ers)?\b|hack-linked|tied to (?:the )?binance hack|after (?:the |its |record )?"
                       r"(?:\$?6\.3\d?\s?(?:b|bn|billion) )?(?:crypto )?hack)")
 _NEW_INCIDENT = _rx(r"\b(again|new|fresh|another|second|latest|now)\b")
+# A headline about a hack in an EARLIER year ("Binance 2019 hack: ex-employee
+# details ...") is a retrospective. 2026-12-14: four such headlines in 6 h set
+# venue_health to 'warn'.
+_YEAR = _rx(r"\b(20\d\d)\b")
+# "Binance will suspend MUUB deposits, withdrawals and some conversions": a
+# scheduled notice for ONE token (network upgrade, dividend, delisting) - not a
+# venue incident, unless the token is a stablecoin the user holds.
+_SINGLE_TOKEN_NOTICE = _rx(r"\bwill (?:temporarily )?(?:suspend|halt|pause)\b", cs=False)
+_TOKEN_SYM = re.compile(r"\b([A-Z][A-Z0-9]{1,9})\b")
+_NOT_A_TOKEN = {"BINANCE", "USDT", "USDC", "FDUSD", "USD", "ALL", "BNB", "UAE", "US", "EU", "FT"}
 
 _STABLE_ENTITY = _rx(r"\b(tether|stablecoins?|depeg\w*|de-peg\w*|usdc|fdusd|first digital|usde|ethena|paxos)\b")
 _STABLE_CS = _rx(r"\b(Circle|DAI|PYUSD)\b", cs=True)
@@ -429,7 +439,13 @@ def tag_item(title, watchlist):
                                                           and not _VENUE_ROUTINE.search(t))):
         follow_up = _KNOWN_INCIDENT.search(t) and not (
             (_VENUE_WEAK.search(t) and not _VENUE_ROUTINE.search(t)) or _NEW_INCIDENT.search(t))
-        if not follow_up:
+        years = [int(y) for y in _YEAR.findall(t)]
+        retrospective = bool(years) and max(years) < datetime.now(timezone.utc).year \
+            and not _NEW_INCIDENT.search(t)
+        syms = [m for m in _TOKEN_SYM.findall(t) if m not in _NOT_A_TOKEN]
+        single_token = bool(_SINGLE_TOKEN_NOTICE.search(t)) and len(syms) == 1 \
+            and not _VENUE_STRONG.search(t) and not re.search(r"\b(USDT|USDC|FDUSD)\b", t)
+        if not (follow_up or retrospective or single_token):
             tags.add("venue")
     if _STABLE_ENTITY.search(t) or _STABLE_CS.search(t) or (_USDT_SOLO.search(t) and _STABLE_RISK.search(t)):
         tags.add("stablecoin")

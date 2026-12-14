@@ -247,5 +247,20 @@ class KnownIncidentFollowUps(unittest.TestCase):
             self.assertIn("venue", news.tag_item(t, self.WL)[0], t)
 
 
+class RetrospectivesAndTokenNotices(unittest.TestCase):
+    WL = {"uae_stocks": [], "crypto": []}
+
+    def test_not_incidents(self):
+        for t in ("Binance 2019 Hack: Former Employee Details Security Gaps",
+                  "Binance Will Suspend MUUB Deposits, Withdrawals and Some Conversions"):
+            self.assertNotIn("venue", news.tag_item(t, self.WL)[0], t)
+
+    def test_still_incidents(self):
+        for t in ("Binance will suspend USDT deposits and withdrawals on TRC20",
+                  "Binance halts all withdrawals after new hack",
+                  "Binance suspends withdrawals amid security incident"):
+            self.assertIn("venue", news.tag_item(t, self.WL)[0], t)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)
