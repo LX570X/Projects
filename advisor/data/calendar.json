@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_utc": "2026-12-12T07:20:00Z",
+ "updated_utc": "2026-12-14T07:20:59Z",
  "events": [
   {
    "id": "adports-compulsory",
@@ -20,7 +20,7 @@
   {
    "id": "emaardev-offer",
    "type": "offer",
-   "title": "Emaar Development: Dh15 offer closed Dec 10 with 16.83% acceptances -> Emaar >97%; settlement expected Dec 22; compulsory acquisition of the remaining ~3% at Dh15, then DFM delisting (date TBA)",
+   "title": "Emaar Development: Dh15 offer closed Dec 10, Emaar >97%; settlement Dec 22; conditions completion ~Jan 8 2027, then squeeze-out of the rest at Dh15 and DFM delisting",
    "targets": [
     "EMAARDEV"
    ],
@@ -35,17 +35,17 @@
   {
    "id": "uae-waters-tanker-strikes",
    "type": "geopolitical",
-   "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land",
+   "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land",
    "targets": [
     "uae"
    ],
    "start_utc": "2026-12-04T00:00:00Z",
-   "end_utc": "2026-12-16T00:00:00Z",
+   "end_utc": "2026-12-21T00:00:00Z",
    "window_before_h": 0,
    "window_after_h": 0,
    "gate": "info",
    "pinned_price": null,
-   "source": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf; https://www.wam.ae/en/article/c3ncy8v-uae-strongly-condemns-hostile-iranian-attack"
+   "source": "https://www.anews.com.tr/world/2026/12/05/tanker-attacked-off-uaes-fujairah-coast-uk-maritime-agency-says; https://www.newarab.com/news/tankers-attacked-gulf-us-iran-talks-uncertain"
   },
   {
    "id": "binance-pq-wallet-migration",
@@ -108,21 +108,6 @@
    "source": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
   },
   {
-   "id": "us-shutdown-deadline-2026-12-12",
-   "type": "macro",
-   "title": "US funding deadline (passed): the Senate passed the House stopgap 82-14 on Dec 11 before the deadline - no shutdown; funding to Mar 19, 2027",
-   "targets": [
-    "crypto"
-   ],
-   "start_utc": "2026-12-12T04:59:00Z",
-   "end_utc": null,
-   "window_before_h": 24,
-   "window_after_h": 24,
-   "gate": "info",
-   "pinned_price": null,
-   "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
-  },
-  {
    "id": "strategy-8k-2026-12-14",
    "type": "corporate_action",
    "title": "Strategy (MSTR) weekly 8-K on BTC buys (habitual Monday; last week only 500 BTC, most new equity went to preferred buybacks) - watch for zero buys or sales",
@@ -166,6 +151,21 @@
    "gate": "info",
    "pinned_price": null,
    "source": "https://www.khaleejtimes.com/business/adib-rights-issue-subscription-opens-november-10-new-shares-to-trade-from-december-18"
+  },
+  {
+   "id": "triple-witching-2026-12-18",
+   "type": "options_expiry",
+   "title": "US quarterly triple witching + crypto options expiry (Dec 18) - expect volatility; info only",
+   "targets": [
+    "crypto"
+   ],
+   "start_utc": "2026-12-18T08:00:00Z",
+   "end_utc": "2026-12-18T21:00:00Z",
+   "window_before_h": 0,
+   "window_after_h": 0,
+   "gate": "info",
+   "pinned_price": null,
+   "source": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
   },
   {
    "id": "ftse-dec-review-2026-12-18",
@@ -228,9 +228,24 @@
    "source": "ADGM Courts hearing 2026-12-01 (Justice Stone), per advisor research 2026-12-02"
   },
   {
+   "id": "us-cpi-2027-01-13",
+   "type": "macro",
+   "title": "US December CPI (8:30 ET)",
+   "targets": [
+    "crypto"
+   ],
+   "start_utc": "2027-01-13T13:30:00Z",
+   "end_utc": null,
+   "window_before_h": 24,
+   "window_after_h": 12,
+   "gate": "block_new_buys",
+   "pinned_price": null,
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
+  },
+  {
    "id": "fomc-2027-01-27",
    "type": "macro",
-   "title": "FOMC decision Jan 27 2027, 19:00 UTC (no projections; markets lean to another 25bp hike - odds unconfirmed)",
+   "title": "FOMC decision Jan 27 2027, 19:00 UTC (date per the Fed's 2027 calendar; markets lean to another 25bp hike - odds unconfirmed)",
    "targets": [
     "*"
    ],

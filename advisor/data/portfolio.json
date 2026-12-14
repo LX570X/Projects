@@ -590,11 +590,11 @@
   "why_it_matters": "On a day when every asset on the crypto board fell and four names confirmed trend breaks, the system produced no trade. That is the design: the BTC stop is a single daily close below a fixed level and that level was not touched, and the satellite trigger needed a qualifying name and there was none. Both outcomes were computed, not decided."
  },
  "book_signal_state": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-14",
   "for_the_user": "December list stands. Still waiting for 'done'. No notification.",
-  "crypto": "BTC ~47.6k STRONG SELL; ETH, ADA, AVAX, LTC SELL; the rest STRONG SELL - all below falling 50-day averages. Shutdown averted and MSTR retained remove two risks; ETF outflows continue. No buy allowed; the Jan 1 DCA plan is unchanged.",
-  "uae": "Closed until Mon 10:00 Dubai. Mostly STRONG BUY near highs; EMAAR, DEWA, AIRARABIA and DU pass the entry rules on nominal reward/risk ('wait' hints on three). Oil drop is a headwind for ADNOCGAS/ADNOCDRILL, a help for AIRARABIA. EMAARDEV/ADPORTS settle Dec 22; FAB paused. The user has no broker.",
-  "macro": "Senate passed the stopgap (funded to Mar 19). Brent ~$83-85 (lowest since August). VIX 23. Fed 4.00-4.25%, January hike leaned to."
+  "crypto": "Momentum improved: BTC ~47.6k, ETH, BNB, XRP, DOGE, TON, ADA, AVAX, LTC now SELL; SOL and LINK STRONG SELL - all still below falling 50-day averages. No buy allowed. No CPI/FOMC gate this week (next: CPI Jan 13, FOMC Jan 27).",
+  "uae": "Session open (Mon). Mostly STRONG BUY near highs; EMAAR and AIRARABIA pass the entry rules on nominal reward/risk. EMAARDEV/ADPORTS settle Dec 22; FAB paused; ADIB new shares Dec 18. ADX now lists GBTC/ETHE. The user has no broker.",
+  "macro": "Fed 4.00-4.25%; funded to Mar 19; Brent ~$84; DXY ~105.5. This week: PPI Tue, retail sales Wed, BoE/ECB/BoJ, triple witching Fri."
  },
  "bookkeeping_correction": {
   "found": "2026-09-29",
@@ -1077,6 +1077,10 @@
   },
   "status_2026_12_12": {
    "venue_check": "signals.json venue_health ok (USDT/USD Kraken 0.99936, USDC/USDT 1.00054, BTC gap -0.02% same-moment, reserves +0.8% 1d). Sentinel not running. News 48h: no hack, halt, order or solvency issue; Tether 'excess reserves above $6B' (unaudited); Senate PSI records deadline Jan 4; tokenized-stock transfer freeze Dec 12-18 (USDT unaffected).",
+   "decision": "No venue event - no push."
+  },
+  "status_2026_12_14": {
+   "venue_check": "venue_health 'warn' at 07:10 from retrospective headlines (Oct 29 Tether freeze re-reported, 2019 hack) and a single-token notice - verified not incidents; tagger fixed. USDT/USD Kraken 0.99933, USDC/USDT 1.00053, BTC gap -0.005%, reserves -0.2% 1d. Sentinel not running.",
    "decision": "No venue event - no push."
   }
  },

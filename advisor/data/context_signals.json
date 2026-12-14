@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_utc": "2026-12-12T07:20:00Z",
+ "generated_at_utc": "2026-12-14T07:20:59Z",
  "items": [
   {
    "id": "ctx-2026-12-07-fab-rights",
@@ -18,8 +18,8 @@
     "https://gazewire.com/economy/fab-shareholders-back-aed15-billion-rights-issue-for-growth",
     "https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-board-approves-proposed-aed-15-billion-rights-issue"
    ],
-   "observed_at": "2026-12-07T11:00:00Z",
-   "expires_at": "2026-12-21T00:00:00Z",
+   "observed_at": "2026-12-14T07:00:00Z",
+   "expires_at": "2026-12-28T00:00:00Z",
    "half_life_days": 7,
    "mechanism": "AED 15bn rights issue at AED 13.52 (~30% discount), approved Dec 7, Mubadala taking up in full: the ex-rights adjustment is a mechanical gap the chart reads as a breakdown, and new supply overhangs the stock until subscription completes (mid-March 2027)."
   },
@@ -39,10 +39,10 @@
     "https://www.khaleejtimes.com/business/emaar-closes-in-on-full-ownership-of-emaar-development",
     "https://www.emaar.com/en/investor-relations/emaar-development-acquisition-offer"
    ],
-   "observed_at": "2026-12-11T07:00:00Z",
-   "expires_at": "2026-12-25T00:00:00Z",
+   "observed_at": "2026-12-14T07:00:00Z",
+   "expires_at": "2026-12-28T00:00:00Z",
    "half_life_days": 7,
-   "mechanism": "The Dh15 offer closed with ~97% ownership: the remaining shares will be compulsorily bought at Dh15 and the stock delisted - the price is fixed at the offer; there is no trade."
+   "mechanism": "Emaar owns >97% after the Dh15 offer: settlement Dec 22, then squeeze-out of the rest at Dh15 and delisting (~Jan 8) - the price is fixed at the offer; no trade."
   },
   {
    "id": "ctx-2026-12-08-dib-ei-deal",
@@ -60,8 +60,8 @@
     "https://www.emiratesislamic.ae/en/news-and-updates/2026/november/dubai-islamic-bank-pjsc-and-emirates-nbd-bank-pjsc-sign-agreement",
     "https://thenationalnews.com/business/banking/2026/11/25/dubai-islamic-bank-to-acquire-emirates-islamic-to-form-dh585bn-major/"
    ],
-   "observed_at": "2026-12-08T07:00:00Z",
-   "expires_at": "2026-12-22T00:00:00Z",
+   "observed_at": "2026-12-14T07:00:00Z",
+   "expires_at": "2026-12-28T00:00:00Z",
    "half_life_days": 7,
    "mechanism": "DIB is buying Emirates Islamic with new DIB shares (AED 585bn combined): the price now trades on deal terms and the pending shareholder vote (date unpublished), not on trend."
   },
@@ -75,16 +75,16 @@
    "direction": -1,
    "magnitude": 1,
    "confidence": 0.6,
-   "verified": true,
-   "source_tier": "primary",
+   "verified": false,
+   "source_tier": "secondary",
    "sources": [
-    "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_120_final-6dec.pdf",
-    "https://www.wam.ae/en/article/c3ncy8v-uae-strongly-condemns-hostile-iranian-attack"
+    "https://www.anews.com.tr/world/2026/12/05/tanker-attacked-off-uaes-fujairah-coast-uk-maritime-agency-says",
+    "https://www.newarab.com/news/tankers-attacked-gulf-us-iran-talks-uncertain"
    ],
-   "observed_at": "2026-12-09T07:00:00Z",
-   "expires_at": "2026-12-16T00:00:00Z",
+   "observed_at": "2026-12-14T07:00:00Z",
+   "expires_at": "2026-12-21T00:00:00Z",
    "half_life_days": 5,
-   "mechanism": "Attacks on tankers at UAE east-coast anchorages (Dec 4-6) and on a Qatari LNG carrier (Dec 7, which the UAE blamed on Iran) keep a risk premium on energy, logistics and aviation names and on market mood; no strike on UAE land since May - not a buy gate."
+   "mechanism": "Attacks on shipping continue (UAE east-coast anchorages Dec 4-6, two more tankers Dec 11) and Iran rules out talks until its conditions are met: a risk premium on energy, logistics and aviation names; no strike on UAE land since May - not a buy gate."
   },
   {
    "id": "ctx-2026-12-08-tether-cushion",
@@ -102,10 +102,10 @@
     "https://forklog.com/en/tethers-excess-reserves-decline-amid-crypto-market-downturn/",
     "https://forkast.news/tethers-q3-reserve-buffer-rises-to-7-95b-bdo-assurance-covers-september-30-only/"
    ],
-   "observed_at": "2026-12-12T07:00:00Z",
-   "expires_at": "2026-12-24T00:00:00Z",
+   "observed_at": "2026-12-14T07:00:00Z",
+   "expires_at": "2026-12-26T00:00:00Z",
    "half_life_days": 5,
-   "mechanism": "Tether told The Information its excess reserves are 'above $6B' (from ~$8B at Sep 30) after BTC and gold fell - unaudited; outside estimates $2-3B. USDT supply eased ~0.5% Dec 1-9 (orderly). A Senate subcommittee wants Binance/Tether records by Jan 4. A thinner cushion is a tail risk for USDT balances, not an event."
+   "mechanism": "Tether says its cushion is 'above $6B' (unaudited; outside estimates $2-3B) and that it has frozen >$7B of illicit USDT in total (incl. ~$1.57B after the Oct 29 Binance hack); a reported FT story on a sanctioned Russian firm's USDT use and the Senate PSI Jan 4 deadline add regulatory overhang. No depeg; supply eases slowly - a tail risk for USDT balances, not an event."
   },
   {
    "id": "ctx-2026-12-09-strategy-buying",
@@ -117,16 +117,16 @@
    "direction": -1,
    "magnitude": 1,
    "confidence": 0.4,
-   "verified": false,
+   "verified": true,
    "source_tier": "secondary",
    "sources": [
-    "https://247wallst.com/investing/2026/12/08/michael-saylors-strategy-is-now-mostly-buying-back-preferred-stock-as-bitcoin-tumbles/",
-    "https://trendandticker.com/news/markets/software/2026-12-08/strategy-mstr-stock-sale-funds-strc-buybacks-not-bitcoin"
+    "https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+    "https://247wallst.com/investing/2026/12/08/michael-saylors-strategy-is-now-mostly-buying-back-preferred-stock-as-bitcoin-tumbles/"
    ],
-   "observed_at": "2026-12-09T07:00:00Z",
-   "expires_at": "2026-12-16T00:00:00Z",
+   "observed_at": "2026-12-14T07:00:00Z",
+   "expires_at": "2026-12-21T00:00:00Z",
    "half_life_days": 4,
-   "mechanism": "Strategy bought only 500 BTC last week and sent ~92% of new equity to preferred-share buybacks after its MSCI exit: the largest corporate BTC buyer has nearly stopped, removing a steady bid."
+   "mechanism": "Strategy bought only 500 BTC in the week to Dec 6 (8-K Dec 7) and spent more buying back its preferred shares; it stays in the Nasdaq-100. The largest corporate buyer has nearly stopped - a missing steady bid."
   },
   {
    "id": "ctx-2026-12-10-fed-cbuae-hike",
@@ -144,7 +144,7 @@
     "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
     "https://www.wam.ae/en/article/3d0njx1h-cbuae-raises-base-rate-basis-points"
    ],
-   "observed_at": "2026-12-10T07:00:00Z",
+   "observed_at": "2026-12-14T07:00:00Z",
    "expires_at": "2026-12-20T00:00:00Z",
    "half_life_days": 5,
    "mechanism": "The Fed hiked to 4.00-4.25% and the 2027 dots now show ~two more hikes (median 4.6%); the CBUAE matched (Base Rate 4.15%). Tighter dollar liquidity is a headwind for crypto and UAE real estate, mildly positive for UAE bank margins; the press conference was softer than the dots."
@@ -165,8 +165,8 @@
     "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
     "https://247wallst.com/investing/2026/12/10/november-cpi-inflation-sticks-at-3-7-as-the-feds-interest-rate-battle-gets-tougher/"
    ],
-   "observed_at": "2026-12-11T07:00:00Z",
-   "expires_at": "2026-12-18T00:00:00Z",
+   "observed_at": "2026-12-14T07:00:00Z",
+   "expires_at": "2026-12-21T00:00:00Z",
    "half_life_days": 4,
    "mechanism": "November CPI was in line (core 2.9% y/y, up from 2.6%) but gave no relief after the hike; markets raised January-hike odds (reported ~74-80%, unverified) - tighter dollar liquidity for crypto and the AED-pegged market."
   },
@@ -186,10 +186,10 @@
     "https://x.com/binance/status/2130991668203598177",
     "https://www.thecoinrepublic.com/2026/12/09/binance-news-binance-fixes-notification-flaw-that-exposed-live-user-trades/"
    ],
-   "observed_at": "2026-12-11T07:00:00Z",
-   "expires_at": "2026-12-21T00:00:00Z",
+   "observed_at": "2026-12-14T07:00:00Z",
+   "expires_at": "2026-12-24T00:00:00Z",
    "half_life_days": 5,
-   "mechanism": "Binance is moving funds out of the hot wallet breached on Oct 29 and migrating cold wallets to new addresses (reserve trackers can show drops that are not outflows), and patched a notification flaw that exposed ~63k user alerts (no funds lost; phishing risk). No custody or price effect."
+   "mechanism": "Binance's wallet moves (hot-wallet transfers after the Oct 29 hack, cold-wallet migration) continue and can show as reserve swings that are not outflows; stablecoin deposits are reported flowing back. Recent 'Tether freezes $1.57B' and '2019 hack' headlines are retrospectives, not new incidents. No custody or price effect."
   },
   {
    "id": "ctx-2026-12-12-oil-deescalation-energy",
@@ -208,7 +208,7 @@
     "https://www.aol.com/articles/oil-price-falls-lowest-since-131902000.html",
     "https://startupfortune.com/oil-falls-to-its-lowest-since-august-as-the-house-votes-to-rein-in-the-iran-war/"
    ],
-   "observed_at": "2026-12-12T07:00:00Z",
+   "observed_at": "2026-12-14T07:00:00Z",
    "expires_at": "2026-12-19T00:00:00Z",
    "half_life_days": 4,
    "mechanism": "Brent fell ~5-6% on Dec 11 to its lowest since August on de-escalation hopes (House war-powers vote 213-208; a new Israeli government) - no ceasefire and Hormuz still ~80% below normal; lower oil weighs on Abu Dhabi energy names."
@@ -229,7 +229,7 @@
     "https://www.aol.com/articles/oil-price-falls-lowest-since-131902000.html",
     "https://startupfortune.com/oil-falls-to-its-lowest-since-august-as-the-house-votes-to-rein-in-the-iran-war/"
    ],
-   "observed_at": "2026-12-12T07:00:00Z",
+   "observed_at": "2026-12-14T07:00:00Z",
    "expires_at": "2026-12-19T00:00:00Z",
    "half_life_days": 4,
    "mechanism": "Lower jet-fuel costs and any easing of Gulf airspace risk help airlines; the de-escalation is hope, not a ceasefire."
