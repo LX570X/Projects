@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-14T07:10:41+00:00",
+ "generated_at_utc": "2026-12-14T07:22:57+00:00",
  "signals": [
   {
    "ticker": "BTCUSDT",
@@ -8,8 +8,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 47573.92,
-   "change24h_pct": -1.78,
+   "last": 47428.57,
+   "change24h_pct": -2.252,
    "score": -25,
    "signal": "SELL",
    "reasons": [
@@ -28,7 +28,7 @@
    "pct_b": 0.288,
    "atr14": 3871.173571428571,
    "stop_suggest": 42110.916607142855,
-   "target1": 59187.44071428571,
+   "target1": 59042.09071428571,
    "target2": 60577.18,
    "hi52": 87395.67,
    "lo52": 40832.87,
@@ -37,8 +37,8 @@
    "core_score": -25,
    "prev_close": 47601.21,
    "hi52_bars": 260,
-   "off_52w_high_pct": -45.56,
-   "off_window_high_pct": -45.56,
+   "off_52w_high_pct": -45.73,
+   "off_window_high_pct": -45.73,
    "bar_date": "2026-12-13",
    "session_date": "2026-12-13",
    "bar_close": 47601.21,
@@ -47,7 +47,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.13,
+   "rr": 2.18,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -62,8 +62,14 @@
      "title": "Nasdaq-100 reconstitution (announced Dec 11, effective before the open Mon Dec 21; funds rebalance at the Dec 18 close): adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; removes Alnylam, CoreWeave, DexCom, Microchip, Old Dominion - Strategy (MSTR) and Coinbase stay"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -7,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-09-strategy-buying",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-11-binance-ops"
+   ],
    "stretch_points": 0,
    "band_sessions": 1,
    "pinned_price": null,
@@ -80,8 +86,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 1488.22,
-   "change24h_pct": -0.034,
+   "last": 1484.14,
+   "change24h_pct": -0.427,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -108,8 +114,8 @@
    "core_score": -35,
    "prev_close": 1469.86,
    "hi52_bars": 260,
-   "off_52w_high_pct": -46.99,
-   "off_window_high_pct": -46.99,
+   "off_52w_high_pct": -47.13,
+   "off_window_high_pct": -47.13,
    "bar_date": "2026-12-13",
    "session_date": "2026-12-13",
    "bar_close": 1469.86,
@@ -118,7 +124,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.1,
+   "rr": 1.15,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -128,8 +134,13 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-11-binance-ops"
+   ],
    "stretch_points": 0,
    "band_sessions": 4,
    "pinned_price": null,
@@ -146,8 +157,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 448.07,
-   "change24h_pct": -1.765,
+   "last": 446.92,
+   "change24h_pct": -2.054,
    "score": -25,
    "signal": "SELL",
    "reasons": [
@@ -165,8 +176,8 @@
    "macd_cross": "bullish",
    "pct_b": 0.272,
    "atr14": 32.487142857142864,
-   "stop_suggest": 415.5828571428571,
-   "target1": 545.5314285714286,
+   "stop_suggest": 414.43285714285713,
+   "target1": 544.3814285714286,
    "target2": 565.92,
    "hi52": 809.99,
    "lo52": 398.65,
@@ -175,8 +186,8 @@
    "core_score": -25,
    "prev_close": 449.19,
    "hi52_bars": 260,
-   "off_52w_high_pct": -44.68,
-   "off_window_high_pct": -44.68,
+   "off_52w_high_pct": -44.82,
+   "off_window_high_pct": -44.82,
    "bar_date": "2026-12-13",
    "session_date": "2026-12-13",
    "bar_close": 449.19,
@@ -195,8 +206,13 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-11-binance-ops"
+   ],
    "stretch_points": 0,
    "band_sessions": 1,
    "pinned_price": null,
@@ -213,8 +229,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 58.15,
-   "change24h_pct": 0.121,
+   "last": 57.96,
+   "change24h_pct": -0.172,
    "score": -40,
    "signal": "STRONG SELL",
    "reasons": [
@@ -225,7 +241,7 @@
     "fresh MACD bullish cross (last 3 sessions)",
     "RSI 32 neutral",
     "score -40 is within the 10-point hysteresis margin of STRONG SELL \u2014 band held (raw SELL)",
-    "live (unfinished bar at 58.15): would read SELL (score -25) if the session closed here \u2014 provisional, not the rating"
+    "live (unfinished bar at 57.96): would read SELL (score -25) if the session closed here \u2014 provisional, not the rating"
    ],
    "rsi": 31.6,
    "sma20": 64.7845,
@@ -234,7 +250,7 @@
    "macd_cross": "bullish",
    "pct_b": 0.21,
    "atr14": 4.91357142857143,
-   "stop_suggest": 53.23642857142857,
+   "stop_suggest": 53.04642857142857,
    "target1": 72.57,
    "target2": 77.03979999999983,
    "hi52": 124.95,
@@ -244,8 +260,8 @@
    "core_score": -40,
    "prev_close": 57.47,
    "hi52_bars": 260,
-   "off_52w_high_pct": -53.46,
-   "off_window_high_pct": -53.46,
+   "off_52w_high_pct": -53.61,
+   "off_window_high_pct": -53.61,
    "bar_date": "2026-12-13",
    "session_date": "2026-12-13",
    "bar_close": 57.47,
@@ -254,7 +270,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.93,
+   "rr": 2.97,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -264,8 +280,13 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-11-binance-ops"
+   ],
    "stretch_points": 0,
    "band_sessions": 7,
    "pinned_price": null,
@@ -282,8 +303,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.7874,
-   "change24h_pct": -0.342,
+   "last": 0.7856,
+   "change24h_pct": -0.683,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -310,8 +331,8 @@
    "core_score": -35,
    "prev_close": 0.7858,
    "hi52_bars": 260,
-   "off_52w_high_pct": -53.68,
-   "off_window_high_pct": -53.68,
+   "off_52w_high_pct": -53.79,
+   "off_window_high_pct": -53.79,
    "bar_date": "2026-12-13",
    "session_date": "2026-12-13",
    "bar_close": 0.7858,
@@ -320,7 +341,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.47,
+   "rr": 2.57,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -330,8 +351,13 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-11-binance-ops"
+   ],
    "stretch_points": 0,
    "band_sessions": 1,
    "pinned_price": null,
@@ -348,8 +374,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.04818,
-   "change24h_pct": -1.291,
+   "last": 0.04807,
+   "change24h_pct": -1.556,
    "score": -25,
    "signal": "SELL",
    "reasons": [
@@ -377,8 +403,8 @@
    "core_score": -25,
    "prev_close": 0.04789,
    "hi52_bars": 260,
-   "off_52w_high_pct": -59.38,
-   "off_window_high_pct": -59.38,
+   "off_52w_high_pct": -59.47,
+   "off_window_high_pct": -59.47,
    "bar_date": "2026-12-13",
    "session_date": "2026-12-13",
    "bar_close": 0.04789,
@@ -387,7 +413,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.44,
+   "rr": 2.52,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -397,8 +423,13 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-11-binance-ops"
+   ],
    "stretch_points": 0,
    "band_sessions": 1,
    "pinned_price": null,
@@ -415,8 +446,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 7.328,
-   "change24h_pct": 1.006,
+   "last": 7.315,
+   "change24h_pct": 0.883,
    "score": -65,
    "signal": "STRONG SELL",
    "reasons": [
@@ -433,8 +464,8 @@
    "macd_cross": null,
    "pct_b": 0.219,
    "atr14": 0.535357142857143,
-   "stop_suggest": 6.792642857142857,
-   "target1": 8.934071428571428,
+   "stop_suggest": 6.779642857142857,
+   "target1": 8.92107142857143,
    "target2": 9.375,
    "hi52": 15.777,
    "lo52": 6.858,
@@ -443,8 +474,8 @@
    "core_score": -65,
    "prev_close": 7.21,
    "hi52_bars": 260,
-   "off_52w_high_pct": -53.55,
-   "off_window_high_pct": -53.55,
+   "off_52w_high_pct": -53.64,
+   "off_window_high_pct": -53.64,
    "bar_date": "2026-12-13",
    "session_date": "2026-12-13",
    "bar_close": 7.21,
@@ -463,8 +494,13 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-11-binance-ops"
+   ],
    "stretch_points": 0,
    "band_sessions": 7,
    "pinned_price": null,
@@ -481,8 +517,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 5.803,
-   "change24h_pct": -0.531,
+   "last": 5.784,
+   "change24h_pct": -0.942,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -509,8 +545,8 @@
    "core_score": -35,
    "prev_close": 5.749,
    "hi52_bars": 260,
-   "off_52w_high_pct": -51.67,
-   "off_window_high_pct": -51.67,
+   "off_52w_high_pct": -51.83,
+   "off_window_high_pct": -51.83,
    "bar_date": "2026-12-13",
    "session_date": "2026-12-13",
    "bar_close": 5.749,
@@ -519,7 +555,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.52,
+   "rr": 1.61,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -529,8 +565,13 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-11-binance-ops"
+   ],
    "stretch_points": 0,
    "band_sessions": 3,
    "pinned_price": null,
@@ -547,8 +588,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.1255,
-   "change24h_pct": 0.32,
+   "last": 0.1251,
+   "change24h_pct": 0.08,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -565,7 +606,7 @@
    "macd_cross": null,
    "pct_b": 0.211,
    "atr14": 0.008992857142857144,
-   "stop_suggest": 0.11650714285714285,
+   "stop_suggest": 0.11610714285714284,
    "target1": 0.1486,
    "target2": 0.15944600000000014,
    "hi52": 0.2887,
@@ -575,8 +616,8 @@
    "core_score": -35,
    "prev_close": 0.1237,
    "hi52_bars": 260,
-   "off_52w_high_pct": -56.53,
-   "off_window_high_pct": -56.53,
+   "off_52w_high_pct": -56.67,
+   "off_window_high_pct": -56.67,
    "bar_date": "2026-12-13",
    "session_date": "2026-12-13",
    "bar_close": 0.1237,
@@ -585,7 +626,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.57,
+   "rr": 2.61,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -595,8 +636,13 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-11-binance-ops"
+   ],
    "stretch_points": 0,
    "band_sessions": 4,
    "pinned_price": null,
@@ -613,8 +659,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.773,
-   "change24h_pct": -1.151,
+   "last": 0.771,
+   "change24h_pct": -1.783,
    "score": -25,
    "signal": "SELL",
    "reasons": [
@@ -643,7 +689,7 @@
    "prev_close": 0.778,
    "hi52_bars": 166,
    "off_52w_high_pct": null,
-   "off_window_high_pct": -58.06,
+   "off_window_high_pct": -58.17,
    "bar_date": "2026-12-13",
    "session_date": "2026-12-13",
    "bar_close": 0.778,
@@ -652,7 +698,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.04,
+   "rr": 2.1,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -662,8 +708,13 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-11-binance-ops"
+   ],
    "stretch_points": 0,
    "band_sessions": 1,
    "pinned_price": null,
@@ -680,8 +731,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 39.52,
-   "change24h_pct": -1.643,
+   "last": 39.46,
+   "change24h_pct": -1.547,
    "score": -25,
    "signal": "SELL",
    "reasons": [
@@ -699,7 +750,7 @@
    "macd_cross": "bullish",
    "pct_b": 0.535,
    "atr14": 2.835000000000001,
-   "stop_suggest": 33.85,
+   "stop_suggest": 33.79,
    "target1": 45.2,
    "target2": 45.86700000000007,
    "hi52": 75.0,
@@ -709,8 +760,8 @@
    "core_score": -25,
    "prev_close": 40.04,
    "hi52_bars": 260,
-   "off_52w_high_pct": -47.31,
-   "off_window_high_pct": -47.31,
+   "off_52w_high_pct": -47.39,
+   "off_window_high_pct": -47.39,
    "bar_date": "2026-12-13",
    "session_date": "2026-12-13",
    "bar_close": 40.04,
@@ -719,7 +770,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.0,
+   "rr": 1.01,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -729,8 +780,13 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-11-binance-ops"
+   ],
    "stretch_points": 0,
    "band_sessions": 2,
    "pinned_price": null,
@@ -747,8 +803,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:EMAAR.AE",
-   "last": 14.92,
-   "change24h_pct": 3.038674033149169,
+   "last": 14.88,
+   "change24h_pct": 2.7624309392265234,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
@@ -765,9 +821,9 @@
    "macd_cross": null,
    "pct_b": 0.9,
    "atr14": 0.30857142857142833,
-   "stop_suggest": 14.302857142857142,
-   "target1": 15.845714285714285,
-   "target2": 16.462857142857143,
+   "stop_suggest": 14.262857142857143,
+   "target1": 15.805714285714286,
+   "target2": 16.422857142857143,
    "hi52": 17.25,
    "lo52": 10.15,
    "hi20": 14.48,
@@ -775,8 +831,8 @@
    "core_score": 65,
    "prev_close": 14.48,
    "hi52_bars": 260,
-   "off_52w_high_pct": -13.51,
-   "off_window_high_pct": -13.51,
+   "off_52w_high_pct": -13.74,
+   "off_window_high_pct": -13.74,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 14.48,
@@ -792,11 +848,15 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish"
+   ],
    "stretch_points": -20,
    "band_sessions": 6,
    "pinned_price": null,
@@ -813,8 +873,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:EMIRATESNBD.AE",
-   "last": 37.8,
-   "change24h_pct": 0.42508237048570763,
+   "last": 37.78,
+   "change24h_pct": 0.3719474062685135,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
@@ -831,9 +891,9 @@
    "macd_cross": null,
    "pct_b": 0.838,
    "atr14": 1.0357150714285719,
-   "stop_suggest": 35.72856985714285,
+   "stop_suggest": 35.708569857142855,
    "target1": 38.040001,
-   "target2": 42.97857535714286,
+   "target2": 42.95857535714286,
    "hi52": 38.040001,
    "lo52": 24.0,
    "hi20": 37.700001,
@@ -841,8 +901,8 @@
    "core_score": 65,
    "prev_close": 37.639999,
    "hi52_bars": 260,
-   "off_52w_high_pct": -0.63,
-   "off_window_high_pct": -0.63,
+   "off_52w_high_pct": -0.68,
+   "off_window_high_pct": -0.68,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 37.639999,
@@ -851,18 +911,22 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.12,
+   "rr": 0.13,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish"
+   ],
    "stretch_points": 0,
    "band_sessions": 6,
    "pinned_price": null,
@@ -924,7 +988,7 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     },
     {
      "id": "dib-ei-deal",
@@ -932,8 +996,13 @@
      "title": "DIB all-share acquisition of Emirates Islamic (ENBD to own 32.5% of enlarged DIB): needs CBUAE + shareholder approval; meeting date NOT published (a 'Dec 19' vote is reported but unconfirmed) - add a block_new_buys window when the DFM invitation appears"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-dib-ei-deal",
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish"
+   ],
    "stretch_points": -20,
    "band_sessions": 6,
    "pinned_price": null,
@@ -995,11 +1064,15 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish"
+   ],
    "stretch_points": 0,
    "band_sessions": 6,
    "pinned_price": null,
@@ -1061,11 +1134,15 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish"
+   ],
    "stretch_points": -20,
    "band_sessions": 6,
    "pinned_price": null,
@@ -1082,8 +1159,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:TALABAT.AE",
-   "last": 1.185,
-   "change24h_pct": -0.42016806722687816,
+   "last": 1.19,
+   "change24h_pct": 0.0,
    "score": 35,
    "signal": "BUY",
    "reasons": [
@@ -1102,7 +1179,7 @@
    "atr14": 0.017500000000000022,
    "stop_suggest": 1.165625,
    "target1": 1.2,
-   "target2": 1.2725000000000002,
+   "target2": 1.2775,
    "hi52": 1.34,
    "lo52": 0.627,
    "hi20": 1.2,
@@ -1110,8 +1187,8 @@
    "core_score": 35,
    "prev_close": 1.19,
    "hi52_bars": 260,
-   "off_52w_high_pct": -11.57,
-   "off_window_high_pct": -11.57,
+   "off_52w_high_pct": -11.19,
+   "off_window_high_pct": -11.19,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 1.19,
@@ -1120,18 +1197,22 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.77,
+   "rr": 0.41,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish"
+   ],
    "stretch_points": 0,
    "band_sessions": 6,
    "pinned_price": null,
@@ -1148,8 +1229,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:AIRARABIA.AE",
-   "last": 5.37,
-   "change24h_pct": 0.1865671641791078,
+   "last": 5.39,
+   "change24h_pct": 0.5597014925373012,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
@@ -1166,9 +1247,9 @@
    "macd_cross": null,
    "pct_b": 0.864,
    "atr14": 0.09857142857142875,
-   "stop_suggest": 5.172857142857143,
-   "target1": 5.665714285714286,
-   "target2": 5.862857142857144,
+   "stop_suggest": 5.192857142857142,
+   "target1": 5.685714285714286,
+   "target2": 5.8828571428571435,
    "hi52": 5.89,
    "lo52": 3.69,
    "hi20": 5.36,
@@ -1176,8 +1257,8 @@
    "core_score": 65,
    "prev_close": 5.36,
    "hi52_bars": 260,
-   "off_52w_high_pct": -8.83,
-   "off_window_high_pct": -8.83,
+   "off_52w_high_pct": -8.49,
+   "off_window_high_pct": -8.49,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 5.36,
@@ -1193,11 +1274,16 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -5,
+   "ctx_items": [
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-12-oil-deescalation-airarabia"
+   ],
    "stretch_points": 0,
    "band_sessions": 6,
    "pinned_price": null,
@@ -1219,7 +1305,7 @@
    "score": 35,
    "signal": "EVENT-PINNED",
    "reasons": [
-    "EVENT-PINNED: pinned near the offer/settlement price 15 (Emaar Development: Dh15 offer closed Dec 10 with 16.83% acceptances -> Emaar >97%; settlement expected Dec 22; compulsory acquisition of the remaining ~3% at Dh15, then DFM delisting (date TBA)) \u2014 the event sets the price, not the chart; not rated, no stop or targets",
+    "EVENT-PINNED: pinned near the offer/settlement price 15 (Emaar Development: Dh15 offer closed Dec 10, Emaar >97%; settlement Dec 22; conditions completion ~Jan 8 2027, then squeeze-out of the rest at Dh15 and DFM delisting) \u2014 the event sets the price, not the chart; not rated, no stop or targets",
     "price above 50-day average (13.76) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "50-day average sloping up",
@@ -1260,16 +1346,21 @@
     {
      "id": "emaardev-offer",
      "gate": "not_rated",
-     "title": "Emaar Development: Dh15 offer closed Dec 10 with 16.83% acceptances -> Emaar >97%; settlement expected Dec 22; compulsory acquisition of the remaining ~3% at Dh15, then DFM delisting (date TBA)"
+     "title": "Emaar Development: Dh15 offer closed Dec 10, Emaar >97%; settlement Dec 22; conditions completion ~Jan 8 2027, then squeeze-out of the rest at Dh15 and DFM delisting"
     },
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-emaardev-offer",
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish"
+   ],
    "stretch_points": 0,
    "band_sessions": 6,
    "pinned_price": 15.0,
@@ -1286,8 +1377,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:DU.AE",
-   "last": 16.08,
-   "change24h_pct": 0.49999999999998934,
+   "last": 16.14,
+   "change24h_pct": 0.8750000000000036,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
@@ -1305,18 +1396,18 @@
    "macd_cross": null,
    "pct_b": 1.054,
    "atr14": 0.45000000000000007,
-   "stop_suggest": 15.179999999999998,
-   "target1": 16.139999,
-   "target2": 18.33,
-   "hi52": 16.139999,
+   "stop_suggest": 15.24,
+   "target1": 17.490000000000002,
+   "target2": 18.39,
+   "hi52": 16.14,
    "lo52": 9.15,
    "hi20": 16.0,
    "lo20": 12.9,
    "core_score": 65,
    "prev_close": 16.0,
    "hi52_bars": 260,
-   "off_52w_high_pct": -0.37,
-   "off_window_high_pct": -0.37,
+   "off_52w_high_pct": 0.0,
+   "off_window_high_pct": 0.0,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 16.0,
@@ -1325,18 +1416,22 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "extended - wait",
-   "rr": 0.07,
-   "rr_basis": "level",
-   "buy_allowed": false,
+   "rr": 1.5,
+   "rr_basis": "atr_cap",
+   "buy_allowed": true,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish"
+   ],
    "stretch_points": -30,
    "band_sessions": 6,
    "pinned_price": null,
@@ -1353,8 +1448,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:TECOM.AE",
-   "last": 3.4,
-   "change24h_pct": 0.0,
+   "last": 3.42,
+   "change24h_pct": 0.588235294117645,
    "score": 50,
    "signal": "STRONG BUY",
    "reasons": [
@@ -1371,9 +1466,9 @@
    "macd_cross": null,
    "pct_b": 0.586,
    "atr14": 0.05714285714285716,
-   "stop_suggest": 3.2857142857142856,
+   "stop_suggest": 3.3057142857142856,
    "target1": 3.55,
-   "target2": 3.685714285714286,
+   "target2": 3.7057142857142855,
    "hi52": 4.15,
    "lo52": 2.96,
    "hi20": 3.55,
@@ -1381,8 +1476,8 @@
    "core_score": 50,
    "prev_close": 3.4,
    "hi52_bars": 260,
-   "off_52w_high_pct": -18.07,
-   "off_window_high_pct": -18.07,
+   "off_52w_high_pct": -17.59,
+   "off_window_high_pct": -17.59,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": 3.4,
@@ -1391,18 +1486,22 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.31,
+   "rr": 1.14,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish"
+   ],
    "stretch_points": 0,
    "band_sessions": 6,
    "pinned_price": null,
@@ -1419,8 +1518,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ALDAR",
-   "last": 9.96,
-   "change24h_pct": 2.0491803278688714,
+   "last": 9.98,
+   "change24h_pct": 2.254098360655754,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
@@ -1431,16 +1530,16 @@
     "TradingView technical consensus bullish",
     "RSI 76 overbought \u2014 pullback risk (timing hint, not scored)"
    ],
-   "rsi": 76.0,
-   "sma20": 9.139,
-   "sma50": 8.4548,
-   "macd_hist": 0.05677646485128657,
+   "rsi": 76.2,
+   "sma20": 9.14,
+   "sma50": 8.4552,
+   "macd_hist": 0.05805281812763946,
    "macd_cross": null,
-   "pct_b": 0.973,
+   "pct_b": 0.982,
    "atr14": 0.24024736685545686,
-   "stop_suggest": 9.479505266289086,
+   "stop_suggest": 9.499505266289086,
    "target1": 10.1,
-   "target2": 11.161236834277286,
+   "target2": 11.181236834277286,
    "hi52": 11.8,
    "lo52": 7.03,
    "hi20": 10.1,
@@ -1448,7 +1547,7 @@
    "core_score": 65,
    "prev_close": 9.76,
    "hi52_bars": null,
-   "off_52w_high_pct": -15.59,
+   "off_52w_high_pct": -15.42,
    "off_window_high_pct": null,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
@@ -1458,18 +1557,22 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "extended - wait",
-   "rr": 0.29,
+   "rr": 0.25,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish"
+   ],
    "stretch_points": -20,
    "band_sessions": 6,
    "pinned_price": null,
@@ -1486,8 +1589,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:FAB",
-   "last": 22.54,
-   "change24h_pct": 0.6250000000000089,
+   "last": 22.56,
+   "change24h_pct": 0.7142857142857117,
    "score": 25,
    "signal": "BUY",
    "reasons": [
@@ -1499,16 +1602,16 @@
     "RSI 60 neutral",
     "new buys blocked by event window: FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027"
    ],
-   "rsi": 59.8,
-   "sma20": 22.131999999999998,
-   "sma50": 20.3052,
-   "macd_hist": -0.059870488752654216,
+   "rsi": 60.0,
+   "sma20": 22.133,
+   "sma50": 20.3056,
+   "macd_hist": -0.05859413547630421,
    "macd_cross": null,
-   "pct_b": 0.656,
+   "pct_b": 0.663,
    "atr14": 0.5383056620062007,
-   "stop_suggest": 21.4633886759876,
+   "stop_suggest": 21.483388675987598,
    "target1": 23.52,
-   "target2": 25.231528310031003,
+   "target2": 25.251528310031002,
    "hi52": 23.52,
    "lo52": 15.96,
    "hi20": 23.52,
@@ -1516,7 +1619,7 @@
    "core_score": 25,
    "prev_close": 22.4,
    "hi52_bars": null,
-   "off_52w_high_pct": -4.17,
+   "off_52w_high_pct": -4.08,
    "off_window_high_pct": null,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
@@ -1526,14 +1629,14 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.91,
+   "rr": 0.89,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     },
     {
      "id": "fab-rights-2026",
@@ -1541,8 +1644,13 @@
      "title": "FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -14,
+   "ctx_items": [
+    "ctx-2026-12-07-fab-rights",
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish"
+   ],
    "stretch_points": 0,
    "band_sessions": 2,
    "pinned_price": null,
@@ -1559,8 +1667,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADCB",
-   "last": 19.42,
-   "change24h_pct": 0.4136504653567741,
+   "last": 19.44,
+   "change24h_pct": 0.5170630816959676,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
@@ -1569,18 +1677,18 @@
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum flat (not scored)",
     "TradingView technical consensus bullish",
-    "RSI 67 neutral"
+    "RSI 68 neutral"
    ],
-   "rsi": 67.4,
-   "sma20": 18.633000000000003,
-   "sma50": 17.263199999999998,
-   "macd_hist": 0.010263179307025472,
+   "rsi": 67.6,
+   "sma20": 18.634,
+   "sma50": 17.2636,
+   "macd_hist": 0.011539532583378365,
    "macd_cross": null,
-   "pct_b": 0.752,
+   "pct_b": 0.758,
    "atr14": 0.4967152813397691,
-   "stop_suggest": 18.426569437320463,
+   "stop_suggest": 18.446569437320463,
    "target1": 19.88,
-   "target2": 21.903576406698846,
+   "target2": 21.923576406698846,
    "hi52": 19.88,
    "lo52": 11.58,
    "hi20": 19.88,
@@ -1588,7 +1696,7 @@
    "core_score": 65,
    "prev_close": 19.34,
    "hi52_bars": null,
-   "off_52w_high_pct": -2.31,
+   "off_52w_high_pct": -2.21,
    "off_window_high_pct": null,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
@@ -1598,18 +1706,22 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.46,
+   "rr": 0.44,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish"
+   ],
    "stretch_points": 0,
    "band_sessions": 6,
    "pinned_price": null,
@@ -1626,8 +1738,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:IHC",
-   "last": 309.5,
-   "change24h_pct": -0.1612903225806428,
+   "last": 310.0,
+   "change24h_pct": 0.0,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -1635,19 +1747,18 @@
     "price below 50-day average (331.7) \u2014 downtrend",
     "20-day avg below 50-day avg (bearish structure)",
     "MACD momentum positive",
-    "RSI 28 oversold \u2014 bounce candidate (timing hint, not scored)",
-    "price below lower Bollinger band (stretched down; not scored)"
+    "RSI 29 oversold \u2014 bounce candidate (timing hint, not scored)"
    ],
-   "rsi": 28.4,
-   "sma20": 312.73,
-   "sma50": 331.71,
-   "macd_hist": 1.0723771786456249,
+   "rsi": 29.1,
+   "sma20": 312.755,
+   "sma50": 331.72,
+   "macd_hist": 1.1042860105544472,
    "macd_cross": null,
-   "pct_b": -0.0,
+   "pct_b": 0.061,
    "atr14": 4.379504205074717,
-   "stop_suggest": 305.12049579492526,
-   "target1": 322.63851261522416,
-   "target2": 331.3975210253736,
+   "stop_suggest": 305.62049579492526,
+   "target1": 323.13851261522416,
+   "target2": 331.72,
    "hi52": 404.0,
    "lo52": 309.1,
    "hi20": 332.0,
@@ -1655,7 +1766,7 @@
    "core_score": -35,
    "prev_close": 310.0,
    "hi52_bars": null,
-   "off_52w_high_pct": -23.39,
+   "off_52w_high_pct": -23.27,
    "off_window_high_pct": null,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
@@ -1672,12 +1783,16 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
-   "stretch_points": 30,
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish"
+   ],
+   "stretch_points": 20,
    "band_sessions": 6,
    "pinned_price": null,
    "intraday": true,
@@ -1693,8 +1808,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ETISALAT",
-   "last": 25.42,
-   "change24h_pct": -0.547730829420956,
+   "last": 25.4,
+   "change24h_pct": -0.6259780907668211,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
@@ -1704,16 +1819,16 @@
     "MACD momentum positive",
     "RSI 78 overbought \u2014 pullback risk (timing hint, not scored)"
    ],
-   "rsi": 78.1,
-   "sma20": 23.884,
-   "sma50": 22.3348,
-   "macd_hist": 0.12603975067880568,
+   "rsi": 77.6,
+   "sma20": 23.883,
+   "sma50": 22.334400000000002,
+   "macd_hist": 0.12476339740245279,
    "macd_cross": null,
-   "pct_b": 0.863,
+   "pct_b": 0.859,
    "atr14": 0.5476031422351297,
-   "stop_suggest": 24.324793715529744,
+   "stop_suggest": 24.30479371552974,
    "target1": 25.68,
-   "target2": 28.15801571117565,
+   "target2": 28.138015711175647,
    "hi52": 25.68,
    "lo52": 17.6,
    "hi20": 25.68,
@@ -1721,7 +1836,7 @@
    "core_score": 65,
    "prev_close": 25.56,
    "hi52_bars": null,
-   "off_52w_high_pct": -1.01,
+   "off_52w_high_pct": -1.09,
    "off_window_high_pct": null,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
@@ -1731,18 +1846,22 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "extended - wait",
-   "rr": 0.24,
+   "rr": 0.26,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish"
+   ],
    "stretch_points": -20,
    "band_sessions": 6,
    "pinned_price": null,
@@ -1805,11 +1924,16 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -8,
+   "ctx_items": [
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-12-oil-deescalation-energy"
+   ],
    "stretch_points": -20,
    "band_sessions": 6,
    "pinned_price": null,
@@ -1872,11 +1996,15 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish"
+   ],
    "stretch_points": 0,
    "band_sessions": 3,
    "pinned_price": null,
@@ -1946,11 +2074,15 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
+   "score_ctx": -6,
+   "ctx_items": [
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish"
+   ],
    "stretch_points": -10,
    "band_sessions": 6,
    "pinned_price": 6.25,
@@ -1967,29 +2099,27 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADNOCDRILL",
-   "last": 6.15,
-   "change24h_pct": 0.4901960784313708,
+   "last": 6.1,
+   "change24h_pct": -0.326797385620925,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: rating held at the 2026-12-11 reading (score 65); live reading STRONG BUY (score 65) is provisional",
-    "price above 50-day average (5.767) \u2014 uptrend",
+    "UAE session in progress: rating held at the 2026-12-11 reading (score 65); live reading STRONG BUY (score 55) is provisional",
+    "price above 50-day average (5.766) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum positive",
-    "TradingView technical consensus bullish",
-    "RSI 71 overbought \u2014 pullback risk (timing hint, not scored)",
-    "price above upper Bollinger band (stretched up; not scored)"
+    "RSI 68 neutral"
    ],
-   "rsi": 71.3,
-   "sma20": 5.871,
-   "sma50": 5.7672,
-   "macd_hist": 0.03557406575013117,
+   "rsi": 68.0,
+   "sma20": 5.8685,
+   "sma50": 5.7662,
+   "macd_hist": 0.03238318255924823,
    "macd_cross": null,
-   "pct_b": 1.05,
-   "atr14": 0.09153600960137706,
-   "stop_suggest": 5.966927980797246,
+   "pct_b": 0.975,
+   "atr14": 0.09296458102994852,
+   "stop_suggest": 5.914070837940103,
    "target1": 6.17,
-   "target2": 6.607680048006886,
+   "target2": 6.564822905149742,
    "hi52": 6.67,
    "lo52": 4.51,
    "hi20": 6.17,
@@ -1997,29 +2127,34 @@
    "core_score": 65,
    "prev_close": 6.12,
    "hi52_bars": null,
-   "off_52w_high_pct": -7.8,
+   "off_52w_high_pct": -8.55,
    "off_window_high_pct": null,
    "bar_date": "2026-12-11",
    "session_date": "2026-12-11",
    "bar_close": null,
    "signal_live": "STRONG BUY",
-   "score_live": 65,
+   "score_live": 55,
    "band_raw": "STRONG BUY",
    "status": "RATED",
-   "entry_hint": "extended - wait",
-   "rr": 0.11,
+   "entry_hint": "neutral",
+   "rr": 0.38,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land"
+     "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land"
     }
    ],
-   "score_ctx": 0,
-   "ctx_items": [],
-   "stretch_points": -30,
+   "score_ctx": -8,
+   "ctx_items": [
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-10-fed-cbuae-hike",
+    "ctx-2026-12-11-cpi-hawkish",
+    "ctx-2026-12-12-oil-deescalation-energy"
+   ],
+   "stretch_points": 0,
    "band_sessions": 6,
    "pinned_price": null,
    "intraday": true,
@@ -2030,8 +2165,8 @@
   }
  ],
  "portfolio": [],
- "engine_version": "8daa2b5ddd245e1c5aee7dff5506cea5eda8eb6b",
- "data_ref_utc": "2026-12-14T07:10:07+00:00",
+ "engine_version": "701b7c0d7aac7da761efaffeca070d46ce93ffde",
+ "data_ref_utc": "2026-12-14T07:22:24+00:00",
  "regime": {
   "crypto": {
    "state": "risk_off",
@@ -2078,13 +2213,13 @@
     {
      "id": "gulf_security",
      "label": "Gulf security headlines",
-     "detail": "39 gulf_security headlines in 48h",
+     "detail": "40 gulf_security headlines in 48h",
      "kind": "risk"
     },
     {
      "id": "event_window",
      "label": "Event window",
-     "detail": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land",
+     "detail": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land",
      "kind": "context"
     }
    ],
@@ -2095,196 +2230,195 @@
   }
  },
  "venue_health": {
-  "status": "warn",
-  "usdt_usd_kraken": 0.99933,
-  "usdc_usdt_binance": 1.00053,
-  "btc_gap_pct": -0.005,
+  "status": "ok",
+  "usdt_usd_kraken": 0.99931,
+  "usdc_usdt_binance": 1.00055,
+  "btc_gap_pct": 0.002,
   "btc_gap_basis": "same-moment quotes",
-  "binance_cex_assets_d1": -0.245,
+  "binance_cex_assets_d1": 0.057,
   "notes": [
-   "4 venue headlines from 3 sources in 6h",
-   "status changed from ok to warn"
+   "status changed from warn to ok"
   ],
-  "prev_status": "ok"
+  "prev_status": "warn"
  },
  "data_health": {
   "BTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ETHUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "binance"
   },
   "BNBUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "binance"
   },
   "SOLUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "binance"
   },
   "XRPUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "binance"
   },
   "DOGEUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LINKUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "binance"
   },
   "AVAXUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ADAUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "binance"
   },
   "GRAMUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "binance"
   },
   "EMAAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "yahoo:EMAAR.AE"
   },
   "EMIRATESNBD": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "yahoo:EMIRATESNBD.AE"
   },
   "DIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "yahoo:DIB.AE"
   },
   "SALIK": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "yahoo:SALIK.AE"
   },
   "DEWA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "yahoo:DEWA.AE"
   },
   "TALABAT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "yahoo:TALABAT.AE"
   },
   "AIRARABIA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "yahoo:AIRARABIA.AE"
   },
   "ALDAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ALDAR"
   },
   "FAB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "tradingview:ADX:FAB"
   },
   "ADCB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADCB"
   },
   "IHC": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "tradingview:ADX:IHC"
   },
   "EAND": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ETISALAT"
   },
   "ADNOCGAS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCGAS"
   },
   "ADIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADIB"
   },
   "EMAARDEV": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "yahoo:EMAARDEV.AE"
   },
   "DU": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "yahoo:DU.AE"
   },
   "TECOM": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "yahoo:TECOM.AE"
   },
   "ADPORTS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADPORTS"
   },
   "ADNOCDRILL": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-14T07:10:07+00:00",
+   "last_ok_utc": "2026-12-14T07:22:24+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCDRILL"
   }
@@ -2300,7 +2434,7 @@
   },
   {
    "id": "emaardev-offer",
-   "title": "Emaar Development: Dh15 offer closed Dec 10 with 16.83% acceptances -> Emaar >97%; settlement expected Dec 22; compulsory acquisition of the remaining ~3% at Dh15, then DFM delisting (date TBA)",
+   "title": "Emaar Development: Dh15 offer closed Dec 10, Emaar >97%; settlement Dec 22; conditions completion ~Jan 8 2027, then squeeze-out of the rest at Dh15 and DFM delisting",
    "gate": "not_rated",
    "targets": [
     "EMAARDEV"
@@ -2308,7 +2442,7 @@
   },
   {
    "id": "uae-waters-tanker-strikes",
-   "title": "Attacks on shipping: 5 tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (JMIC 120); Qatari LNG tanker Umm Salal hit near Khasab Dec 7 (UAE MoFA blamed Iran, Dec 8); Houthi drone hit a Saudi gas station - no strike on UAE land",
+   "title": "Attacks on shipping continue: tankers hit at Fujairah/Khor Fakkan/Dibba anchorages Dec 4-6 (UKMTO elevated-risk advisory for the UAE east coast), Qatari LNG carrier Dec 7, two tankers Dec 11 (Gulf of Aden, Hormuz); no US-Iran talks; no strike on UAE land",
    "gate": "info",
    "targets": [
     "uae"
@@ -2348,12 +2482,12 @@
   }
  ],
  "context": {
-  "stale": true,
-  "generated_at_utc": "2026-12-12T07:20:00Z",
-  "items_used": 0
+  "stale": false,
+  "generated_at_utc": "2026-12-14T07:20:59Z",
+  "items_used": 11
  },
  "forecasts": {
-  "open": 108,
+  "open": 114,
   "resolved": 6,
   "brier": null,
   "brier_climatology": null,

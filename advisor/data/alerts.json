@@ -1,89 +1,11 @@
 {
- "generated_at_utc": "2026-12-14T07:10:41+00:00",
+ "generated_at_utc": "2026-12-14T07:22:57+00:00",
  "alerts": [
   {
    "ticker": "BINANCE",
    "severity": "info",
    "type": "venue_health",
-   "msg": "BINANCE venue warning: 4 venue headlines from 3 sources in 6h."
-  },
-  {
-   "ticker": "BTCUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "BTCUSDT: STRONG SELL -> SELL (score -65 -> -25)"
-  },
-  {
-   "ticker": "BTCUSDT",
-   "severity": "info",
-   "type": "macd",
-   "msg": "BTCUSDT: MACD bullish cross"
-  },
-  {
-   "ticker": "BNBUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "BNBUSDT: STRONG SELL -> SELL (score -65 -> -25)"
-  },
-  {
-   "ticker": "BNBUSDT",
-   "severity": "info",
-   "type": "macd",
-   "msg": "BNBUSDT: MACD bullish cross"
-  },
-  {
-   "ticker": "SOLUSDT",
-   "severity": "info",
-   "type": "macd",
-   "msg": "SOLUSDT: MACD bullish cross"
-  },
-  {
-   "ticker": "XRPUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "XRPUSDT: STRONG SELL -> SELL (score -40 -> -35)"
-  },
-  {
-   "ticker": "DOGEUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "DOGEUSDT: STRONG SELL -> SELL (score -65 -> -25)"
-  },
-  {
-   "ticker": "DOGEUSDT",
-   "severity": "info",
-   "type": "macd",
-   "msg": "DOGEUSDT: MACD bullish cross"
-  },
-  {
-   "ticker": "GRAMUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "GRAMUSDT: STRONG SELL -> SELL (score -65 -> -25)"
-  },
-  {
-   "ticker": "GRAMUSDT",
-   "severity": "info",
-   "type": "macd",
-   "msg": "GRAMUSDT: MACD bullish cross"
-  },
-  {
-   "ticker": "EMAAR",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "EMAAR moved +3.0% in the last day (now 14.92 AED)"
-  },
-  {
-   "ticker": "ADNOCGAS",
-   "severity": "info",
-   "type": "rsi",
-   "msg": "ADNOCGAS: RSI crossed above 70 (now 73.1)"
-  },
-  {
-   "ticker": "ADNOCDRILL",
-   "severity": "info",
-   "type": "rsi",
-   "msg": "ADNOCDRILL: RSI crossed above 70 (now 71.3)"
+   "msg": "BINANCE venue checks back to normal (was warn)."
   }
  ]
 }
