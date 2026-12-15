@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_utc": "2026-12-14T07:20:59Z",
+ "updated_utc": "2026-12-15T07:20:34Z",
  "events": [
   {
    "id": "adports-compulsory",
@@ -78,21 +78,6 @@
    "source": "https://gazewire.com/economy/fab-shareholders-back-aed15-billion-rights-issue-for-growth; https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-board-approves-proposed-aed-15-billion-rights-issue"
   },
   {
-   "id": "dib-ei-deal",
-   "type": "corporate_action",
-   "title": "DIB all-share acquisition of Emirates Islamic (ENBD to own 32.5% of enlarged DIB): needs CBUAE + shareholder approval; meeting date NOT published (a 'Dec 19' vote is reported but unconfirmed) - add a block_new_buys window when the DFM invitation appears",
-   "targets": [
-    "DIB"
-   ],
-   "start_utc": "2026-12-08T00:00:00Z",
-   "end_utc": "2027-01-31T00:00:00Z",
-   "window_before_h": 0,
-   "window_after_h": 0,
-   "gate": "info",
-   "pinned_price": null,
-   "source": "https://www.emiratesislamic.ae/en/news-and-updates/2026/november/dubai-islamic-bank-pjsc-and-emirates-nbd-bank-pjsc-sign-agreement"
-  },
-  {
    "id": "nasdaq100-recon-2026-12-11",
    "type": "macro",
    "title": "Nasdaq-100 reconstitution (announced Dec 11, effective before the open Mon Dec 21; funds rebalance at the Dec 18 close): adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; removes Alnylam, CoreWeave, DexCom, Microchip, Old Dominion - Strategy (MSTR) and Coinbase stay",
@@ -108,19 +93,19 @@
    "source": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
   },
   {
-   "id": "strategy-8k-2026-12-14",
+   "id": "dib-ei-deal",
    "type": "corporate_action",
-   "title": "Strategy (MSTR) weekly 8-K on BTC buys (habitual Monday; last week only 500 BTC, most new equity went to preferred buybacks) - watch for zero buys or sales",
+   "title": "DIB extraordinary general meeting Sat Dec 19, 11:00 Dubai (fallback Dec 24 if adjourned): vote on buying Emirates Islamic for ~3.49bn new DIB shares (0.642 per EI share; ENBD to own 32.5%); CBUAE/SCA approval still needed - new DIB buys paused until the result",
    "targets": [
-    "BTCUSDT"
+    "DIB"
    ],
-   "start_utc": "2026-12-14T12:00:00Z",
-   "end_utc": null,
+   "start_utc": "2026-12-15T00:00:00Z",
+   "end_utc": "2026-12-19T12:00:00Z",
    "window_before_h": 0,
-   "window_after_h": 24,
-   "gate": "info",
+   "window_after_h": 0,
+   "gate": "block_new_buys",
    "pinned_price": null,
-   "source": "https://247wallst.com/investing/2026/12/08/michael-saylors-strategy-is-now-mostly-buying-back-preferred-stock-as-bitcoin-tumbles/"
+   "source": "https://gulfbusiness.com/en/2026/news/dubai-islamic-bank-board-approves-acquisition-of-emirates-islamic-in-all-share-deal/; https://www.arabnews.com/business/dubai-islamic-bank-acquires-emirates-islamic-to-make-second-largest-islamic-banking-group-3014100"
   },
   {
    "id": "eth-glamsterdam-hoodi-2026-12-15",
@@ -241,6 +226,21 @@
    "gate": "block_new_buys",
    "pinned_price": null,
    "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
+  },
+  {
+   "id": "genius-act-2027-01-18",
+   "type": "venue",
+   "title": "US GENIUS Act takes effect: payment-stablecoin issuers need an OCC licence or waiver (OCC opened applications Dec 14; no automatic grace period) - watch USDT's US status",
+   "targets": [
+    "crypto"
+   ],
+   "start_utc": "2027-01-18T00:00:00Z",
+   "end_utc": null,
+   "window_before_h": 0,
+   "window_after_h": 48,
+   "gate": "info",
+   "pinned_price": null,
+   "source": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html"
   },
   {
    "id": "fomc-2027-01-27",
