@@ -1,209 +1,209 @@
 {
- "generated_at_utc": "2026-12-14T07:21:20+00:00",
+ "generated_at_utc": "2026-12-15T07:09:10+00:00",
  "results": {
   "binance_vision_ticker": {
    "url": "https://data-api.binance.vision/api/v3/ticker/price?symbol=USDCUSDT",
    "status": 200,
-   "ms": 775,
-   "head": "{\"symbol\":\"USDCUSDT\",\"price\":\"1.00054000\"}"
+   "ms": 488,
+   "head": "{\"symbol\":\"USDCUSDT\",\"price\":\"1.00074000\"}"
   },
   "binance_api_ping": {
    "url": "https://api.binance.com/api/v3/ping",
    "status": 451,
-   "ms": 151,
+   "ms": 224,
    "error": "HTTP Error 451: "
   },
   "binance_fapi_premium": {
    "url": "https://fapi.binance.com/fapi/v1/premiumIndex?symbol=BTCUSDT",
    "status": 451,
-   "ms": 138,
+   "ms": 171,
    "error": "HTTP Error 451: "
   },
   "binance_fapi_oi_hist": {
    "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=1d&limit=5",
    "status": 451,
-   "ms": 49,
+   "ms": 66,
    "error": "HTTP Error 451: "
   },
   "binance_sys_status": {
    "url": "https://api.binance.com/sapi/v1/system/status",
    "status": 451,
-   "ms": 87,
+   "ms": 84,
    "error": "HTTP Error 451: "
   },
   "binance_announcements": {
    "url": "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&pageNo=1&pageSize=5",
    "status": 200,
-   "ms": 316,
+   "ms": 270,
    "head": "{\"code\":\"000000\",\"message\":null,\"messageDetail\":null,\"data\":{\"catalogs\":[{\"catalogId\":48,\"parentCatalogId\":null,\"icon\":\"https://public.bnbstatic.com/image/cms/content/body/202505/d3201bf0be35bb246b65a767221410e0.png\",\"catalogName\":\"New Cryptocurrency Listing\",\"description\":null,\"catalogType\":1,\"tota"
   },
   "okx_funding": {
    "url": "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP",
    "status": 200,
-   "ms": 242,
-   "head": "{\"code\":\"0\",\"data\":[{\"formulaType\":\"withRate\",\"fundingRate\":\"0.0000013303926415\",\"fundingTime\":\"1797235200000\",\"impactValue\":\"20000.0000000000000000\",\"instId\":\"BTC-USDT-SWAP\",\"instType\":\"SWAP\",\"interestRate\":\"0.0001000000000000\",\"maxFundingRate\":\"0.00375\",\"method\":\"current_period\",\"minFundingRate\":\""
+   "ms": 202,
+   "head": "{\"code\":\"0\",\"data\":[{\"formulaType\":\"withRate\",\"fundingRate\":\"0.0000824680288410\",\"fundingTime\":\"1797321600000\",\"impactValue\":\"20000.0000000000000000\",\"instId\":\"BTC-USDT-SWAP\",\"instType\":\"SWAP\",\"interestRate\":\"0.0001000000000000\",\"maxFundingRate\":\"0.00375\",\"method\":\"current_period\",\"minFundingRate\":\""
   },
   "okx_oi": {
    "url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=BTC-USDT-SWAP",
    "status": 200,
-   "ms": 203,
-   "head": "{\"code\":\"0\",\"data\":[{\"instId\":\"BTC-USDT-SWAP\",\"instType\":\"SWAP\",\"oi\":\"3216953.35000001212\",\"oiCcy\":\"32169.5335000001212\",\"oiUsd\":\"1525038555.96105574564356\",\"ts\":\"1797232882258\"}],\"msg\":\"\"}"
+   "ms": 127,
+   "head": "{\"code\":\"0\",\"data\":[{\"instId\":\"BTC-USDT-SWAP\",\"instType\":\"SWAP\",\"oi\":\"3290281.69000001017\",\"oiCcy\":\"32902.8169000001017\",\"oiUsd\":\"1448625480.78306447758658\",\"ts\":\"1797318551740\"}],\"msg\":\"\"}"
   },
   "bybit_funding": {
    "url": "https://api.bybit.com/v5/market/funding/history?category=linear&symbol=BTCUSDT&limit=3",
    "status": 403,
-   "ms": 164,
+   "ms": 118,
    "error": "HTTP Error 403: Forbidden"
   },
   "deribit_index": {
    "url": "https://www.deribit.com/api/v2/public/get_index_price?index_name=btc_usd",
    "status": 200,
-   "ms": 211,
-   "head": "{\"jsonrpc\":\"2.0\",\"result\":{\"estimated_delivery_price\":47410.5,\"index_price\":47410.5},\"usIn\":1797232882658289,\"usOut\":1797232882658617,\"usDiff\":328,\"testnet\":false}"
+   "ms": 171,
+   "head": "{\"jsonrpc\":\"2.0\",\"result\":{\"estimated_delivery_price\":44053.96,\"index_price\":44053.96},\"usIn\":1797318552013568,\"usOut\":1797318552013825,\"usDiff\":257,\"testnet\":false}"
   },
   "kraken_usdt": {
    "url": "https://api.kraken.com/0/public/Ticker?pair=USDTZUSD",
    "status": 200,
-   "ms": 197,
-   "head": "{\"error\":[],\"result\":{\"USDTZUSD\":{\"a\":[\"0.99932000\",\"979836\",\"979836.000\"],\"b\":[\"0.99931000\",\"30775\",\"30775.000\"],\"c\":[\"0.99932000\",\"9.28351278\"],\"v\":[\"19466465.13625949\",\"34553639.03049874\"],\"p\":[\"0.99924430\",\"0.99927375\"],\"t\":[6806,18969],\"l\":[\"0.99915000\",\"0.99915000\"],\"h\":[\"0.99935000\",\"0.999460"
+   "ms": 191,
+   "head": "{\"error\":[],\"result\":{\"USDTZUSD\":{\"a\":[\"0.99910000\",\"419352\",\"419352.000\"],\"b\":[\"0.99909000\",\"1893185\",\"1893185.000\"],\"c\":[\"0.99909000\",\"278.85796835\"],\"v\":[\"25202499.49410891\",\"178721060.31903304\"],\"p\":[\"0.99905932\",\"0.99924429\"],\"t\":[7632,33300],\"l\":[\"0.99896000\",\"0.99896000\"],\"h\":[\"0.99919000\",\"0"
   },
   "kraken_btc": {
    "url": "https://api.kraken.com/0/public/Ticker?pair=XBTUSD",
    "status": 200,
-   "ms": 147,
-   "head": "{\"error\":[],\"result\":{\"XXBTZUSD\":{\"a\":[\"47414.80000\",\"1\",\"1.000\"],\"b\":[\"47414.70000\",\"1\",\"1.000\"],\"c\":[\"47414.70000\",\"0.00021077\"],\"v\":[\"811.78574866\",\"2345.57941676\"],\"p\":[\"47486.27211\",\"47746.18381\"],\"t\":[37387,113444],\"l\":[\"47108.60000\",\"47108.60000\"],\"h\":[\"47989.60000\",\"48651.90000\"],\"o\":\"47570."
+   "ms": 40,
+   "head": "{\"result\":{\"XXBTZUSD\":{\"a\":[\"44051.30000\",\"1\",\"1.000\"],\"b\":[\"44051.20000\",\"2\",\"2.000\"],\"c\":[\"44051.20000\",\"0.00632881\"],\"v\":[\"2898.80298274\",\"7688.92238802\"],\"p\":[\"44682.20853\",\"45751.64823\"],\"t\":[64223,196382],\"l\":[\"43636.70000\",\"43636.70000\"],\"h\":[\"45869.40000\",\"47563.60000\"],\"o\":\"45700.00000\"}},\""
   },
   "coinbase_btc": {
    "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
    "status": 200,
-   "ms": 54,
-   "head": "{\"ask\":\"47410.92\",\"bid\":\"47410.91\",\"volume\":\"5542.12917989\",\"trade_id\":1185232740,\"price\":\"47410.92\",\"size\":\"0.00055491\",\"time\":\"2026-12-14T07:21:21.670664679Z\",\"rfq_volume\":\"30.500195\"}"
+   "ms": 86,
+   "head": "{\"ask\":\"44058.1\",\"bid\":\"44058.02\",\"volume\":\"16485.48424566\",\"trade_id\":1186751720,\"price\":\"44058.1\",\"size\":\"0.22203081\",\"time\":\"2026-12-15T07:09:11.659653935Z\",\"rfq_volume\":\"233.576421\"}"
   },
   "fng": {
    "url": "https://api.alternative.me/fng/?limit=3",
    "status": 200,
-   "ms": 144,
-   "head": "{\n\t\"name\": \"Fear and Greed Index\",\n\t\"data\": [\n\t\t{\n\t\t\t\"value\": \"6\",\n\t\t\t\"value_classification\": \"Extreme Fear\",\n\t\t\t\"timestamp\": \"1797206400\",\n\t\t\t\"time_until_update\": \"59917\"\n\t\t},\n\t\t{\n\t\t\t\"value\": \"7\",\n\t\t\t\"value_classification\": \"Extreme Fear\",\n\t\t\t\"timestamp\": \"1797120000\"\n\t\t},\n\t\t{\n\t\t\t\"value\": \"7\",\n\t\t\t\""
+   "ms": 249,
+   "head": "{\n\t\"name\": \"Fear and Greed Index\",\n\t\"data\": [\n\t\t{\n\t\t\t\"value\": \"5\",\n\t\t\t\"value_classification\": \"Extreme Fear\",\n\t\t\t\"timestamp\": \"1797292800\",\n\t\t\t\"time_until_update\": \"60648\"\n\t\t},\n\t\t{\n\t\t\t\"value\": \"6\",\n\t\t\t\"value_classification\": \"Extreme Fear\",\n\t\t\t\"timestamp\": \"1797206400\"\n\t\t},\n\t\t{\n\t\t\t\"value\": \"7\",\n\t\t\t\""
   },
   "coingecko_global": {
    "url": "https://api.coingecko.com/api/v3/global",
    "status": 200,
-   "ms": 131,
-   "head": "{\"data\":{\"active_cryptocurrencies\":20859,\"upcoming_icos\":0,\"ongoing_icos\":49,\"ended_icos\":3376,\"markets\":1528,\"total_market_cap\":{\"btc\":36562841.462236896,\"eth\":1169386564.7846134,\"ltc\":44063621452.260254,\"bch\":9292998581.264097,\"bnb\":3883262901.438366,\"eos\":31980834699141.445,\"xrp\":2210410768365.67"
+   "ms": 110,
+   "head": "{\"data\":{\"active_cryptocurrencies\":20828,\"upcoming_icos\":0,\"ongoing_icos\":49,\"ended_icos\":3376,\"markets\":1527,\"total_market_cap\":{\"btc\":37784920.31251216,\"eth\":1221148982.1622663,\"ltc\":42528501939.204185,\"bch\":9321532725.10766,\"bnb\":3961417345.568257,\"eos\":31837240506075.96,\"xrp\":2263405097509.8755,"
   },
   "llama_stablecoins": {
    "url": "https://stablecoins.llama.fi/stablecoincharts/all?stablecoin=1",
    "status": 200,
-   "ms": 177,
+   "ms": 218,
    "head": "[{\"date\":\"1511913600\",\"totalCirculating\":{\"peggedUSD\":109970},\"totalCirculatingUSD\":{\"peggedUSD\":110105}},{\"date\":\"1512000000\",\"totalCirculating\":{\"peggedUSD\":109970},\"totalCirculatingUSD\":{\"peggedUSD\":110105}},{\"date\":\"1512086400\",\"totalCirculating\":{\"peggedUSD\":109970},\"totalCirculatingUSD\":{\"pegg"
   },
   "llama_cex_binance": {
    "url": "https://api.llama.fi/protocol/binance-cex",
    "status": 200,
-   "ms": 11970,
+   "ms": 281,
    "head": "{\"id\":\"2269\",\"name\":\"Binance CEX\",\"address\":null,\"symbol\":\"BNB\",\"url\":\"https://www.binance.com\",\"description\":\"Binance is a cryptocurrency exchange which is the largest exchange in the world in terms of daily trading volume of cryptocurrencies\",\"chain\":\"Ethereum\",\"logo\":\"https://icons.llamao.fi/icon"
   },
   "yahoo_dxy": {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=5d&interval=1d",
    "status": 200,
-   "ms": 191,
-   "head": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"DX-Y.NYB\",\"exchangeName\":\"NYB\",\"isCMEFuture\":false,\"fullExchangeName\":\"ICE Futures\",\"instrumentType\":\"INDEX\",\"firstTradeDate\":31813200,\"regularMarketTime\":1797232294,\"hasPrePostMarketData\":false,\"gmtoffset\":-18000,\"timezone\":\"EST\",\"exchangeTime"
+   "ms": 65,
+   "head": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"DX-Y.NYB\",\"exchangeName\":\"NYB\",\"isCMEFuture\":false,\"fullExchangeName\":\"ICE Futures\",\"instrumentType\":\"INDEX\",\"firstTradeDate\":31813200,\"regularMarketTime\":1797317951,\"hasPrePostMarketData\":false,\"gmtoffset\":-18000,\"timezone\":\"EST\",\"exchangeTime"
   },
   "yahoo_tnx": {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=5d&interval=1d",
    "status": 200,
-   "ms": 166,
-   "head": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"^TNX\",\"exchangeName\":\"CGI\",\"isCMEFuture\":false,\"fullExchangeName\":\"Cboe Indices\",\"instrumentType\":\"INDEX\",\"firstTradeDate\":-252326400,\"regularMarketTime\":1797019195,\"hasPrePostMarketData\":false,\"gmtoffset\":-21600,\"timezone\":\"CST\",\"exchangeTimez"
+   "ms": 48,
+   "head": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"^TNX\",\"exchangeName\":\"CGI\",\"isCMEFuture\":false,\"fullExchangeName\":\"Cboe Indices\",\"instrumentType\":\"INDEX\",\"firstTradeDate\":-252326400,\"regularMarketTime\":1797278392,\"hasPrePostMarketData\":false,\"gmtoffset\":-21600,\"timezone\":\"CST\",\"exchangeTimez"
   },
   "yahoo_vix": {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=5d&interval=1d",
    "status": 200,
-   "ms": 128,
-   "head": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"^VIX\",\"exchangeName\":\"CXI\",\"isCMEFuture\":false,\"fullExchangeName\":\"Cboe Indices\",\"instrumentType\":\"INDEX\",\"firstTradeDate\":631267200,\"regularMarketTime\":1797023701,\"hasPrePostMarketData\":false,\"gmtoffset\":-21600,\"timezone\":\"CST\",\"exchangeTimezo"
+   "ms": 45,
+   "head": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"^VIX\",\"exchangeName\":\"CXI\",\"isCMEFuture\":false,\"fullExchangeName\":\"Cboe Indices\",\"instrumentType\":\"INDEX\",\"firstTradeDate\":631267200,\"regularMarketTime\":1797282901,\"hasPrePostMarketData\":false,\"gmtoffset\":-21600,\"timezone\":\"CST\",\"exchangeTimezo"
   },
   "yahoo_brent": {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=5d&interval=1d",
    "status": 200,
-   "ms": 135,
-   "head": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\":\"NY Mercantile\",\"instrumentType\":\"FUTURE\",\"firstTradeDate\":1185768000,\"regularMarketTime\":1797232260,\"hasPrePostMarketData\":false,\"gmtoffset\":-18000,\"timezone\":\"EST\",\"exchangeTime"
+   "ms": 45,
+   "head": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"BZ=F\",\"exchangeName\":\"NYM\",\"isCMEFuture\":true,\"fullExchangeName\":\"NY Mercantile\",\"instrumentType\":\"FUTURE\",\"firstTradeDate\":1185768000,\"regularMarketTime\":1797317382,\"hasPrePostMarketData\":false,\"gmtoffset\":-18000,\"timezone\":\"EST\",\"exchangeTime"
   },
   "yahoo_spx": {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=5d&interval=1d",
    "status": 200,
-   "ms": 162,
-   "head": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"^GSPC\",\"exchangeName\":\"SNP\",\"isCMEFuture\":false,\"fullExchangeName\":\"SNP\",\"instrumentType\":\"INDEX\",\"firstTradeDate\":-1325583000,\"regularMarketTime\":1797025192,\"hasPrePostMarketData\":false,\"gmtoffset\":-18000,\"timezone\":\"EST\",\"exchangeTimezoneName"
+   "ms": 62,
+   "head": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"USD\",\"symbol\":\"^GSPC\",\"exchangeName\":\"SNP\",\"isCMEFuture\":false,\"fullExchangeName\":\"SNP\",\"instrumentType\":\"INDEX\",\"firstTradeDate\":-1325583000,\"regularMarketTime\":1797285211,\"hasPrePostMarketData\":false,\"gmtoffset\":-18000,\"timezone\":\"EST\",\"exchangeTimezoneName"
   },
   "yahoo_dfmgi": {
    "url": "https://query1.finance.yahoo.com/v8/finance/chart/DFMGI.AE?range=5d&interval=1d",
    "status": 200,
-   "ms": 167,
-   "head": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"AED\",\"symbol\":\"DFMGI.AE\",\"exchangeName\":\"DFM\",\"isCMEFuture\":false,\"fullExchangeName\":\"Dubai\",\"instrumentType\":\"INDEX\",\"firstTradeDate\":1072850400,\"regularMarketTime\":1797231990,\"hasPrePostMarketData\":false,\"gmtoffset\":14400,\"timezone\":\"GST\",\"exchangeTimezoneN"
+   "ms": 83,
+   "head": "{\"chart\":{\"result\":[{\"meta\":{\"currency\":\"AED\",\"symbol\":\"DFMGI.AE\",\"exchangeName\":\"DFM\",\"isCMEFuture\":false,\"fullExchangeName\":\"Dubai\",\"instrumentType\":\"INDEX\",\"firstTradeDate\":1072850400,\"regularMarketTime\":1797317636,\"hasPrePostMarketData\":false,\"gmtoffset\":14400,\"timezone\":\"GST\",\"exchangeTimezoneN"
   },
   "fred_dfii10": {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
    "status": null,
-   "ms": 15086,
+   "ms": 15063,
    "error": "The read operation timed out"
   },
   "farside_btc": {
    "url": "https://farside.co.uk/btc/",
    "status": 200,
-   "ms": 548,
+   "ms": 677,
    "head": "\n<!DOCTYPE html>\n<html class=\"no-js\" lang=\"en-US\">\n<head>\n    <link rel=\"shortcut icon\" type=\"image/jpg\" href=\"/wp-content/themes/twentytwenty/assets/images/favicon.ico\"/>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" >\n    <link rel=\"profile\" h"
   },
   "rss_coindesk": {
    "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
    "status": 429,
-   "ms": 163,
+   "ms": 90,
    "error": "HTTP Error 429: Too Many Requests"
   },
   "rss_cointelegraph": {
    "url": "https://cointelegraph.com/rss",
    "status": 200,
-   "ms": 81,
+   "ms": 76,
    "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\" xmlns:content=\"http://purl.org/rss/1.0/modules/content/\" xmlns:media=\"http://search.yahoo.com/mrss/\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:wfw=\"http://wellformedweb.org/CommentAPI/\" xmlns:atom=\"http://www.w3.org/2005/Atom\" xmlns:s"
   },
   "rss_theblock": {
    "url": "https://www.theblock.co/rss.xml",
    "status": 200,
-   "ms": 78,
+   "ms": 76,
    "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n    xmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n    xmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n    xmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n    xmlns:atom=\"http://www.w3.org/2005/Atom\"\n    xmlns:sy=\"http://purl.org/rss/1."
   },
   "rss_decrypt": {
    "url": "https://decrypt.co/feed",
    "status": 200,
-   "ms": 77,
+   "ms": 40,
    "head": "<?xml version='1.0' encoding='utf-8' ?>\n<rss\n  version=\"2.0\"\n  xmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n  xmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n  xmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n  xmlns:atom=\"http://www.w3.org/2005/Atom\"\n  xmlns:sy=\"http://purl.org/rss/1.0/modu"
   },
   "rss_gnews_binance": {
    "url": "https://news.google.com/rss/search?q=Binance+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
    "status": 200,
-   "ms": 504,
+   "ms": 499,
    "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><rss version=\"2.0\" xmlns:media=\"http://search.yahoo.com/mrss/\"><channel><generator>NFE/5.0</generator><title>\"Binance when:1d\" - Google News</title><link>https://news.google.com/search?q=Binance+when:1d&amp;hl=en-US&amp;gl=US&amp;ceid=US:en</lin"
   },
   "rss_gnews_uae": {
    "url": "https://news.google.com/rss/search?q=DFM+OR+ADX+OR+Emaar+when:1d&hl=en-AE&gl=AE&ceid=AE:en",
    "status": 200,
-   "ms": 383,
+   "ms": 348,
    "head": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><rss version=\"2.0\" xmlns:media=\"http://search.yahoo.com/mrss/\"><channel><generator>NFE/5.0</generator><title>\"DFM OR ADX OR Emaar when:1d\" - Google News</title><link>https://news.google.com/search?q=DFM+OR+ADX+OR+Emaar+when:1d&amp;hl=en-US&amp;g"
   },
   "ntfy": {
    "url": "https://ntfy.sh/v1/health",
    "status": 200,
-   "ms": 165,
+   "ms": 550,
    "head": "{\"healthy\":true,\"role\":\"active\"}\n"
   },
   "telegram": {
    "url": "https://api.telegram.org/",
    "status": 200,
-   "ms": 828,
+   "ms": 1049,
    "head": "<!DOCTYPE html>\n<html class=\"\" data-theme=\"light\">\n  <head>\n    <meta charset=\"utf-8\">\n    <title>Bots: An introduction for developers</title>\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <meta property=\"description\" content=\"Bots are small applications that run ent"
   },
   "tradingview_index_eand": {
    "url": "https://scanner.tradingview.com/uae/scan (POST)",
    "status": 200,
-   "ms": 100,
-   "head": "{\"totalCount\":3,\"data\":[{\"s\":\"DFM:DFMGI\",\"d\":[\"DFMGI\",\"DFM General Index\",6938.71,0.8565680879330486]},{\"s\":\"ADX:FADGI\",\"d\":[\"FADGI\",\"FTSE ADX General Index\",10184.38,0.3644283264678594]},{\"s\":\"DFM:EMAAR\",\"d\":[\"EMAAR\",\"Emaar Properties (P.J.S.C)\",14.88,2.7624309392265216]}]}"
+   "ms": 138,
+   "head": "{\"totalCount\":3,\"data\":[{\"s\":\"DFM:DFMGI\",\"d\":[\"DFMGI\",\"DFM General Index\",6946.44,-0.4959132280771229]},{\"s\":\"ADX:FADGI\",\"d\":[\"FADGI\",\"FTSE ADX General Index\",10242.96,0.009763756156048258]},{\"s\":\"DFM:EMAAR\",\"d\":[\"EMAAR\",\"Emaar Properties (P.J.S.C)\",14.78,-0.8053691275167852]}]}"
   }
  }
 }

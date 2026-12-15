@@ -1,11 +1,125 @@
 {
- "generated_at_utc": "2026-12-14T07:22:57+00:00",
+ "generated_at_utc": "2026-12-15T07:10:27+00:00",
  "alerts": [
   {
    "ticker": "BINANCE",
    "severity": "info",
    "type": "venue_health",
-   "msg": "BINANCE venue checks back to normal (was warn)."
+   "msg": "BINANCE venue warning: 3 venue headlines from 2 sources in 6h."
+  },
+  {
+   "ticker": "BTCUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "BTCUSDT moved -7.2% in the last day (now 44143.3 USD)"
+  },
+  {
+   "ticker": "BTCUSDT",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "BTCUSDT: RSI crossed below 30 (now 29.4)"
+  },
+  {
+   "ticker": "ETHUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "ETHUSDT moved -8.4% in the last day (now 1363.51 USD)"
+  },
+  {
+   "ticker": "BNBUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "BNBUSDT moved -6.0% in the last day (now 420.94 USD)"
+  },
+  {
+   "ticker": "BNBUSDT",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "BNBUSDT: RSI crossed below 30 (now 28.1)"
+  },
+  {
+   "ticker": "SOLUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "SOLUSDT moved -4.9% in the last day (now 55.27 USD)"
+  },
+  {
+   "ticker": "SOLUSDT",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "SOLUSDT: RSI crossed below 30 (now 29.8)"
+  },
+  {
+   "ticker": "XRPUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "XRPUSDT moved -6.5% in the last day (now 0.736 USD)"
+  },
+  {
+   "ticker": "XRPUSDT",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "XRPUSDT: RSI crossed below 30 (now 28.8)"
+  },
+  {
+   "ticker": "DOGEUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "DOGEUSDT moved -7.5% in the last day (now 0.04455 USD)"
+  },
+  {
+   "ticker": "LINKUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "LINKUSDT moved -7.5% in the last day (now 6.783 USD)"
+  },
+  {
+   "ticker": "LINKUSDT",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "LINKUSDT: RSI crossed below 30 (now 28.5)"
+  },
+  {
+   "ticker": "AVAXUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "AVAXUSDT moved -5.6% in the last day (now 5.48 USD)"
+  },
+  {
+   "ticker": "ADAUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "ADAUSDT moved -6.4% in the last day (now 0.1175 USD)"
+  },
+  {
+   "ticker": "ADAUSDT",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "ADAUSDT: RSI crossed below 30 (now 27.2)"
+  },
+  {
+   "ticker": "GRAMUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "GRAMUSDT moved -7.4% in the last day (now 0.716 USD)"
+  },
+  {
+   "ticker": "DU",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "DU moved +4.8% in the last day (now 16.12 AED)"
+  },
+  {
+   "ticker": "ADNOCDRILL",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "ADNOCDRILL: RSI crossed above 70 (now 72.2)"
+  },
+  {
+   "ticker": "BTCUSDT",
+   "severity": "info",
+   "type": "event_gate",
+   "msg": "Event window open: Strategy (MSTR) weekly 8-K on BTC buys (habitual Monday; last week only 500 BTC, most new equity went to preferred buybacks) - watch for zero buys or sales (strategy-8k-2026-12-14) \u2014 for information for BTCUSDT"
   }
  ]
 }
