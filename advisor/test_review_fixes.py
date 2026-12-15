@@ -262,5 +262,19 @@ class RetrospectivesAndTokenNotices(unittest.TestCase):
             self.assertIn("venue", news.tag_item(t, self.WL)[0], t)
 
 
+class PostHackAndHackerMoves(unittest.TestCase):
+    WL = {"uae_stocks": [], "crypto": []}
+
+    def test_not_incidents(self):
+        for t in ("Binance USDC Balance Reaches Post-Hack High as Flows Turn Positive",
+                  "Wallet Linked to Binance Hack Sells Another $38 Million in Ether"):
+            self.assertNotIn("venue", news.tag_item(t, self.WL)[0], t)
+
+    def test_new_incident_wording_still_counts(self):
+        for t in ("Binance suffers another hack, pauses withdrawals",
+                  "Binance halts withdrawals again weeks after $6.3B hack"):
+            self.assertIn("venue", news.tag_item(t, self.WL)[0], t)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

@@ -281,7 +281,9 @@ def _rx(p, cs=False):
 
 
 _BINANCE = _rx(r"\bbinance\b")
-_VENUE_STRONG = _rx(r"\b(hack(?:ed|s|er|ers)?|exploit(?:ed|s)?|breach(?:ed|es)?|stolen|theft|"
+# "post-hack" / "pre-hack" refer back to a past incident ("USDC balance hits a
+# post-hack high" is good news), not to a new one.
+_VENUE_STRONG = _rx(r"(?<!post-)(?<!pre-)\b(hack(?:ed|s|er|ers)?|exploit(?:ed|s)?|breach(?:ed|es)?|stolen|theft|"
                     r"drain(?:ed|s)?|heist|insolv\w*|bankrupt\w*|outages?|bank run|compromised|"
                     r"(?:data )?leak(?:ed|s)?|liquidity crisis|security incident)\b")
 _VENUE_WEAK = _rx(r"\b(suspend(?:s|ed|ing)?|suspension|halt(?:s|ed|ing)?|paus(?:e|es|ed|ing)|"
@@ -299,7 +301,11 @@ _VENUE_ROUTINE = _rx(r"\b(network upgrade|upgrade|hard ?fork|maintenance|token s
 _KNOWN_INCIDENT = _rx(r"(\$\s?6\.3\d?\s?(?:b|bn|billion)\b|\b6\.3\d?\s?(?:b|bn|billion)\b|october hack|oct(?:ober)? 29|"
                       r"binance hack(?:er|ers)?\b|hack-linked|tied to (?:the )?binance hack|after (?:the |its |record )?"
                       r"(?:\$?6\.3\d?\s?(?:b|bn|billion) )?(?:crypto )?hack)")
-_NEW_INCIDENT = _rx(r"\b(again|new|fresh|another|second|latest|now)\b")
+# A NEW incident is signalled by "again" or by new/another/second... next to an
+# incident noun - not by "another" alone ("hack wallet sells another $38M ETH"
+# is the old hacker moving coins).
+_NEW_INCIDENT = _rx(r"\bagain\b|\b(?:new|fresh|another|second|latest)\s+(?:\w+\s+)?"
+                    r"(?:hack|breach|exploit|attack|incident|halt|outage|suspension|freeze|drain)\w*")
 # A headline about a hack in an EARLIER year ("Binance 2019 hack: ex-employee
 # details ...") is a retrospective. 2026-12-14: four such headlines in 6 h set
 # venue_health to 'warn'.
