@@ -199,12 +199,27 @@ def _dedupe_sessions(series, min_gap_h=20):
     return out
 
 
-def change_prev_session(series, value, asof_ts):
-    """Trading series: change vs the previous session close. If the last bar is
-    the current/latest session (started at or before asof, < 3.5 days old) the
-    base is the bar before it, else the last bar itself."""
+def change_prev_session(series, value, asof_ts, gmtoffset=None):
+    """Trading series: change vs the previous session close.
+
+    With the exchange's `gmtoffset` (seconds, from Yahoo's meta) the base is the
+    last bar dated (exchange-local) BEFORE the asof session date - robust to
+    Yahoo's mixed bar timestamps. Without it: if the last bar is the
+    current/latest session (started at or before asof, < 3.5 days old) the base
+    is the bar before it, else the last bar itself. (2026-12-16: the 20 h
+    dedupe below merged Monday's bar into Tuesday's, so the S&P 500 read -2.4%
+    vs Friday for a -1.3% day.)"""
+    if value is None or asof_ts is None or not series:
+        return None
+    off = _f(gmtoffset)
+    if off is not None:
+        def day(t):
+            return datetime.fromtimestamp(t + off, timezone.utc).date()
+        today = day(asof_ts)
+        prior = [(t, v) for t, v in series if day(t) < today]
+        return pct(value, prior[-1][1]) if prior else None
     s = _dedupe_sessions(series)
-    if value is None or asof_ts is None or not s:
+    if not s:
         return None
     if s[-1][0] <= asof_ts + 3600 and asof_ts - s[-1][0] < 3.5 * DAY:
         if len(s) < 2:
@@ -213,11 +228,11 @@ def change_prev_session(series, value, asof_ts):
     return pct(value, s[-1][1])
 
 
-def changes(series, value, asof_ts, trading=False):
+def changes(series, value, asof_ts, trading=False, gmtoffset=None):
     """{"d1","d7","d30"} from a fetched history."""
     s = _clean_series(series)
     if trading:
-        d1 = change_prev_session(s, value, asof_ts)
+        d1 = change_prev_session(s, value, asof_ts, gmtoffset)
     else:
         d1 = change_calendar(s, value, asof_ts, 1, 1)
     return {"d1": d1,
@@ -455,7 +470,8 @@ def parse_yahoo_chart(payload, scale_over=None):
         raise ValueError("yahoo: no price")
     if asof is None and series:
         asof = series[-1][0]
-    return {"value": value, "asof_ts": asof, "series": series, "symbol": meta.get("symbol")}
+    return {"value": value, "asof_ts": asof, "series": series, "symbol": meta.get("symbol"),
+            "gmtoffset": _f(meta.get("gmtoffset"))}
 
 
 def parse_tv_scan(payload, symbol, columns=TV_COLS):
@@ -753,7 +769,8 @@ def fetch_yahoo(name):
     url = URLS["yahoo"].format(sym=sym)
     p = parse_yahoo_chart(get_json(url), scale_over=scale)
     return {name: record(name, p["value"], source=url, asof=iso(p["asof_ts"]),
-                         **changes(p["series"], p["value"], p["asof_ts"], trading=True))}
+                         **changes(p["series"], p["value"], p["asof_ts"], trading=True,
+                                   gmtoffset=p.get("gmtoffset")))}
 
 
 def fetch_tv_indices():
@@ -816,7 +833,8 @@ def fetch_fred():
     url = URLS["fred"]
     p = parse_fred_csv(get_text(url, headers={"Accept": "text/csv"}))
     return {"real_yield_10y": record("real_yield_10y", p["value"], source=url, asof=iso(p["asof_ts"]),
-                                     **changes(p["series"], p["value"], p["asof_ts"], trading=True))}
+                                     **changes(p["series"], p["value"], p["asof_ts"], trading=True,
+                                   gmtoffset=p.get("gmtoffset")))}
 
 
 def fetch_farside():

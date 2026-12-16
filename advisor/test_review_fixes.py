@@ -276,5 +276,18 @@ class PostHackAndHackerMoves(unittest.TestCase):
             self.assertIn("venue", news.tag_item(t, self.WL)[0], t)
 
 
+class PrevSessionByLocalDate(unittest.TestCase):
+    def test_monday_bar_not_merged_away(self):
+        import fetch_external as fe
+        ts = lambda y, m, d, h, mi=0: int(datetime(y, m, d, h, mi, tzinfo=timezone.utc).timestamp())
+        ser = [(ts(2026, 12, 11, 14, 30), 7066.17), (ts(2026, 12, 14, 21, 0), 6984.58),
+               (ts(2026, 12, 15, 5, 0), 6893.46)]
+        asof = ts(2026, 12, 15, 21, 34)
+        self.assertAlmostEqual(fe.change_prev_session(ser, 6893.46, asof, gmtoffset=-18000), -1.305, places=2)
+        dfm = [(ts(2026, 12, 14, 6), 7000.0), (ts(2026, 12, 15, 6), 6940.0), (ts(2026, 12, 16, 6), 6858.0)]
+        self.assertAlmostEqual(fe.change_prev_session(dfm, 6858.0, ts(2026, 12, 16, 6, 54), gmtoffset=14400),
+                               -1.182, places=2)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)
