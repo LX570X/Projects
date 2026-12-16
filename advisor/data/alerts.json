@@ -1,41 +1,4 @@
 {
- "generated_at_utc": "2026-12-16T07:10:23+00:00",
- "alerts": [
-  {
-   "ticker": "DOGEUSDT",
-   "severity": "info",
-   "type": "rsi",
-   "msg": "DOGEUSDT: RSI crossed below 30 (now 28.8)"
-  },
-  {
-   "ticker": "GRAMUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "GRAMUSDT: SELL -> STRONG SELL (score -25 -> -60)"
-  },
-  {
-   "ticker": "GRAMUSDT",
-   "severity": "info",
-   "type": "macd",
-   "msg": "GRAMUSDT: MACD bearish cross"
-  },
-  {
-   "ticker": "LTCUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "LTCUSDT moved +7.1% in the last day (now 41.88 USD)"
-  },
-  {
-   "ticker": "ADCB",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "ADCB: STRONG BUY -> BUY (score 40 -> 25)"
-  },
-  {
-   "ticker": "ETHUSDT",
-   "severity": "info",
-   "type": "event_gate",
-   "msg": "Event window open: Ethereum Glamsterdam upgrade on the Hoodi testnet (19:12 UTC; no mainnet date) (eth-glamsterdam-hoodi-2026-12-15) \u2014 for information for ETHUSDT"
-  }
- ]
+ "generated_at_utc": "2026-12-16T07:24:17+00:00",
+ "alerts": []
 }
