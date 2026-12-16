@@ -265,21 +265,28 @@
    "tv": "DFM:TECOM"
   },
   {
-   "ticker": "ADPORTS",
-   "name": "AD Ports Group",
-   "exchange": "ADX",
-   "yahoo": [],
-   "tv": "ADX:ADPORTS",
-   "offer_price": 6.25,
-   "offer_close_utc": "2026-12-22T00:00:00Z",
-   "pinned_note": "compulsory purchase at AED 6.25, delisting after settlement"
-  },
-  {
    "ticker": "ADNOCDRILL",
    "name": "ADNOC Drilling",
    "exchange": "ADX",
    "yahoo": [],
    "tv": "ADX:ADNOCDRILL"
   }
- ]
+ ],
+ "removed": {
+  "note": "Former watchlist entries, kept for the record; not fetched or rated.",
+  "entries": [
+   {
+    "ticker": "ADPORTS",
+    "name": "AD Ports Group",
+    "exchange": "ADX",
+    "yahoo": [],
+    "tv": "ADX:ADPORTS",
+    "offer_price": 6.25,
+    "offer_close_utc": "2026-12-22T00:00:00Z",
+    "pinned_note": "compulsory purchase at AED 6.25, delisting after settlement",
+    "removed_on": "2026-12-16",
+    "reason": "suspended since Dec 8 and dropped from the TradingView scanner; compulsory purchase at AED 6.25 settles ~Dec 22, then delisting - nothing left to rate"
+   }
+  ]
+ }
 }
