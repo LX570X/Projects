@@ -590,11 +590,11 @@
   "why_it_matters": "On a day when every asset on the crypto board fell and four names confirmed trend breaks, the system produced no trade. That is the design: the BTC stop is a single daily close below a fixed level and that level was not touched, and the satellite trigger needed a qualifying name and there was none. Both outcomes were computed, not decided."
  },
  "book_signal_state": {
-  "as_of": "2026-12-15",
-  "for_the_user": "December list stands. Still waiting for 'done'. No notification.",
-  "crypto": "Sell-off: BTC ~44.1k (-7%), ETH ~1,364 (-8%); bands unchanged (most SELL, SOL/LINK STRONG SELL), all below falling 50-day averages. Cause: dollar rally, US tech sell-off, China data, rate-hike pricing. No buy - a falling knife. Jan 1 DCA plan unchanged.",
-  "uae": "Session open. Dubai firm; DU +4.8%, EMAAR +3.9% (no company news). TALABAT, AIRARABIA and DU pass the entry rules (nominal reward/risk on two). DIB paused for its Dec 19 vote; FAB paused; EMAARDEV/ADPORTS settling. The user has no broker.",
-  "macro": "DXY ~106, S&P -1.2% (correction territory), VIX 24.6, 10Y 4.86%, Brent ~$85. Fed 4.00-4.25%, January hike priced high. PPI today, retail sales Wed, BoE/ECB/BoJ later this week."
+  "as_of": "2026-12-16",
+  "for_the_user": "December list stands. Still waiting for 'done'. No notification. New: proposed optional USDT->USDC split rule awaiting the user's OK.",
+  "crypto": "BTC ~44.0k flat after the drop; most coins SELL, SOL/LINK/TON STRONG SELL - all below falling 50-day averages. No buy. Jan 1 DCA plan unchanged (re-check Dec 31: ETF flows, BTC above ~43.6k, BoJ outcome, USDT health).",
+  "uae": "Dubai dipped (profit-taking); Abu Dhabi steadier. No name passes the entry rules today. DIB paused to Mon Dec 21 (vote Sat); FAB paused; EMAARDEV settles Dec 22; ADPORTS removed. The user has no broker.",
+  "macro": "Core PPI +0.4% (hot); Jan hike ~80-84%; S&P -1.3% to an 8-month low; DXY 106; 10Y 4.84%; Brent $82. BoE/ECB Thu, BoJ Fri."
  },
  "bookkeeping_correction": {
   "found": "2026-09-29",
@@ -1086,6 +1086,10 @@
   "status_2026_12_15": {
    "venue_check": "venue_health 'warn' at 07:10 from 3 headlines (two 'USDC at post-hack high' - good news - and the hacker selling ETH); verified no incident; tagger fixed. USDT/USD 0.9991, USDC/USDT 1.00073, BTC gap +0.002%, reserves -3.8% 1d (price-driven, BTC -7%). Sentinel not running.",
    "decision": "No venue event - no push."
+  },
+  "status_2026_12_16": {
+   "venue_check": "venue_health ok (USDT/USD Kraken 0.99865 - slightly soft; USDC/USDT 1.00118; BTC gap -0.115%; reserves +0.1% 1d). Sentinel not running. News 48h: no Binance halt/hack/order; routine PNUT delisting. USDT discount market-wide with no trigger; Tether-cushion estimates falling (Bloomberg ~$1.9B).",
+   "decision": "No venue event - no push. USDC split proposed to the user (not a rule yet)."
   }
  },
  "pre_uae_trade_fixes": [

@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "updated_utc": "2026-12-15T07:20:34Z",
+ "updated_utc": "2026-12-16T07:22:27Z",
  "events": [
   {
    "id": "adports-compulsory",
    "type": "offer",
-   "title": "AD Ports compulsory purchase at AED 6.25: suspended since Dec 8; settlement Dec 22 per the ADX notice summary (Enterprise AM said funds by Dec 14), then delisting",
+   "title": "AD Ports (removed from the watchlist Dec 16): compulsory purchase at AED 6.25; board considered delisting Dec 15; settlement ~Dec 22, paid to the bank details registered with the ADX depository; then delisting",
    "targets": [
     "ADPORTS"
    ],
    "start_utc": "2026-08-17T00:00:00Z",
-   "end_utc": "2027-01-31T00:00:00Z",
+   "end_utc": "2026-12-24T00:00:00Z",
    "window_before_h": 0,
    "window_after_h": 0,
    "gate": "not_rated",
@@ -95,12 +95,12 @@
   {
    "id": "dib-ei-deal",
    "type": "corporate_action",
-   "title": "DIB extraordinary general meeting Sat Dec 19, 11:00 Dubai (fallback Dec 24 if adjourned): vote on buying Emirates Islamic for ~3.49bn new DIB shares (0.642 per EI share; ENBD to own 32.5%); CBUAE/SCA approval still needed - new DIB buys paused until the result",
+   "title": "DIB extraordinary general meeting Sat Dec 19, 11:00 Dubai (fallback Dec 24 if adjourned): vote on buying Emirates Islamic for ~3.49bn new DIB shares (0.642 per EI share; ENBD to own 32.5%); CBUAE/SCA approval still needed - new DIB buys paused until the result is known (first session after: Mon Dec 21)",
    "targets": [
     "DIB"
    ],
    "start_utc": "2026-12-15T00:00:00Z",
-   "end_utc": "2026-12-19T12:00:00Z",
+   "end_utc": "2026-12-21T06:00:00Z",
    "window_before_h": 0,
    "window_after_h": 0,
    "gate": "block_new_buys",
@@ -108,19 +108,34 @@
    "source": "https://gulfbusiness.com/en/2026/news/dubai-islamic-bank-board-approves-acquisition-of-emirates-islamic-in-all-share-deal/; https://www.arabnews.com/business/dubai-islamic-bank-acquires-emirates-islamic-to-make-second-largest-islamic-banking-group-3014100"
   },
   {
-   "id": "eth-glamsterdam-hoodi-2026-12-15",
-   "type": "corporate_action",
-   "title": "Ethereum Glamsterdam upgrade on the Hoodi testnet (19:12 UTC; no mainnet date)",
+   "id": "boe-ecb-2026-12-17",
+   "type": "macro",
+   "title": "Bank of England (12:00 UTC, +25bp to 4.25% expected; some see a hold) and ECB (13:15 UTC, +25bp expected) decisions - info",
    "targets": [
-    "ETHUSDT"
+    "crypto"
    ],
-   "start_utc": "2026-12-15T19:12:00Z",
-   "end_utc": null,
+   "start_utc": "2026-12-17T12:00:00Z",
+   "end_utc": "2026-12-17T14:45:00Z",
    "window_before_h": 0,
-   "window_after_h": 24,
+   "window_after_h": 0,
    "gate": "info",
    "pinned_price": null,
-   "source": "https://blockchainreporter.net/crypto-events-calendar-december-2026/"
+   "source": "https://www.fxstreet.com/analysis/focus-turns-to-european-and-asian-central-banks-with-more-hikes-expected-202612140701"
+  },
+  {
+   "id": "boj-2026-12-18",
+   "type": "macro",
+   "title": "Bank of Japan decision (~02:30-04:30 UTC; 1.25% -> 1.50% expected; USD/JPY ~162 - yen carry-unwind is the main crypto tail risk) - info",
+   "targets": [
+    "crypto"
+   ],
+   "start_utc": "2026-12-18T02:30:00Z",
+   "end_utc": "2026-12-18T07:00:00Z",
+   "window_before_h": 0,
+   "window_after_h": 0,
+   "gate": "info",
+   "pinned_price": null,
+   "source": "https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-central-bank-week-ecb-boe-and-boj"
   },
   {
    "id": "adib-new-shares-2026-12-18",

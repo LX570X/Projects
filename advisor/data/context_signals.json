@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at_utc": "2026-12-15T07:20:34Z",
+ "generated_at_utc": "2026-12-16T07:22:27Z",
  "items": [
   {
    "id": "ctx-2026-12-07-fab-rights",
@@ -18,7 +18,7 @@
     "https://gazewire.com/economy/fab-shareholders-back-aed15-billion-rights-issue-for-growth",
     "https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-board-approves-proposed-aed-15-billion-rights-issue"
    ],
-   "observed_at": "2026-12-15T07:00:00Z",
+   "observed_at": "2026-12-16T07:00:00Z",
    "expires_at": "2026-12-28T00:00:00Z",
    "half_life_days": 7,
    "mechanism": "AED 15bn rights issue at AED 13.52 (~30% discount), approved Dec 7, Mubadala taking up in full: the ex-rights adjustment is a mechanical gap the chart reads as a breakdown, and new supply overhangs the stock until subscription completes (mid-March 2027)."
@@ -39,7 +39,7 @@
     "https://www.khaleejtimes.com/business/emaar-closes-in-on-full-ownership-of-emaar-development",
     "https://www.emaar.com/en/investor-relations/emaar-development-acquisition-offer"
    ],
-   "observed_at": "2026-12-15T07:00:00Z",
+   "observed_at": "2026-12-16T07:00:00Z",
    "expires_at": "2026-12-28T00:00:00Z",
    "half_life_days": 7,
    "mechanism": "Emaar owns >97% after the Dh15 offer: settlement Dec 22, then squeeze-out of the rest at Dh15 and delisting (~Jan 8) - the price is fixed at the offer; no trade."
@@ -60,7 +60,7 @@
     "https://gulfbusiness.com/en/2026/news/dubai-islamic-bank-board-approves-acquisition-of-emirates-islamic-in-all-share-deal/",
     "https://www.arabnews.com/business/dubai-islamic-bank-acquires-emirates-islamic-to-make-second-largest-islamic-banking-group-3014100"
    ],
-   "observed_at": "2026-12-15T07:00:00Z",
+   "observed_at": "2026-12-16T07:00:00Z",
    "expires_at": "2026-12-29T00:00:00Z",
    "half_life_days": 7,
    "mechanism": "DIB shareholders vote Sat Dec 19 on issuing ~3.49bn new shares to buy Emirates Islamic (ENBD to own 32.5%): the price trades on deal terms and dilution until the vote and regulator approvals."
@@ -81,7 +81,7 @@
     "https://www.anews.com.tr/world/2026/12/05/tanker-attacked-off-uaes-fujairah-coast-uk-maritime-agency-says",
     "https://www.newarab.com/news/tankers-attacked-gulf-us-iran-talks-uncertain"
    ],
-   "observed_at": "2026-12-15T07:00:00Z",
+   "observed_at": "2026-12-16T07:00:00Z",
    "expires_at": "2026-12-21T00:00:00Z",
    "half_life_days": 5,
    "mechanism": "Attacks on shipping continue (UAE east-coast anchorages Dec 4-6, two more tankers Dec 11) and Iran rules out talks until its conditions are met: a risk premium on energy, logistics and aviation names; no strike on UAE land since May - not a buy gate."
@@ -95,17 +95,17 @@
    "type": "structural",
    "direction": -1,
    "magnitude": 1,
-   "confidence": 0.3,
-   "verified": false,
+   "confidence": 0.5,
+   "verified": true,
    "source_tier": "secondary",
    "sources": [
-    "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
-    "https://forklog.com/en/tethers-excess-reserves-decline-amid-crypto-market-downturn/"
+    "https://crypto.news/tether-reserves-bitcoin-gold-paper-losses",
+    "https://www.tradingview.com/news/cryptobriefing:540bd3dc9094b:0-tether-s-reserve-buffer-may-have-shrunk-to-2-3-billion-but-galaxy-finds-no-bitcoin-sales/"
    ],
-   "observed_at": "2026-12-15T07:00:00Z",
+   "observed_at": "2026-12-16T07:00:00Z",
    "expires_at": "2026-12-29T00:00:00Z",
    "half_life_days": 5,
-   "mechanism": "Tether's cushion is 'above $6B' by its own unaudited figure (outside estimates $2-3B); USDT supply eases slowly; the OCC opened GENIUS Act licensing on Dec 14 (in force Jan 18) and a Senate subcommittee wants records by Jan 4 - regulatory overhang and a tail risk for USDT balances, not an event."
+   "mechanism": "Estimates of Tether's excess-reserve cushion keep falling as BTC and gold drop: Bloomberg (Dec 15) ~$1.9B, Galaxy $2-3B, Tether 'above $6B' (unaudited; it disputes the estimates). USDT trades ~12-13 bp under $1 on Kraken and vs USDC - mild, market-wide, no redemption problem. Tail risk for USDT balances; the next hard data is the Q4 attestation (late Jan)."
   },
   {
    "id": "ctx-2026-12-09-strategy-buying",
@@ -123,52 +123,10 @@
     "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
     "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
    ],
-   "observed_at": "2026-12-15T07:00:00Z",
+   "observed_at": "2026-12-16T07:00:00Z",
    "expires_at": "2026-12-22T00:00:00Z",
    "half_life_days": 4,
    "mechanism": "Strategy bought only 500 BTC again (Dec 14 8-K) and raised its preferred-share buyback limit to $5B: the largest corporate buyer is spending more on its own securities than on bitcoin - a missing steady bid."
-  },
-  {
-   "id": "ctx-2026-12-10-fed-cbuae-hike",
-   "scope": "market",
-   "targets": [
-    "*"
-   ],
-   "type": "surprise",
-   "direction": -1,
-   "magnitude": 1,
-   "confidence": 0.6,
-   "verified": true,
-   "source_tier": "primary",
-   "sources": [
-    "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
-    "https://www.wam.ae/en/article/3d0njx1h-cbuae-raises-base-rate-basis-points"
-   ],
-   "observed_at": "2026-12-15T07:00:00Z",
-   "expires_at": "2026-12-20T00:00:00Z",
-   "half_life_days": 5,
-   "mechanism": "The Fed hiked to 4.00-4.25% and the 2027 dots now show ~two more hikes (median 4.6%); the CBUAE matched (Base Rate 4.15%). Tighter dollar liquidity is a headwind for crypto and UAE real estate, mildly positive for UAE bank margins; the press conference was softer than the dots."
-  },
-  {
-   "id": "ctx-2026-12-11-binance-ops",
-   "scope": "venue",
-   "targets": [
-    "crypto"
-   ],
-   "type": "venue_incident",
-   "direction": 0,
-   "magnitude": 1,
-   "confidence": 0.7,
-   "verified": true,
-   "source_tier": "primary",
-   "sources": [
-    "https://x.com/binance/status/2130991668203598177",
-    "https://www.thecoinrepublic.com/2026/12/09/binance-news-binance-fixes-notification-flaw-that-exposed-live-user-trades/"
-   ],
-   "observed_at": "2026-12-15T07:00:00Z",
-   "expires_at": "2026-12-24T00:00:00Z",
-   "half_life_days": 5,
-   "mechanism": "Binance's wallet moves (hot-wallet transfers after the Oct 29 hack, cold-wallet migration) continue and can show as reserve swings that are not outflows; stablecoin deposits are reported flowing back. Recent 'Tether freezes $1.57B' and '2019 hack' headlines are retrospectives, not new incidents. No custody or price effect."
   },
   {
    "id": "ctx-2026-12-12-oil-deescalation-energy",
@@ -187,31 +145,10 @@
     "https://www.aol.com/articles/oil-price-falls-lowest-since-131902000.html",
     "https://startupfortune.com/oil-falls-to-its-lowest-since-august-as-the-house-votes-to-rein-in-the-iran-war/"
    ],
-   "observed_at": "2026-12-15T07:00:00Z",
+   "observed_at": "2026-12-16T07:00:00Z",
    "expires_at": "2026-12-19T00:00:00Z",
    "half_life_days": 4,
    "mechanism": "Brent fell ~5-6% on Dec 11 to its lowest since August on de-escalation hopes (House war-powers vote 213-208; a new Israeli government) - no ceasefire and Hormuz still ~80% below normal; lower oil weighs on Abu Dhabi energy names."
-  },
-  {
-   "id": "ctx-2026-12-12-oil-deescalation-airarabia",
-   "scope": "asset",
-   "targets": [
-    "AIRARABIA"
-   ],
-   "type": "surprise",
-   "direction": 1,
-   "magnitude": 1,
-   "confidence": 0.4,
-   "verified": true,
-   "source_tier": "secondary",
-   "sources": [
-    "https://www.aol.com/articles/oil-price-falls-lowest-since-131902000.html",
-    "https://startupfortune.com/oil-falls-to-its-lowest-since-august-as-the-house-votes-to-rein-in-the-iran-war/"
-   ],
-   "observed_at": "2026-12-15T07:00:00Z",
-   "expires_at": "2026-12-19T00:00:00Z",
-   "half_life_days": 4,
-   "mechanism": "Lower jet-fuel costs and any easing of Gulf airspace risk help airlines; the de-escalation is hope, not a ceasefire."
   },
   {
    "id": "ctx-2026-12-15-dollar-riskoff",
@@ -226,13 +163,55 @@
    "verified": true,
    "source_tier": "secondary",
    "sources": [
-    "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
-    "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"
+    "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+    "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
    ],
-   "observed_at": "2026-12-15T07:00:00Z",
-   "expires_at": "2026-12-22T00:00:00Z",
+   "observed_at": "2026-12-16T07:00:00Z",
+   "expires_at": "2026-12-23T00:00:00Z",
    "half_life_days": 3,
-   "mechanism": "A dollar rally (DXY ~106), an AI-led US stock reversal and weak China data, with markets pricing more rate hikes, are pulling crypto down as a high-beta risk asset; liquidations were moderate, not a capitulation flush."
+   "mechanism": "Hot US core PPI (+0.4% vs +0.2%) lifted January Fed-hike odds to ~80-84%; with a strong dollar (DXY ~106), the S&P 500 at an 8-month low, four straight days of BTC ETF outflows and ~$640M of long liquidations, crypto trades as a high-beta risk asset."
+  },
+  {
+   "id": "ctx-2026-12-16-boj-carry",
+   "scope": "market",
+   "targets": [
+    "crypto"
+   ],
+   "type": "scheduled_event",
+   "direction": -1,
+   "magnitude": 1,
+   "confidence": 0.4,
+   "verified": true,
+   "source_tier": "secondary",
+   "sources": [
+    "https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-central-bank-week-ecb-boe-and-boj",
+    "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+   ],
+   "observed_at": "2026-12-16T07:00:00Z",
+   "expires_at": "2026-12-21T00:00:00Z",
+   "half_life_days": 2,
+   "mechanism": "BoE and ECB (Dec 17) and the BoJ (Dec 18, with USD/JPY near 162) are all expected to hike: a hawkish BoJ can force yen-carry unwinding that hits crypto hardest; a hold would ease it."
+  },
+  {
+   "id": "ctx-2026-12-16-ton-leadership",
+   "scope": "asset",
+   "targets": [
+    "GRAMUSDT"
+   ],
+   "type": "structural",
+   "direction": -1,
+   "magnitude": 1,
+   "confidence": 0.3,
+   "verified": false,
+   "source_tier": "tertiary",
+   "sources": [
+    "https://coinmarketcap.com/cmc-ai/gram/latest-updates/",
+    "https://blockchain.news/news/20261215-price-prediction-ton-160-holds-above-the-pivot-as"
+   ],
+   "observed_at": "2026-12-16T07:00:00Z",
+   "expires_at": "2026-12-28T00:00:00Z",
+   "half_life_days": 5,
+   "mechanism": "Reported exits of TON Core and Foundation leaders, ecosystem stress (EVAA) and a possibly pending unlock weigh on TON (aggregator sources only)."
   }
  ]
 }
