@@ -590,11 +590,11 @@
   "why_it_matters": "On a day when every asset on the crypto board fell and four names confirmed trend breaks, the system produced no trade. That is the design: the BTC stop is a single daily close below a fixed level and that level was not touched, and the satellite trigger needed a qualifying name and there was none. Both outcomes were computed, not decided."
  },
  "book_signal_state": {
-  "as_of": "2026-12-16",
-  "for_the_user": "December list stands. Still waiting for 'done'. No notification. New: proposed optional USDT->USDC split rule awaiting the user's OK.",
-  "crypto": "BTC ~44.0k flat after the drop; most coins SELL, SOL/LINK/TON STRONG SELL - all below falling 50-day averages. No buy. Jan 1 DCA plan unchanged (re-check Dec 31: ETF flows, BTC above ~43.6k, BoJ outcome, USDT health).",
-  "uae": "Dubai dipped (profit-taking); Abu Dhabi steadier. No name passes the entry rules today. DIB paused to Mon Dec 21 (vote Sat); FAB paused; EMAARDEV settles Dec 22; ADPORTS removed. The user has no broker.",
-  "macro": "Core PPI +0.4% (hot); Jan hike ~80-84%; S&P -1.3% to an 8-month low; DXY 106; 10Y 4.84%; Brent $82. BoE/ECB Thu, BoJ Fri."
+  "as_of": "2026-12-17",
+  "for_the_user": "December list stands. Still waiting for 'done' and for an answer on the optional USDC split. No notification.",
+  "crypto": "Bounce: BTC ~45.2k (+2.7%), alts +4-8%, but ETF outflows for a 5th day; most coins SELL, SOL/LINK/DOGE STRONG SELL - all below falling 50-day averages. No buy. Jan 1 DCA plan unchanged (re-check Dec 31).",
+  "uae": "ADIB (BUY, reward/risk 3.0) passes the entry rules - no broker, so no action; its new shares list Dec 18. DIB paused to Mon Dec 21 (vote Sat); FAB paused; EMAARDEV settles Dec 22. Drone strikes on tankers ~12 nm off Fujairah - sea, not land.",
+  "macro": "US retail control group reportedly hot; Jan Fed hike ~80%; S&P +1.2% rebound; DXY 106.5; 10Y 4.90%; Brent ~$86-88. BoE/ECB today, BoJ tomorrow."
  },
  "bookkeeping_correction": {
   "found": "2026-09-29",
@@ -1090,6 +1090,10 @@
   "status_2026_12_16": {
    "venue_check": "venue_health ok (USDT/USD Kraken 0.99865 - slightly soft; USDC/USDT 1.00118; BTC gap -0.115%; reserves +0.1% 1d). Sentinel not running. News 48h: no Binance halt/hack/order; routine PNUT delisting. USDT discount market-wide with no trigger; Tether-cushion estimates falling (Bloomberg ~$1.9B).",
    "decision": "No venue event - no push. USDC split proposed to the user (not a rule yet)."
+  },
+  "status_2026_12_17": {
+   "venue_check": "venue_health ok (USDT/USD Kraken 0.99874; USDC/USDT 1.0011; BTC gap -0.001%; reserves +1.2% 1d). Sentinel not running. News 48h: no Binance halt/hack/order; Tether silent on Bloomberg's cushion estimate; discount stable.",
+   "decision": "No venue event - no push. USDC split still a proposal awaiting the user."
   }
  },
  "pre_uae_trade_fixes": [
