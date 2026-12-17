@@ -1,4 +1,59 @@
 {
- "generated_at_utc": "2026-12-16T07:24:17+00:00",
- "alerts": []
+ "generated_at_utc": "2026-12-17T07:10:30+00:00",
+ "alerts": [
+  {
+   "ticker": "ETHUSDT",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "ETHUSDT: RSI crossed below 30 (now 29.6)"
+  },
+  {
+   "ticker": "DOGEUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "DOGEUSDT moved +4.1% in the last day (now 0.04556 USD)"
+  },
+  {
+   "ticker": "DOGEUSDT",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "DOGEUSDT: SELL -> STRONG SELL (score -50 -> -60)"
+  },
+  {
+   "ticker": "DOGEUSDT",
+   "severity": "info",
+   "type": "macd",
+   "msg": "DOGEUSDT: MACD bearish cross"
+  },
+  {
+   "ticker": "LINKUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "LINKUSDT moved +6.3% in the last day (now 7.37 USD)"
+  },
+  {
+   "ticker": "AVAXUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "AVAXUSDT moved +6.1% in the last day (now 5.878 USD)"
+  },
+  {
+   "ticker": "ADAUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "ADAUSDT moved +4.2% in the last day (now 0.1247 USD)"
+  },
+  {
+   "ticker": "GRAMUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "GRAMUSDT moved +8.5% in the last day (now 0.764 USD)"
+  },
+  {
+   "ticker": "GRAMUSDT",
+   "severity": "info",
+   "type": "macd",
+   "msg": "GRAMUSDT: MACD bullish cross"
+  }
+ ]
 }
