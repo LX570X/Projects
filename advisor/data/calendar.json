@@ -1,306 +1,306 @@
 {
- "schema": 1,
- "updated_utc": "2026-12-17T07:20:26Z",
- "events": [
-  {
-   "id": "adports-compulsory",
-   "type": "offer",
-   "title": "AD Ports (removed from the watchlist Dec 16): compulsory purchase at AED 6.25; board considered delisting Dec 15; settlement ~Dec 22, paid to the bank details registered with the ADX depository; then delisting",
-   "targets": [
-    "ADPORTS"
-   ],
-   "start_utc": "2026-08-17T00:00:00Z",
-   "end_utc": "2026-12-24T00:00:00Z",
-   "window_before_h": 0,
-   "window_after_h": 0,
-   "gate": "not_rated",
-   "pinned_price": 6.25,
-   "source": "https://apigateway.adx.ae/adx/cdn/1.0/content/download/5531775; https://gulfnews.com/business/markets/adq-to-acquire-remaining-abu-dhabi-ports-shares-and-delist-company-1.500765997"
-  },
-  {
-   "id": "emaardev-offer",
-   "type": "offer",
-   "title": "Emaar Development: Dh15 offer closed Dec 10 (16.83% tendered, Emaar ~97%); settlement Dec 22; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting",
-   "targets": [
-    "EMAARDEV"
-   ],
-   "start_utc": "2026-11-04T00:00:00Z",
-   "end_utc": "2027-02-28T00:00:00Z",
-   "window_before_h": 0,
-   "window_after_h": 0,
-   "gate": "not_rated",
-   "pinned_price": 15.0,
-   "source": "https://www.khaleejtimes.com/business/emaar-closes-in-on-full-ownership-of-emaar-development; https://www.emaar.com/en/investor-relations/emaar-development-acquisition-offer"
-  },
-  {
-   "id": "uae-waters-tanker-strikes",
-   "type": "geopolitical",
-   "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks",
-   "targets": [
-    "uae"
-   ],
-   "start_utc": "2026-12-04T00:00:00Z",
-   "end_utc": "2026-12-24T00:00:00Z",
-   "window_before_h": 0,
-   "window_after_h": 0,
-   "gate": "info",
-   "pinned_price": null,
-   "source": "https://www.brecorder.com/news/40454060/drones-attack-three-tankers-near-uaes-fujairah-port; https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"
-  },
-  {
-   "id": "binance-pq-wallet-migration",
-   "type": "venue",
-   "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message",
-   "targets": [
-    "crypto"
-   ],
-   "start_utc": "2026-12-05T00:00:00Z",
-   "end_utc": "2026-12-31T00:00:00Z",
-   "window_before_h": 0,
-   "window_after_h": 0,
-   "gate": "info",
-   "pinned_price": null,
-   "source": "https://x.com/binance/status/2130991668203598177; https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security"
-  },
-  {
-   "id": "fab-rights-2026",
-   "type": "corporate_action",
-   "title": "FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027",
-   "targets": [
-    "FAB"
-   ],
-   "start_utc": "2026-12-07T00:00:00Z",
-   "end_utc": "2027-01-31T00:00:00Z",
-   "window_before_h": 0,
-   "window_after_h": 0,
-   "gate": "block_new_buys",
-   "pinned_price": null,
-   "source": "https://gazewire.com/economy/fab-shareholders-back-aed15-billion-rights-issue-for-growth; https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-board-approves-proposed-aed-15-billion-rights-issue"
-  },
-  {
-   "id": "nasdaq100-recon-2026-12-11",
-   "type": "macro",
-   "title": "Nasdaq-100 reconstitution (announced Dec 11, effective before the open Mon Dec 21; funds rebalance at the Dec 18 close): adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; removes Alnylam, CoreWeave, DexCom, Microchip, Old Dominion - Strategy (MSTR) and Coinbase stay",
-   "targets": [
-    "BTCUSDT"
-   ],
-   "start_utc": "2026-12-11T21:00:00Z",
-   "end_utc": "2026-12-21T14:30:00Z",
-   "window_before_h": 0,
-   "window_after_h": 24,
-   "gate": "info",
-   "pinned_price": null,
-   "source": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
-  },
-  {
-   "id": "dib-ei-deal",
-   "type": "corporate_action",
-   "title": "DIB extraordinary general meeting Sat Dec 19, 11:00 Dubai (per DIB's Nov 27 circular; fallback date not found): vote on buying Emirates Islamic for ~3.49bn new DIB shares (0.642 per EI share; ENBD to own 32.5%); CBUAE/SCA approval still needed - new DIB buys paused until the result is known (first session after: Mon Dec 21)",
-   "targets": [
-    "DIB"
-   ],
-   "start_utc": "2026-12-15T00:00:00Z",
-   "end_utc": "2026-12-21T06:00:00Z",
-   "window_before_h": 0,
-   "window_after_h": 0,
-   "gate": "block_new_buys",
-   "pinned_price": null,
-   "source": "https://gulfbusiness.com/en/2026/news/dubai-islamic-bank-board-approves-acquisition-of-emirates-islamic-in-all-share-deal/; https://www.arabnews.com/business/dubai-islamic-bank-acquires-emirates-islamic-to-make-second-largest-islamic-banking-group-3014100"
-  },
-  {
-   "id": "boe-ecb-2026-12-17",
-   "type": "macro",
-   "title": "Bank of England (12:00 UTC; +25bp to 4.25% expected, a close call) and ECB (13:15 UTC, press 13:45; deposit rate +25bp to 2.75% priced) - info",
-   "targets": [
-    "crypto"
-   ],
-   "start_utc": "2026-12-17T12:00:00Z",
-   "end_utc": "2026-12-17T14:45:00Z",
-   "window_before_h": 0,
-   "window_after_h": 0,
-   "gate": "info",
-   "pinned_price": null,
-   "source": "https://www.rsmuk.com/insights/economic-voice/bank-of-england-december-rate-hike-likely-but-a-close-call; https://www.fxstreet.com/analysis/will-the-ecb-signal-another-hike-in-2027-202612151251"
-  },
-  {
-   "id": "boj-2026-12-18",
-   "type": "macro",
-   "title": "Bank of Japan decision Fri Dec 18 (~03:00-04:00 UTC; +25bp to 1.50% expected - Reuters poll 70/70; USD/JPY ~162; risks are a hold or hawkish guidance) - info",
-   "targets": [
-    "crypto"
-   ],
-   "start_utc": "2026-12-18T02:00:00Z",
-   "end_utc": "2026-12-18T08:00:00Z",
-   "window_before_h": 0,
-   "window_after_h": 0,
-   "gate": "info",
-   "pinned_price": null,
-   "source": "https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-central-bank-week-ecb-boe-and-boj"
-  },
-  {
-   "id": "adib-new-shares-2026-12-18",
-   "type": "corporate_action",
-   "title": "ADIB rights-issue new shares (~106m, ~2.9% of capital) start trading",
-   "targets": [
-    "ADIB"
-   ],
-   "start_utc": "2026-12-18T06:00:00Z",
-   "end_utc": null,
-   "window_before_h": 0,
-   "window_after_h": 24,
-   "gate": "info",
-   "pinned_price": null,
-   "source": "https://www.khaleejtimes.com/business/adib-rights-issue-subscription-opens-november-10-new-shares-to-trade-from-december-18"
-  },
-  {
-   "id": "triple-witching-2026-12-18",
-   "type": "options_expiry",
-   "title": "US quarterly triple witching + crypto options expiry (Dec 18) - expect volatility; info only",
-   "targets": [
-    "crypto"
-   ],
-   "start_utc": "2026-12-18T08:00:00Z",
-   "end_utc": "2026-12-18T21:00:00Z",
-   "window_before_h": 0,
-   "window_after_h": 0,
-   "gate": "info",
-   "pinned_price": null,
-   "source": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
-  },
-  {
-   "id": "ftse-dec-review-2026-12-18",
-   "type": "macro",
-   "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)",
-   "targets": [
-    "uae"
-   ],
-   "start_utc": "2026-12-18T11:00:00Z",
-   "end_utc": "2026-12-21T06:00:00Z",
-   "window_before_h": 0,
-   "window_after_h": 0,
-   "gate": "info",
-   "pinned_price": null,
-   "source": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622506"
-  },
-  {
-   "id": "deribit-expiry-2026-12-25",
-   "type": "options_expiry",
-   "title": "Deribit quarterly BTC/ETH options expiry (~$10B BTC notional)",
-   "targets": [
-    "crypto"
-   ],
-   "start_utc": "2026-12-25T08:00:00Z",
-   "end_utc": null,
-   "window_before_h": 12,
-   "window_after_h": 12,
-   "gate": "info",
-   "pinned_price": null,
-   "source": "https://www.deribit.com"
-  },
-  {
-   "id": "senate-psi-records-2027-01-04",
-   "type": "venue",
-   "title": "Senate PSI (Sen. Blumenthal) deadline for Binance, Tether, WLF and others to hand over records on Iran-linked transfers and sanctioned use of USDT (voluntary; subpoenas threatened)",
-   "targets": [
-    "crypto"
-   ],
-   "start_utc": "2027-01-04T00:00:00Z",
-   "end_utc": null,
-   "window_before_h": 0,
-   "window_after_h": 24,
-   "gate": "info",
-   "pinned_price": null,
-   "source": "https://cointelegraph.com/news/binance-tether-wlfi-senate-crypto-investigation-records-deadline"
-  },
-  {
-   "id": "adgm-handover-deadline",
-   "type": "venue",
-   "title": "ADGM Courts six-week deadline for third parties to hand Binance-hack-linked assets to Binance",
-   "targets": [
-    "crypto"
-   ],
-   "start_utc": "2027-01-12T00:00:00Z",
-   "end_utc": null,
-   "window_before_h": 48,
-   "window_after_h": 24,
-   "gate": "info",
-   "pinned_price": null,
-   "source": "ADGM Courts hearing 2026-12-01 (Justice Stone), per advisor research 2026-12-02"
-  },
-  {
-   "id": "us-cpi-2027-01-13",
-   "type": "macro",
-   "title": "US December CPI (8:30 ET)",
-   "targets": [
-    "crypto"
-   ],
-   "start_utc": "2027-01-13T13:30:00Z",
-   "end_utc": null,
-   "window_before_h": 24,
-   "window_after_h": 12,
-   "gate": "block_new_buys",
-   "pinned_price": null,
-   "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
-  },
-  {
-   "id": "genius-act-2027-01-18",
-   "type": "venue",
-   "title": "US GENIUS Act takes effect: payment-stablecoin issuers need an OCC licence or waiver (OCC opened applications Dec 14; no automatic grace period) - watch USDT's US status",
-   "targets": [
-    "crypto"
-   ],
-   "start_utc": "2027-01-18T00:00:00Z",
-   "end_utc": null,
-   "window_before_h": 0,
-   "window_after_h": 48,
-   "gate": "info",
-   "pinned_price": null,
-   "source": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html"
-  },
-  {
-   "id": "fomc-2027-01-27",
-   "type": "macro",
-   "title": "FOMC decision Jan 27 2027, 19:00 UTC (date per the Fed's 2027 calendar; markets lean to another 25bp hike - odds unconfirmed)",
-   "targets": [
-    "*"
-   ],
-   "start_utc": "2027-01-27T19:00:00Z",
-   "end_utc": null,
-   "window_before_h": 24,
-   "window_after_h": 12,
-   "gate": "block_new_buys",
-   "pinned_price": null,
-   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-  },
-  {
-   "id": "tether-q4-attestation",
-   "type": "venue",
-   "title": "Tether Q4 reserve attestation (as of Dec 31), expected ~late Jan 2027 (date approximate)",
-   "targets": [
-    "crypto"
-   ],
-   "start_utc": "2027-01-31T00:00:00Z",
-   "end_utc": null,
-   "window_before_h": 0,
-   "window_after_h": 0,
-   "gate": "info",
-   "pinned_price": null,
-   "source": "https://forkast.news/tethers-q3-reserve-buffer-rises-to-7-95b-bdo-assurance-covers-september-30-only/"
-  },
-  {
-   "id": "us-funding-deadline-2027-03-19",
-   "type": "macro",
-   "title": "Next US funding deadline: the stopgap expires end of Fri Mar 19, 2027 (ET)",
-   "targets": [
-    "crypto"
-   ],
-   "start_utc": "2027-03-20T04:59:00Z",
-   "end_utc": null,
-   "window_before_h": 0,
-   "window_after_h": 24,
-   "gate": "info",
-   "pinned_price": null,
-   "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
-  }
- ]
+  "schema": 1,
+  "updated_utc": "2026-12-17T07:20:26Z",
+  "events": [
+    {
+      "id": "adports-compulsory",
+      "type": "offer",
+      "title": "AD Ports (removed from the watchlist Dec 16): delisted from ADX Wed Dec 16 (last trade Dec 7) after the L'imad/ADQ buyout; squeeze-out at AED 6.25, cash to remaining holders pending",
+      "targets": [
+        "ADPORTS"
+      ],
+      "start_utc": "2026-08-17T00:00:00Z",
+      "end_utc": "2026-12-24T00:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "not_rated",
+      "pinned_price": 6.25,
+      "source": "https://apigateway.adx.ae/adx/cdn/1.0/content/download/5531775; https://gulfnews.com/business/markets/adq-to-acquire-remaining-abu-dhabi-ports-shares-and-delist-company-1.500765997"
+    },
+    {
+      "id": "emaardev-offer",
+      "type": "offer",
+      "title": "Emaar Development: Dh15 offer closed Dec 10 (16.83% tendered, Emaar ~97%); settlement Dec 22; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting",
+      "targets": [
+        "EMAARDEV"
+      ],
+      "start_utc": "2026-11-04T00:00:00Z",
+      "end_utc": "2027-02-28T00:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "not_rated",
+      "pinned_price": 15.0,
+      "source": "https://www.khaleejtimes.com/business/emaar-closes-in-on-full-ownership-of-emaar-development; https://www.emaar.com/en/investor-relations/emaar-development-acquisition-offer"
+    },
+    {
+      "id": "uae-waters-tanker-strikes",
+      "type": "geopolitical",
+      "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks",
+      "targets": [
+        "uae"
+      ],
+      "start_utc": "2026-12-04T00:00:00Z",
+      "end_utc": "2026-12-24T00:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://www.brecorder.com/news/40454060/drones-attack-three-tankers-near-uaes-fujairah-port; https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"
+    },
+    {
+      "id": "binance-pq-wallet-migration",
+      "type": "venue",
+      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2026-12-05T00:00:00Z",
+      "end_utc": "2026-12-31T00:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://x.com/binance/status/2130991668203598177; https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security"
+    },
+    {
+      "id": "fab-rights-2026",
+      "type": "corporate_action",
+      "title": "FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027",
+      "targets": [
+        "FAB"
+      ],
+      "start_utc": "2026-12-07T00:00:00Z",
+      "end_utc": "2027-01-31T00:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "block_new_buys",
+      "pinned_price": null,
+      "source": "https://gazewire.com/economy/fab-shareholders-back-aed15-billion-rights-issue-for-growth; https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-board-approves-proposed-aed-15-billion-rights-issue"
+    },
+    {
+      "id": "nasdaq100-recon-2026-12-11",
+      "type": "macro",
+      "title": "Nasdaq-100 reconstitution (announced Dec 11, effective before the open Mon Dec 21; funds rebalance at the Dec 18 close): adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; removes Alnylam, CoreWeave, DexCom, Microchip, Old Dominion - Strategy (MSTR) and Coinbase stay",
+      "targets": [
+        "BTCUSDT"
+      ],
+      "start_utc": "2026-12-11T21:00:00Z",
+      "end_utc": "2026-12-21T14:30:00Z",
+      "window_before_h": 0,
+      "window_after_h": 24,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+    },
+    {
+      "id": "dib-ei-deal",
+      "type": "corporate_action",
+      "title": "DIB extraordinary general meeting Sat Dec 19, 11:00 Dubai (per DIB's Nov 27 circular; fallback date not found): vote on buying Emirates Islamic for ~3.49bn new DIB shares (0.642 per EI share; ENBD to own 32.5%); CBUAE/SCA approval still needed - new DIB buys paused until the result is known (first session after: Mon Dec 21)",
+      "targets": [
+        "DIB"
+      ],
+      "start_utc": "2026-12-15T00:00:00Z",
+      "end_utc": "2026-12-21T06:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "block_new_buys",
+      "pinned_price": null,
+      "source": "https://gulfbusiness.com/en/2026/news/dubai-islamic-bank-board-approves-acquisition-of-emirates-islamic-in-all-share-deal/; https://www.arabnews.com/business/dubai-islamic-bank-acquires-emirates-islamic-to-make-second-largest-islamic-banking-group-3014100"
+    },
+    {
+      "id": "boe-ecb-2026-12-17",
+      "type": "macro",
+      "title": "DONE Dec 17: Bank of England held at 4% (5-4 vote, a surprise - 4 wanted 4.25%); ECB +25bp, deposit rate 2.75% (effective Dec 23), no pre-commitment",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2026-12-17T12:00:00Z",
+      "end_utc": "2026-12-17T14:45:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://www.rsmuk.com/insights/economic-voice/bank-of-england-december-rate-hike-likely-but-a-close-call; https://www.fxstreet.com/analysis/will-the-ecb-signal-another-hike-in-2027-202612151251"
+    },
+    {
+      "id": "boj-2026-12-18",
+      "type": "macro",
+      "title": "DONE Dec 18: Bank of Japan +25bp to 1.50% (7-2 vote; 31-year high; effective Dec 21; more hikes signalled). Yen ~161 - no carry-unwind shock",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2026-12-18T02:00:00Z",
+      "end_utc": "2026-12-18T08:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-central-bank-week-ecb-boe-and-boj"
+    },
+    {
+      "id": "adib-new-shares-2026-12-18",
+      "type": "corporate_action",
+      "title": "ADIB rights-issue new shares (106.4m at AED 16.45, ~2.9% of capital) trade on ADX from today, Dec 18 (WAM) - extra supply",
+      "targets": [
+        "ADIB"
+      ],
+      "start_utc": "2026-12-18T06:00:00Z",
+      "end_utc": null,
+      "window_before_h": 0,
+      "window_after_h": 24,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://www.khaleejtimes.com/business/adib-rights-issue-subscription-opens-november-10-new-shares-to-trade-from-december-18"
+    },
+    {
+      "id": "triple-witching-2026-12-18",
+      "type": "options_expiry",
+      "title": "US quarterly triple witching + crypto options expiry (Dec 18) - expect volatility; info only",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2026-12-18T08:00:00Z",
+      "end_utc": "2026-12-18T21:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+    },
+    {
+      "id": "ftse-dec-review-2026-12-18",
+      "type": "macro",
+      "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)",
+      "targets": [
+        "uae"
+      ],
+      "start_utc": "2026-12-18T11:00:00Z",
+      "end_utc": "2026-12-21T06:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622506"
+    },
+    {
+      "id": "deribit-expiry-2026-12-25",
+      "type": "options_expiry",
+      "title": "Deribit quarterly BTC/ETH options expiry (~$10B BTC notional)",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2026-12-25T08:00:00Z",
+      "end_utc": null,
+      "window_before_h": 12,
+      "window_after_h": 12,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://www.deribit.com"
+    },
+    {
+      "id": "senate-psi-records-2027-01-04",
+      "type": "venue",
+      "title": "Senate PSI (Sen. Blumenthal) deadline for Binance, Tether, WLF and others to hand over records on Iran-linked transfers and sanctioned use of USDT (voluntary; subpoenas threatened)",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2027-01-04T00:00:00Z",
+      "end_utc": null,
+      "window_before_h": 0,
+      "window_after_h": 24,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://cointelegraph.com/news/binance-tether-wlfi-senate-crypto-investigation-records-deadline"
+    },
+    {
+      "id": "adgm-handover-deadline",
+      "type": "venue",
+      "title": "ADGM Courts six-week deadline for third parties to hand Binance-hack-linked assets to Binance",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2027-01-12T00:00:00Z",
+      "end_utc": null,
+      "window_before_h": 48,
+      "window_after_h": 24,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "ADGM Courts hearing 2026-12-01 (Justice Stone), per advisor research 2026-12-02"
+    },
+    {
+      "id": "us-cpi-2027-01-13",
+      "type": "macro",
+      "title": "US December CPI (8:30 ET)",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2027-01-13T13:30:00Z",
+      "end_utc": null,
+      "window_before_h": 24,
+      "window_after_h": 12,
+      "gate": "block_new_buys",
+      "pinned_price": null,
+      "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "id": "genius-act-2027-01-18",
+      "type": "venue",
+      "title": "US GENIUS Act takes effect: payment-stablecoin issuers need an OCC licence or waiver (OCC opened applications Dec 14; no automatic grace period) - watch USDT's US status",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2027-01-18T00:00:00Z",
+      "end_utc": null,
+      "window_before_h": 0,
+      "window_after_h": 48,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html"
+    },
+    {
+      "id": "fomc-2027-01-27",
+      "type": "macro",
+      "title": "FOMC decision Jan 27 2027, 19:00 UTC (date per the Fed's 2027 calendar; markets lean to another 25bp hike - odds unconfirmed)",
+      "targets": [
+        "*"
+      ],
+      "start_utc": "2027-01-27T19:00:00Z",
+      "end_utc": null,
+      "window_before_h": 24,
+      "window_after_h": 12,
+      "gate": "block_new_buys",
+      "pinned_price": null,
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "id": "tether-q4-attestation",
+      "type": "venue",
+      "title": "Tether Q4 reserve attestation (as of Dec 31), expected ~late Jan 2027 (date approximate)",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2027-01-31T00:00:00Z",
+      "end_utc": null,
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://forkast.news/tethers-q3-reserve-buffer-rises-to-7-95b-bdo-assurance-covers-september-30-only/"
+    },
+    {
+      "id": "us-funding-deadline-2027-03-19",
+      "type": "macro",
+      "title": "Next US funding deadline: the stopgap expires end of Fri Mar 19, 2027 (ET)",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2027-03-20T04:59:00Z",
+      "end_utc": null,
+      "window_before_h": 0,
+      "window_after_h": 24,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
+    }
+  ]
 }
