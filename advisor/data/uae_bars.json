@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_utc": "2026-12-18T07:09:43+00:00",
+ "updated_utc": "2026-12-18T07:24:42+00:00",
  "holidays": ["2025-10-28", "2025-11-24", "2025-12-01", "2025-12-02", "2026-03-02", "2026-03-03", "2026-03-19", "2026-05-26", "2026-05-27", "2026-05-28", "2026-12-02", "2026-12-03"],
  "bars": {
   "ADCB": {
@@ -310,7 +310,7 @@
    "2026-12-15": {"o": 19.6, "h": 19.64, "l": 19.26, "c": 19.32, "v": 774816, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-16": {"o": 19.32, "h": 19.32, "l": 19.2, "c": 19.3, "v": 185781, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-17": {"o": 19.3, "h": 19.44, "l": 19.3, "c": 19.3, "v": 239239, "src": "tradingview", "settled": true, "c_src": "change"},
-   "2026-12-18": {"o": 19.16, "h": 19.28, "l": 19.1, "c": 19.22, "v": 551263, "src": "tradingview", "settled": false}
+   "2026-12-18": {"o": 19.16, "h": 19.28, "l": 19.1, "c": 19.24, "v": 705881, "src": "tradingview", "settled": false}
   },
   "ADIB": {
    "2026-07-16": {"o": null, "h": null, "l": null, "c": 21.06, "v": null, "src": "tradingview_prev", "settled": true, "c_src": "change"},
@@ -409,7 +409,7 @@
    "2026-12-15": {"o": 24.18, "h": 24.2, "l": 23.92, "c": 24.1, "v": 498307, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-16": {"o": 24.04, "h": 24.06, "l": 23.72, "c": 23.72, "v": 129662, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-17": {"o": 23.74, "h": 23.8, "l": 23.52, "c": 23.58, "v": 286232, "src": "tradingview", "settled": true, "c_src": "change"},
-   "2026-12-18": {"o": 23.58, "h": 23.62, "l": 22.86, "c": 22.94, "v": 805517, "src": "tradingview", "settled": false}
+   "2026-12-18": {"o": 23.58, "h": 23.62, "l": 22.86, "c": 22.96, "v": 955615, "src": "tradingview", "settled": false}
   },
   "ADNOCDRILL": {
    "2026-07-17": {"o": null, "h": 5.62, "l": 5.54, "c": 5.62, "v": 5522415, "src": "tradingview", "settled": true},
@@ -507,7 +507,7 @@
    "2026-12-15": {"o": 6.16, "h": 6.22, "l": 6.15, "c": 6.21, "v": 3112877, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-16": {"o": 6.2, "h": 6.23, "l": 6.1, "c": 6.1, "v": 646640, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-17": {"o": 6.1, "h": 6.15, "l": 6.07, "c": 6.08, "v": 1307022, "src": "tradingview", "settled": true, "c_src": "change"},
-   "2026-12-18": {"o": 6.08, "h": 6.09, "l": 5.98, "c": 5.98, "v": 1203832, "src": "tradingview", "settled": false}
+   "2026-12-18": {"o": 6.08, "h": 6.09, "l": 5.97, "c": 5.97, "v": 1335157, "src": "tradingview", "settled": false}
   },
   "ADNOCGAS": {
    "2026-07-16": {"o": null, "h": null, "l": null, "c": 3.3, "v": null, "src": "tradingview_prev", "settled": true, "c_src": "change"},
@@ -606,7 +606,7 @@
    "2026-12-15": {"o": 3.68, "h": 3.69, "l": 3.64, "c": 3.66, "v": 19681960, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-16": {"o": 3.65, "h": 3.66, "l": 3.63, "c": 3.66, "v": 5049406, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-17": {"o": 3.66, "h": 3.66, "l": 3.64, "c": 3.64, "v": 5978957, "src": "tradingview", "settled": true, "c_src": "change"},
-   "2026-12-18": {"o": 3.65, "h": 3.66, "l": 3.63, "c": 3.63, "v": 7206905, "src": "tradingview", "settled": false}
+   "2026-12-18": {"o": 3.65, "h": 3.66, "l": 3.63, "c": 3.63, "v": 7341171, "src": "tradingview", "settled": false}
   },
   "ADPORTS": {
    "2026-07-17": {"o": null, "h": 4.99, "l": 4.91, "c": 4.93, "v": 3029454, "src": "tradingview", "settled": true},
@@ -1013,7 +1013,7 @@
    "2026-12-15": {"o": 5.48, "h": 5.48, "l": 5.39, "c": 5.4, "v": 2954576, "src": "yahoo", "settled": true},
    "2026-12-16": {"o": 5.38, "h": 5.45, "l": 5.35, "c": 5.36, "v": 3297555, "src": "yahoo", "settled": true},
    "2026-12-17": {"o": 5.38, "h": 5.38, "l": 5.34, "c": 5.35, "v": 179010, "src": "yahoo", "settled": false},
-   "2026-12-18": {"o": 5.26, "h": 5.28, "l": 5.21, "c": 5.22, "v": 347143, "src": "yahoo", "settled": false}
+   "2026-12-18": {"o": 5.26, "h": 5.28, "l": 5.21, "c": 5.22, "v": 479578, "src": "yahoo", "settled": false}
   },
   "ALDAR": {
    "2026-07-16": {"o": null, "h": null, "l": null, "c": 7.77, "v": null, "src": "tradingview_prev", "settled": true, "c_src": "change"},
@@ -1112,7 +1112,7 @@
    "2026-12-15": {"o": 10.22, "h": 10.46, "l": 10.02, "c": 10.02, "v": 7793119, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-16": {"o": 10.02, "h": 10.02, "l": 9.94, "c": 9.96, "v": 1413555, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-17": {"o": 10.02, "h": 10.16, "l": 10.0, "c": 10.0, "v": 2999486, "src": "tradingview", "settled": true, "c_src": "change"},
-   "2026-12-18": {"o": 10.0, "h": 10.0, "l": 9.84, "c": 9.85, "v": 1042248, "src": "tradingview", "settled": false}
+   "2026-12-18": {"o": 10.0, "h": 10.0, "l": 9.84, "c": 9.85, "v": 1293624, "src": "tradingview", "settled": false}
   },
   "DEWA": {
    "2025-07-16": {"o": 2.82, "h": 2.82, "l": 2.8, "c": 2.82, "v": 6063630, "src": "yahoo", "settled": true},
@@ -1429,7 +1429,7 @@
    "2026-12-15": {"o": 3.02, "h": 3.03, "l": 2.94, "c": 3.03, "v": 17061514, "src": "yahoo", "settled": true},
    "2026-12-16": {"o": 3.0, "h": 3.02, "l": 2.96, "c": 3.02, "v": 11803550, "src": "yahoo", "settled": true},
    "2026-12-17": {"o": 3.02, "h": 3.02, "l": 2.98, "c": 3.0, "v": 2494151, "src": "yahoo", "settled": false},
-   "2026-12-18": {"o": 2.98, "h": 2.98, "l": 2.97, "c": 2.98, "v": 125042, "src": "yahoo", "settled": false}
+   "2026-12-18": {"o": 2.98, "h": 2.98, "l": 2.95, "c": 2.96, "v": 388527, "src": "yahoo", "settled": false}
   },
   "DFMGI": {
    "2026-12-04": {"o": null, "h": null, "l": null, "c": 6759.66, "v": null, "src": "tradingview_prev", "settled": true, "c_src": "change"},
@@ -1442,7 +1442,7 @@
    "2026-12-15": {"o": 6981.06, "h": 6998.8, "l": 6919.62, "c": 6919.62, "v": null, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-16": {"o": 6918.29, "h": 6918.45, "l": 6855.62, "c": 6885.36, "v": null, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-17": {"o": 6886.69, "h": 6903.34, "l": 6864.24, "c": 6864.24, "v": null, "src": "tradingview", "settled": true, "c_src": "change"},
-   "2026-12-18": {"o": 6863.57, "h": 6872.01, "l": 6827.74, "c": 6829.32, "v": null, "src": "tradingview", "settled": false}
+   "2026-12-18": {"o": 6863.57, "h": 6872.01, "l": 6813.15, "c": 6829.63, "v": null, "src": "tradingview", "settled": false}
   },
   "DIB": {
    "2025-07-16": {"o": 9.22, "h": 9.64, "l": 9.22, "c": 9.47, "v": 13688189, "src": "yahoo", "settled": true},
@@ -1759,7 +1759,7 @@
    "2026-12-15": {"o": 10.3, "h": 10.38, "l": 10.08, "c": 10.2, "v": 10390033, "src": "yahoo", "settled": true},
    "2026-12-16": {"o": 10.2, "h": 10.3, "l": 10.0, "c": 10.0, "v": 10626503, "src": "yahoo", "settled": true},
    "2026-12-17": {"o": 10.08, "h": 10.2, "l": 10.08, "c": 10.14, "v": 774340, "src": "yahoo", "settled": false},
-   "2026-12-18": {"o": 10.1, "h": 10.12, "l": 10.06, "c": 10.06, "v": 757632, "src": "yahoo", "settled": false}
+   "2026-12-18": {"o": 10.1, "h": 10.12, "l": 10.06, "c": 10.1, "v": 852416, "src": "yahoo", "settled": false}
   },
   "DU": {
    "2025-07-21": {"o": 9.83, "h": 9.85, "l": 9.76, "c": 9.85, "v": 371066, "src": "yahoo", "settled": true},
@@ -2074,7 +2074,7 @@
    "2026-12-15": {"o": 16.08, "h": 16.139999, "l": 15.6, "c": 15.6, "v": 2695369, "src": "yahoo", "settled": true},
    "2026-12-16": {"o": 15.6, "h": 15.74, "l": 15.04, "c": 15.62, "v": 2374700, "src": "yahoo", "settled": true},
    "2026-12-17": {"o": 15.52, "h": 15.58, "l": 15.4, "c": 15.48, "v": 45153, "src": "yahoo", "settled": false},
-   "2026-12-18": {"o": 15.16, "h": 15.3, "l": 15.06, "c": 15.08, "v": 177047, "src": "yahoo", "settled": false}
+   "2026-12-18": {"o": 15.16, "h": 15.3, "l": 14.78, "c": 15.0, "v": 423584, "src": "yahoo", "settled": false}
   },
   "EAND": {
    "2025-09-10": {"o": 17.540001, "h": 17.68, "l": 17.440001, "c": 17.559999, "v": 3510730, "src": "yahoo", "settled": true},
@@ -2349,7 +2349,7 @@
    "2026-12-15": {"o": 26.0, "h": 26.08, "l": 25.92, "c": 25.94, "v": 351334, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-16": {"o": 25.92, "h": 26.1, "l": 25.68, "c": 26.1, "v": 296801, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-17": {"o": 26.1, "h": 26.58, "l": 26.0, "c": 26.58, "v": 146618, "src": "tradingview", "settled": true, "c_src": "change"},
-   "2026-12-18": {"o": 26.58, "h": 26.58, "l": 26.24, "c": 26.24, "v": 213287, "src": "tradingview", "settled": false}
+   "2026-12-18": {"o": 26.58, "h": 26.58, "l": 26.1, "c": 26.18, "v": 307697, "src": "tradingview", "settled": false}
   },
   "EMAAR": {
    "2025-07-16": {"o": 14.5, "h": 14.7, "l": 14.45, "c": 14.55, "v": 18670669, "src": "yahoo", "settled": true},
@@ -2666,7 +2666,7 @@
    "2026-12-15": {"o": 14.96, "h": 15.0, "l": 14.46, "c": 14.52, "v": 42482023, "src": "yahoo", "settled": true},
    "2026-12-16": {"o": 14.52, "h": 14.52, "l": 14.32, "c": 14.4, "v": 18590840, "src": "yahoo", "settled": true},
    "2026-12-17": {"o": 14.5, "h": 14.66, "l": 14.44, "c": 14.62, "v": 7221098, "src": "yahoo", "settled": false},
-   "2026-12-18": {"o": 14.42, "h": 14.48, "l": 14.32, "c": 14.32, "v": 2721005, "src": "yahoo", "settled": false}
+   "2026-12-18": {"o": 14.42, "h": 14.48, "l": 14.3, "c": 14.42, "v": 4514530, "src": "yahoo", "settled": false}
   },
   "EMAARDEV": {
    "2025-07-21": {"o": 14.85, "h": 14.85, "l": 14.65, "c": 14.65, "v": 2090512, "src": "yahoo", "settled": true},
@@ -2981,7 +2981,7 @@
    "2026-12-15": {"o": 14.68, "h": 14.78, "l": 14.6, "c": 14.64, "v": 11919215, "src": "yahoo", "settled": true},
    "2026-12-16": {"o": 14.64, "h": 14.7, "l": 14.42, "c": 14.58, "v": 7565062, "src": "yahoo", "settled": true},
    "2026-12-17": {"o": 14.58, "h": 14.68, "l": 14.52, "c": 14.66, "v": 161231, "src": "yahoo", "settled": false},
-   "2026-12-18": {"o": 14.6, "h": 14.64, "l": 14.56, "c": 14.58, "v": 27682, "src": "yahoo", "settled": false}
+   "2026-12-18": {"o": 14.6, "h": 14.64, "l": 14.56, "c": 14.64, "v": 27709, "src": "yahoo", "settled": false}
   },
   "EMIRATESNBD": {
    "2025-07-16": {"o": 25.4, "h": 26.6, "l": 25.35, "c": 26.4, "v": 4472730, "src": "yahoo", "settled": true},
@@ -3298,7 +3298,7 @@
    "2026-12-15": {"o": 38.0, "h": 38.200001, "l": 37.360001, "c": 38.080002, "v": 3102684, "src": "yahoo", "settled": true},
    "2026-12-16": {"o": 38.0, "h": 38.0, "l": 37.419998, "c": 37.419998, "v": 1288587, "src": "yahoo", "settled": true},
    "2026-12-17": {"o": 37.66, "h": 37.720001, "l": 37.52, "c": 37.580002, "v": 144414, "src": "yahoo", "settled": false},
-   "2026-12-18": {"o": 37.68, "h": 37.68, "l": 37.139999, "c": 37.200001, "v": 185886, "src": "yahoo", "settled": false}
+   "2026-12-18": {"o": 37.68, "h": 37.68, "l": 37.119999, "c": 37.32, "v": 281755, "src": "yahoo", "settled": false}
   },
   "FAB": {
    "2026-07-16": {"o": null, "h": null, "l": null, "c": 17.64, "v": null, "src": "tradingview_prev", "settled": true, "c_src": "change"},
@@ -3397,7 +3397,7 @@
    "2026-12-15": {"o": 22.6, "h": 23.0, "l": 22.6, "c": 23.0, "v": 1834400, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-16": {"o": 22.86, "h": 23.16, "l": 22.66, "c": 23.16, "v": 820629, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-17": {"o": 23.0, "h": 23.1, "l": 22.6, "c": 22.6, "v": 709096, "src": "tradingview", "settled": true, "c_src": "change"},
-   "2026-12-18": {"o": 22.58, "h": 22.62, "l": 22.34, "c": 22.34, "v": 6277983, "src": "tradingview", "settled": false}
+   "2026-12-18": {"o": 22.58, "h": 22.62, "l": 22.26, "c": 22.32, "v": 7233277, "src": "tradingview", "settled": false}
   },
   "FADGI": {
    "2026-12-04": {"o": null, "h": null, "l": null, "c": 10132.86, "v": null, "src": "tradingview_prev", "settled": true, "c_src": "change"},
@@ -3410,7 +3410,7 @@
    "2026-12-15": {"o": 10241.96, "h": 10269.68, "l": 10227.74, "c": 10262.69, "v": 100695185, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-16": {"o": 10262.69, "h": 10292.18, "l": 10220.35, "c": 10292.18, "v": 40253800, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-17": {"o": 10292.18, "h": 10300.07, "l": 10229.12, "c": 10229.12, "v": 64505488, "src": "tradingview", "settled": true, "c_src": "change"},
-   "2026-12-18": {"o": 10229.12, "h": 10231.61, "l": 10161.64, "c": 10162.6, "v": 69842328, "src": "tradingview", "settled": false}
+   "2026-12-18": {"o": 10229.12, "h": 10231.61, "l": 10152.08, "c": 10161.78, "v": 82671549, "src": "tradingview", "settled": false}
   },
   "IHC": {
    "2026-07-16": {"o": null, "h": null, "l": null, "c": 379.5, "v": null, "src": "tradingview_prev", "settled": true, "c_src": "change"},
@@ -3509,7 +3509,7 @@
    "2026-12-15": {"o": 310.9, "h": 313.0, "l": 310.0, "c": 313.0, "v": 738850, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-16": {"o": 313.0, "h": 316.0, "l": 310.6, "c": 315.1, "v": 292200, "src": "tradingview", "settled": true, "c_src": "change"},
    "2026-12-17": {"o": 315.0, "h": 315.0, "l": 310.0, "c": 310.0, "v": 251204, "src": "tradingview", "settled": true, "c_src": "change"},
-   "2026-12-18": {"o": 310.0, "h": 312.7, "l": 309.9, "c": 309.9, "v": 237244, "src": "tradingview", "settled": false}
+   "2026-12-18": {"o": 310.0, "h": 312.7, "l": 309.1, "c": 310.0, "v": 301079, "src": "tradingview", "settled": false}
   },
   "SALIK": {
    "2025-07-16": {"o": 6.02, "h": 6.03, "l": 5.98, "c": 5.98, "v": 1780333, "src": "yahoo", "settled": true},
@@ -3826,7 +3826,7 @@
    "2026-12-15": {"o": 6.1, "h": 6.13, "l": 5.96, "c": 6.06, "v": 4444416, "src": "yahoo", "settled": true},
    "2026-12-16": {"o": 6.06, "h": 6.08, "l": 5.99, "c": 6.0, "v": 1513929, "src": "yahoo", "settled": true},
    "2026-12-17": {"o": 6.0, "h": 6.06, "l": 6.0, "c": 6.06, "v": 191392, "src": "yahoo", "settled": false},
-   "2026-12-18": {"o": 5.99, "h": 6.02, "l": 5.92, "c": 5.96, "v": 454828, "src": "yahoo", "settled": false}
+   "2026-12-18": {"o": 5.99, "h": 6.02, "l": 5.92, "c": 5.97, "v": 505828, "src": "yahoo", "settled": false}
   },
   "TALABAT": {
    "2025-07-16": {"o": 1.35, "h": 1.36, "l": 1.34, "c": 1.36, "v": 9515318, "src": "yahoo", "settled": true},
@@ -4143,7 +4143,7 @@
    "2026-12-15": {"o": 1.185, "h": 1.185, "l": 1.165, "c": 1.17, "v": 11362731, "src": "yahoo", "settled": true},
    "2026-12-16": {"o": 1.17, "h": 1.175, "l": 1.15, "c": 1.155, "v": 17714229, "src": "yahoo", "settled": true},
    "2026-12-17": {"o": 1.155, "h": 1.16, "l": 1.15, "c": 1.16, "v": 941072, "src": "yahoo", "settled": false},
-   "2026-12-18": {"o": 1.155, "h": 1.165, "l": 1.155, "c": 1.16, "v": 2963350, "src": "yahoo", "settled": false}
+   "2026-12-18": {"o": 1.155, "h": 1.165, "l": 1.155, "c": 1.16, "v": 2965595, "src": "yahoo", "settled": false}
   },
   "TAQA": {
    "2026-07-16": {"o": null, "h": null, "l": null, "c": 2.65, "v": null, "src": "tradingview_prev", "settled": true, "c_src": "change"},
