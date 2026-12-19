@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-19T07:10:03+00:00",
+ "generated_at_utc": "2026-12-19T07:21:21+00:00",
  "feeds": {
   "fng": {
    "value": 12.0,
@@ -12,16 +12,16 @@
    "source": "https://api.alternative.me/fng/?limit=31",
    "ok": true,
    "error": null,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "btc_funding_okx": {
-   "value": 5.29666417286e-05,
+   "value": 5.37400635159e-05,
    "d1": null,
    "d7": null,
    "d30": null,
    "unit": "rate_per_8h",
    "label": null,
-   "asof": "2026-12-19T07:09:09+00:00",
+   "asof": "2026-12-19T07:21:05+00:00",
    "source": "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP",
    "ok": true,
    "error": null,
@@ -29,16 +29,16 @@
    "mean7": 2.14304e-05,
    "inst": "BTC-USDT-SWAP",
    "last_settled": 5.62211578014e-05,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "eth_funding_okx": {
-   "value": 8.02494107796e-05,
+   "value": 7.6203044415e-05,
    "d1": null,
    "d7": null,
    "d30": null,
    "unit": "rate_per_8h",
    "label": null,
-   "asof": "2026-12-19T07:09:09+00:00",
+   "asof": "2026-12-19T07:21:05+00:00",
    "source": "https://www.okx.com/api/v5/public/funding-rate?instId=ETH-USDT-SWAP",
    "ok": true,
    "error": null,
@@ -46,22 +46,22 @@
    "mean7": 1.08819e-05,
    "inst": "ETH-USDT-SWAP",
    "last_settled": 2.42720107148e-05,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "btc_oi_okx": {
-   "value": 31865.226900000125,
-   "d1": -0.626,
-   "d7": -2.53,
-   "d30": -4.132,
+   "value": 31900.31500000012,
+   "d1": -0.517,
+   "d7": -2.423,
+   "d30": -4.027,
    "unit": "BTC",
    "label": null,
-   "asof": "2026-12-19T07:10:03+00:00",
+   "asof": "2026-12-19T07:21:21+00:00",
    "source": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=BTC-USDT-SWAP",
    "ok": true,
    "error": null,
-   "oi_usd": 1499577577.914006,
+   "oi_usd": 1503350194.8475056,
    "d_basis": "coins",
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "stablecoin_supply_usd": {
    "value": 278736137176.05,
@@ -74,7 +74,7 @@
    "source": "https://stablecoins.llama.fi/stablecoincharts/all",
    "ok": true,
    "error": null,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "binance_cex_assets_usd": {
    "value": 98212835126.0,
@@ -88,16 +88,16 @@
    "ok": true,
    "error": null,
    "current_chain_sum": 114784298537.73784,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "usdt_usd_kraken": {
-   "value": 0.99914,
-   "d1": 0.051,
-   "d7": -0.021,
+   "value": 0.99915,
+   "d1": 0.052,
+   "d7": -0.02,
    "d30": null,
    "unit": "USD",
    "label": null,
-   "asof": "2026-12-19T07:10:04+00:00",
+   "asof": "2026-12-19T07:21:21+00:00",
    "source": "https://api.kraken.com/0/public/Ticker?pair=USDTZUSD",
    "ok": true,
    "error": null,
@@ -105,16 +105,16 @@
     "d1",
     "d7"
    ],
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "btc_usd_kraken": {
-   "value": 47034.0,
-   "d1": 4.934,
-   "d7": -1.304,
+   "value": 47108.8,
+   "d1": 5.101,
+   "d7": -1.147,
    "d30": null,
    "unit": "USD",
    "label": null,
-   "asof": "2026-12-19T07:10:04+00:00",
+   "asof": "2026-12-19T07:21:21+00:00",
    "source": "https://api.kraken.com/0/public/Ticker?pair=XBTUSD",
    "ok": true,
    "error": null,
@@ -122,16 +122,16 @@
     "d1",
     "d7"
    ],
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "btc_usd_coinbase": {
-   "value": 47037.61,
-   "d1": 4.951,
-   "d7": -1.296,
+   "value": 47112.8,
+   "d1": 5.119,
+   "d7": -1.138,
    "d30": null,
    "unit": "USD",
    "label": null,
-   "asof": "2026-12-19T07:10:02+00:00",
+   "asof": "2026-12-19T07:21:20+00:00",
    "source": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
    "ok": true,
    "error": null,
@@ -139,16 +139,16 @@
     "d1",
     "d7"
    ],
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "btc_usdt_binance": {
-   "value": 47077.19,
-   "d1": 4.875,
-   "d7": -1.265,
+   "value": 47159.18,
+   "d1": 5.057,
+   "d7": -1.094,
    "d30": null,
    "unit": "USDT",
    "label": null,
-   "asof": "2026-12-19T07:10:05+00:00",
+   "asof": "2026-12-19T07:21:22+00:00",
    "source": "https://data-api.binance.vision/api/v3/ticker/price?symbol=BTCUSDT",
    "ok": true,
    "error": null,
@@ -156,7 +156,7 @@
     "d1",
     "d7"
    ],
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "dxy": {
    "value": 106.441,
@@ -169,7 +169,7 @@
    "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=3mo&interval=1d",
    "ok": true,
    "error": null,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "us10y": {
    "value": 4.979,
@@ -182,7 +182,7 @@
    "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=3mo&interval=1d",
    "ok": true,
    "error": null,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "vix": {
    "value": 17.39,
@@ -195,7 +195,7 @@
    "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=3mo&interval=1d",
    "ok": true,
    "error": null,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "brent": {
    "value": 87.8,
@@ -208,7 +208,7 @@
    "source": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=3mo&interval=1d",
    "ok": true,
    "error": null,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "spx": {
    "value": 7301.33,
@@ -221,7 +221,7 @@
    "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=3mo&interval=1d",
    "ok": true,
    "error": null,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "dfmgi": {
    "value": 6863.3,
@@ -238,7 +238,7 @@
     "d1",
     "d7"
    ],
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "fadgi": {
    "value": 10160.01,
@@ -247,20 +247,20 @@
    "d30": 3.98,
    "unit": "index",
    "label": null,
-   "asof": "2026-12-19T07:10:03+00:00",
+   "asof": "2026-12-19T07:21:21+00:00",
    "source": "https://scanner.tradingview.com/uae/scan (ADX:FADGI)",
    "ok": true,
    "error": null,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "btc_dominance": {
-   "value": 53.38247681732364,
-   "d1": 0.514,
-   "d7": -1.723,
+   "value": 53.39564968144236,
+   "d1": 0.539,
+   "d7": -1.699,
    "d30": null,
    "unit": "percent",
    "label": null,
-   "asof": "2026-12-19T07:04:52+00:00",
+   "asof": "2026-12-19T07:14:54+00:00",
    "source": "https://api.coingecko.com/api/v3/global",
    "ok": true,
    "error": null,
@@ -268,7 +268,7 @@
     "d1",
     "d7"
    ],
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   },
   "real_yield_10y": {
    "value": null,
@@ -296,7 +296,7 @@
    "error": null,
    "sum5": -902.4,
    "n_days": 15,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00"
+   "last_ok_utc": "2026-12-19T07:21:21+00:00"
   }
  }
 }

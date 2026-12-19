@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-19T07:10:37+00:00",
+ "generated_at_utc": "2026-12-19T07:21:54+00:00",
  "signals": [
   {
    "ticker": "BTCUSDT",
@@ -8,8 +8,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 47085.39,
-   "change24h_pct": 4.868,
+   "last": 47136.1,
+   "change24h_pct": 5.096,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -27,7 +27,7 @@
    "pct_b": 0.342,
    "atr14": 2861.382857142856,
    "stop_suggest": 42363.364285714284,
-   "target1": 55669.538571428566,
+   "target1": 55720.248571428565,
    "target2": 60013.02,
    "hi52": 87395.67,
    "lo52": 40832.87,
@@ -36,8 +36,8 @@
    "core_score": -35,
    "prev_close": 45741.63,
    "hi52_bars": 260,
-   "off_52w_high_pct": -46.12,
-   "off_window_high_pct": -46.12,
+   "off_52w_high_pct": -46.07,
+   "off_window_high_pct": -46.07,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
    "bar_close": 45741.63,
@@ -46,7 +46,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.82,
+   "rr": 1.8,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -61,7 +61,7 @@
      "title": "Nasdaq-100 reconstitution (announced Dec 11, effective before the open Mon Dec 21; funds rebalance at the Dec 18 close): adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; removes Alnylam, CoreWeave, DexCom, Microchip, Old Dominion - Strategy (MSTR) and Coinbase stay"
     }
    ],
-   "score_ctx": -7,
+   "score_ctx": -8,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-09-strategy-buying",
@@ -84,8 +84,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 1565.38,
-   "change24h_pct": 9.262,
+   "last": 1567.55,
+   "change24h_pct": 9.643,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -102,7 +102,7 @@
    "macd_cross": null,
    "pct_b": 0.572,
    "atr14": 100.50357142857142,
-   "stop_suggest": 1364.3728571428574,
+   "stop_suggest": 1366.5428571428572,
    "target1": 1665.49,
    "target2": 1767.6219999999992,
    "hi52": 2807.34,
@@ -112,8 +112,8 @@
    "core_score": -35,
    "prev_close": 1515.79,
    "hi52_bars": 260,
-   "off_52w_high_pct": -44.24,
-   "off_window_high_pct": -44.24,
+   "off_52w_high_pct": -44.16,
+   "off_window_high_pct": -44.16,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
    "bar_close": 1515.79,
@@ -122,7 +122,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.5,
+   "rr": 0.49,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -132,7 +132,7 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -154,8 +154,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 454.6,
-   "change24h_pct": 5.013,
+   "last": 455.3,
+   "change24h_pct": 5.199,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -173,7 +173,7 @@
    "pct_b": 0.365,
    "atr14": 22.414999999999996,
    "stop_suggest": 419.52625,
-   "target1": 521.845,
+   "target1": 522.545,
    "target2": 564.5069999999992,
    "hi52": 809.99,
    "lo52": 398.65,
@@ -182,8 +182,8 @@
    "core_score": -35,
    "prev_close": 443.0,
    "hi52_bars": 260,
-   "off_52w_high_pct": -43.88,
-   "off_window_high_pct": -43.88,
+   "off_52w_high_pct": -43.79,
+   "off_window_high_pct": -43.79,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
    "bar_close": 443.0,
@@ -192,7 +192,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.92,
+   "rr": 1.88,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -202,7 +202,7 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -224,8 +224,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 60.13,
-   "change24h_pct": 7.837,
+   "last": 60.21,
+   "change24h_pct": 8.136,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -243,7 +243,7 @@
    "pct_b": 0.365,
    "atr14": 3.63,
    "stop_suggest": 53.3025,
-   "target1": 71.02000000000001,
+   "target1": 71.1,
    "target2": 72.57,
    "hi52": 124.95,
    "lo52": 52.0,
@@ -252,8 +252,8 @@
    "core_score": -35,
    "prev_close": 57.73,
    "hi52_bars": 260,
-   "off_52w_high_pct": -51.88,
-   "off_window_high_pct": -51.88,
+   "off_52w_high_pct": -51.81,
+   "off_window_high_pct": -51.81,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
    "bar_close": 57.73,
@@ -262,7 +262,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.6,
+   "rr": 1.58,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -272,7 +272,7 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -294,8 +294,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.7941,
-   "change24h_pct": 3.913,
+   "last": 0.7945,
+   "change24h_pct": 4.156,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -313,7 +313,7 @@
    "pct_b": 0.378,
    "atr14": 0.040114285714285734,
    "stop_suggest": 0.7235714285714286,
-   "target1": 0.9144428571428572,
+   "target1": 0.9148428571428572,
    "target2": 0.9474,
    "hi52": 1.6999,
    "lo52": 0.6461,
@@ -322,8 +322,8 @@
    "core_score": -35,
    "prev_close": 0.7707,
    "hi52_bars": 260,
-   "off_52w_high_pct": -53.29,
-   "off_window_high_pct": -53.29,
+   "off_52w_high_pct": -53.26,
+   "off_window_high_pct": -53.26,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
    "bar_close": 0.7707,
@@ -332,7 +332,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.71,
+   "rr": 1.7,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -342,7 +342,7 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -364,8 +364,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.04998,
-   "change24h_pct": 8.558,
+   "last": 0.05012,
+   "change24h_pct": 9.004,
    "score": -25,
    "signal": "SELL",
    "reasons": [
@@ -383,7 +383,7 @@
    "macd_cross": "bullish",
    "pct_b": 0.411,
    "atr14": 0.0029042857142857143,
-   "stop_suggest": 0.04417142857142857,
+   "stop_suggest": 0.04431142857142857,
    "target1": 0.05851980000000004,
    "target2": 0.05933,
    "hi52": 0.11861,
@@ -393,8 +393,8 @@
    "core_score": -25,
    "prev_close": 0.04793,
    "hi52_bars": 260,
-   "off_52w_high_pct": -57.86,
-   "off_window_high_pct": -57.86,
+   "off_52w_high_pct": -57.74,
+   "off_window_high_pct": -57.74,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
    "bar_close": 0.04793,
@@ -403,7 +403,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.47,
+   "rr": 1.45,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -413,7 +413,7 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -435,8 +435,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 7.986,
-   "change24h_pct": 4.789,
+   "last": 7.991,
+   "change24h_pct": 5.103,
    "score": -25,
    "signal": "SELL",
    "reasons": [
@@ -454,7 +454,7 @@
    "macd_cross": "bullish",
    "pct_b": 0.543,
    "atr14": 0.44992857142857146,
-   "stop_suggest": 7.086142857142857,
+   "stop_suggest": 7.091142857142857,
    "target1": 9.032080000000008,
    "target2": 9.211,
    "hi52": 15.777,
@@ -464,8 +464,8 @@
    "core_score": -25,
    "prev_close": 7.839,
    "hi52_bars": 260,
-   "off_52w_high_pct": -49.38,
-   "off_window_high_pct": -49.38,
+   "off_52w_high_pct": -49.35,
+   "off_window_high_pct": -49.35,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
    "bar_close": 7.839,
@@ -484,7 +484,7 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -506,8 +506,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 6.164,
-   "change24h_pct": 4.139,
+   "last": 6.169,
+   "change24h_pct": 4.347,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -524,7 +524,7 @@
    "macd_cross": null,
    "pct_b": 0.642,
    "atr14": 0.3138571428571428,
-   "stop_suggest": 5.5362857142857145,
+   "stop_suggest": 5.541285714285714,
    "target1": 6.586,
    "target2": 6.914259999999997,
    "hi52": 12.008,
@@ -534,8 +534,8 @@
    "core_score": -35,
    "prev_close": 6.06,
    "hi52_bars": 260,
-   "off_52w_high_pct": -48.67,
-   "off_window_high_pct": -48.67,
+   "off_52w_high_pct": -48.63,
+   "off_window_high_pct": -48.63,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
    "bar_close": 6.06,
@@ -544,7 +544,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.67,
+   "rr": 0.66,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -554,7 +554,7 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -576,8 +576,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.1354,
-   "change24h_pct": 6.03,
+   "last": 0.1352,
+   "change24h_pct": 5.956,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -594,7 +594,7 @@
    "macd_cross": null,
    "pct_b": 0.534,
    "atr14": 0.007192857142857142,
-   "stop_suggest": 0.12101428571428571,
+   "stop_suggest": 0.12081428571428571,
    "target1": 0.1484,
    "target2": 0.151506,
    "hi52": 0.2887,
@@ -604,8 +604,8 @@
    "core_score": -35,
    "prev_close": 0.1312,
    "hi52_bars": 260,
-   "off_52w_high_pct": -53.1,
-   "off_window_high_pct": -53.1,
+   "off_52w_high_pct": -53.17,
+   "off_window_high_pct": -53.17,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
    "bar_close": 0.1312,
@@ -614,7 +614,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.9,
+   "rr": 0.92,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -624,7 +624,7 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -646,8 +646,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.756,
-   "change24h_pct": 0.532,
+   "last": 0.759,
+   "change24h_pct": 0.663,
    "score": -25,
    "signal": "SELL",
    "reasons": [
@@ -666,7 +666,7 @@
    "pct_b": 0.348,
    "atr14": 0.049714285714285725,
    "stop_suggest": 0.6755714285714285,
-   "target1": 0.9051428571428572,
+   "target1": 0.9081428571428571,
    "target2": 0.9618400000000001,
    "hi52": 1.843,
    "lo52": 0.626,
@@ -676,7 +676,7 @@
    "prev_close": 0.75,
    "hi52_bars": 171,
    "off_52w_high_pct": null,
-   "off_window_high_pct": -58.98,
+   "off_window_high_pct": -58.82,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
    "bar_close": 0.75,
@@ -685,7 +685,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.85,
+   "rr": 1.79,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -695,7 +695,7 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -7,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -718,8 +718,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 43.17,
-   "change24h_pct": 6.121,
+   "last": 43.18,
+   "change24h_pct": 6.172,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -736,7 +736,7 @@
    "macd_cross": null,
    "pct_b": 0.72,
    "atr14": 2.402857142857143,
-   "stop_suggest": 38.364285714285714,
+   "stop_suggest": 38.37428571428571,
    "target1": 43.89,
    "target2": 44.23720000000009,
    "hi52": 75.0,
@@ -746,8 +746,8 @@
    "core_score": -35,
    "prev_close": 41.82,
    "hi52_bars": 260,
-   "off_52w_high_pct": -42.44,
-   "off_window_high_pct": -42.44,
+   "off_52w_high_pct": -42.43,
+   "off_window_high_pct": -42.43,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
    "bar_close": 41.82,
@@ -766,7 +766,7 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -838,10 +838,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -912,10 +912,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -946,7 +946,7 @@
     "MACD momentum negative",
     "fresh MACD bearish cross (last 3 sessions)",
     "RSI 68 neutral",
-    "new buys blocked by event window: DIB extraordinary general meeting Sat Dec 19, 11:00 Dubai (per DIB's Nov 27 circular; fallback date not found): vote on buying Emirates Islamic for ~3.49bn new DIB shares (0.642 per EI share; ENBD to own 32.5%); CBUAE/SCA approval still needed - new DIB buys paused until the result is known (first session after: Mon Dec 21)"
+    "new buys blocked by event window: DIB extraordinary general meeting held Sat Dec 19, 11:00 Dubai, on buying Emirates Islamic (~3.49bn new DIB shares; ENBD to own ~32.5%) - OUTCOME NOT YET PUBLISHED at 07:15 UTC; expect a DFM disclosure. CBUAE/CMA approval still needed (completion ~Feb 2027). New DIB buys paused until the result is known"
    ],
    "rsi": 68.0,
    "sma20": 9.555499999999999,
@@ -987,15 +987,15 @@
     {
      "id": "dib-ei-deal",
      "gate": "block_new_buys",
-     "title": "DIB extraordinary general meeting Sat Dec 19, 11:00 Dubai (per DIB's Nov 27 circular; fallback date not found): vote on buying Emirates Islamic for ~3.49bn new DIB shares (0.642 per EI share; ENBD to own 32.5%); CBUAE/SCA approval still needed - new DIB buys paused until the result is known (first session after: Mon Dec 21)"
+     "title": "DIB extraordinary general meeting held Sat Dec 19, 11:00 Dubai, on buying Emirates Islamic (~3.49bn new DIB shares; ENBD to own ~32.5%) - OUTCOME NOT YET PUBLISHED at 07:15 UTC; expect a DFM disclosure. CBUAE/CMA approval still needed (completion ~Feb 2027). New DIB buys paused until the result is known"
     },
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-dib-ei-deal",
     "ctx-2026-12-08-gulf-shipping"
@@ -1068,10 +1068,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1141,10 +1141,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1214,10 +1214,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1289,10 +1289,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1368,10 +1368,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-emaardev-offer",
     "ctx-2026-12-08-gulf-shipping"
@@ -1442,10 +1442,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1515,10 +1515,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1588,10 +1588,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1666,10 +1666,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -10,
+   "score_ctx": -11,
    "ctx_items": [
     "ctx-2026-12-07-fab-rights",
     "ctx-2026-12-08-gulf-shipping"
@@ -1740,10 +1740,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1813,10 +1813,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1886,10 +1886,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1959,10 +1959,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -2033,10 +2033,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping",
     "ctx-2026-12-17-adib-rights-demand"
@@ -2106,10 +2106,10 @@
     {
      "id": "ftse-dec-review-2026-12-18",
      "gate": "info",
-     "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)"
+     "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -2124,8 +2124,8 @@
   }
  ],
  "portfolio": [],
- "engine_version": "d480ba51d6ce70dca8c8622ad8de170502881d6c",
- "data_ref_utc": "2026-12-19T07:10:03+00:00",
+ "engine_version": "d6302ac1b21df7dbecacf62d894a6c5e1ea1c151",
+ "data_ref_utc": "2026-12-19T07:21:21+00:00",
  "regime": {
   "crypto": {
    "state": "risk_off",
@@ -2166,13 +2166,13 @@
     {
      "id": "gulf_security",
      "label": "Gulf security headlines",
-     "detail": "85 gulf_security headlines in 48h",
+     "detail": "86 gulf_security headlines in 48h",
      "kind": "risk"
     },
     {
      "id": "event_window",
      "label": "Event window",
-     "detail": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks; FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)",
+     "detail": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks; FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)",
      "kind": "context"
     }
    ],
@@ -2184,9 +2184,9 @@
  },
  "venue_health": {
   "status": "ok",
-  "usdt_usd_kraken": 0.99914,
-  "usdc_usdt_binance": 1.00063,
-  "btc_gap_pct": -0.002,
+  "usdt_usd_kraken": 0.99915,
+  "usdc_usdt_binance": 1.00062,
+  "btc_gap_pct": 0.013,
   "btc_gap_basis": "same-moment quotes",
   "binance_cex_assets_d1": 2.722,
   "notes": [],
@@ -2195,175 +2195,175 @@
  "data_health": {
   "BTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ETHUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "binance"
   },
   "BNBUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "binance"
   },
   "SOLUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "binance"
   },
   "XRPUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "binance"
   },
   "DOGEUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LINKUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "binance"
   },
   "AVAXUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ADAUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "binance"
   },
   "GRAMUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "binance"
   },
   "EMAAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "yahoo:EMAAR.AE"
   },
   "EMIRATESNBD": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "yahoo:EMIRATESNBD.AE"
   },
   "DIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "yahoo:DIB.AE"
   },
   "SALIK": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "yahoo:SALIK.AE"
   },
   "DEWA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "yahoo:DEWA.AE"
   },
   "TALABAT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "yahoo:TALABAT.AE"
   },
   "AIRARABIA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "yahoo:AIRARABIA.AE"
   },
   "ALDAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ALDAR"
   },
   "FAB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "tradingview:ADX:FAB"
   },
   "ADCB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADCB"
   },
   "IHC": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "tradingview:ADX:IHC"
   },
   "EAND": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ETISALAT"
   },
   "ADNOCGAS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCGAS"
   },
   "ADIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADIB"
   },
   "EMAARDEV": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "yahoo:EMAARDEV.AE"
   },
   "DU": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "yahoo:DU.AE"
   },
   "TECOM": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "yahoo:TECOM.AE"
   },
   "ADNOCDRILL": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:10:03+00:00",
+   "last_ok_utc": "2026-12-19T07:21:21+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCDRILL"
   }
@@ -2419,7 +2419,7 @@
   },
   {
    "id": "dib-ei-deal",
-   "title": "DIB extraordinary general meeting Sat Dec 19, 11:00 Dubai (per DIB's Nov 27 circular; fallback date not found): vote on buying Emirates Islamic for ~3.49bn new DIB shares (0.642 per EI share; ENBD to own 32.5%); CBUAE/SCA approval still needed - new DIB buys paused until the result is known (first session after: Mon Dec 21)",
+   "title": "DIB extraordinary general meeting held Sat Dec 19, 11:00 Dubai, on buying Emirates Islamic (~3.49bn new DIB shares; ENBD to own ~32.5%) - OUTCOME NOT YET PUBLISHED at 07:15 UTC; expect a DFM disclosure. CBUAE/CMA approval still needed (completion ~Feb 2027). New DIB buys paused until the result is known",
    "gate": "block_new_buys",
    "targets": [
     "DIB"
@@ -2427,7 +2427,7 @@
   },
   {
    "id": "ftse-dec-review-2026-12-18",
-   "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)",
+   "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)",
    "gate": "info",
    "targets": [
     "uae"
@@ -2436,11 +2436,11 @@
  ],
  "context": {
   "stale": false,
-  "generated_at_utc": "2026-12-18T07:23:00+00:00",
+  "generated_at_utc": "2026-12-19T07:20:02+00:00",
   "items_used": 10
  },
  "forecasts": {
-  "open": 150,
+  "open": 156,
   "resolved": 54,
   "brier": 0.2055,
   "brier_climatology": 0.2127,

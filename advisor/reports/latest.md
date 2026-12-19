@@ -1,11 +1,11 @@
 # Trading Advisor — Signal Report
 
-- Data fetched: 2026-12-19T07:10:03+00:00 UTC
-- Report time: 2026-12-19 11:10 Dubai time
+- Data fetched: 2026-12-19T07:21:21+00:00 UTC
+- Report time: 2026-12-19 11:21 Dubai time
 - UAE market (DFM/ADX): CLOSED (hours Mon–Fri 10:00–15:00 Dubai)
 - Regime (display only): crypto risk_off (Stablecoin supply shrinking, Macro risk-off, Downtrend breadth, Event window); UAE neutral (Gulf security headlines, Event window)
 - Binance venue health: ok
-- Event windows: AD Ports (removed from the watchlist Dec 16): delisted from ADX Wed Dec 16 (last trade Dec 7) after the L'imad/ADQ buyout; squeeze-out at AED 6.25, cash to remaining holders pending [not_rated]; Emaar Development: Dh15 offer closed Dec 10 (16.83% tendered, Emaar ~97%); settlement Dec 22; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting [not_rated]; Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks [info]; Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message [info]; FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027 [block_new_buys]; Nasdaq-100 reconstitution (announced Dec 11, effective before the open Mon Dec 21; funds rebalance at the Dec 18 close): adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; removes Alnylam, CoreWeave, DexCom, Microchip, Old Dominion - Strategy (MSTR) and Coinbase stay [info]; DIB extraordinary general meeting Sat Dec 19, 11:00 Dubai (per DIB's Nov 27 circular; fallback date not found): vote on buying Emirates Islamic for ~3.49bn new DIB shares (0.642 per EI share; ENBD to own 32.5%); CBUAE/SCA approval still needed - new DIB buys paused until the result is known (first session after: Mon Dec 21) [block_new_buys]; FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked) [info]
+- Event windows: AD Ports (removed from the watchlist Dec 16): delisted from ADX Wed Dec 16 (last trade Dec 7) after the L'imad/ADQ buyout; squeeze-out at AED 6.25, cash to remaining holders pending [not_rated]; Emaar Development: Dh15 offer closed Dec 10 (16.83% tendered, Emaar ~97%); settlement Dec 22; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting [not_rated]; Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks [info]; Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message [info]; FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027 [block_new_buys]; Nasdaq-100 reconstitution (announced Dec 11, effective before the open Mon Dec 21; funds rebalance at the Dec 18 close): adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; removes Alnylam, CoreWeave, DexCom, Microchip, Old Dominion - Strategy (MSTR) and Coinbase stay [info]; DIB extraordinary general meeting held Sat Dec 19, 11:00 Dubai, on buying Emirates Islamic (~3.49bn new DIB shares; ENBD to own ~32.5%) - OUTCOME NOT YET PUBLISHED at 07:15 UTC; expect a DFM disclosure. CBUAE/CMA approval still needed (completion ~Feb 2027). New DIB buys paused until the result is known [block_new_buys]; FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved) [info]
 - Ratings use completed daily bars only; 'live' readings are provisional.
 
 > Educational, rules-based technical screen — not licensed financial advice. Markets can move against any signal; never risk money you cannot afford to lose.
@@ -14,17 +14,17 @@
 
 | Asset | Price | 24h/1d | Signal | Score | Live | RSI | Stop | Target 1 | Target 2 | R:R | Hint |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DOGEUSDT (Dogecoin) | 0.04998 USD | +8.6% | **SELL** | -25 | = | 41.1 | 0.04417 | 0.05852 | 0.05933 | 1.5 | neutral |
-| LINKUSDT (Chainlink) | 7.986 USD | +4.8% | **SELL** | -25 | = | 47.3 | 7.086 | 9.032 | 9.211 | 1.2 | neutral |
-| GRAMUSDT (Gram (ex-Toncoin)) | 0.756 USD | +0.5% | **SELL** | -25 | = | 38.9 | 0.6756 | 0.9051 | 0.9618 | 1.9 | neutral |
-| BTCUSDT (Bitcoin) | 47,085.39 USD | +4.9% | **SELL** | -35 | = | 33.2 | 42,363.36 | 55,669.54 | 60,013.02 | 1.8 | neutral |
-| ETHUSDT (Ethereum) | 1,565.38 USD | +9.3% | **SELL** | -35 | = | 46.4 | 1,364.37 | 1,665.49 | 1,767.62 | 0.5 | neutral |
-| BNBUSDT (BNB) | 454.60 USD | +5.0% | **SELL** | -35 | = | 33.2 | 419.53 | 521.85 | 564.51 | 1.9 | neutral |
-| SOLUSDT (Solana) | 60.13 USD | +7.8% | **SELL** | -35 | = | 37.6 | 53.3 | 71.02 | 72.57 | 1.6 | neutral |
-| XRPUSDT (XRP) | 0.7941 USD | +3.9% | **SELL** | -35 | = | 36.6 | 0.7236 | 0.9144 | 0.9474 | 1.7 | neutral |
-| AVAXUSDT (Avalanche) | 6.164 USD | +4.1% | **SELL** | -35 | = | 47.6 | 5.536 | 6.586 | 6.914 | 0.7 | neutral |
-| ADAUSDT (Cardano) | 0.1354 USD | +6.0% | **SELL** | -35 | = | 45.4 | 0.121 | 0.1484 | 0.1515 | 0.9 | neutral |
-| LTCUSDT (Litecoin) | 43.17 USD | +6.1% | **SELL** | -35 | = | 53.6 | 38.36 | 43.89 | 44.24 | 0.1 | neutral |
+| DOGEUSDT (Dogecoin) | 0.05012 USD | +9.0% | **SELL** | -25 | = | 41.1 | 0.04431 | 0.05852 | 0.05933 | 1.4 | neutral |
+| LINKUSDT (Chainlink) | 7.991 USD | +5.1% | **SELL** | -25 | = | 47.3 | 7.091 | 9.032 | 9.211 | 1.2 | neutral |
+| GRAMUSDT (Gram (ex-Toncoin)) | 0.759 USD | +0.7% | **SELL** | -25 | = | 38.9 | 0.6756 | 0.9081 | 0.9618 | 1.8 | neutral |
+| BTCUSDT (Bitcoin) | 47,136.10 USD | +5.1% | **SELL** | -35 | = | 33.2 | 42,363.36 | 55,720.25 | 60,013.02 | 1.8 | neutral |
+| ETHUSDT (Ethereum) | 1,567.55 USD | +9.6% | **SELL** | -35 | = | 46.4 | 1,366.54 | 1,665.49 | 1,767.62 | 0.5 | neutral |
+| BNBUSDT (BNB) | 455.30 USD | +5.2% | **SELL** | -35 | = | 33.2 | 419.53 | 522.54 | 564.51 | 1.9 | neutral |
+| SOLUSDT (Solana) | 60.21 USD | +8.1% | **SELL** | -35 | = | 37.6 | 53.3 | 71.1 | 72.57 | 1.6 | neutral |
+| XRPUSDT (XRP) | 0.7945 USD | +4.2% | **SELL** | -35 | = | 36.6 | 0.7236 | 0.9148 | 0.9474 | 1.7 | neutral |
+| AVAXUSDT (Avalanche) | 6.169 USD | +4.3% | **SELL** | -35 | = | 47.6 | 5.541 | 6.586 | 6.914 | 0.7 | neutral |
+| ADAUSDT (Cardano) | 0.1352 USD | +6.0% | **SELL** | -35 | = | 45.4 | 0.1208 | 0.1484 | 0.1515 | 0.9 | neutral |
+| LTCUSDT (Litecoin) | 43.18 USD | +6.2% | **SELL** | -35 | = | 53.6 | 38.37 | 43.89 | 44.24 | 0.1 | neutral |
 
 **DOGEUSDT** — SELL (score -25): price below 50-day average (0.05852) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; fresh MACD bullish cross (last 3 sessions); RSI 41 neutral.
 **LINKUSDT** — SELL (score -25): price below 50-day average (9.032) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; fresh MACD bullish cross (last 3 sessions); RSI 47 neutral.
@@ -75,29 +75,13 @@
 **EMAARDEV** — EVENT-PINNED (score 35): EVENT-PINNED: pinned near the offer/settlement price 15 (Emaar Development: Dh15 offer closed Dec 10 (16.83% tendered, Emaar ~97%); settlement Dec 22; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting) — the event sets the price, not the chart; not rated, no stop or targets; price above 50-day average (13.94) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum negative; RSI 54 neutral.
 **ADCB** — BUY (score 35): price above 50-day average (17.5) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum negative; TradingView technical consensus bullish; RSI 64 neutral.
 **EMIRATESNBD** — BUY (score 25): price above 50-day average (33.69) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum negative; fresh MACD bearish cross (last 3 sessions); RSI 59 neutral.
-**DIB** — BUY (score 25): price above 50-day average (8.168) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum negative; fresh MACD bearish cross (last 3 sessions); RSI 68 neutral; new buys blocked by event window: DIB extraordinary general meeting Sat Dec 19, 11:00 Dubai (per DIB's Nov 27 circular; fallback date not found): vote on buying Emirates Islamic for ~3.49bn new DIB shares (0.642 per EI share; ENBD to own 32.5%); CBUAE/SCA approval still needed - new DIB buys paused until the result is known (first session after: Mon Dec 21).
+**DIB** — BUY (score 25): price above 50-day average (8.168) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum negative; fresh MACD bearish cross (last 3 sessions); RSI 68 neutral; new buys blocked by event window: DIB extraordinary general meeting held Sat Dec 19, 11:00 Dubai, on buying Emirates Islamic (~3.49bn new DIB shares; ENBD to own ~32.5%) - OUTCOME NOT YET PUBLISHED at 07:15 UTC; expect a DFM disclosure. CBUAE/CMA approval still needed (completion ~Feb 2027). New DIB buys paused until the result is known.
 **FAB** — BUY (score 25): price above 50-day average (20.58) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum negative; RSI 51 neutral; new buys blocked by event window: FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027.
 **IHC** — SELL (score -35): price below 50-day average (327.9) — downtrend; 20-day avg below 50-day avg (bearish structure); MACD momentum positive; TradingView technical consensus bearish; RSI 34 neutral.
 **ADIB** — SELL (score -35): price below 50-day average (22.97) — downtrend; 20-day avg above 50-day avg (bullish structure); MACD momentum negative; TradingView technical consensus bearish; RSI 38 neutral; price below lower Bollinger band (stretched down; not scored).
 
 ## Alerts (changes since previous run)
-- [info] BTCUSDT moved +4.9% in the last day (now 47085.4 USD)
-- [info] ETHUSDT moved +9.3% in the last day (now 1565.38 USD)
-- [info] BNBUSDT moved +5.0% in the last day (now 454.6 USD)
-- [info] SOLUSDT moved +7.8% in the last day (now 60.13 USD)
-- [info] DOGEUSDT moved +8.6% in the last day (now 0.04998 USD)
-- [info] LINKUSDT moved +4.8% in the last day (now 7.986 USD)
-- [info] AVAXUSDT moved +4.1% in the last day (now 6.164 USD)
-- [info] ADAUSDT moved +6.0% in the last day (now 0.1354 USD)
-- [info] LTCUSDT moved +6.1% in the last day (now 43.17 USD)
-- [actionable] EMIRATESNBD: STRONG BUY -> BUY (score 40 -> 25)
-- [actionable] DIB: STRONG BUY -> BUY (score 40 -> 25)
-- [info] SALIK: MACD bearish cross
-- [info] AIRARABIA: MACD bearish cross
-- [info] ALDAR: RSI crossed above 70 (now 71.1)
-- [info] FAB moved -2.7% in the last day (now 22 AED)
-- [actionable] ADIB: price crossed below its 50-day average — trend change
-- [info] Event window open: FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked) (ftse-dec-review-2026-12-18) — for information for EMAAR, EMIRATESNBD, DIB, SALIK, DEWA, TALABAT +12 more
+- [info] XRPUSDT moved +4.2% in the last day (now 0.7945 USD)
 
 Position sizing: risk no more than 1–2% of capital per idea; the suggested stop defines the risk per unit.
 
