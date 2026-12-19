@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-18T07:23:32+00:00",
+  "updated": "2026-12-19T07:20:02+00:00",
   "market_notes": [
     {
       "market": "This week",
-      "note": "Rate week done: UK held (5-4, surprise), euro area +0.25% to 2.75%, Japan +0.25% to 1.5% with no yen shock. US stocks jumped 3.2% Thursday on Nvidia/AI-chip news - not a peace deal or Fed relief - and crypto barely followed (ETFs: 6th day of outflows). Record tanker attacks in the Gulf; oil ~$87; UAE stocks dipped. Options expiry today; DIB vote Saturday."
+      "note": "Crypto jumped 5-9% Fri-Sat (BTC ~47k, ETH ~1,565) mostly as bearish bets were forced to close - spot buying did not pick up and every coin is still far below its 50-day average, so no buying. US stocks rose a third day (+1.5% Fri). Rate rises everywhere (Japan 1.5%, euro area 2.75%); a January US rise is heavily priced. Worst tanker attacks of the war at sea; UAE markets closed until Monday. DIB vote today - result pending."
     },
     {
       "market": "Crypto bounces",
@@ -631,6 +631,12 @@
         "impact": "neutral",
         "date": "2026-12-17",
         "source": "FXStreet/SoSoValue; RSM; Reuters poll"
+      },
+      {
+        "headline": "+4.9% to ~47.1k Fri-Sat on short covering after the BoJ hike passed calmly; first ETF inflow after six outflow days (+$12.6M); still ~23% below its falling 50-day",
+        "impact": "neutral",
+        "date": "2026-12-19",
+        "source": "The Block, Cointelegraph, Farside"
       }
     ],
     "ETHUSDT": [
@@ -951,6 +957,12 @@
         "impact": "bearish",
         "date": "2026-12-15",
         "source": "CoinDesk; The Defiant/Lookonchain"
+      },
+      {
+        "headline": "+9.3% to ~1,565 - led the squeeze; still below its falling 50-day (~1,768)",
+        "impact": "neutral",
+        "date": "2026-12-19",
+        "source": "advisor data; OKX commentary"
       }
     ],
     "BNBUSDT": [
@@ -1261,6 +1273,12 @@
         "impact": "neutral",
         "date": "2026-12-15",
         "source": "Gulf Business; Arab News"
+      },
+      {
+        "headline": "STRONG BUY -> BUY on a MACD bearish cross; shareholders vote on the Emirates Islamic deal Sat Dec 19 - outcome pending",
+        "impact": "neutral",
+        "date": "2026-12-19",
+        "source": "advisor data"
       }
     ],
     "EMIRATESNBD": [
@@ -1389,6 +1407,12 @@
         "impact": "bullish",
         "date": "2026-12-10",
         "source": "WAM / Gulf News 2026-12-09"
+      },
+      {
+        "headline": "STRONG BUY -> BUY on a MACD bearish cross; counterparty in the DIB vote (would own ~32.5% of DIB)",
+        "impact": "neutral",
+        "date": "2026-12-19",
+        "source": "advisor data"
       }
     ],
     "TALABAT": [
@@ -1869,6 +1893,12 @@
         "impact": "bearish",
         "date": "2026-12-11",
         "source": "engine; FAB"
+      },
+      {
+        "headline": "-2.7% Dec 18 to AED 22.00 with no company news (it priced its first renminbi Panda bond); ADX financials led a 0.7% fall on shipping risk",
+        "impact": "bearish",
+        "date": "2026-12-19",
+        "source": "WAM, Forbes Middle East; Finimize wrap (unverified)"
       }
     ],
     "IHC": [
@@ -2015,6 +2045,12 @@
         "impact": "bearish",
         "date": "2026-12-18",
         "source": "WAM, Zawya; advisor data"
+      },
+      {
+        "headline": "Closed below its 50-day (22.70 vs 22.97) on Dec 18, the first day the new rights shares traded - trend change confirmed",
+        "impact": "bearish",
+        "date": "2026-12-19",
+        "source": "advisor data; WAM"
       }
     ],
     "LINKUSDT": [
@@ -2771,8 +2807,8 @@
     ]
   },
   "risk_flags": [
-    "VENUE/USDT (updated 2026-12-18): no Binance incident Dec 17-18; reserves +0.7% 1d; BTC at par (+0.003%). USDT ~13-14 bp under $1 (Kraken 0.99862; USDC/USDT 1.0012) - flat, about Tether's 0.1% redemption fee plus normal spread. Tether's only figure is 'above $6B' excess reserves (Dec 9); Galaxy estimates $2-3B, Bloomberg ~$1.9B. Binance's custody arm reportedly claims the $1.17B of frozen hack USDC in a US forfeiture case (recovery upside; unverified). PROPOSED, awaiting the user's OK: hold part as USDC; switch half if USDT/USD stays below 0.9975 for over an hour, the rest below 0.996 or on any Tether redemption problem. Hygiene: small test withdrawal, whitelist, 2FA.",
-    "UAE WATERS (updated 2026-12-18): ESCALATION AT SEA - Iran hit a record ~8 tankers across the region in 24h (reported Dec 17), after drone strikes at the outer Fujairah anchorage (~12 nm off the coast) Dec 15-16; oil +4% Dec 17. No strike on UAE land; Iran says messages with the US but no serious talks. Event table: info only - a land strike would pause all new UAE buys.",
+    "VENUE/USDT (updated 2026-12-19): no Binance incident Dec 18-19; reserves +2.7% 1d (mostly price); BTC at par (-0.002%). USDT discount NARROWED to ~8.6 bp (Kraken 0.99914; USDC/USDT 1.0006) from ~13.8 bp - back inside Tether's 0.1% redemption-fee band. Total stablecoin supply -0.5% 1d (~$1.4B), cause not reported. Tether's only figure is 'above $6B' excess reserves (Dec 9); Galaxy $2-3B, Bloomberg ~$1.9B. PROPOSED, awaiting the user's OK: hold part as USDC; switch half if USDT/USD stays below 0.9975 for over an hour, the rest below 0.996 or on any Tether redemption problem. Hygiene: small test withdrawal, whitelist, 2FA.",
+    "UAE WATERS (updated 2026-12-19): ESCALATION AT SEA - at least 6-8 tankers hit near Hormuz Dec 17-18 (worst days of the war), drone strikes near Fujairah, and the IRGC announced a 'new phase' of control over the strait. No strike on UAE land; no US-Iran talks. Event table: info only - a land strike would pause all new UAE buys. Re-check before the Mon Dec 21 open.",
     "CRYPTO CAPITULATION (2026-12-04/05): BTC low $41,666 (Bitstamp, ~23:09 UTC Dec 4), now ~44.9k; ~65% below the Oct 2025 ATH; ~-50% YTD; every watchlist coin SELL (core -75). Liquidations $3.6-3.9B Dec 4 after $2.8B Dec 3. Analyst levels (opinions): $46-49k resistance; $40k, ~$37-38k, $35k support.",
     "CRYPTOGRAPHY (updated 2026-12-06): primary-sourced now - on Dec 5 Anthropic and OpenAI jointly said researchers testing unreleased models found weaknesses in some deployed classical cryptography (the basis of the NSA's Dec 2 warning); no immediate threat; details withheld; unrelated to Anthropic's lattice papers. Chrome will distrust ECDSA P-256 CA keys from Mar 15 2027. Bitcoin uses secp256k1 (not P-256); developers are prioritising post-quantum signatures. Shkreli's P=BQP rumour was denied and walked back. Expect continued headline volatility.",
     "HORMUZ (2026-12-04): a US F-16 went down near the Strait of Hormuz; pilot recovered by an unmanned boat; cause under investigation (an Iranian SAM is suspected, not confirmed). Iran's SNSC secretary repeats that the strait stays closed until Tehran's 'seven conditions' are met.",
@@ -2869,7 +2905,8 @@
     "2026-12-15: (1) a fourth false venue 'warn' in five days - 'USDC balance at a post-hack high' (good news) and the old hacker selling more ETH were counted as incidents; the tagger now ignores 'post-hack' and needs 'again' or new/another next to an incident noun. (2) The DIB meeting is now confirmed for Sat Dec 19 (11:00 Dubai) - added as a buy gate. (3) A reported Iran attack on Kuwait may be a mid-November story; unverified.",
     "2026-12-16: (1) yesterday's feed showed the S&P 500 -2.4% on Dec 15; it fell 1.3% - the outside-data fetcher dropped Monday's bar for Yahoo symbols (S&P, VIX, US 10y) and compared with Friday; fixed (previous session by exchange-local date). (2) ADPORTS removed from the watchlist (suspended, off the scanner, buyout settles ~Dec 22).",
     "2026-12-17: (1) the USDT discount (~12.6 bp) is slightly WIDER than the ~10 bp band Tether's redemption fee explains - not inside it as one research draft said. (2) The ECB's 25bp hike takes the deposit rate to 2.75% (an earlier note said 'MRO 2.90%'). (3) The DIB meeting's fallback date was not found (the 'Dec 24' fallback was unsourced).",
-    "2026-12-18: (1) AD Ports already delisted from ADX on Wed Dec 16 (last trade Dec 7) - not 'settles ~Dec 22' as the upcoming list said. (2) The '~80% priced' January Fed hike figure could not be re-sourced today; the dashboard now says 'seen as likely'. (3) Binance's full lift of post-hack withdrawal limits dates from ~Nov 26, not new news."
+    "2026-12-18: (1) AD Ports already delisted from ADX on Wed Dec 16 (last trade Dec 7) - not 'settles ~Dec 22' as the upcoming list said. (2) The '~80% priced' January Fed hike figure could not be re-sourced today; the dashboard now says 'seen as likely'. (3) Binance's full lift of post-hack withdrawal limits dates from ~Nov 26, not new news.",
+    "2026-12-19: (1) a research draft called the Dec 17-19 crypto move 'mild'; BTC rose ~5% and ETH ~9% in 24h. (2) Unconfirmed and NOT used: Tether burning 474M Iran-linked USDT, a 306M Bitfinex-to-Tether transfer as 'redemption arbitrage', Binance USDC-settled TradFi perps Dec 21, Tether halting Tezos/Kava issuance, a Jan 7 Binance EU-sanctions deadline (likely the Aug 2026 package)."
   ],
   "missing": [
     "GENIUS Act stablecoin final-rules deadline is July 18, 2026 — TOMORROW: six agencies (OCC, FDIC, NCUA, Treasury, FinCEN, OFAC) must finalize rules one year after enactment; comment periods closed June 9 and there is no statutory fallback if they miss. Direct near-term catalyst/risk for stablecoins (USDC/Coinbase economics — which the findings themselves cite in the CLARITY yield fight — and Tether) yet absent from all three crypto findings. (Kraken blog Jul 15, CryptoSlate, OCC Bulletin 2026-3, Chapman tracker.)",
@@ -2900,20 +2937,21 @@
     "2026-12-14: the 07:10 run showed venue_health 'warn' from retrospective headlines (a 2019 hack, the Oct 29 Tether freeze) and a single-token notice (MUUB). The tagger now skips past-year hack retrospectives and 'will suspend <one token>' notices (USDT/USDC/FDUSD notices still count). Context file was stale (>36h, missed Dec 13 cycle) at 07:10 - the engine correctly ignored it.",
     "2026-12-15: forecast scoreboard - 15 resolved; the first 3 session forecasts score Brier 0.186 (climatology 0.19, trend 0.16 on the same targets): n=3 means nothing yet.",
     "2026-12-16: forecasts - 24 resolved; session Brier 0.185 on 6 (climatology 0.19, trend 0.16) - too few to judge.",
-    "2026-12-18: (1) the DFM feed's -1.06% is vs this time yesterday (an intraday snapshot - Yahoo's DFMGI series is too short, so the change comes from our own history), not vs Thursday's close; Thursday's close was reportedly -0.28% (Business Upturn, unverified). (2) forecasts - 42 resolved; session Brier 0.181 on 12 (climatology 0.193, trend 0.160) - still too few to judge."
+    "2026-12-18: (1) the DFM feed's -1.06% is vs this time yesterday (an intraday snapshot - Yahoo's DFMGI series is too short, so the change comes from our own history), not vs Thursday's close; Thursday's close was reportedly -0.28% (Business Upturn, unverified). (2) forecasts - 42 resolved; session Brier 0.181 on 12 (climatology 0.193, trend 0.160) - still too few to judge.",
+    "2026-12-19: forecasts - 54 resolved; session Brier 0.206 on 16 (climatology 0.213, trend 0.194) - session slightly better than climatology, worse than trend; still too few to judge. The ETH 7d session forecast made Dec 12 (p=0.37) missed: ETH rose."
   ],
-  "research_pass_quality": "2026-12-18: 3 research + 3 skeptic verifiers. Confirmed: no Binance or Tether incident Dec 17-18; BoE held 4% (5-4); ECB +25bp to 2.75% (effective Dec 23); BoJ +25bp to 1.50% (7-2, effective Dec 21); the Dec 17 S&P +3.19% (7,196.60) was AI/chip-led (Lutnick testimony on Nvidia), not Iran or Fed; triple witching today; ADIB new shares trade from today (WAM); DIB meeting Sat Dec 19 11:00 Dubai; EMAARDEV settlement Dec 22; AD Ports delisted Dec 16. Not confirmed: Fed '~80%' January hike odds, Micron after-hours drop size, ETF flow totals beyond Farside, Iran FM talks quote, Binance/NCCL USDC claim.",
+  "research_pass_quality": "2026-12-19: 3 research + 3 skeptic verifiers; a weak pass (verifiers hit search limits and blocked hosts, many items 'unverifiable'). Confirmed by our own feeds: BoJ +25bp to 1.50% (Cointelegraph Dec 18), The Block's Dec 17 >$500M liquidations, BTC ETF +$12.6M Dec 18 (Farside). Confirmed by verifiers: shipping escalation (Euronews Dec 18), EMAARDEV ~97.41% and Dec 22 settlement, FSRA review ongoing with no penalty. Not confirmed: the cause of the Saturday leg, CME '85%' January odds, Micron's drop size, DIB meeting outcome (not yet published), FAB's -2.7% cause, all the new Tether items.",
   "upcoming": [
-    "Fri Dec 18 (today): US options expiry + triple witching; ADIB new shares trading; FTSE and Nasdaq-100 rebalances at the close",
-    "DIB general meeting - Sat Dec 19 11:00 Dubai; DIB buys paused to Mon Dec 21",
-    "Emaar Development buyout settles ~Dec 22 (AD Ports already delisted Dec 16)",
+    "DIB general meeting result - expected after today's 11:00 Dubai meeting; DIB buys paused to at least Mon Dec 21",
+    "UAE markets reopen Mon Dec 21 10:00 Dubai; FTSE quarterly review takes effect",
+    "Emaar Development buyout settles ~Dec 22 (compulsory purchase of the rest at AED 15 to follow)",
     "Deribit quarterly expiry Fri Dec 25 (holiday-thin)",
-    "Next monthly contribution - Fri Jan 1 2027 (re-check Dec 31: ETF flows, BTC above ~43.6k, USDT health, Fujairah)",
+    "Next monthly contribution - Fri Jan 1 2027 (re-check Dec 31: ETF flows, BTC vs its 50-day, USDT health, Fujairah)",
     "Senate PSI records deadline for Binance/Tether - Jan 4",
     "ADGM six-week handover deadline - ~Jan 12",
     "US December CPI - Wed Jan 13 2027 17:30 Dubai (buy pause)",
     "GENIUS Act in force - Jan 18 2027",
-    "FOMC - Wed Jan 27 2027 23:00 Dubai (buy pause; a hike is seen as likely)",
+    "FOMC - Wed Jan 27 2027 23:00 Dubai (buy pause; a hike is heavily priced)",
     "Tether Q4 attestation - late January",
     "FAB rights-issue timetable - after CBUAE/CMA approval; completion by mid-March"
   ]

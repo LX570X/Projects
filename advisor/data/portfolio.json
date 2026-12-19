@@ -590,11 +590,11 @@
     "why_it_matters": "On a day when every asset on the crypto board fell and four names confirmed trend breaks, the system produced no trade. That is the design: the BTC stop is a single daily close below a fixed level and that level was not touched, and the satellite trigger needed a qualifying name and there was none. Both outcomes were computed, not decided."
   },
   "book_signal_state": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-19",
     "for_the_user": "December list stands. Still waiting for 'done' and for an answer on the optional USDC split. No notification.",
-    "crypto": "BTC ~44.8k after a brief bounce to ~45.5k; ETF outflows for a 6th day. All coins SELL (SOL/LINK up from STRONG SELL) - below falling 50-day averages. No buy. Jan 1 DCA plan unchanged (re-check Dec 31).",
-    "uae": "No broker, so no action. TALABAT and TECOM pass the entry rules; ADIB slipped to SELL (new shares trading today). DIB paused to Mon Dec 21 (vote Sat); FAB paused; EMAARDEV settles Dec 22; AD Ports delisted Dec 16. Record tanker attacks at sea, none on land.",
-    "macro": "BoJ +25bp to 1.50%, ECB to 2.75%, BoE held (5-4). S&P +3.2% (Nvidia/AI), VIX 20.4; DXY 105.9; 10Y 4.97%; Brent ~$87. January Fed hike seen as likely."
+    "crypto": "BTC ~47.1k (+4.9%), ETH ~1,565 (+9.3%) on short covering; first ETF inflow after six outflow days. All coins SELL, far below falling 50-day averages. No buy, no chase. Jan 1 DCA plan unchanged (re-check Dec 31).",
+    "uae": "Weekend - markets reopen Mon Dec 21. No broker, so no action. TALABAT passes the entry rules; ADIB broke below its 50-day; DIB vote today (result pending, buys paused); FAB -2.7% Fri, paused; EMAARDEV settles Dec 22. Worst tanker attacks at sea, none on land.",
+    "macro": "S&P +1.5% Fri to 7,301 (3rd up day), VIX 17.4; DXY 106.4; 10Y 4.98%; Brent ~$88. BoJ 1.50%, ECB 2.75%, BoE 4% hold; January Fed hike heavily priced (Williams: more tightening likely)."
   },
   "bookkeeping_correction": {
     "found": "2026-09-29",
@@ -1097,6 +1097,10 @@
     },
     "status_2026_12_18": {
       "venue_check": "venue_health ok (USDT/USD Kraken 0.99862; USDC/USDT 1.00119; BTC gap +0.003%; reserves +0.74% 1d). Sentinel not running. News 48h: no Binance halt/hack/order; no new Tether statement or attestation; discount flat.",
+      "decision": "No venue event - no push. USDC split still a proposal awaiting the user."
+    },
+    "status_2026_12_19": {
+      "venue_check": "venue_health ok (USDT/USD Kraken 0.99914; USDC/USDT 1.00063; BTC gap -0.002%; reserves +2.7% 1d). Sentinel not running. News 48h: no Binance halt/hack/order; no confirmed new Tether statement; discount narrowed to ~8.6 bp.",
       "decision": "No venue event - no push. USDC split still a proposal awaiting the user."
     }
   },

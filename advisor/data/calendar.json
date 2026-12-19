@@ -95,12 +95,12 @@
     {
       "id": "dib-ei-deal",
       "type": "corporate_action",
-      "title": "DIB extraordinary general meeting Sat Dec 19, 11:00 Dubai (per DIB's Nov 27 circular; fallback date not found): vote on buying Emirates Islamic for ~3.49bn new DIB shares (0.642 per EI share; ENBD to own 32.5%); CBUAE/SCA approval still needed - new DIB buys paused until the result is known (first session after: Mon Dec 21)",
+      "title": "DIB extraordinary general meeting held Sat Dec 19, 11:00 Dubai, on buying Emirates Islamic (~3.49bn new DIB shares; ENBD to own ~32.5%) - OUTCOME NOT YET PUBLISHED at 07:15 UTC; expect a DFM disclosure. CBUAE/CMA approval still needed (completion ~Feb 2027). New DIB buys paused until the result is known",
       "targets": [
         "DIB"
       ],
       "start_utc": "2026-12-15T00:00:00Z",
-      "end_utc": "2026-12-21T06:00:00Z",
+      "end_utc": "2026-12-21T11:00:00Z",
       "window_before_h": 0,
       "window_after_h": 0,
       "gate": "block_new_buys",
@@ -108,69 +108,9 @@
       "source": "https://gulfbusiness.com/en/2026/news/dubai-islamic-bank-board-approves-acquisition-of-emirates-islamic-in-all-share-deal/; https://www.arabnews.com/business/dubai-islamic-bank-acquires-emirates-islamic-to-make-second-largest-islamic-banking-group-3014100"
     },
     {
-      "id": "boe-ecb-2026-12-17",
-      "type": "macro",
-      "title": "DONE Dec 17: Bank of England held at 4% (5-4 vote, a surprise - 4 wanted 4.25%); ECB +25bp, deposit rate 2.75% (effective Dec 23), no pre-commitment",
-      "targets": [
-        "crypto"
-      ],
-      "start_utc": "2026-12-17T12:00:00Z",
-      "end_utc": "2026-12-17T14:45:00Z",
-      "window_before_h": 0,
-      "window_after_h": 0,
-      "gate": "info",
-      "pinned_price": null,
-      "source": "https://www.rsmuk.com/insights/economic-voice/bank-of-england-december-rate-hike-likely-but-a-close-call; https://www.fxstreet.com/analysis/will-the-ecb-signal-another-hike-in-2027-202612151251"
-    },
-    {
-      "id": "boj-2026-12-18",
-      "type": "macro",
-      "title": "DONE Dec 18: Bank of Japan +25bp to 1.50% (7-2 vote; 31-year high; effective Dec 21; more hikes signalled). Yen ~161 - no carry-unwind shock",
-      "targets": [
-        "crypto"
-      ],
-      "start_utc": "2026-12-18T02:00:00Z",
-      "end_utc": "2026-12-18T08:00:00Z",
-      "window_before_h": 0,
-      "window_after_h": 0,
-      "gate": "info",
-      "pinned_price": null,
-      "source": "https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-central-bank-week-ecb-boe-and-boj"
-    },
-    {
-      "id": "adib-new-shares-2026-12-18",
-      "type": "corporate_action",
-      "title": "ADIB rights-issue new shares (106.4m at AED 16.45, ~2.9% of capital) trade on ADX from today, Dec 18 (WAM) - extra supply",
-      "targets": [
-        "ADIB"
-      ],
-      "start_utc": "2026-12-18T06:00:00Z",
-      "end_utc": null,
-      "window_before_h": 0,
-      "window_after_h": 24,
-      "gate": "info",
-      "pinned_price": null,
-      "source": "https://www.khaleejtimes.com/business/adib-rights-issue-subscription-opens-november-10-new-shares-to-trade-from-december-18"
-    },
-    {
-      "id": "triple-witching-2026-12-18",
-      "type": "options_expiry",
-      "title": "US quarterly triple witching + crypto options expiry (Dec 18) - expect volatility; info only",
-      "targets": [
-        "crypto"
-      ],
-      "start_utc": "2026-12-18T08:00:00Z",
-      "end_utc": "2026-12-18T21:00:00Z",
-      "window_before_h": 0,
-      "window_after_h": 0,
-      "gate": "info",
-      "pinned_price": null,
-      "source": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
-    },
-    {
       "id": "ftse-dec-review-2026-12-18",
       "type": "macro",
-      "title": "FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked)",
+      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)",
       "targets": [
         "uae"
       ],
@@ -302,5 +242,6 @@
       "pinned_price": null,
       "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
     }
-  ]
+  ],
+  "generated_at_utc": null
 }
