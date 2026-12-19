@@ -1,4 +1,107 @@
 {
- "generated_at_utc": "2026-12-18T07:25:25+00:00",
- "alerts": []
+ "generated_at_utc": "2026-12-19T07:10:37+00:00",
+ "alerts": [
+  {
+   "ticker": "BTCUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "BTCUSDT moved +4.9% in the last day (now 47085.4 USD)"
+  },
+  {
+   "ticker": "ETHUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "ETHUSDT moved +9.3% in the last day (now 1565.38 USD)"
+  },
+  {
+   "ticker": "BNBUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "BNBUSDT moved +5.0% in the last day (now 454.6 USD)"
+  },
+  {
+   "ticker": "SOLUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "SOLUSDT moved +7.8% in the last day (now 60.13 USD)"
+  },
+  {
+   "ticker": "DOGEUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "DOGEUSDT moved +8.6% in the last day (now 0.04998 USD)"
+  },
+  {
+   "ticker": "LINKUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "LINKUSDT moved +4.8% in the last day (now 7.986 USD)"
+  },
+  {
+   "ticker": "AVAXUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "AVAXUSDT moved +4.1% in the last day (now 6.164 USD)"
+  },
+  {
+   "ticker": "ADAUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "ADAUSDT moved +6.0% in the last day (now 0.1354 USD)"
+  },
+  {
+   "ticker": "LTCUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "LTCUSDT moved +6.1% in the last day (now 43.17 USD)"
+  },
+  {
+   "ticker": "EMIRATESNBD",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "EMIRATESNBD: STRONG BUY -> BUY (score 40 -> 25)"
+  },
+  {
+   "ticker": "DIB",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "DIB: STRONG BUY -> BUY (score 40 -> 25)"
+  },
+  {
+   "ticker": "SALIK",
+   "severity": "info",
+   "type": "macd",
+   "msg": "SALIK: MACD bearish cross"
+  },
+  {
+   "ticker": "AIRARABIA",
+   "severity": "info",
+   "type": "macd",
+   "msg": "AIRARABIA: MACD bearish cross"
+  },
+  {
+   "ticker": "ALDAR",
+   "severity": "info",
+   "type": "rsi",
+   "msg": "ALDAR: RSI crossed above 70 (now 71.1)"
+  },
+  {
+   "ticker": "FAB",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "FAB moved -2.7% in the last day (now 22 AED)"
+  },
+  {
+   "ticker": "ADIB",
+   "severity": "actionable",
+   "type": "trend",
+   "msg": "ADIB: price crossed below its 50-day average \u2014 trend change"
+  },
+  {
+   "ticker": "*",
+   "severity": "info",
+   "type": "event_gate",
+   "msg": "Event window open: FTSE December quarterly review effective after the close Fri Dec 18 (UAE changes not yet checked) (ftse-dec-review-2026-12-18) \u2014 for information for EMAAR, EMIRATESNBD, DIB, SALIK, DEWA, TALABAT +12 more"
+  }
+ ]
 }

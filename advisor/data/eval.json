@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-18T07:25:25+00:00",
+ "generated_at_utc": "2026-12-19T07:10:37+00:00",
  "window": {
   "start": "2026-07-17",
-  "end": "2026-12-17"
+  "end": "2026-12-18"
  },
  "by_band": {
   "crypto": {
@@ -43,65 +43,65 @@
     "n_rows": 133
    },
    "SELL": {
-    "n": 366,
-    "n_days": 85,
-    "mean_fwd7": -5.2013,
-    "hit7": 0.2732,
-    "mean_fwd30": -14.8665,
-    "hit30": 0.2464,
-    "median_fwd7": -5.2552,
-    "n30": 211,
-    "n_days30": 65,
-    "n_rows": 415
+    "n": 370,
+    "n_days": 86,
+    "mean_fwd7": -5.0926,
+    "hit7": 0.2811,
+    "mean_fwd30": -15.077,
+    "hit30": 0.2374,
+    "median_fwd7": -5.1246,
+    "n30": 219,
+    "n_days30": 66,
+    "n_rows": 426
    },
    "STRONG SELL": {
-    "n": 267,
-    "n_days": 81,
-    "mean_fwd7": -4.1393,
-    "hit7": 0.1498,
-    "mean_fwd30": -16.7221,
-    "hit30": 0.2135,
-    "median_fwd7": -4.7874,
-    "n30": 192,
-    "n_days30": 67,
+    "n": 274,
+    "n_days": 82,
+    "mean_fwd7": -4.0343,
+    "hit7": 0.1533,
+    "mean_fwd30": -16.7396,
+    "hit30": 0.2103,
+    "median_fwd7": -4.3686,
+    "n30": 195,
+    "n_days30": 68,
     "n_rows": 284
    }
   },
   "DFM": {
    "STRONG BUY": {
-    "n": 194,
-    "n_days": 68,
-    "mean_fwd7": 1.8915,
-    "hit7": 0.6753,
-    "mean_fwd30": 5.0692,
-    "hit30": 0.4948,
-    "median_fwd7": 1.2232,
-    "n30": 97,
-    "n_days30": 53,
-    "n_rows": 234
+    "n": 202,
+    "n_days": 69,
+    "mean_fwd7": 1.7643,
+    "hit7": 0.6436,
+    "mean_fwd30": 5.4635,
+    "hit30": 0.5192,
+    "median_fwd7": 1.0217,
+    "n30": 104,
+    "n_days30": 54,
+    "n_rows": 240
    },
    "BUY": {
-    "n": 191,
-    "n_days": 86,
-    "mean_fwd7": 0.6171,
-    "hit7": 0.4398,
-    "mean_fwd30": 1.9136,
-    "hit30": 0.557,
-    "median_fwd7": -0.4043,
-    "n30": 149,
-    "n_days30": 71,
-    "n_rows": 196
+    "n": 192,
+    "n_days": 87,
+    "mean_fwd7": 0.6007,
+    "hit7": 0.4375,
+    "mean_fwd30": 1.9501,
+    "hit30": 0.56,
+    "median_fwd7": -0.4122,
+    "n30": 150,
+    "n_days30": 72,
+    "n_rows": 199
    },
    "HOLD": {
     "n": 132,
     "n_days": 67,
     "mean_fwd7": 0.2215,
     "hit7": 0.4848,
-    "mean_fwd30": 2.5745,
-    "hit30": 0.5234,
+    "mean_fwd30": 2.5057,
+    "hit30": 0.5154,
     "median_fwd7": 0.0,
-    "n30": 128,
-    "n_days30": 64,
+    "n30": 130,
+    "n_days30": 65,
     "n_rows": 132
    },
    "SELL": {
@@ -131,28 +131,28 @@
   },
   "ADX": {
    "STRONG BUY": {
-    "n": 256,
-    "n_days": 77,
-    "mean_fwd7": 1.3829,
-    "hit7": 0.5742,
-    "mean_fwd30": 1.9151,
-    "hit30": 0.5471,
-    "median_fwd7": 0.6976,
-    "n30": 170,
-    "n_days30": 62,
-    "n_rows": 278
+    "n": 261,
+    "n_days": 78,
+    "mean_fwd7": 1.3631,
+    "hit7": 0.5709,
+    "mean_fwd30": 2.0165,
+    "hit30": 0.5549,
+    "median_fwd7": 0.6903,
+    "n30": 173,
+    "n_days30": 63,
+    "n_rows": 282
    },
    "BUY": {
-    "n": 238,
-    "n_days": 85,
-    "mean_fwd7": 0.8632,
-    "hit7": 0.5294,
-    "mean_fwd30": 2.8388,
-    "hit30": 0.5931,
-    "median_fwd7": 0.3247,
-    "n30": 204,
-    "n_days30": 75,
-    "n_rows": 250
+    "n": 240,
+    "n_days": 86,
+    "mean_fwd7": 0.8244,
+    "hit7": 0.525,
+    "mean_fwd30": 2.8064,
+    "hit30": 0.5894,
+    "median_fwd7": 0.3168,
+    "n30": 207,
+    "n_days30": 76,
+    "n_rows": 252
    },
    "HOLD": {
     "n": 29,
@@ -167,16 +167,16 @@
     "n_rows": 29
    },
    "SELL": {
-    "n": 142,
-    "n_days": 84,
-    "mean_fwd7": -0.1599,
-    "hit7": 0.4014,
-    "mean_fwd30": 1.3129,
-    "hit30": 0.4553,
-    "median_fwd7": -0.3026,
-    "n30": 123,
-    "n_days30": 71,
-    "n_rows": 150
+    "n": 143,
+    "n_days": 85,
+    "mean_fwd7": -0.161,
+    "hit7": 0.3986,
+    "mean_fwd30": 1.29,
+    "hit30": 0.4516,
+    "median_fwd7": -0.3049,
+    "n30": 124,
+    "n_days30": 72,
+    "n_rows": 152
    },
    "STRONG SELL": {
     "n": 132,
@@ -194,64 +194,64 @@
  },
  "base": {
   "crypto": {
-   "mean_fwd7": -0.9757,
-   "hit7": 0.3798,
-   "mean_fwd30": -3.4783,
-   "hit30": 0.4493,
-   "n": 1406,
-   "n_days": 131,
-   "n30": 1153
+   "mean_fwd7": -0.9545,
+   "hit7": 0.3811,
+   "mean_fwd30": -3.6332,
+   "hit30": 0.445,
+   "n": 1417,
+   "n_days": 132,
+   "n30": 1164
   },
   "DFM": {
-   "mean_fwd7": 1.0026,
-   "hit7": 0.5384,
-   "mean_fwd30": 3.5286,
-   "hit30": 0.5906,
-   "n": 912,
-   "n_days": 92,
-   "n30": 767
+   "mean_fwd7": 0.9786,
+   "hit7": 0.532,
+   "mean_fwd30": 3.5862,
+   "hit30": 0.592,
+   "n": 921,
+   "n_days": 93,
+   "n30": 777
   },
   "ADX": {
-   "mean_fwd7": 0.7879,
-   "hit7": 0.5094,
-   "mean_fwd30": 2.547,
-   "hit30": 0.5622,
-   "n": 797,
-   "n_days": 92,
-   "n30": 651
+   "mean_fwd7": 0.7723,
+   "hit7": 0.5068,
+   "mean_fwd30": 2.5558,
+   "hit30": 0.5623,
+   "n": 805,
+   "n_days": 93,
+   "n30": 658
   }
  },
  "flips_per_30d": {
-  "crypto": 5.777,
-  "DFM": 4.639,
-  "ADX": 4.107
+  "crypto": 5.739,
+  "DFM": 4.651,
+  "ADX": 4.084
  },
  "ic": {
   "crypto": {
-   "ic7": -0.0328,
-   "n_dates": 127,
-   "share_pos": 0.449,
+   "ic7": -0.0278,
+   "n_dates": 128,
+   "share_pos": 0.453,
    "ci90": [
-    -0.0984,
-    0.0186
+    -0.094,
+    0.0208
    ]
   },
   "DFM": {
-   "ic7": -0.0138,
-   "n_dates": 92,
-   "share_pos": 0.446,
+   "ic7": -0.0126,
+   "n_dates": 93,
+   "share_pos": 0.452,
    "ci90": [
-    -0.1118,
-    0.0693
+    -0.1126,
+    0.0794
    ]
   },
   "ADX": {
-   "ic7": 0.1219,
-   "n_dates": 92,
-   "share_pos": 0.62,
+   "ic7": 0.1265,
+   "n_dates": 93,
+   "share_pos": 0.624,
    "ci90": [
-    0.027,
-    0.207
+    0.0385,
+    0.2112
    ]
   }
  },
@@ -262,20 +262,20 @@
  },
  "spread": {
   "crypto": {
-   "buy_minus_sell_fwd7": 7.5302,
+   "buy_minus_sell_fwd7": 7.4191,
    "ci90": [
-    3.5693,
-    11.3212
+    3.6985,
+    11.5094
    ],
    "n_buy": 640,
-   "n_sell": 633,
-   "n_days": 131,
+   "n_sell": 644,
+   "n_days": 132,
    "buy_minus_date_mean_fwd7": -0.0846,
    "n_dates_selection": 83,
    "verdict_basis": {
     "since_utc": "2026-12-07T08:00:00+00:00",
-    "rows": 121,
-    "n_days": 5,
+    "rows": 132,
+    "n_days": 6,
     "buy_minus_sell_fwd7": null,
     "ci90": [
      null,
@@ -289,20 +289,20 @@
    }
   },
   "DFM": {
-   "buy_minus_sell_fwd7": 0.2459,
+   "buy_minus_sell_fwd7": 0.184,
    "ci90": [
-    -1.0476,
-    1.4415
+    -0.9826,
+    1.5563
    ],
-   "n_buy": 385,
+   "n_buy": 394,
    "n_sell": 395,
-   "n_days": 92,
-   "buy_minus_date_mean_fwd7": -0.3702,
-   "n_dates_selection": 90,
+   "n_days": 93,
+   "buy_minus_date_mean_fwd7": -0.3662,
+   "n_dates_selection": 91,
    "verdict_basis": {
     "since_utc": "2026-12-07T08:00:00+00:00",
-    "rows": 90,
-    "n_days": 5,
+    "rows": 99,
+    "n_days": 6,
     "buy_minus_sell_fwd7": null,
     "ci90": [
      null,
@@ -316,21 +316,21 @@
    }
   },
   "ADX": {
-   "buy_minus_sell_fwd7": 0.9375,
+   "buy_minus_sell_fwd7": 0.9118,
    "ci90": [
-    0.2009,
-    1.5312
+    0.2641,
+    1.5006
    ],
-   "n_buy": 494,
-   "n_sell": 274,
-   "n_days": 92,
-   "buy_minus_date_mean_fwd7": 0.2893,
-   "n_dates_selection": 92,
+   "n_buy": 501,
+   "n_sell": 275,
+   "n_days": 93,
+   "buy_minus_date_mean_fwd7": 0.2855,
+   "n_dates_selection": 93,
    "verdict_basis": {
     "since_utc": "2026-12-07T08:00:00+00:00",
-    "rows": 80,
-    "n_days": 5,
-    "buy_minus_sell_fwd7": 1.4496,
+    "rows": 88,
+    "n_days": 6,
+    "buy_minus_sell_fwd7": 1.1221,
     "ci90": [
      null,
      null
@@ -344,11 +344,11 @@
   }
  },
  "notes": [
-  "crypto: 1472 rated rows, 131 dates with a 7-day outcome, 127 IC dates, flips averaged over 11 tickers",
-  "DFM: 957 rated rows, 92 dates with a 7-day outcome, 92 IC dates, flips averaged over 10 tickers",
-  "ADX: 839 rated rows, 92 dates with a 7-day outcome, 92 IC dates, flips averaged over 10 tickers",
-  "rows read 6200, after dedupe by (ticker, bar_date) 4074; unrated/not RATED 42; unknown market 0; UAE weekend/holiday-dated rows dropped 749; frozen UAE quotes dropped 15; implausible ratios dropped 0",
-  "exit prices: 5669 from completed bars, 17 from later history rows' last",
+  "crypto: 1483 rated rows, 132 dates with a 7-day outcome, 128 IC dates, flips averaged over 11 tickers",
+  "DFM: 966 rated rows, 93 dates with a 7-day outcome, 93 IC dates, flips averaged over 10 tickers",
+  "ADX: 847 rated rows, 93 dates with a 7-day outcome, 93 IC dates, flips averaged over 10 tickers",
+  "rows read 6229, after dedupe by (ticker, bar_date) 4103; unrated/not RATED 43; unknown market 0; UAE weekend/holiday-dated rows dropped 749; frozen UAE quotes dropped 15; implausible ratios dropped 0",
+  "exit prices: 5725 from completed bars, 17 from later history rows' last",
   "entry = row 'last' (price when the rating was published); exit = first completed close on/after bar_date + h calendar days (max 7d later); mean_fwd* in percent, hit* as fractions",
   "verdict: judged only on rows published since 2026-12-07T08:00:00+00:00 (the current engine; older/backfilled rows are descriptive only); 'insufficient data' if < 40 dates; 'positive spread' needs BUY+ minus SELL+ mean fwd7 > 0 AND BUY+ minus the same-date mean > 0, each with a 7-day block-bootstrap 90% interval above 0 (500 resamples, seed 20261207); 'timing only' = the bands time the market but do not select assets"
  ]
