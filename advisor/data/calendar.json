@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_utc": "2026-12-17T07:20:26Z",
+  "updated_utc": "2026-12-20T07:20:51+00:00",
   "events": [
     {
       "id": "adports-compulsory",
@@ -95,17 +95,32 @@
     {
       "id": "dib-ei-deal",
       "type": "corporate_action",
-      "title": "DIB extraordinary general meeting held Sat Dec 19, 11:00 Dubai, on buying Emirates Islamic (~3.49bn new DIB shares; ENBD to own ~32.5%) - OUTCOME NOT YET PUBLISHED at 07:15 UTC; expect a DFM disclosure. CBUAE/CMA approval still needed (completion ~Feb 2027). New DIB buys paused until the result is known",
+      "title": "DIB shareholders APPROVED buying Emirates Islamic on Sat Dec 19 (holders of 63.8% of capital present; ~3.49bn new DIB shares, ENBD to own 32.5% and exempted from the 10% cap). CBUAE/CMA approval still needed; completion expected ~Feb 2027 (unconfirmed). Vote block lifted - context only",
       "targets": [
         "DIB"
       ],
       "start_utc": "2026-12-15T00:00:00Z",
-      "end_utc": "2026-12-21T11:00:00Z",
+      "end_utc": "2026-12-28T00:00:00Z",
       "window_before_h": 0,
       "window_after_h": 0,
-      "gate": "block_new_buys",
+      "gate": "info",
       "pinned_price": null,
-      "source": "https://gulfbusiness.com/en/2026/news/dubai-islamic-bank-board-approves-acquisition-of-emirates-islamic-in-all-share-deal/; https://www.arabnews.com/business/dubai-islamic-bank-acquires-emirates-islamic-to-make-second-largest-islamic-banking-group-3014100"
+      "source": "https://gulfnews.com/business/banking/dubai-islamic-bank-shareholders-approve-proposed-acquisition-of-emirates-islamic-bank-1.500789793; https://gulfbusiness.com/en/2026/news/dubai-islamic-bank-board-approves-acquisition-of-emirates-islamic-in-all-share-deal/"
+    },
+    {
+      "id": "binance-kucoin-eu-2027-01-07",
+      "type": "venue",
+      "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2026-12-18T00:00:00Z",
+      "end_utc": "2027-01-07T00:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938"
     },
     {
       "id": "ftse-dec-review-2026-12-18",
@@ -123,6 +138,36 @@
       "source": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622506"
     },
     {
+      "id": "us-gdp-pce-2026-12-23",
+      "type": "macro",
+      "title": "US Q3 GDP (third estimate) + November personal income/PCE inflation, Wed Dec 23 8:30 ET (BEA schedule; one checker could not open bea.gov) - the last big input before the January Fed decision",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2026-12-23T13:30:00Z",
+      "end_utc": null,
+      "window_before_h": 12,
+      "window_after_h": 12,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "id": "us-christmas-2026-12-24",
+      "type": "macro",
+      "title": "US stocks close early Thu Dec 24 (1:00 pm ET) and are shut Fri Dec 25 - no ETF flows, holiday-thin crypto trading",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2026-12-24T18:00:00Z",
+      "end_utc": "2026-12-26T00:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://www.nyse.com/markets/hours-calendars"
+    },
+    {
       "id": "deribit-expiry-2026-12-25",
       "type": "options_expiry",
       "title": "Deribit quarterly BTC/ETH options expiry (~$10B BTC notional)",
@@ -136,6 +181,21 @@
       "gate": "info",
       "pinned_price": null,
       "source": "https://www.deribit.com"
+    },
+    {
+      "id": "dfsa-fiat-token-2027-01-01",
+      "type": "venue",
+      "title": "DFSA (DIFC) 'fiat crypto token' reserve test takes effect Jan 1: reserves must be fully in the pegged currency - analysts say USDT's mix likely falls outside (not a ban; DIFC only; Binance's ADGM/VARA rules unchanged)",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2026-12-31T20:00:00Z",
+      "end_utc": null,
+      "window_before_h": 0,
+      "window_after_h": 48,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://crypto.news/dubais-financial-center-tightens-stablecoin-reserve-rules-for-2027/"
     },
     {
       "id": "senate-psi-records-2027-01-04",
@@ -243,5 +303,5 @@
       "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
     }
   ],
-  "generated_at_utc": null
+  "generated_at_utc": "2026-12-20T07:20:51+00:00"
 }

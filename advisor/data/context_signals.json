@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-12-19T07:20:02+00:00",
+  "generated_at_utc": "2026-12-20T07:20:51+00:00",
   "items": [
     {
       "id": "ctx-2026-12-07-fab-rights",
@@ -18,7 +18,7 @@
         "https://gazewire.com/economy/fab-shareholders-back-aed15-billion-rights-issue-for-growth",
         "https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-board-approves-proposed-aed-15-billion-rights-issue"
       ],
-      "observed_at": "2026-12-19T07:20:02Z",
+      "observed_at": "2026-12-20T07:20:51Z",
       "expires_at": "2026-12-28T00:00:00Z",
       "half_life_days": 7,
       "mechanism": "AED 15bn rights issue at AED 13.52 (~30% discount), approved Dec 7, Mubadala taking up in full: the ex-rights adjustment is a mechanical gap the chart reads as a breakdown, and new supply overhangs the stock until subscription completes (mid-March 2027)."
@@ -39,7 +39,7 @@
         "https://www.khaleejtimes.com/business/emaar-closes-in-on-full-ownership-of-emaar-development",
         "https://www.emaar.com/en/investor-relations/emaar-development-acquisition-offer"
       ],
-      "observed_at": "2026-12-19T07:20:02Z",
+      "observed_at": "2026-12-20T07:20:51Z",
       "expires_at": "2026-12-28T00:00:00Z",
       "half_life_days": 7,
       "mechanism": "Emaar owns >97% after the Dh15 offer: settlement Dec 22, then squeeze-out of the rest at Dh15 and delisting (~Jan 8) - the price is fixed at the offer; no trade."
@@ -57,13 +57,13 @@
       "verified": true,
       "source_tier": "primary",
       "sources": [
-        "https://gulfbusiness.com/en/2026/news/dubai-islamic-bank-board-approves-acquisition-of-emirates-islamic-in-all-share-deal/",
-        "https://www.arabnews.com/business/dubai-islamic-bank-acquires-emirates-islamic-to-make-second-largest-islamic-banking-group-3014100"
+        "https://gulfnews.com/business/banking/dubai-islamic-bank-shareholders-approve-proposed-acquisition-of-emirates-islamic-bank-1.500789793",
+        "https://gulfbusiness.com/en/2026/news/dubai-islamic-bank-board-approves-acquisition-of-emirates-islamic-in-all-share-deal/"
       ],
-      "observed_at": "2026-12-19T07:20:02Z",
+      "observed_at": "2026-12-20T07:20:51Z",
       "expires_at": "2026-12-29T00:00:00Z",
       "half_life_days": 7,
-      "mechanism": "DIB shareholders met Sat Dec 19 (11:00 Dubai) to vote on buying Emirates Islamic for ~3.49bn new DIB shares; outcome not yet published at 07:15 UTC. Even if approved, CBUAE/CMA clearance is still needed (completion ~Feb 2027). Dilution vs scale; new buys paused until the result is known."
+      "mechanism": "DIB shareholders approved buying Emirates Islamic on Dec 19 (63.8% quorum): ~3.49bn new DIB shares to ENBD (32.5%). Vote overhang removed; CBUAE/CMA approval and integration/dilution remain (completion ~Feb 2027)."
     },
     {
       "id": "ctx-2026-12-08-gulf-shipping",
@@ -78,13 +78,13 @@
       "verified": true,
       "source_tier": "secondary",
       "sources": [
-        "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
-        "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+        "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
+        "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control"
       ],
-      "observed_at": "2026-12-19T07:20:02Z",
+      "observed_at": "2026-12-20T07:20:51Z",
       "expires_at": "2026-12-26T00:00:00Z",
       "half_life_days": 5,
-      "mechanism": "Worst tanker days of the war: at least 6-8 tankers hit near Hormuz Dec 17-18 (Euronews, Al Jazeera), drone strikes near Fujairah, and the IRGC announced a 'new phase' of control over the strait. No strike on UAE land; no US-Iran talks (Iran: 'no serious negotiation'). Weighs on UAE risk appetite - ADX -0.7% Dec 18, financials led."
+      "mechanism": "Iran is widening the sea war: ~200 attacks on shipping since the war began, ships now hit at anchor and in ship-to-ship transfers, IRGC claims more tankers hit Dec 19; the Houthis hit a Saudi power station in Jazan (UAE condemned). Talks stalled (WaPo Dec 19). No strike on UAE land. Oil +5% on the week. Weighs on UAE risk appetite."
     },
     {
       "id": "ctx-2026-12-08-tether-cushion",
@@ -99,13 +99,13 @@
       "verified": true,
       "source_tier": "secondary",
       "sources": [
-        "https://crypto.news/tether-reserves-bitcoin-gold-paper-losses",
-        "https://www.tradingview.com/news/cryptobriefing:540bd3dc9094b:0-tether-s-reserve-buffer-may-have-shrunk-to-2-3-billion-but-galaxy-finds-no-bitcoin-sales/"
+        "https://crypto.news/tether-says-excess-reserves-have-fallen-to-above-6b-after-crypto-selloff/",
+        "https://crypto.news/dubais-financial-center-tightens-stablecoin-reserve-rules-for-2027/"
       ],
-      "observed_at": "2026-12-19T07:20:02Z",
+      "observed_at": "2026-12-20T07:20:51Z",
       "expires_at": "2026-12-29T00:00:00Z",
       "half_life_days": 5,
-      "mechanism": "Tether's only figure is 'excess reserves above $6B' (Dec 9); outside estimates are lower (Bloomberg ~$1.9B, Galaxy $2-3B). The USDT discount narrowed to ~8.6 bp (Kraken 0.99914) from ~13.8 bp - back inside the 0.1% redemption-fee band. Total stablecoin supply -0.5% 1d with no named cause. Issuer-risk overhang, not an incident."
+      "mechanism": "Tether restated 'excess reserves above $6B' on Dec 19 and pointed to a separate ~$20B investment portfolio - no new attestation, so the gap with outside estimates (Bloomberg ~$1.9B, Galaxy $2-3B) stands. From Jan 1 a DIFC rule likely puts USDT outside its 'fiat crypto token' class (not a ban). Peg steady ~8 bp under $1. Overhang, not an incident."
     },
     {
       "id": "ctx-2026-12-09-strategy-buying",
@@ -144,31 +144,10 @@
         "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
         "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_pa"
       ],
-      "observed_at": "2026-12-19T07:20:02Z",
+      "observed_at": "2026-12-20T07:20:51Z",
       "expires_at": "2026-12-24T00:00:00Z",
       "half_life_days": 3,
-      "mechanism": "Firm dollar (DXY 106.4, +0.4% Dec 18) and US 10y ~4.98%. BTC ETFs: +$12.6M Dec 18, the first inflow after six outflow days (~-$0.9B over 5 sessions). Crypto jumped 5-9% Dec 18-19 mostly on short covering (open interest flat/down, spot volume not up) - not new demand."
-    },
-    {
-      "id": "ctx-2026-12-16-ton-leadership",
-      "scope": "asset",
-      "targets": [
-        "GRAMUSDT"
-      ],
-      "type": "structural",
-      "direction": -1,
-      "magnitude": 1,
-      "confidence": 0.3,
-      "verified": false,
-      "source_tier": "tertiary",
-      "sources": [
-        "https://coinmarketcap.com/cmc-ai/gram/latest-updates/",
-        "https://blockchain.news/news/20261215-price-prediction-ton-160-holds-above-the-pivot-as"
-      ],
-      "observed_at": "2026-12-18T07:23:00Z",
-      "expires_at": "2026-12-28T00:00:00Z",
-      "half_life_days": 5,
-      "mechanism": "Reported exits of TON Core and Foundation leaders, ecosystem stress (EVAA) and a possibly pending unlock weigh on TON (aggregator sources only)."
+      "mechanism": "Firm dollar (DXY 106.4) and US 10y ~4.98%. The Dec 18-19 crypto jump was short covering (~$313M of BTC/ETH shorts liquidated, CoinDesk) and faded over the weekend (BTC -1.35%, open interest -3.4%). ETF demand still thin (+$12.6M Dec 18 after six outflow days). Next test: US PCE inflation Wed Dec 23."
     },
     {
       "id": "ctx-2026-12-17-adib-rights-demand",
@@ -186,7 +165,7 @@
         "https://zawya.com/en/capital-markets/uaes-adibs-rights-shares-to-start-trading-on-adx-from-today-3034686",
         "https://www.wam.ae/en/article/c3spulx-adibs-new-shares-begin-trading-adx-18th-december"
       ],
-      "observed_at": "2026-12-19T07:20:02Z",
+      "observed_at": "2026-12-20T07:20:51Z",
       "expires_at": "2026-12-24T00:00:00Z",
       "half_life_days": 3,
       "mechanism": "ADIB's 106.4m new rights shares (AED 16.45, +2.9% capital) trade from Dec 18; ADIB then closed below its 50-day (22.70 vs 22.97) - supply plus Gulf shipping risk. The issue was >7.5x oversubscribed."
@@ -204,13 +183,13 @@
       "verified": true,
       "source_tier": "secondary",
       "sources": [
-        "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
-        "https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/"
+        "https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/",
+        "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892"
       ],
-      "observed_at": "2026-12-19T07:20:02Z",
+      "observed_at": "2026-12-20T07:20:51Z",
       "expires_at": "2026-12-28T00:00:00Z",
       "half_life_days": 4,
-      "mechanism": "Rate rises keep coming: ECB +25bp to 2.75% (Dec 17), BoE a hawkish 5-4 hold, BoJ +25bp to 1.50% (Dec 18). NY Fed's Williams said further US tightening will likely be appropriate next year (Dec 15); a January Fed hike is heavily priced. Tighter money is a headwind for crypto; the BoJ move passed without a yen shock."
+      "mechanism": "Rate rises keep coming: ECB 2.75%, BoJ 1.50% (Dec 18), BoE a hawkish 5-4 hold; NY Fed's Williams says further tightening is likely and Goldman moved its call for the Fed's final hike to January. A January hike is heavily priced. Tighter money is a headwind for crypto."
     }
   ]
 }
