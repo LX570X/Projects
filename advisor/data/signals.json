@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-19T07:21:54+00:00",
+ "generated_at_utc": "2026-12-20T07:10:37+00:00",
  "signals": [
   {
    "ticker": "BTCUSDT",
@@ -8,45 +8,45 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 47136.1,
-   "change24h_pct": 5.096,
+   "last": 46454.85,
+   "change24h_pct": -1.351,
    "score": -35,
    "signal": "SELL",
    "reasons": [
-    "price below 50-day average (60,901) \u2014 downtrend",
+    "price below 50-day average (60,295) \u2014 downtrend",
     "20-day avg below 50-day avg (bearish structure)",
     "50-day average sloping down",
     "MACD momentum positive",
-    "RSI 33 neutral"
+    "RSI 38 neutral"
    ],
-   "rsi": 33.2,
-   "sma20": 49254.302500000034,
-   "sma50": 60900.57100000004,
-   "macd_hist": 405.17728258799616,
+   "rsi": 37.7,
+   "sma20": 48607.484500000035,
+   "sma50": 60294.72880000005,
+   "macd_hist": 605.2591942606787,
    "macd_cross": null,
-   "pct_b": 0.342,
-   "atr14": 2861.382857142856,
-   "stop_suggest": 42363.364285714284,
-   "target1": 55720.248571428565,
-   "target2": 60013.02,
+   "pct_b": 0.423,
+   "atr14": 2622.897857142856,
+   "stop_suggest": 42422.98553571429,
+   "target1": 54323.54357142857,
+   "target2": 59569.339285714275,
    "hi52": 87395.67,
    "lo52": 40832.87,
-   "hi20": 60013.02,
+   "hi20": 59696.32,
    "lo20": 43078.71,
    "core_score": -35,
-   "prev_close": 45741.63,
+   "prev_close": 47076.66,
    "hi52_bars": 260,
-   "off_52w_high_pct": -46.07,
-   "off_window_high_pct": -46.07,
-   "bar_date": "2026-12-18",
-   "session_date": "2026-12-18",
-   "bar_close": 45741.63,
+   "off_52w_high_pct": -46.85,
+   "off_window_high_pct": -46.85,
+   "bar_date": "2026-12-19",
+   "session_date": "2026-12-19",
+   "bar_close": 47076.66,
    "signal_live": "SELL",
    "score_live": -35,
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.8,
+   "rr": 1.95,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -61,7 +61,7 @@
      "title": "Nasdaq-100 reconstitution (announced Dec 11, effective before the open Mon Dec 21; funds rebalance at the Dec 18 close): adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; removes Alnylam, CoreWeave, DexCom, Microchip, Old Dominion - Strategy (MSTR) and Coinbase stay"
     }
    ],
-   "score_ctx": -8,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-09-strategy-buying",
@@ -69,7 +69,7 @@
     "ctx-2026-12-18-global-tightening"
    ],
    "stretch_points": 0,
-   "band_sessions": 6,
+   "band_sessions": 7,
    "pinned_price": null,
    "intraday": true,
    "prev_band": "SELL",
@@ -84,45 +84,45 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 1567.55,
-   "change24h_pct": 9.643,
+   "last": 1544.25,
+   "change24h_pct": -1.35,
    "score": -35,
    "signal": "SELL",
    "reasons": [
-    "price below 50-day average (1,768) \u2014 downtrend",
+    "price below 50-day average (1,754) \u2014 downtrend",
     "20-day avg below 50-day avg (bearish structure)",
     "50-day average sloping down",
     "MACD momentum positive",
-    "RSI 46 neutral"
+    "RSI 50 neutral"
    ],
-   "rsi": 46.4,
-   "sma20": 1485.6155,
-   "sma50": 1767.6219999999992,
-   "macd_hist": 21.455862601094182,
+   "rsi": 50.5,
+   "sma20": 1481.0055,
+   "sma50": 1753.9913999999992,
+   "macd_hist": 29.625594448870046,
    "macd_cross": null,
-   "pct_b": 0.572,
-   "atr14": 100.50357142857142,
-   "stop_suggest": 1366.5428571428572,
+   "pct_b": 0.711,
+   "atr14": 92.595,
+   "stop_suggest": 1359.06,
    "target1": 1665.49,
-   "target2": 1767.6219999999992,
+   "target2": 1753.9913999999992,
    "hi52": 2807.34,
    "lo52": 1243.2,
    "hi20": 1665.49,
    "lo20": 1329.78,
    "core_score": -35,
-   "prev_close": 1515.79,
+   "prev_close": 1564.01,
    "hi52_bars": 260,
-   "off_52w_high_pct": -44.16,
-   "off_window_high_pct": -44.16,
-   "bar_date": "2026-12-18",
-   "session_date": "2026-12-18",
-   "bar_close": 1515.79,
+   "off_52w_high_pct": -44.99,
+   "off_window_high_pct": -44.99,
+   "bar_date": "2026-12-19",
+   "session_date": "2026-12-19",
+   "bar_close": 1564.01,
    "signal_live": "SELL",
    "score_live": -35,
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.49,
+   "rr": 0.65,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -132,14 +132,14 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening"
    ],
    "stretch_points": 0,
-   "band_sessions": 9,
+   "band_sessions": 10,
    "pinned_price": null,
    "intraday": true,
    "prev_band": "SELL",
@@ -154,45 +154,45 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 455.3,
-   "change24h_pct": 5.199,
+   "last": 450.5,
+   "change24h_pct": -0.902,
    "score": -35,
    "signal": "SELL",
    "reasons": [
-    "price below 50-day average (564.5) \u2014 downtrend",
+    "price below 50-day average (559.5) \u2014 downtrend",
     "20-day avg below 50-day avg (bearish structure)",
     "50-day average sloping down",
     "MACD momentum positive",
-    "RSI 33 neutral"
+    "RSI 38 neutral"
    ],
-   "rsi": 33.2,
-   "sma20": 469.1579999999996,
-   "sma50": 564.5069999999992,
-   "macd_hist": 4.204753115830897,
+   "rsi": 38.3,
+   "sma20": 464.1279999999996,
+   "sma50": 559.5085999999991,
+   "macd_hist": 5.917158215735753,
    "macd_cross": null,
-   "pct_b": 0.365,
-   "atr14": 22.414999999999996,
-   "stop_suggest": 419.52625,
-   "target1": 522.545,
-   "target2": 564.5069999999992,
+   "pct_b": 0.446,
+   "atr14": 20.362857142857134,
+   "stop_suggest": 420.0392857142857,
+   "target1": 511.5885714285714,
+   "target2": 552.3142857142857,
    "hi52": 809.99,
    "lo52": 398.65,
    "hi20": 565.92,
    "lo20": 425.13,
    "core_score": -35,
-   "prev_close": 443.0,
+   "prev_close": 454.5,
    "hi52_bars": 260,
-   "off_52w_high_pct": -43.79,
-   "off_window_high_pct": -43.79,
-   "bar_date": "2026-12-18",
-   "session_date": "2026-12-18",
-   "bar_close": 443.0,
+   "off_52w_high_pct": -44.38,
+   "off_window_high_pct": -44.38,
+   "bar_date": "2026-12-19",
+   "session_date": "2026-12-19",
+   "bar_close": 454.5,
    "signal_live": "SELL",
    "score_live": -35,
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.88,
+   "rr": 2.01,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -202,14 +202,14 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening"
    ],
    "stretch_points": 0,
-   "band_sessions": 6,
+   "band_sessions": 7,
    "pinned_price": null,
    "intraday": true,
    "prev_band": "SELL",
@@ -224,109 +224,39 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 60.21,
-   "change24h_pct": 8.136,
+   "last": 59.49,
+   "change24h_pct": -1.064,
    "score": -35,
    "signal": "SELL",
    "reasons": [
-    "price below 50-day average (72.58) \u2014 downtrend",
+    "price below 50-day average (71.86) \u2014 downtrend",
     "20-day avg below 50-day avg (bearish structure)",
     "50-day average sloping down",
     "MACD momentum positive",
-    "RSI 38 neutral"
+    "RSI 44 neutral"
    ],
-   "rsi": 37.6,
-   "sma20": 61.05649999999999,
-   "sma50": 72.58059999999979,
-   "macd_hist": 0.4622041854135528,
+   "rsi": 43.8,
+   "sma20": 60.50200000000003,
+   "sma50": 71.8589999999998,
+   "macd_hist": 0.8107850815927993,
    "macd_cross": null,
-   "pct_b": 0.365,
-   "atr14": 3.63,
-   "stop_suggest": 53.3025,
-   "target1": 71.1,
-   "target2": 72.57,
+   "pct_b": 0.491,
+   "atr14": 3.4778571428571428,
+   "stop_suggest": 53.340535714285714,
+   "target1": 69.92357142857144,
+   "target2": 71.8589999999998,
    "hi52": 124.95,
    "lo52": 52.0,
    "hi20": 72.57,
    "lo20": 54.21,
    "core_score": -35,
-   "prev_close": 57.73,
+   "prev_close": 60.3,
    "hi52_bars": 260,
-   "off_52w_high_pct": -51.81,
-   "off_window_high_pct": -51.81,
-   "bar_date": "2026-12-18",
-   "session_date": "2026-12-18",
-   "bar_close": 57.73,
-   "signal_live": "SELL",
-   "score_live": -35,
-   "band_raw": "SELL",
-   "status": "RATED",
-   "entry_hint": "neutral",
-   "rr": 1.58,
-   "rr_basis": "atr_cap",
-   "buy_allowed": false,
-   "gates": [
-    {
-     "id": "binance-pq-wallet-migration",
-     "gate": "info",
-     "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
-    }
-   ],
-   "score_ctx": -6,
-   "ctx_items": [
-    "ctx-2026-12-08-tether-cushion",
-    "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening"
-   ],
-   "stretch_points": 0,
-   "band_sessions": 2,
-   "pinned_price": null,
-   "intraday": true,
-   "prev_band": "SELL",
-   "prev_trend_state": "below",
-   "trend_state": "below",
-   "stale_runs": 0
-  },
-  {
-   "ticker": "XRPUSDT",
-   "name": "XRP",
-   "market": "BINANCE",
-   "kind": "crypto",
-   "currency": "USD",
-   "source": "binance",
-   "last": 0.7945,
-   "change24h_pct": 4.156,
-   "score": -35,
-   "signal": "SELL",
-   "reasons": [
-    "price below 50-day average (0.9559) \u2014 downtrend",
-    "20-day avg below 50-day avg (bearish structure)",
-    "50-day average sloping down",
-    "MACD momentum positive",
-    "RSI 37 neutral"
-   ],
-   "rsi": 36.6,
-   "sma20": 0.8058200000000001,
-   "sma50": 0.9559040000000019,
-   "macd_hist": 0.007285972750232156,
-   "macd_cross": null,
-   "pct_b": 0.378,
-   "atr14": 0.040114285714285734,
-   "stop_suggest": 0.7235714285714286,
-   "target1": 0.9148428571428572,
-   "target2": 0.9474,
-   "hi52": 1.6999,
-   "lo52": 0.6461,
-   "hi20": 0.9474,
-   "lo20": 0.7336,
-   "core_score": -35,
-   "prev_close": 0.7707,
-   "hi52_bars": 260,
-   "off_52w_high_pct": -53.26,
-   "off_window_high_pct": -53.26,
-   "bar_date": "2026-12-18",
-   "session_date": "2026-12-18",
-   "bar_close": 0.7707,
+   "off_52w_high_pct": -52.39,
+   "off_window_high_pct": -52.39,
+   "bar_date": "2026-12-19",
+   "session_date": "2026-12-19",
+   "bar_close": 60.3,
    "signal_live": "SELL",
    "score_live": -35,
    "band_raw": "SELL",
@@ -342,14 +272,84 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening"
    ],
    "stretch_points": 0,
-   "band_sessions": 6,
+   "band_sessions": 3,
+   "pinned_price": null,
+   "intraday": true,
+   "prev_band": "SELL",
+   "prev_trend_state": "below",
+   "trend_state": "below",
+   "stale_runs": 0
+  },
+  {
+   "ticker": "XRPUSDT",
+   "name": "XRP",
+   "market": "BINANCE",
+   "kind": "crypto",
+   "currency": "USD",
+   "source": "binance",
+   "last": 0.7814,
+   "change24h_pct": -1.599,
+   "score": -35,
+   "signal": "SELL",
+   "reasons": [
+    "price below 50-day average (0.9466) \u2014 downtrend",
+    "20-day avg below 50-day avg (bearish structure)",
+    "50-day average sloping down",
+    "MACD momentum positive",
+    "RSI 42 neutral"
+   ],
+   "rsi": 41.7,
+   "sma20": 0.7985250000000002,
+   "sma50": 0.9466420000000018,
+   "macd_hist": 0.010375209957583939,
+   "macd_cross": null,
+   "pct_b": 0.481,
+   "atr14": 0.037842857142857164,
+   "stop_suggest": 0.7241392857142858,
+   "target1": 0.8949285714285715,
+   "target2": 0.9466420000000018,
+   "hi52": 1.6999,
+   "lo52": 0.6461,
+   "hi20": 0.9474,
+   "lo20": 0.7336,
+   "core_score": -35,
+   "prev_close": 0.7936,
+   "hi52_bars": 260,
+   "off_52w_high_pct": -54.03,
+   "off_window_high_pct": -54.03,
+   "bar_date": "2026-12-19",
+   "session_date": "2026-12-19",
+   "bar_close": 0.7936,
+   "signal_live": "SELL",
+   "score_live": -35,
+   "band_raw": "SELL",
+   "status": "RATED",
+   "entry_hint": "neutral",
+   "rr": 1.98,
+   "rr_basis": "atr_cap",
+   "buy_allowed": false,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    }
+   ],
+   "score_ctx": -5,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
+    "ctx-2026-12-18-global-tightening"
+   ],
+   "stretch_points": 0,
+   "band_sessions": 7,
    "pinned_price": null,
    "intraday": true,
    "prev_band": "SELL",
@@ -364,47 +364,47 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.05012,
-   "change24h_pct": 9.004,
+   "last": 0.04959,
+   "change24h_pct": -0.78,
    "score": -25,
    "signal": "SELL",
    "reasons": [
-    "price below 50-day average (0.05852) \u2014 downtrend",
+    "price below 50-day average (0.058) \u2014 downtrend",
     "20-day avg below 50-day avg (bearish structure)",
     "50-day average sloping down",
     "MACD momentum positive",
     "fresh MACD bullish cross (last 3 sessions)",
-    "RSI 41 neutral"
+    "RSI 47 neutral"
    ],
-   "rsi": 41.1,
-   "sma20": 0.04971649999999998,
-   "sma50": 0.05851980000000004,
-   "macd_hist": 0.0003813851140425026,
+   "rsi": 47.0,
+   "sma20": 0.04934899999999998,
+   "sma50": 0.05800360000000004,
+   "macd_hist": 0.0007011706107575288,
    "macd_cross": "bullish",
-   "pct_b": 0.411,
-   "atr14": 0.0029042857142857143,
-   "stop_suggest": 0.04431142857142857,
-   "target1": 0.05851980000000004,
-   "target2": 0.05933,
+   "pct_b": 0.543,
+   "atr14": 0.0026957142857142852,
+   "stop_suggest": 0.044198571428571434,
+   "target1": 0.05767714285714286,
+   "target2": 0.05800360000000004,
    "hi52": 0.11861,
    "lo52": 0.04156,
    "hi20": 0.05933,
    "lo20": 0.04407,
    "core_score": -25,
-   "prev_close": 0.04793,
+   "prev_close": 0.05015,
    "hi52_bars": 260,
-   "off_52w_high_pct": -57.74,
-   "off_window_high_pct": -57.74,
-   "bar_date": "2026-12-18",
-   "session_date": "2026-12-18",
-   "bar_close": 0.04793,
+   "off_52w_high_pct": -58.19,
+   "off_window_high_pct": -58.19,
+   "bar_date": "2026-12-19",
+   "session_date": "2026-12-19",
+   "bar_close": 0.05015,
    "signal_live": "SELL",
-   "score_live": -25,
+   "score_live": -35,
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.45,
-   "rr_basis": "level",
+   "rr": 1.5,
+   "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
     {
@@ -413,14 +413,14 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening"
    ],
    "stretch_points": 0,
-   "band_sessions": 2,
+   "band_sessions": 3,
    "pinned_price": null,
    "intraday": true,
    "prev_band": "SELL",
@@ -435,46 +435,46 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 7.991,
-   "change24h_pct": 5.103,
+   "last": 7.867,
+   "change24h_pct": -1.49,
    "score": -25,
    "signal": "SELL",
    "reasons": [
-    "price below 50-day average (9.032) \u2014 downtrend",
+    "price below 50-day average (8.961) \u2014 downtrend",
     "20-day avg below 50-day avg (bearish structure)",
     "50-day average sloping down",
     "MACD momentum positive",
     "fresh MACD bullish cross (last 3 sessions)",
-    "RSI 47 neutral"
+    "RSI 48 neutral"
    ],
-   "rsi": 47.3,
-   "sma20": 7.70955000000001,
-   "sma50": 9.032080000000008,
-   "macd_hist": 0.10374029563905807,
+   "rsi": 48.5,
+   "sma20": 7.647150000000009,
+   "sma50": 8.960940000000008,
+   "macd_hist": 0.14461176102843865,
    "macd_cross": "bullish",
-   "pct_b": 0.543,
-   "atr14": 0.44992857142857146,
-   "stop_suggest": 7.091142857142857,
-   "target1": 9.032080000000008,
+   "pct_b": 0.596,
+   "atr14": 0.4115714285714285,
+   "stop_suggest": 7.043857142857143,
+   "target1": 8.960940000000008,
    "target2": 9.211,
    "hi52": 15.777,
    "lo52": 6.71,
    "hi20": 9.211,
    "lo20": 6.891,
    "core_score": -25,
-   "prev_close": 7.839,
+   "prev_close": 7.908,
    "hi52_bars": 260,
-   "off_52w_high_pct": -49.35,
-   "off_window_high_pct": -49.35,
-   "bar_date": "2026-12-18",
-   "session_date": "2026-12-18",
-   "bar_close": 7.839,
+   "off_52w_high_pct": -50.14,
+   "off_window_high_pct": -50.14,
+   "bar_date": "2026-12-19",
+   "session_date": "2026-12-19",
+   "bar_close": 7.908,
    "signal_live": "SELL",
-   "score_live": -25,
+   "score_live": -35,
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.16,
+   "rr": 1.33,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -484,14 +484,14 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening"
    ],
    "stretch_points": 0,
-   "band_sessions": 2,
+   "band_sessions": 3,
    "pinned_price": null,
    "intraday": true,
    "prev_band": "SELL",
@@ -506,45 +506,45 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 6.169,
-   "change24h_pct": 4.347,
+   "last": 6.025,
+   "change24h_pct": -2.239,
    "score": -35,
    "signal": "SELL",
    "reasons": [
-    "price below 50-day average (6.914) \u2014 downtrend",
+    "price below 50-day average (6.866) \u2014 downtrend",
     "20-day avg below 50-day avg (bearish structure)",
     "50-day average sloping down",
     "MACD momentum positive",
-    "RSI 48 neutral"
+    "RSI 50 neutral"
    ],
-   "rsi": 47.6,
-   "sma20": 5.853500000000037,
-   "sma50": 6.914259999999997,
-   "macd_hist": 0.11081990343870202,
+   "rsi": 49.6,
+   "sma20": 5.841150000000034,
+   "sma50": 6.866099999999997,
+   "macd_hist": 0.12882889287509286,
    "macd_cross": null,
-   "pct_b": 0.642,
-   "atr14": 0.3138571428571428,
-   "stop_suggest": 5.541285714285714,
+   "pct_b": 0.718,
+   "atr14": 0.2879999999999999,
+   "stop_suggest": 5.449000000000001,
    "target1": 6.586,
-   "target2": 6.914259999999997,
+   "target2": 6.866099999999997,
    "hi52": 12.008,
    "lo52": 5.0,
    "hi20": 6.586,
    "lo20": 5.357,
    "core_score": -35,
-   "prev_close": 6.06,
+   "prev_close": 6.145,
    "hi52_bars": 260,
-   "off_52w_high_pct": -48.63,
-   "off_window_high_pct": -48.63,
-   "bar_date": "2026-12-18",
-   "session_date": "2026-12-18",
-   "bar_close": 6.06,
+   "off_52w_high_pct": -49.83,
+   "off_window_high_pct": -49.83,
+   "bar_date": "2026-12-19",
+   "session_date": "2026-12-19",
+   "bar_close": 6.145,
    "signal_live": "SELL",
    "score_live": -35,
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.66,
+   "rr": 0.97,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -554,77 +554,7 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -6,
-   "ctx_items": [
-    "ctx-2026-12-08-tether-cushion",
-    "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening"
-   ],
-   "stretch_points": 0,
-   "band_sessions": 8,
-   "pinned_price": null,
-   "intraday": true,
-   "prev_band": "SELL",
-   "prev_trend_state": "below",
-   "trend_state": "below",
-   "stale_runs": 0
-  },
-  {
-   "ticker": "ADAUSDT",
-   "name": "Cardano",
-   "market": "BINANCE",
-   "kind": "crypto",
-   "currency": "USD",
-   "source": "binance",
-   "last": 0.1352,
-   "change24h_pct": 5.956,
-   "score": -35,
-   "signal": "SELL",
-   "reasons": [
-    "price below 50-day average (0.1515) \u2014 downtrend",
-    "20-day avg below 50-day avg (bearish structure)",
-    "50-day average sloping down",
-    "MACD momentum positive",
-    "RSI 45 neutral"
-   ],
-   "rsi": 45.4,
-   "sma20": 0.12989999999999932,
-   "sma50": 0.151506,
-   "macd_hist": 0.0018006752118651399,
-   "macd_cross": null,
-   "pct_b": 0.534,
-   "atr14": 0.007192857142857142,
-   "stop_suggest": 0.12081428571428571,
-   "target1": 0.1484,
-   "target2": 0.151506,
-   "hi52": 0.2887,
-   "lo52": 0.1104,
-   "hi20": 0.1484,
-   "lo20": 0.1177,
-   "core_score": -35,
-   "prev_close": 0.1312,
-   "hi52_bars": 260,
-   "off_52w_high_pct": -53.17,
-   "off_window_high_pct": -53.17,
-   "bar_date": "2026-12-18",
-   "session_date": "2026-12-18",
-   "bar_close": 0.1312,
-   "signal_live": "SELL",
-   "score_live": -35,
-   "band_raw": "SELL",
-   "status": "RATED",
-   "entry_hint": "neutral",
-   "rr": 0.92,
-   "rr_basis": "level",
-   "buy_allowed": false,
-   "gates": [
-    {
-     "id": "binance-pq-wallet-migration",
-     "gate": "info",
-     "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
-    }
-   ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -640,52 +570,121 @@
    "stale_runs": 0
   },
   {
+   "ticker": "ADAUSDT",
+   "name": "Cardano",
+   "market": "BINANCE",
+   "kind": "crypto",
+   "currency": "USD",
+   "source": "binance",
+   "last": 0.1316,
+   "change24h_pct": -2.735,
+   "score": -35,
+   "signal": "SELL",
+   "reasons": [
+    "price below 50-day average (0.1503) \u2014 downtrend",
+    "20-day avg below 50-day avg (bearish structure)",
+    "50-day average sloping down",
+    "MACD momentum positive",
+    "RSI 48 neutral"
+   ],
+   "rsi": 48.0,
+   "sma20": 0.1293649999999995,
+   "sma50": 0.150274,
+   "macd_hist": 0.0023688328663780157,
+   "macd_cross": null,
+   "pct_b": 0.619,
+   "atr14": 0.006735714285714285,
+   "stop_suggest": 0.11812857142857143,
+   "target1": 0.1484,
+   "target2": 0.150274,
+   "hi52": 0.2887,
+   "lo52": 0.1104,
+   "hi20": 0.1484,
+   "lo20": 0.1177,
+   "core_score": -35,
+   "prev_close": 0.1336,
+   "hi52_bars": 260,
+   "off_52w_high_pct": -54.42,
+   "off_window_high_pct": -54.42,
+   "bar_date": "2026-12-19",
+   "session_date": "2026-12-19",
+   "bar_close": 0.1336,
+   "signal_live": "SELL",
+   "score_live": -35,
+   "band_raw": "SELL",
+   "status": "RATED",
+   "entry_hint": "neutral",
+   "rr": 1.25,
+   "rr_basis": "level",
+   "buy_allowed": false,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    }
+   ],
+   "score_ctx": -5,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
+    "ctx-2026-12-18-global-tightening"
+   ],
+   "stretch_points": 0,
+   "band_sessions": 10,
+   "pinned_price": null,
+   "intraday": true,
+   "prev_band": "SELL",
+   "prev_trend_state": "below",
+   "trend_state": "below",
+   "stale_runs": 0
+  },
+  {
    "ticker": "GRAMUSDT",
    "name": "Gram (ex-Toncoin)",
    "market": "BINANCE",
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.759,
-   "change24h_pct": 0.663,
-   "score": -25,
+   "last": 0.757,
+   "change24h_pct": 0.132,
+   "score": -35,
    "signal": "SELL",
    "reasons": [
-    "price below 50-day average (0.9618) \u2014 downtrend",
+    "price below 50-day average (0.9537) \u2014 downtrend",
     "20-day avg below 50-day avg (bearish structure)",
     "50-day average sloping down",
     "MACD momentum positive",
-    "fresh MACD bullish cross (last 3 sessions)",
-    "RSI 39 neutral"
+    "RSI 41 neutral"
    ],
-   "rsi": 38.9,
-   "sma20": 0.8042000000000004,
-   "sma50": 0.9618400000000001,
-   "macd_hist": 0.006512737619688319,
-   "macd_cross": "bullish",
-   "pct_b": 0.348,
-   "atr14": 0.049714285714285725,
-   "stop_suggest": 0.6755714285714285,
-   "target1": 0.9081428571428571,
-   "target2": 0.9618400000000001,
+   "rsi": 41.5,
+   "sma20": 0.7935000000000004,
+   "sma50": 0.9536800000000001,
+   "macd_hist": 0.009253677203790667,
+   "macd_cross": null,
+   "pct_b": 0.42,
+   "atr14": 0.04400000000000002,
+   "stop_suggest": 0.6769999999999999,
+   "target1": 0.889,
+   "target2": 0.9536800000000001,
    "hi52": 1.843,
    "lo52": 0.626,
-   "hi20": 0.982,
+   "hi20": 0.981,
    "lo20": 0.688,
-   "core_score": -25,
-   "prev_close": 0.75,
-   "hi52_bars": 171,
+   "core_score": -35,
+   "prev_close": 0.768,
+   "hi52_bars": 172,
    "off_52w_high_pct": null,
-   "off_window_high_pct": -58.82,
-   "bar_date": "2026-12-18",
-   "session_date": "2026-12-18",
-   "bar_close": 0.75,
+   "off_window_high_pct": -58.93,
+   "bar_date": "2026-12-19",
+   "session_date": "2026-12-19",
+   "bar_close": 0.768,
    "signal_live": "SELL",
    "score_live": -35,
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.79,
+   "rr": 1.65,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -695,7 +694,7 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -7,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -703,7 +702,7 @@
     "ctx-2026-12-18-global-tightening"
    ],
    "stretch_points": 0,
-   "band_sessions": 3,
+   "band_sessions": 4,
    "pinned_price": null,
    "intraday": true,
    "prev_band": "SELL",
@@ -718,45 +717,45 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 43.18,
-   "change24h_pct": 6.172,
+   "last": 42.73,
+   "change24h_pct": -1.042,
    "score": -35,
    "signal": "SELL",
    "reasons": [
-    "price below 50-day average (44.24) \u2014 downtrend",
+    "price below 50-day average (43.99) \u2014 downtrend",
     "20-day avg below 50-day avg (bearish structure)",
     "50-day average sloping down",
     "MACD momentum positive",
-    "RSI 54 neutral"
+    "RSI 59 neutral"
    ],
-   "rsi": 53.6,
-   "sma20": 38.841000000000015,
-   "sma50": 44.23720000000009,
-   "macd_hist": 0.9783806915566129,
+   "rsi": 59.5,
+   "sma20": 38.85100000000004,
+   "sma50": 43.994000000000085,
+   "macd_hist": 1.1000810362120494,
    "macd_cross": null,
-   "pct_b": 0.72,
-   "atr14": 2.402857142857143,
-   "stop_suggest": 38.37428571428571,
+   "pct_b": 0.868,
+   "atr14": 2.3264285714285715,
+   "stop_suggest": 38.07714285714285,
    "target1": 43.89,
-   "target2": 44.23720000000009,
+   "target2": 43.994000000000085,
    "hi52": 75.0,
    "lo52": 31.13,
    "hi20": 43.89,
    "lo20": 32.28,
    "core_score": -35,
-   "prev_close": 41.82,
+   "prev_close": 43.86,
    "hi52_bars": 260,
-   "off_52w_high_pct": -42.43,
-   "off_window_high_pct": -42.43,
-   "bar_date": "2026-12-18",
-   "session_date": "2026-12-18",
-   "bar_close": 41.82,
+   "off_52w_high_pct": -43.03,
+   "off_window_high_pct": -43.03,
+   "bar_date": "2026-12-19",
+   "session_date": "2026-12-19",
+   "bar_close": 43.86,
    "signal_live": "SELL",
    "score_live": -35,
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.15,
+   "rr": 0.25,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -766,14 +765,14 @@
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening"
    ],
    "stretch_points": 0,
-   "band_sessions": 7,
+   "band_sessions": 8,
    "pinned_price": null,
    "intraday": true,
    "prev_band": "SELL",
@@ -841,7 +840,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -915,7 +914,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -995,7 +994,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-dib-ei-deal",
     "ctx-2026-12-08-gulf-shipping"
@@ -1071,7 +1070,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1144,7 +1143,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1217,7 +1216,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1292,7 +1291,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1371,7 +1370,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-emaardev-offer",
     "ctx-2026-12-08-gulf-shipping"
@@ -1445,7 +1444,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1518,7 +1517,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1591,7 +1590,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1669,7 +1668,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -11,
+   "score_ctx": -10,
    "ctx_items": [
     "ctx-2026-12-07-fab-rights",
     "ctx-2026-12-08-gulf-shipping"
@@ -1743,7 +1742,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1816,7 +1815,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1889,7 +1888,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1962,7 +1961,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -2036,7 +2035,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping",
     "ctx-2026-12-17-adib-rights-demand"
@@ -2109,7 +2108,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -2124,8 +2123,8 @@
   }
  ],
  "portfolio": [],
- "engine_version": "d6302ac1b21df7dbecacf62d894a6c5e1ea1c151",
- "data_ref_utc": "2026-12-19T07:21:21+00:00",
+ "engine_version": "a2e68a0dcc40d625f5e227da813a6041562dac13",
+ "data_ref_utc": "2026-12-20T07:10:04+00:00",
  "regime": {
   "crypto": {
    "state": "risk_off",
@@ -2133,7 +2132,7 @@
     {
      "id": "liquidity_drain",
      "label": "Stablecoin supply shrinking",
-     "detail": "stablecoin supply -1.99% over 30d",
+     "detail": "stablecoin supply -1.27% over 30d",
      "kind": "risk"
     },
     {
@@ -2166,7 +2165,7 @@
     {
      "id": "gulf_security",
      "label": "Gulf security headlines",
-     "detail": "86 gulf_security headlines in 48h",
+     "detail": "77 gulf_security headlines in 48h",
      "kind": "risk"
     },
     {
@@ -2184,186 +2183,186 @@
  },
  "venue_health": {
   "status": "ok",
-  "usdt_usd_kraken": 0.99915,
+  "usdt_usd_kraken": 0.99919,
   "usdc_usdt_binance": 1.00062,
-  "btc_gap_pct": 0.013,
+  "btc_gap_pct": 0.007,
   "btc_gap_basis": "same-moment quotes",
-  "binance_cex_assets_d1": 2.722,
+  "binance_cex_assets_d1": 0.156,
   "notes": [],
   "prev_status": "ok"
  },
  "data_health": {
   "BTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ETHUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "binance"
   },
   "BNBUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "binance"
   },
   "SOLUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "binance"
   },
   "XRPUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "binance"
   },
   "DOGEUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LINKUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "binance"
   },
   "AVAXUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ADAUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "binance"
   },
   "GRAMUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "binance"
   },
   "EMAAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "yahoo:EMAAR.AE"
   },
   "EMIRATESNBD": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "yahoo:EMIRATESNBD.AE"
   },
   "DIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "yahoo:DIB.AE"
   },
   "SALIK": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "yahoo:SALIK.AE"
   },
   "DEWA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "yahoo:DEWA.AE"
   },
   "TALABAT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "yahoo:TALABAT.AE"
   },
   "AIRARABIA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "yahoo:AIRARABIA.AE"
   },
   "ALDAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ALDAR"
   },
   "FAB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "tradingview:ADX:FAB"
   },
   "ADCB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADCB"
   },
   "IHC": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "tradingview:ADX:IHC"
   },
   "EAND": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ETISALAT"
   },
   "ADNOCGAS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCGAS"
   },
   "ADIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADIB"
   },
   "EMAARDEV": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "yahoo:EMAARDEV.AE"
   },
   "DU": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "yahoo:DU.AE"
   },
   "TECOM": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "yahoo:TECOM.AE"
   },
   "ADNOCDRILL": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-19T07:21:21+00:00",
+   "last_ok_utc": "2026-12-20T07:10:04+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCDRILL"
   }
@@ -2440,7 +2439,7 @@
   "items_used": 10
  },
  "forecasts": {
-  "open": 156,
+  "open": 168,
   "resolved": 54,
   "brier": 0.2055,
   "brier_climatology": 0.2127,

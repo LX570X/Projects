@@ -1,7 +1,7 @@
 # Trading Advisor — Signal Report
 
-- Data fetched: 2026-12-19T07:21:21+00:00 UTC
-- Report time: 2026-12-19 11:21 Dubai time
+- Data fetched: 2026-12-20T07:10:04+00:00 UTC
+- Report time: 2026-12-20 11:10 Dubai time
 - UAE market (DFM/ADX): CLOSED (hours Mon–Fri 10:00–15:00 Dubai)
 - Regime (display only): crypto risk_off (Stablecoin supply shrinking, Macro risk-off, Downtrend breadth, Event window); UAE neutral (Gulf security headlines, Event window)
 - Binance venue health: ok
@@ -14,29 +14,29 @@
 
 | Asset | Price | 24h/1d | Signal | Score | Live | RSI | Stop | Target 1 | Target 2 | R:R | Hint |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DOGEUSDT (Dogecoin) | 0.05012 USD | +9.0% | **SELL** | -25 | = | 41.1 | 0.04431 | 0.05852 | 0.05933 | 1.4 | neutral |
-| LINKUSDT (Chainlink) | 7.991 USD | +5.1% | **SELL** | -25 | = | 47.3 | 7.091 | 9.032 | 9.211 | 1.2 | neutral |
-| GRAMUSDT (Gram (ex-Toncoin)) | 0.759 USD | +0.7% | **SELL** | -25 | = | 38.9 | 0.6756 | 0.9081 | 0.9618 | 1.8 | neutral |
-| BTCUSDT (Bitcoin) | 47,136.10 USD | +5.1% | **SELL** | -35 | = | 33.2 | 42,363.36 | 55,720.25 | 60,013.02 | 1.8 | neutral |
-| ETHUSDT (Ethereum) | 1,567.55 USD | +9.6% | **SELL** | -35 | = | 46.4 | 1,366.54 | 1,665.49 | 1,767.62 | 0.5 | neutral |
-| BNBUSDT (BNB) | 455.30 USD | +5.2% | **SELL** | -35 | = | 33.2 | 419.53 | 522.54 | 564.51 | 1.9 | neutral |
-| SOLUSDT (Solana) | 60.21 USD | +8.1% | **SELL** | -35 | = | 37.6 | 53.3 | 71.1 | 72.57 | 1.6 | neutral |
-| XRPUSDT (XRP) | 0.7945 USD | +4.2% | **SELL** | -35 | = | 36.6 | 0.7236 | 0.9148 | 0.9474 | 1.7 | neutral |
-| AVAXUSDT (Avalanche) | 6.169 USD | +4.3% | **SELL** | -35 | = | 47.6 | 5.541 | 6.586 | 6.914 | 0.7 | neutral |
-| ADAUSDT (Cardano) | 0.1352 USD | +6.0% | **SELL** | -35 | = | 45.4 | 0.1208 | 0.1484 | 0.1515 | 0.9 | neutral |
-| LTCUSDT (Litecoin) | 43.18 USD | +6.2% | **SELL** | -35 | = | 53.6 | 38.37 | 43.89 | 44.24 | 0.1 | neutral |
+| DOGEUSDT (Dogecoin) | 0.04959 USD | -0.8% | **SELL** | -25 | = | 47.0 | 0.0442 | 0.05768 | 0.058 | 1.5 | neutral |
+| LINKUSDT (Chainlink) | 7.867 USD | -1.5% | **SELL** | -25 | = | 48.5 | 7.044 | 8.961 | 9.211 | 1.3 | neutral |
+| BTCUSDT (Bitcoin) | 46,454.85 USD | -1.4% | **SELL** | -35 | = | 37.7 | 42,422.99 | 54,323.54 | 59,569.34 | 1.9 | neutral |
+| ETHUSDT (Ethereum) | 1,544.25 USD | -1.4% | **SELL** | -35 | = | 50.5 | 1,359.06 | 1,665.49 | 1,753.99 | 0.7 | neutral |
+| BNBUSDT (BNB) | 450.50 USD | -0.9% | **SELL** | -35 | = | 38.3 | 420.04 | 511.59 | 552.31 | 2.0 | neutral |
+| SOLUSDT (Solana) | 59.49 USD | -1.1% | **SELL** | -35 | = | 43.8 | 53.34 | 69.92 | 71.86 | 1.7 | neutral |
+| XRPUSDT (XRP) | 0.7814 USD | -1.6% | **SELL** | -35 | = | 41.7 | 0.7241 | 0.8949 | 0.9466 | 2.0 | neutral |
+| AVAXUSDT (Avalanche) | 6.025 USD | -2.2% | **SELL** | -35 | = | 49.6 | 5.449 | 6.586 | 6.866 | 1.0 | neutral |
+| ADAUSDT (Cardano) | 0.1316 USD | -2.7% | **SELL** | -35 | = | 48.0 | 0.1181 | 0.1484 | 0.1503 | 1.2 | neutral |
+| GRAMUSDT (Gram (ex-Toncoin)) | 0.757 USD | +0.1% | **SELL** | -35 | = | 41.5 | 0.677 | 0.889 | 0.9537 | 1.6 | neutral |
+| LTCUSDT (Litecoin) | 42.73 USD | -1.0% | **SELL** | -35 | = | 59.5 | 38.08 | 43.89 | 43.99 | 0.2 | neutral |
 
-**DOGEUSDT** — SELL (score -25): price below 50-day average (0.05852) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; fresh MACD bullish cross (last 3 sessions); RSI 41 neutral.
-**LINKUSDT** — SELL (score -25): price below 50-day average (9.032) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; fresh MACD bullish cross (last 3 sessions); RSI 47 neutral.
-**GRAMUSDT** — SELL (score -25): price below 50-day average (0.9618) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; fresh MACD bullish cross (last 3 sessions); RSI 39 neutral.
-**BTCUSDT** — SELL (score -35): price below 50-day average (60,901) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 33 neutral.
-**ETHUSDT** — SELL (score -35): price below 50-day average (1,768) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 46 neutral.
-**BNBUSDT** — SELL (score -35): price below 50-day average (564.5) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 33 neutral.
-**SOLUSDT** — SELL (score -35): price below 50-day average (72.58) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 38 neutral.
-**XRPUSDT** — SELL (score -35): price below 50-day average (0.9559) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 37 neutral.
-**AVAXUSDT** — SELL (score -35): price below 50-day average (6.914) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 48 neutral.
-**ADAUSDT** — SELL (score -35): price below 50-day average (0.1515) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 45 neutral.
-**LTCUSDT** — SELL (score -35): price below 50-day average (44.24) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 54 neutral.
+**DOGEUSDT** — SELL (score -25): price below 50-day average (0.058) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; fresh MACD bullish cross (last 3 sessions); RSI 47 neutral.
+**LINKUSDT** — SELL (score -25): price below 50-day average (8.961) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; fresh MACD bullish cross (last 3 sessions); RSI 48 neutral.
+**BTCUSDT** — SELL (score -35): price below 50-day average (60,295) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 38 neutral.
+**ETHUSDT** — SELL (score -35): price below 50-day average (1,754) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 50 neutral.
+**BNBUSDT** — SELL (score -35): price below 50-day average (559.5) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 38 neutral.
+**SOLUSDT** — SELL (score -35): price below 50-day average (71.86) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 44 neutral.
+**XRPUSDT** — SELL (score -35): price below 50-day average (0.9466) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 42 neutral.
+**AVAXUSDT** — SELL (score -35): price below 50-day average (6.866) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 50 neutral.
+**ADAUSDT** — SELL (score -35): price below 50-day average (0.1503) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 48 neutral.
+**GRAMUSDT** — SELL (score -35): price below 50-day average (0.9537) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 41 neutral.
+**LTCUSDT** — SELL (score -35): price below 50-day average (43.99) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 59 neutral.
 
 ## UAE Stocks (trade via Al Ramz)
 
@@ -79,9 +79,6 @@
 **FAB** — BUY (score 25): price above 50-day average (20.58) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum negative; RSI 51 neutral; new buys blocked by event window: FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027.
 **IHC** — SELL (score -35): price below 50-day average (327.9) — downtrend; 20-day avg below 50-day avg (bearish structure); MACD momentum positive; TradingView technical consensus bearish; RSI 34 neutral.
 **ADIB** — SELL (score -35): price below 50-day average (22.97) — downtrend; 20-day avg above 50-day avg (bullish structure); MACD momentum negative; TradingView technical consensus bearish; RSI 38 neutral; price below lower Bollinger band (stretched down; not scored).
-
-## Alerts (changes since previous run)
-- [info] XRPUSDT moved +4.2% in the last day (now 0.7945 USD)
 
 Position sizing: risk no more than 1–2% of capital per idea; the suggested stop defines the risk per unit.
 

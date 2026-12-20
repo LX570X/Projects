@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-19T07:21:54+00:00",
+ "generated_at_utc": "2026-12-20T07:10:37+00:00",
  "window": {
   "start": "2026-07-17",
-  "end": "2026-12-18"
+  "end": "2026-12-19"
  },
  "by_band": {
   "crypto": {
@@ -47,23 +47,23 @@
     "n_days": 86,
     "mean_fwd7": -5.0926,
     "hit7": 0.2811,
-    "mean_fwd30": -15.077,
-    "hit30": 0.2374,
+    "mean_fwd30": -15.1586,
+    "hit30": 0.2332,
     "median_fwd7": -5.1246,
-    "n30": 219,
-    "n_days30": 66,
-    "n_rows": 426
+    "n30": 223,
+    "n_days30": 67,
+    "n_rows": 437
    },
    "STRONG SELL": {
     "n": 274,
     "n_days": 82,
     "mean_fwd7": -4.0343,
     "hit7": 0.1533,
-    "mean_fwd30": -16.7396,
-    "hit30": 0.2103,
+    "mean_fwd30": -16.6868,
+    "hit30": 0.203,
     "median_fwd7": -4.3686,
-    "n30": 195,
-    "n_days30": 68,
+    "n30": 202,
+    "n_days30": 69,
     "n_rows": 284
    }
   },
@@ -196,11 +196,11 @@
   "crypto": {
    "mean_fwd7": -0.9545,
    "hit7": 0.3811,
-   "mean_fwd30": -3.6332,
-   "hit30": 0.445,
+   "mean_fwd30": -3.7567,
+   "hit30": 0.4409,
    "n": 1417,
    "n_days": 132,
-   "n30": 1164
+   "n30": 1175
   },
   "DFM": {
    "mean_fwd7": 0.9786,
@@ -222,7 +222,7 @@
   }
  },
  "flips_per_30d": {
-  "crypto": 5.739,
+  "crypto": 5.702,
   "DFM": 4.651,
   "ADX": 4.084
  },
@@ -274,7 +274,7 @@
    "n_dates_selection": 83,
    "verdict_basis": {
     "since_utc": "2026-12-07T08:00:00+00:00",
-    "rows": 132,
+    "rows": 143,
     "n_days": 6,
     "buy_minus_sell_fwd7": null,
     "ci90": [
@@ -344,11 +344,11 @@
   }
  },
  "notes": [
-  "crypto: 1483 rated rows, 132 dates with a 7-day outcome, 128 IC dates, flips averaged over 11 tickers",
+  "crypto: 1494 rated rows, 132 dates with a 7-day outcome, 128 IC dates, flips averaged over 11 tickers",
   "DFM: 966 rated rows, 93 dates with a 7-day outcome, 93 IC dates, flips averaged over 10 tickers",
   "ADX: 847 rated rows, 93 dates with a 7-day outcome, 93 IC dates, flips averaged over 10 tickers",
-  "rows read 6258, after dedupe by (ticker, bar_date) 4103; unrated/not RATED 43; unknown market 0; UAE weekend/holiday-dated rows dropped 749; frozen UAE quotes dropped 15; implausible ratios dropped 0",
-  "exit prices: 5725 from completed bars, 17 from later history rows' last",
+  "rows read 6287, after dedupe by (ticker, bar_date) 4114; unrated/not RATED 43; unknown market 0; UAE weekend/holiday-dated rows dropped 749; frozen UAE quotes dropped 15; implausible ratios dropped 0",
+  "exit prices: 5736 from completed bars, 17 from later history rows' last",
   "entry = row 'last' (price when the rating was published); exit = first completed close on/after bar_date + h calendar days (max 7d later); mean_fwd* in percent, hit* as fractions",
   "verdict: judged only on rows published since 2026-12-07T08:00:00+00:00 (the current engine; older/backfilled rows are descriptive only); 'insufficient data' if < 40 dates; 'positive spread' needs BUY+ minus SELL+ mean fwd7 > 0 AND BUY+ minus the same-date mean > 0, each with a 7-day block-bootstrap 90% interval above 0 (500 resamples, seed 20261207); 'timing only' = the bands time the market but do not select assets"
  ]
