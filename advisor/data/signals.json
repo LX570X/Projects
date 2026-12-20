@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-20T07:10:37+00:00",
+ "generated_at_utc": "2026-12-20T07:22:46+00:00",
  "signals": [
   {
    "ticker": "BTCUSDT",
@@ -8,8 +8,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 46454.85,
-   "change24h_pct": -1.351,
+   "last": 46449.44,
+   "change24h_pct": -1.566,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -27,8 +27,8 @@
    "pct_b": 0.423,
    "atr14": 2622.897857142856,
    "stop_suggest": 42422.98553571429,
-   "target1": 54323.54357142857,
-   "target2": 59569.339285714275,
+   "target1": 54318.13357142857,
+   "target2": 59563.92928571429,
    "hi52": 87395.67,
    "lo52": 40832.87,
    "hi20": 59696.32,
@@ -59,9 +59,14 @@
      "id": "nasdaq100-recon-2026-12-11",
      "gate": "info",
      "title": "Nasdaq-100 reconstitution (announced Dec 11, effective before the open Mon Dec 21; funds rebalance at the Dec 18 close): adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; removes Alnylam, CoreWeave, DexCom, Microchip, Old Dominion - Strategy (MSTR) and Coinbase stay"
+    },
+    {
+     "id": "binance-kucoin-eu-2027-01-07",
+     "gate": "info",
+     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
     }
    ],
-   "score_ctx": -6,
+   "score_ctx": -8,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-09-strategy-buying",
@@ -84,8 +89,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 1544.25,
-   "change24h_pct": -1.35,
+   "last": 1543.73,
+   "change24h_pct": -1.602,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -102,7 +107,7 @@
    "macd_cross": null,
    "pct_b": 0.711,
    "atr14": 92.595,
-   "stop_suggest": 1359.06,
+   "stop_suggest": 1358.54,
    "target1": 1665.49,
    "target2": 1753.9913999999992,
    "hi52": 2807.34,
@@ -112,8 +117,8 @@
    "core_score": -35,
    "prev_close": 1564.01,
    "hi52_bars": 260,
-   "off_52w_high_pct": -44.99,
-   "off_window_high_pct": -44.99,
+   "off_52w_high_pct": -45.01,
+   "off_window_high_pct": -45.01,
    "bar_date": "2026-12-19",
    "session_date": "2026-12-19",
    "bar_close": 1564.01,
@@ -122,7 +127,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.65,
+   "rr": 0.66,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -130,9 +135,14 @@
      "id": "binance-pq-wallet-migration",
      "gate": "info",
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    },
+    {
+     "id": "binance-kucoin-eu-2027-01-07",
+     "gate": "info",
+     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -154,8 +164,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 450.5,
-   "change24h_pct": -0.902,
+   "last": 450.4,
+   "change24h_pct": -1.185,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -173,8 +183,8 @@
    "pct_b": 0.446,
    "atr14": 20.362857142857134,
    "stop_suggest": 420.0392857142857,
-   "target1": 511.5885714285714,
-   "target2": 552.3142857142857,
+   "target1": 511.4885714285714,
+   "target2": 552.2142857142857,
    "hi52": 809.99,
    "lo52": 398.65,
    "hi20": 565.92,
@@ -182,8 +192,8 @@
    "core_score": -35,
    "prev_close": 454.5,
    "hi52_bars": 260,
-   "off_52w_high_pct": -44.38,
-   "off_window_high_pct": -44.38,
+   "off_52w_high_pct": -44.39,
+   "off_window_high_pct": -44.39,
    "bar_date": "2026-12-19",
    "session_date": "2026-12-19",
    "bar_close": 454.5,
@@ -200,9 +210,14 @@
      "id": "binance-pq-wallet-migration",
      "gate": "info",
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    },
+    {
+     "id": "binance-kucoin-eu-2027-01-07",
+     "gate": "info",
+     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -224,8 +239,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 59.49,
-   "change24h_pct": -1.064,
+   "last": 59.57,
+   "change24h_pct": -1.145,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -243,7 +258,7 @@
    "pct_b": 0.491,
    "atr14": 3.4778571428571428,
    "stop_suggest": 53.340535714285714,
-   "target1": 69.92357142857144,
+   "target1": 70.00357142857143,
    "target2": 71.8589999999998,
    "hi52": 124.95,
    "lo52": 52.0,
@@ -252,8 +267,8 @@
    "core_score": -35,
    "prev_close": 60.3,
    "hi52_bars": 260,
-   "off_52w_high_pct": -52.39,
-   "off_window_high_pct": -52.39,
+   "off_52w_high_pct": -52.32,
+   "off_window_high_pct": -52.32,
    "bar_date": "2026-12-19",
    "session_date": "2026-12-19",
    "bar_close": 60.3,
@@ -262,7 +277,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.7,
+   "rr": 1.67,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -270,9 +285,14 @@
      "id": "binance-pq-wallet-migration",
      "gate": "info",
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    },
+    {
+     "id": "binance-kucoin-eu-2027-01-07",
+     "gate": "info",
+     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -294,8 +314,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.7814,
-   "change24h_pct": -1.599,
+   "last": 0.7819,
+   "change24h_pct": -1.623,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -313,7 +333,7 @@
    "pct_b": 0.481,
    "atr14": 0.037842857142857164,
    "stop_suggest": 0.7241392857142858,
-   "target1": 0.8949285714285715,
+   "target1": 0.8954285714285716,
    "target2": 0.9466420000000018,
    "hi52": 1.6999,
    "lo52": 0.6461,
@@ -322,8 +342,8 @@
    "core_score": -35,
    "prev_close": 0.7936,
    "hi52_bars": 260,
-   "off_52w_high_pct": -54.03,
-   "off_window_high_pct": -54.03,
+   "off_52w_high_pct": -54.0,
+   "off_window_high_pct": -54.0,
    "bar_date": "2026-12-19",
    "session_date": "2026-12-19",
    "bar_close": 0.7936,
@@ -332,7 +352,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.98,
+   "rr": 1.97,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -340,9 +360,14 @@
      "id": "binance-pq-wallet-migration",
      "gate": "info",
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    },
+    {
+     "id": "binance-kucoin-eu-2027-01-07",
+     "gate": "info",
+     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -364,8 +389,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.04959,
-   "change24h_pct": -0.78,
+   "last": 0.04961,
+   "change24h_pct": -1.136,
    "score": -25,
    "signal": "SELL",
    "reasons": [
@@ -383,8 +408,8 @@
    "macd_cross": "bullish",
    "pct_b": 0.543,
    "atr14": 0.0026957142857142852,
-   "stop_suggest": 0.044198571428571434,
-   "target1": 0.05767714285714286,
+   "stop_suggest": 0.04421857142857143,
+   "target1": 0.05769714285714286,
    "target2": 0.05800360000000004,
    "hi52": 0.11861,
    "lo52": 0.04156,
@@ -393,8 +418,8 @@
    "core_score": -25,
    "prev_close": 0.05015,
    "hi52_bars": 260,
-   "off_52w_high_pct": -58.19,
-   "off_window_high_pct": -58.19,
+   "off_52w_high_pct": -58.17,
+   "off_window_high_pct": -58.17,
    "bar_date": "2026-12-19",
    "session_date": "2026-12-19",
    "bar_close": 0.05015,
@@ -411,9 +436,14 @@
      "id": "binance-pq-wallet-migration",
      "gate": "info",
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    },
+    {
+     "id": "binance-kucoin-eu-2027-01-07",
+     "gate": "info",
+     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -435,8 +465,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 7.867,
-   "change24h_pct": -1.49,
+   "last": 7.871,
+   "change24h_pct": -1.477,
    "score": -25,
    "signal": "SELL",
    "reasons": [
@@ -454,7 +484,7 @@
    "macd_cross": "bullish",
    "pct_b": 0.596,
    "atr14": 0.4115714285714285,
-   "stop_suggest": 7.043857142857143,
+   "stop_suggest": 7.0478571428571435,
    "target1": 8.960940000000008,
    "target2": 9.211,
    "hi52": 15.777,
@@ -464,8 +494,8 @@
    "core_score": -25,
    "prev_close": 7.908,
    "hi52_bars": 260,
-   "off_52w_high_pct": -50.14,
-   "off_window_high_pct": -50.14,
+   "off_52w_high_pct": -50.11,
+   "off_window_high_pct": -50.11,
    "bar_date": "2026-12-19",
    "session_date": "2026-12-19",
    "bar_close": 7.908,
@@ -474,7 +504,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.33,
+   "rr": 1.32,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -482,9 +512,14 @@
      "id": "binance-pq-wallet-migration",
      "gate": "info",
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    },
+    {
+     "id": "binance-kucoin-eu-2027-01-07",
+     "gate": "info",
+     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -506,8 +541,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 6.025,
-   "change24h_pct": -2.239,
+   "last": 6.026,
+   "change24h_pct": -2.35,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -524,7 +559,7 @@
    "macd_cross": null,
    "pct_b": 0.718,
    "atr14": 0.2879999999999999,
-   "stop_suggest": 5.449000000000001,
+   "stop_suggest": 5.45,
    "target1": 6.586,
    "target2": 6.866099999999997,
    "hi52": 12.008,
@@ -534,8 +569,8 @@
    "core_score": -35,
    "prev_close": 6.145,
    "hi52_bars": 260,
-   "off_52w_high_pct": -49.83,
-   "off_window_high_pct": -49.83,
+   "off_52w_high_pct": -49.82,
+   "off_window_high_pct": -49.82,
    "bar_date": "2026-12-19",
    "session_date": "2026-12-19",
    "bar_close": 6.145,
@@ -552,9 +587,14 @@
      "id": "binance-pq-wallet-migration",
      "gate": "info",
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    },
+    {
+     "id": "binance-kucoin-eu-2027-01-07",
+     "gate": "info",
+     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -576,8 +616,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.1316,
-   "change24h_pct": -2.735,
+   "last": 0.1318,
+   "change24h_pct": -2.587,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -594,7 +634,7 @@
    "macd_cross": null,
    "pct_b": 0.619,
    "atr14": 0.006735714285714285,
-   "stop_suggest": 0.11812857142857143,
+   "stop_suggest": 0.11832857142857144,
    "target1": 0.1484,
    "target2": 0.150274,
    "hi52": 0.2887,
@@ -604,8 +644,8 @@
    "core_score": -35,
    "prev_close": 0.1336,
    "hi52_bars": 260,
-   "off_52w_high_pct": -54.42,
-   "off_window_high_pct": -54.42,
+   "off_52w_high_pct": -54.35,
+   "off_window_high_pct": -54.35,
    "bar_date": "2026-12-19",
    "session_date": "2026-12-19",
    "bar_close": 0.1336,
@@ -614,7 +654,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.25,
+   "rr": 1.23,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -622,9 +662,14 @@
      "id": "binance-pq-wallet-migration",
      "gate": "info",
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    },
+    {
+     "id": "binance-kucoin-eu-2027-01-07",
+     "gate": "info",
+     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -646,8 +691,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.757,
-   "change24h_pct": 0.132,
+   "last": 0.763,
+   "change24h_pct": 0.395,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -665,7 +710,7 @@
    "pct_b": 0.42,
    "atr14": 0.04400000000000002,
    "stop_suggest": 0.6769999999999999,
-   "target1": 0.889,
+   "target1": 0.895,
    "target2": 0.9536800000000001,
    "hi52": 1.843,
    "lo52": 0.626,
@@ -675,7 +720,7 @@
    "prev_close": 0.768,
    "hi52_bars": 172,
    "off_52w_high_pct": null,
-   "off_window_high_pct": -58.93,
+   "off_window_high_pct": -58.6,
    "bar_date": "2026-12-19",
    "session_date": "2026-12-19",
    "bar_close": 0.768,
@@ -684,7 +729,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.65,
+   "rr": 1.53,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -692,13 +737,17 @@
      "id": "binance-pq-wallet-migration",
      "gate": "info",
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    },
+    {
+     "id": "binance-kucoin-eu-2027-01-07",
+     "gate": "info",
+     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
     }
    ],
    "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-16-ton-leadership",
     "ctx-2026-12-18-global-tightening"
    ],
    "stretch_points": 0,
@@ -717,8 +766,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 42.73,
-   "change24h_pct": -1.042,
+   "last": 42.74,
+   "change24h_pct": -1.019,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -735,7 +784,7 @@
    "macd_cross": null,
    "pct_b": 0.868,
    "atr14": 2.3264285714285715,
-   "stop_suggest": 38.07714285714285,
+   "stop_suggest": 38.08714285714286,
    "target1": 43.89,
    "target2": 43.994000000000085,
    "hi52": 75.0,
@@ -745,8 +794,8 @@
    "core_score": -35,
    "prev_close": 43.86,
    "hi52_bars": 260,
-   "off_52w_high_pct": -43.03,
-   "off_window_high_pct": -43.03,
+   "off_52w_high_pct": -43.01,
+   "off_window_high_pct": -43.01,
    "bar_date": "2026-12-19",
    "session_date": "2026-12-19",
    "bar_close": 43.86,
@@ -763,9 +812,14 @@
      "id": "binance-pq-wallet-migration",
      "gate": "info",
      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    },
+    {
+     "id": "binance-kucoin-eu-2027-01-07",
+     "gate": "info",
+     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -840,7 +894,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -914,7 +968,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -944,8 +998,7 @@
     "50-day average sloping up",
     "MACD momentum negative",
     "fresh MACD bearish cross (last 3 sessions)",
-    "RSI 68 neutral",
-    "new buys blocked by event window: DIB extraordinary general meeting held Sat Dec 19, 11:00 Dubai, on buying Emirates Islamic (~3.49bn new DIB shares; ENBD to own ~32.5%) - OUTCOME NOT YET PUBLISHED at 07:15 UTC; expect a DFM disclosure. CBUAE/CMA approval still needed (completion ~Feb 2027). New DIB buys paused until the result is known"
+    "RSI 68 neutral"
    ],
    "rsi": 68.0,
    "sma20": 9.555499999999999,
@@ -985,8 +1038,8 @@
     },
     {
      "id": "dib-ei-deal",
-     "gate": "block_new_buys",
-     "title": "DIB extraordinary general meeting held Sat Dec 19, 11:00 Dubai, on buying Emirates Islamic (~3.49bn new DIB shares; ENBD to own ~32.5%) - OUTCOME NOT YET PUBLISHED at 07:15 UTC; expect a DFM disclosure. CBUAE/CMA approval still needed (completion ~Feb 2027). New DIB buys paused until the result is known"
+     "gate": "info",
+     "title": "DIB shareholders APPROVED buying Emirates Islamic on Sat Dec 19 (holders of 63.8% of capital present; ~3.49bn new DIB shares, ENBD to own 32.5% and exempted from the 10% cap). CBUAE/CMA approval still needed; completion expected ~Feb 2027 (unconfirmed). Vote block lifted - context only"
     },
     {
      "id": "ftse-dec-review-2026-12-18",
@@ -994,7 +1047,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-dib-ei-deal",
     "ctx-2026-12-08-gulf-shipping"
@@ -1070,7 +1123,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1143,7 +1196,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1216,7 +1269,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1291,7 +1344,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1370,7 +1423,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-emaardev-offer",
     "ctx-2026-12-08-gulf-shipping"
@@ -1444,7 +1497,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1517,7 +1570,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1590,7 +1643,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1668,7 +1721,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -10,
+   "score_ctx": -11,
    "ctx_items": [
     "ctx-2026-12-07-fab-rights",
     "ctx-2026-12-08-gulf-shipping"
@@ -1742,7 +1795,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1815,7 +1868,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1888,7 +1941,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1961,7 +2014,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -2035,7 +2088,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping",
     "ctx-2026-12-17-adib-rights-demand"
@@ -2108,7 +2161,7 @@
      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -2123,8 +2176,8 @@
   }
  ],
  "portfolio": [],
- "engine_version": "a2e68a0dcc40d625f5e227da813a6041562dac13",
- "data_ref_utc": "2026-12-20T07:10:04+00:00",
+ "engine_version": "777ea4c1cea11b455ed3ba1a12367f95e9ce2172",
+ "data_ref_utc": "2026-12-20T07:22:12+00:00",
  "regime": {
   "crypto": {
    "state": "risk_off",
@@ -2165,7 +2218,7 @@
     {
      "id": "gulf_security",
      "label": "Gulf security headlines",
-     "detail": "77 gulf_security headlines in 48h",
+     "detail": "80 gulf_security headlines in 48h",
      "kind": "risk"
     },
     {
@@ -2185,184 +2238,184 @@
   "status": "ok",
   "usdt_usd_kraken": 0.99919,
   "usdc_usdt_binance": 1.00062,
-  "btc_gap_pct": 0.007,
+  "btc_gap_pct": -0.008,
   "btc_gap_basis": "same-moment quotes",
-  "binance_cex_assets_d1": 0.156,
+  "binance_cex_assets_d1": 0.125,
   "notes": [],
   "prev_status": "ok"
  },
  "data_health": {
   "BTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ETHUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "binance"
   },
   "BNBUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "binance"
   },
   "SOLUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "binance"
   },
   "XRPUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "binance"
   },
   "DOGEUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LINKUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "binance"
   },
   "AVAXUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ADAUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "binance"
   },
   "GRAMUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "binance"
   },
   "EMAAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "yahoo:EMAAR.AE"
   },
   "EMIRATESNBD": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "yahoo:EMIRATESNBD.AE"
   },
   "DIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "yahoo:DIB.AE"
   },
   "SALIK": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "yahoo:SALIK.AE"
   },
   "DEWA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "yahoo:DEWA.AE"
   },
   "TALABAT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "yahoo:TALABAT.AE"
   },
   "AIRARABIA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "yahoo:AIRARABIA.AE"
   },
   "ALDAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ALDAR"
   },
   "FAB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "tradingview:ADX:FAB"
   },
   "ADCB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADCB"
   },
   "IHC": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "tradingview:ADX:IHC"
   },
   "EAND": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ETISALAT"
   },
   "ADNOCGAS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCGAS"
   },
   "ADIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADIB"
   },
   "EMAARDEV": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "yahoo:EMAARDEV.AE"
   },
   "DU": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "yahoo:DU.AE"
   },
   "TECOM": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "yahoo:TECOM.AE"
   },
   "ADNOCDRILL": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-20T07:10:04+00:00",
+   "last_ok_utc": "2026-12-20T07:22:12+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCDRILL"
   }
@@ -2418,10 +2471,18 @@
   },
   {
    "id": "dib-ei-deal",
-   "title": "DIB extraordinary general meeting held Sat Dec 19, 11:00 Dubai, on buying Emirates Islamic (~3.49bn new DIB shares; ENBD to own ~32.5%) - OUTCOME NOT YET PUBLISHED at 07:15 UTC; expect a DFM disclosure. CBUAE/CMA approval still needed (completion ~Feb 2027). New DIB buys paused until the result is known",
-   "gate": "block_new_buys",
+   "title": "DIB shareholders APPROVED buying Emirates Islamic on Sat Dec 19 (holders of 63.8% of capital present; ~3.49bn new DIB shares, ENBD to own 32.5% and exempted from the 10% cap). CBUAE/CMA approval still needed; completion expected ~Feb 2027 (unconfirmed). Vote block lifted - context only",
+   "gate": "info",
    "targets": [
     "DIB"
+   ]
+  },
+  {
+   "id": "binance-kucoin-eu-2027-01-07",
+   "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin",
+   "gate": "info",
+   "targets": [
+    "crypto"
    ]
   },
   {
@@ -2435,11 +2496,11 @@
  ],
  "context": {
   "stale": false,
-  "generated_at_utc": "2026-12-19T07:20:02+00:00",
-  "items_used": 10
+  "generated_at_utc": "2026-12-20T07:20:51+00:00",
+  "items_used": 9
  },
  "forecasts": {
-  "open": 168,
+  "open": 174,
   "resolved": 54,
   "brier": 0.2055,
   "brier_climatology": 0.2127,
