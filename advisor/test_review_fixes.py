@@ -289,5 +289,44 @@ class PrevSessionByLocalDate(unittest.TestCase):
                                -1.182, places=2)
 
 
+class DfmChangesFromTradingView(unittest.TestCase):
+    """2026-12-18/20: Yahoo's short DFMGI.AE series left d1 empty, so it was filled
+    from our own daily snapshots (intraday vs yesterday's run; 0.0 on weekends)."""
+
+    def _run(self, yahoo_rec, tv):
+        import fetch_external as fe
+        orig_y, orig_tv = fe.fetch_yahoo, fe.fetch_tv_indices
+        fe.fetch_yahoo = lambda name: {name: dict(yahoo_rec)}
+        fe.fetch_tv_indices = lambda: tv
+        try:
+            return fe.fetch_uae_indices(0)
+        finally:
+            fe.fetch_yahoo, fe.fetch_tv_indices = orig_y, orig_tv
+
+    def test_missing_yahoo_changes_come_from_tv_and_beat_history(self):
+        import fetch_external as fe
+        tv = {"DFM:DFMGI": {"value": 6863.3, "d1": -0.04, "d7": -0.5, "d30": 2.1},
+              "ADX:FADGI": {"value": 10160.01, "d1": -0.676, "d7": -0.11, "d30": 3.98}}
+        y = fe.record("dfmgi", 6863.3, source="yahoo", asof="2026-12-18T11:00:21+00:00", d1=None, d7=-0.24, d30=None)
+        out = self._run(y, tv)
+        d = out["dfmgi"]
+        self.assertEqual((d["d1"], d["d7"], d["d30"]), (-0.04, -0.24, 2.1))
+        self.assertEqual(d["d_from_tv"], ["d1", "d30"])
+        # finalize() must not overwrite the TV-filled d1 with a weekend 0.0 from history
+        hist = {"dfmgi": {"2026-12-19": 6863.3}}
+        fe.finalize(out, hist, "2026-12-20")
+        self.assertEqual(out["dfmgi"]["d1"], -0.04)
+        self.assertNotIn("d1", out["dfmgi"].get("d_from_history", []))
+
+    def test_yahoo_changes_kept_when_present(self):
+        import fetch_external as fe
+        tv = {"DFM:DFMGI": {"value": 6863.3, "d1": -0.04, "d7": -0.5, "d30": 2.1},
+              "ADX:FADGI": ValueError("x")}
+        y = fe.record("dfmgi", 6863.3, source="yahoo", asof="x", d1=0.3, d7=-0.24, d30=1.0)
+        d = self._run(y, tv)["dfmgi"]
+        self.assertEqual((d["d1"], d["d30"]), (0.3, 1.0))
+        self.assertNotIn("d_from_tv", d)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

@@ -804,6 +804,19 @@ def fetch_uae_indices(now_ts):
         tv = {s: e for s in TV_INDEX.values()}
     try:
         out.update(fetch_yahoo("dfmgi"))
+        # Yahoo's DFMGI.AE series is often too short for a previous-session base
+        # (d1/d30 come back empty), and finalize() then fills d1 from our own
+        # once-a-day snapshots - an intraday value vs yesterday's run, and 0.0 on
+        # weekends (2026-12-18/20). TradingView's session changes are the right
+        # basis (as for FADGI), so take any missing d-field from there first.
+        p = tv.get(TV_INDEX["dfmgi"])
+        if isinstance(p, dict):
+            rec = out["dfmgi"]
+            filled = [k for k in ("d1", "d7", "d30") if rec.get(k) is None and p.get(k) is not None]
+            for k in filled:
+                rec[k] = p[k]
+            if filled:
+                rec["d_from_tv"] = filled
     except Exception as e:  # noqa: BLE001
         p = tv.get(TV_INDEX["dfmgi"])
         if isinstance(p, dict):
