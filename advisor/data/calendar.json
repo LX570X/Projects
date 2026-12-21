@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_utc": "2026-12-20T07:20:51+00:00",
+  "updated_utc": "2026-12-21T07:18:21+00:00",
   "events": [
     {
       "id": "adports-compulsory",
@@ -35,12 +35,12 @@
     {
       "id": "uae-waters-tanker-strikes",
       "type": "geopolitical",
-      "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks",
+      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)",
       "targets": [
         "uae"
       ],
       "start_utc": "2026-12-04T00:00:00Z",
-      "end_utc": "2026-12-24T00:00:00Z",
+      "end_utc": "2026-12-31T00:00:00Z",
       "window_before_h": 0,
       "window_after_h": 0,
       "gate": "info",
@@ -110,7 +110,7 @@
     {
       "id": "binance-kucoin-eu-2027-01-07",
       "type": "venue",
-      "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin",
+      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin",
       "targets": [
         "crypto"
       ],
@@ -123,24 +123,9 @@
       "source": "https://theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938"
     },
     {
-      "id": "ftse-dec-review-2026-12-18",
-      "type": "macro",
-      "title": "FTSE GEIS December quarterly review effective Mon Dec 21 (funds traded at the Dec 18 close; UAE change list not retrieved)",
-      "targets": [
-        "uae"
-      ],
-      "start_utc": "2026-12-18T11:00:00Z",
-      "end_utc": "2026-12-21T06:00:00Z",
-      "window_before_h": 0,
-      "window_after_h": 0,
-      "gate": "info",
-      "pinned_price": null,
-      "source": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622506"
-    },
-    {
       "id": "us-gdp-pce-2026-12-23",
       "type": "macro",
-      "title": "US Q3 GDP (third estimate) + November personal income/PCE inflation, Wed Dec 23 8:30 ET (BEA schedule; one checker could not open bea.gov) - the last big input before the January Fed decision",
+      "title": "US Q3 GDP (third estimate) + November personal income/PCE inflation, Wed Dec 23 8:30 ET - both confirmed by several 2026 calendars (BEA schedule); durable goods same slot (unconfirmed). Last big inflation input before the January Fed decision (hike ~84% priced)",
       "targets": [
         "crypto"
       ],
@@ -303,5 +288,5 @@
       "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
     }
   ],
-  "generated_at_utc": "2026-12-20T07:20:51+00:00"
+  "generated_at_utc": "2026-12-21T07:18:21+00:00"
 }
