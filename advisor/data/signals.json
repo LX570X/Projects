@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-21T07:10:27+00:00",
+ "generated_at_utc": "2026-12-21T07:20:04+00:00",
  "signals": [
   {
    "ticker": "BTCUSDT",
@@ -8,8 +8,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 45847.97,
-   "change24h_pct": -1.317,
+   "last": 45899.1,
+   "change24h_pct": -1.218,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -27,8 +27,8 @@
    "pct_b": 0.413,
    "atr14": 2432.1007142857134,
    "stop_suggest": 42470.68482142857,
-   "target1": 53144.27214285714,
-   "target2": 58008.47357142856,
+   "target1": 53195.402142857136,
+   "target2": 58059.60357142857,
    "hi52": 87395.67,
    "lo52": 40832.87,
    "hi20": 59696.32,
@@ -36,8 +36,8 @@
    "core_score": -35,
    "prev_close": 46442.97,
    "hi52_bars": 260,
-   "off_52w_high_pct": -47.54,
-   "off_window_high_pct": -47.54,
+   "off_52w_high_pct": -47.48,
+   "off_window_high_pct": -47.48,
    "bar_date": "2026-12-20",
    "session_date": "2026-12-20",
    "bar_close": 46442.97,
@@ -46,7 +46,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.16,
+   "rr": 2.13,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -63,13 +63,12 @@
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
-     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
+     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
    "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
-    "ctx-2026-12-09-strategy-buying",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening"
    ],
@@ -89,8 +88,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 1518.58,
-   "change24h_pct": -1.676,
+   "last": 1518.87,
+   "change24h_pct": -1.649,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -107,7 +106,7 @@
    "macd_cross": null,
    "pct_b": 0.685,
    "atr14": 87.74214285714285,
-   "stop_suggest": 1343.0957142857142,
+   "stop_suggest": 1343.3857142857141,
    "target1": 1663.52,
    "target2": 1739.7097999999992,
    "hi52": 2807.34,
@@ -117,8 +116,8 @@
    "core_score": -35,
    "prev_close": 1541.58,
    "hi52_bars": 260,
-   "off_52w_high_pct": -45.91,
-   "off_window_high_pct": -45.91,
+   "off_52w_high_pct": -45.9,
+   "off_window_high_pct": -45.9,
    "bar_date": "2026-12-20",
    "session_date": "2026-12-20",
    "bar_close": 1541.58,
@@ -127,7 +126,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.83,
+   "rr": 0.82,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -139,10 +138,10 @@
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
-     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
+     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -164,8 +163,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 447.0,
-   "change24h_pct": -0.755,
+   "last": 447.4,
+   "change24h_pct": -0.732,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -183,8 +182,8 @@
    "pct_b": 0.451,
    "atr14": 18.32357142857142,
    "stop_suggest": 420.54910714285717,
-   "target1": 501.9707142857143,
-   "target2": 538.6178571428571,
+   "target1": 502.37071428571426,
+   "target2": 539.0178571428571,
    "hi52": 809.99,
    "lo52": 398.65,
    "hi20": 565.92,
@@ -192,8 +191,8 @@
    "core_score": -35,
    "prev_close": 451.3,
    "hi52_bars": 260,
-   "off_52w_high_pct": -44.81,
-   "off_window_high_pct": -44.81,
+   "off_52w_high_pct": -44.76,
+   "off_window_high_pct": -44.76,
    "bar_date": "2026-12-20",
    "session_date": "2026-12-20",
    "bar_close": 451.3,
@@ -202,7 +201,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.08,
+   "rr": 2.05,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -214,10 +213,10 @@
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
-     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
+     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -239,8 +238,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 59.21,
-   "change24h_pct": -0.471,
+   "last": 59.22,
+   "change24h_pct": -0.504,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -258,7 +257,7 @@
    "pct_b": 0.482,
    "atr14": 3.242142857142857,
    "stop_suggest": 53.39946428571429,
-   "target1": 68.93642857142856,
+   "target1": 68.94642857142857,
    "target2": 71.13819999999983,
    "hi52": 124.95,
    "lo52": 52.0,
@@ -289,10 +288,10 @@
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
-     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
+     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -314,8 +313,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.7697,
-   "change24h_pct": -1.497,
+   "last": 0.77,
+   "change24h_pct": -1.535,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -333,7 +332,7 @@
    "pct_b": 0.447,
    "atr14": 0.03662857142857144,
    "stop_suggest": 0.7244428571428572,
-   "target1": 0.8795857142857144,
+   "target1": 0.8798857142857144,
    "target2": 0.9371700000000018,
    "hi52": 1.6999,
    "lo52": 0.6461,
@@ -342,8 +341,8 @@
    "core_score": -35,
    "prev_close": 0.7783,
    "hi52_bars": 260,
-   "off_52w_high_pct": -54.72,
-   "off_window_high_pct": -54.72,
+   "off_52w_high_pct": -54.7,
+   "off_window_high_pct": -54.7,
    "bar_date": "2026-12-20",
    "session_date": "2026-12-20",
    "bar_close": 0.7783,
@@ -352,7 +351,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.43,
+   "rr": 2.41,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -364,10 +363,10 @@
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
-     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
+     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -389,8 +388,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.04864,
-   "change24h_pct": -1.896,
+   "last": 0.04868,
+   "change24h_pct": -1.914,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -407,8 +406,8 @@
    "macd_cross": null,
    "pct_b": 0.501,
    "atr14": 0.002537142857142857,
-   "stop_suggest": 0.04356571428571429,
-   "target1": 0.05625142857142858,
+   "stop_suggest": 0.04360571428571429,
+   "target1": 0.056291428571428576,
    "target2": 0.05746780000000008,
    "hi52": 0.11861,
    "lo52": 0.04156,
@@ -417,8 +416,8 @@
    "core_score": -35,
    "prev_close": 0.04884,
    "hi52_bars": 260,
-   "off_52w_high_pct": -58.99,
-   "off_window_high_pct": -58.99,
+   "off_52w_high_pct": -58.96,
+   "off_window_high_pct": -58.96,
    "bar_date": "2026-12-20",
    "session_date": "2026-12-20",
    "bar_close": 0.04884,
@@ -439,10 +438,10 @@
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
-     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
+     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -465,7 +464,7 @@
    "currency": "USD",
    "source": "binance",
    "last": 7.833,
-   "change24h_pct": -0.407,
+   "change24h_pct": -0.445,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -514,10 +513,10 @@
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
-     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
+     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -539,8 +538,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 5.945,
-   "change24h_pct": -1.328,
+   "last": 5.948,
+   "change24h_pct": -1.262,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -557,7 +556,7 @@
    "macd_cross": null,
    "pct_b": 0.639,
    "atr14": 0.2749999999999999,
-   "stop_suggest": 5.3950000000000005,
+   "stop_suggest": 5.398000000000001,
    "target1": 6.504,
    "target2": 6.8141599999999976,
    "hi52": 12.008,
@@ -567,8 +566,8 @@
    "core_score": -35,
    "prev_close": 5.982,
    "hi52_bars": 260,
-   "off_52w_high_pct": -50.49,
-   "off_window_high_pct": -50.49,
+   "off_52w_high_pct": -50.47,
+   "off_window_high_pct": -50.47,
    "bar_date": "2026-12-20",
    "session_date": "2026-12-20",
    "bar_close": 5.982,
@@ -577,7 +576,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.02,
+   "rr": 1.01,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -589,10 +588,10 @@
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
-     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
+     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -614,8 +613,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.1306,
-   "change24h_pct": -0.76,
+   "last": 0.1309,
+   "change24h_pct": -0.607,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -632,7 +631,7 @@
    "macd_cross": null,
    "pct_b": 0.622,
    "atr14": 0.006378571428571429,
-   "stop_suggest": 0.11784285714285714,
+   "stop_suggest": 0.11814285714285713,
    "target1": 0.1484,
    "target2": 0.149064,
    "hi52": 0.2887,
@@ -642,8 +641,8 @@
    "core_score": -35,
    "prev_close": 0.1325,
    "hi52_bars": 260,
-   "off_52w_high_pct": -54.76,
-   "off_window_high_pct": -54.76,
+   "off_52w_high_pct": -54.66,
+   "off_window_high_pct": -54.66,
    "bar_date": "2026-12-20",
    "session_date": "2026-12-20",
    "bar_close": 0.1325,
@@ -652,7 +651,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.4,
+   "rr": 1.37,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -664,10 +663,10 @@
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
-     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
+     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -689,8 +688,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.754,
-   "change24h_pct": -0.265,
+   "last": 0.755,
+   "change24h_pct": -1.048,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -708,7 +707,7 @@
    "pct_b": 0.413,
    "atr14": 0.04235714285714288,
    "stop_suggest": 0.6774107142857142,
-   "target1": 0.8810714285714286,
+   "target1": 0.8820714285714286,
    "target2": 0.94466,
    "hi52": 1.843,
    "lo52": 0.626,
@@ -718,7 +717,7 @@
    "prev_close": 0.759,
    "hi52_bars": 173,
    "off_52w_high_pct": null,
-   "off_window_high_pct": -59.09,
+   "off_window_high_pct": -59.03,
    "bar_date": "2026-12-20",
    "session_date": "2026-12-20",
    "bar_close": 0.759,
@@ -727,7 +726,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.66,
+   "rr": 1.64,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -739,10 +738,10 @@
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
-     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
+     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -764,8 +763,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 42.5,
-   "change24h_pct": -0.538,
+   "last": 42.58,
+   "change24h_pct": -0.351,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -782,7 +781,7 @@
    "macd_cross": null,
    "pct_b": 0.834,
    "atr14": 2.282142857142857,
-   "stop_suggest": 37.93571428571428,
+   "stop_suggest": 38.01571428571428,
    "target1": 43.74480000000007,
    "target2": 43.86,
    "hi52": 75.0,
@@ -792,8 +791,8 @@
    "core_score": -35,
    "prev_close": 43.32,
    "hi52_bars": 260,
-   "off_52w_high_pct": -43.33,
-   "off_window_high_pct": -43.33,
+   "off_52w_high_pct": -43.23,
+   "off_window_high_pct": -43.23,
    "bar_date": "2026-12-20",
    "session_date": "2026-12-20",
    "bar_close": 43.32,
@@ -802,7 +801,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.27,
+   "rr": 0.26,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -814,10 +813,10 @@
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
-     "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin"
+     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -839,8 +838,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:EMAAR.AE",
-   "last": 14.54,
-   "change24h_pct": 0.13774104683195176,
+   "last": 14.56,
+   "change24h_pct": 0.27548209366392573,
    "score": 50,
    "signal": "STRONG BUY",
    "reasons": [
@@ -857,9 +856,9 @@
    "macd_cross": null,
    "pct_b": 0.744,
    "atr14": 0.3357142857142853,
-   "stop_suggest": 13.868571428571428,
+   "stop_suggest": 13.88857142857143,
    "target1": 14.9,
-   "target2": 16.218571428571426,
+   "target2": 16.238571428571426,
    "hi52": 17.25,
    "lo52": 10.15,
    "hi20": 14.9,
@@ -867,8 +866,8 @@
    "core_score": 50,
    "prev_close": 14.52,
    "hi52_bars": 260,
-   "off_52w_high_pct": -15.71,
-   "off_window_high_pct": -15.71,
+   "off_52w_high_pct": -15.59,
+   "off_window_high_pct": -15.59,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
    "bar_close": 14.52,
@@ -877,17 +876,17 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "extended - wait",
-   "rr": 0.54,
+   "rr": 0.51,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -907,8 +906,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:EMIRATESNBD.AE",
-   "last": 36.9,
-   "change24h_pct": -0.4317350126353259,
+   "last": 36.86,
+   "change24h_pct": -0.5396680912124086,
    "score": 25,
    "signal": "BUY",
    "reasons": [
@@ -926,7 +925,7 @@
    "macd_cross": "bearish",
    "pct_b": 0.604,
    "atr14": 0.9542870000000002,
-   "stop_suggest": 34.991426,
+   "stop_suggest": 34.951426,
    "target1": 38.080002,
    "target2": 38.220001,
    "hi52": 38.220001,
@@ -936,8 +935,8 @@
    "core_score": 25,
    "prev_close": 37.060001,
    "hi52_bars": 260,
-   "off_52w_high_pct": -3.45,
-   "off_window_high_pct": -3.45,
+   "off_52w_high_pct": -3.56,
+   "off_window_high_pct": -3.56,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
    "bar_close": 37.060001,
@@ -946,17 +945,17 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.62,
+   "rr": 0.64,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1022,7 +1021,7 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "dib-ei-deal",
@@ -1030,7 +1029,7 @@
      "title": "DIB shareholders APPROVED buying Emirates Islamic on Sat Dec 19 (holders of 63.8% of capital present; ~3.49bn new DIB shares, ENBD to own 32.5% and exempted from the 10% cap). CBUAE/CMA approval still needed; completion expected ~Feb 2027 (unconfirmed). Vote block lifted - context only"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-dib-ei-deal",
     "ctx-2026-12-08-gulf-shipping"
@@ -1098,10 +1097,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1121,8 +1120,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:DEWA.AE",
-   "last": 2.96,
-   "change24h_pct": -1.3333333333333308,
+   "last": 2.98,
+   "change24h_pct": -0.666666666666671,
    "score": 50,
    "signal": "STRONG BUY",
    "reasons": [
@@ -1139,7 +1138,7 @@
    "macd_cross": null,
    "pct_b": 0.75,
    "atr14": 0.05499999999999994,
-   "stop_suggest": 2.85,
+   "stop_suggest": 2.87,
    "target1": 3.03,
    "target2": 3.15,
    "hi52": 3.15,
@@ -1149,8 +1148,8 @@
    "core_score": 50,
    "prev_close": 3.0,
    "hi52_bars": 260,
-   "off_52w_high_pct": -6.03,
-   "off_window_high_pct": -6.03,
+   "off_52w_high_pct": -5.4,
+   "off_window_high_pct": -5.4,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
    "bar_close": 3.0,
@@ -1159,17 +1158,17 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.64,
+   "rr": 0.45,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1234,10 +1233,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1257,8 +1256,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:AIRARABIA.AE",
-   "last": 5.3,
-   "change24h_pct": -0.375939849624074,
+   "last": 5.29,
+   "change24h_pct": -0.5639097744360999,
    "score": 40,
    "signal": "STRONG BUY",
    "reasons": [
@@ -1269,7 +1268,7 @@
     "fresh MACD bearish cross (last 3 sessions)",
     "RSI 57 neutral",
     "score 40 is within the 10-point hysteresis margin of STRONG BUY \u2014 band held (raw BUY)",
-    "live (unfinished bar at 5.3): would read BUY (score 25) if the session closed here \u2014 provisional, not the rating"
+    "live (unfinished bar at 5.29): would read BUY (score 25) if the session closed here \u2014 provisional, not the rating"
    ],
    "rsi": 57.3,
    "sma20": 5.243499999999999,
@@ -1278,9 +1277,9 @@
    "macd_cross": "bearish",
    "pct_b": 0.636,
    "atr14": 0.11428571428571464,
-   "stop_suggest": 5.07142857142857,
+   "stop_suggest": 5.0614285714285705,
    "target1": 5.48,
-   "target2": 5.871428571428573,
+   "target2": 5.861428571428573,
    "hi52": 5.89,
    "lo52": 3.72,
    "hi20": 5.48,
@@ -1288,8 +1287,8 @@
    "core_score": 40,
    "prev_close": 5.32,
    "hi52_bars": 260,
-   "off_52w_high_pct": -10.02,
-   "off_window_high_pct": -10.02,
+   "off_52w_high_pct": -10.19,
+   "off_window_high_pct": -10.19,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
    "bar_close": 5.32,
@@ -1298,17 +1297,17 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.79,
+   "rr": 0.83,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1379,10 +1378,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-emaardev-offer",
     "ctx-2026-12-08-gulf-shipping"
@@ -1448,10 +1447,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1516,10 +1515,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1585,10 +1584,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1608,8 +1607,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:FAB",
-   "last": 21.98,
-   "change24h_pct": -0.09090909090908594,
+   "last": 21.96,
+   "change24h_pct": -0.181818181818183,
    "score": 25,
    "signal": "BUY",
    "reasons": [
@@ -1620,16 +1619,16 @@
     "RSI 51 neutral",
     "new buys blocked by event window: FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027"
    ],
-   "rsi": 50.8,
-   "sma20": 22.395,
-   "sma50": 20.648000000000003,
-   "macd_hist": -0.17356510222037003,
+   "rsi": 50.6,
+   "sma20": 22.394,
+   "sma50": 20.6476,
+   "macd_hist": -0.17484145549672003,
    "macd_cross": null,
-   "pct_b": 0.311,
+   "pct_b": 0.303,
    "atr14": 0.5288123993677376,
    "stop_suggest": 21.127796900158067,
    "target1": 23.52,
-   "target2": 24.624061996838687,
+   "target2": 24.604061996838688,
    "hi52": 23.52,
    "lo52": 15.96,
    "hi20": 23.52,
@@ -1637,7 +1636,7 @@
    "core_score": 25,
    "prev_close": 22.0,
    "hi52_bars": null,
-   "off_52w_high_pct": -6.55,
+   "off_52w_high_pct": -6.63,
    "off_window_high_pct": null,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
@@ -1647,14 +1646,14 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.81,
+   "rr": 1.87,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "fab-rights-2026",
@@ -1662,7 +1661,7 @@
      "title": "FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027"
     }
    ],
-   "score_ctx": -10,
+   "score_ctx": -11,
    "ctx_items": [
     "ctx-2026-12-07-fab-rights",
     "ctx-2026-12-08-gulf-shipping"
@@ -1683,8 +1682,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADCB",
-   "last": 19.24,
-   "change24h_pct": -0.41407867494824835,
+   "last": 19.26,
+   "change24h_pct": -0.31055900621117516,
    "score": 35,
    "signal": "BUY",
    "reasons": [
@@ -1694,16 +1693,16 @@
     "MACD momentum negative",
     "RSI 62 neutral"
    ],
-   "rsi": 61.7,
-   "sma20": 19.031,
-   "sma50": 17.5588,
-   "macd_hist": -0.08991448347583786,
+   "rsi": 62.1,
+   "sma20": 19.032,
+   "sma50": 17.5592,
+   "macd_hist": -0.08863813019948208,
    "macd_cross": null,
-   "pct_b": 0.586,
+   "pct_b": 0.594,
    "atr14": 0.4297005788089489,
-   "stop_suggest": 18.3805988423821,
+   "stop_suggest": 18.400598842382102,
    "target1": 19.88,
-   "target2": 21.38850289404474,
+   "target2": 21.408502894044744,
    "hi52": 19.88,
    "lo52": 11.58,
    "hi20": 19.88,
@@ -1711,7 +1710,7 @@
    "core_score": 35,
    "prev_close": 19.32,
    "hi52_bars": null,
-   "off_52w_high_pct": -3.22,
+   "off_52w_high_pct": -3.12,
    "off_window_high_pct": null,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
@@ -1721,17 +1720,17 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.74,
+   "rr": 0.72,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1797,10 +1796,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1820,8 +1819,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ETISALAT",
-   "last": 25.86,
-   "change24h_pct": -0.691244239631339,
+   "last": 25.88,
+   "change24h_pct": -0.6144393241167445,
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
@@ -1832,16 +1831,16 @@
     "TradingView technical consensus bullish",
     "RSI 70 overbought \u2014 pullback risk (timing hint, not scored)"
    ],
-   "rsi": 70.0,
-   "sma20": 24.794999999999998,
-   "sma50": 22.7996,
-   "macd_hist": 0.04369968078038888,
+   "rsi": 70.4,
+   "sma20": 24.796,
+   "sma50": 22.8,
+   "macd_hist": 0.044976034056741776,
    "macd_cross": null,
-   "pct_b": 0.742,
+   "pct_b": 0.746,
    "atr14": 0.5771559295099608,
-   "stop_suggest": 24.70568814098008,
+   "stop_suggest": 24.72568814098008,
    "target1": 26.6,
-   "target2": 28.745779647549803,
+   "target2": 28.765779647549802,
    "hi52": 26.6,
    "lo52": 17.6,
    "hi20": 26.6,
@@ -1849,7 +1848,7 @@
    "core_score": 65,
    "prev_close": 26.04,
    "hi52_bars": null,
-   "off_52w_high_pct": -2.78,
+   "off_52w_high_pct": -2.71,
    "off_window_high_pct": null,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
@@ -1859,17 +1858,17 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "extended - wait",
-   "rr": 0.64,
+   "rr": 0.62,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1935,10 +1934,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1958,26 +1957,26 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADIB",
-   "last": 23.0,
-   "change24h_pct": 1.3215859030837107,
+   "last": 22.96,
+   "change24h_pct": 1.1453744493392204,
    "score": -35,
    "signal": "SELL",
    "reasons": [
-    "UAE session in progress: rating held at the 2026-12-18 reading (score -35); live reading BUY (score 25) is provisional",
-    "price above 50-day average (22.99) \u2014 uptrend",
+    "UAE session in progress: rating held at the 2026-12-18 reading (score -35); live reading SELL (score -25) is provisional",
+    "price below 50-day average (22.98) \u2014 downtrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
-    "RSI 42 neutral"
+    "RSI 41 neutral"
    ],
-   "rsi": 42.0,
-   "sma20": 24.141,
-   "sma50": 22.9853714738,
-   "macd_hist": -0.24288576538066975,
+   "rsi": 41.5,
+   "sma20": 24.139000000000003,
+   "sma50": 22.984571473800003,
+   "macd_hist": -0.24543847193337837,
    "macd_cross": null,
-   "pct_b": 0.02,
+   "pct_b": 0.007,
    "atr14": 0.5194521274357202,
-   "stop_suggest": 22.48054787256428,
-   "target1": 24.55835638230716,
+   "stop_suggest": 22.44054787256428,
+   "target1": 24.51835638230716,
    "target2": 25.16,
    "hi52": 27.79358152,
    "lo52": 18.17119707,
@@ -1986,13 +1985,13 @@
    "core_score": -35,
    "prev_close": 22.7,
    "hi52_bars": null,
-   "off_52w_high_pct": -17.25,
+   "off_52w_high_pct": -17.39,
    "off_window_high_pct": null,
    "bar_date": "2026-12-18",
    "session_date": "2026-12-18",
    "bar_close": null,
-   "signal_live": "BUY",
-   "score_live": 25,
+   "signal_live": "SELL",
+   "score_live": -25,
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
@@ -2003,10 +2002,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping",
     "ctx-2026-12-17-adib-rights-demand"
@@ -2073,10 +2072,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks"
+     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -2091,8 +2090,8 @@
   }
  ],
  "portfolio": [],
- "engine_version": "7a53a332be615a073c959fd837722db93982e89b",
- "data_ref_utc": "2026-12-21T07:09:54+00:00",
+ "engine_version": "f193861edb2aad0718db578f05b982094bf68ffb",
+ "data_ref_utc": "2026-12-21T07:19:31+00:00",
  "regime": {
   "crypto": {
    "state": "risk_off",
@@ -2139,7 +2138,7 @@
     {
      "id": "event_window",
      "label": "Event window",
-     "detail": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks",
+     "detail": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)",
      "kind": "context"
     }
    ],
@@ -2152,8 +2151,8 @@
  "venue_health": {
   "status": "ok",
   "usdt_usd_kraken": 0.99913,
-  "usdc_usdt_binance": 1.00068,
-  "btc_gap_pct": 0.001,
+  "usdc_usdt_binance": 1.00069,
+  "btc_gap_pct": 0.002,
   "btc_gap_basis": "same-moment quotes",
   "binance_cex_assets_d1": -1.828,
   "notes": [],
@@ -2162,175 +2161,175 @@
  "data_health": {
   "BTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ETHUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "binance"
   },
   "BNBUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "binance"
   },
   "SOLUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "binance"
   },
   "XRPUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "binance"
   },
   "DOGEUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LINKUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "binance"
   },
   "AVAXUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ADAUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "binance"
   },
   "GRAMUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "binance"
   },
   "EMAAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "yahoo:EMAAR.AE"
   },
   "EMIRATESNBD": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "yahoo:EMIRATESNBD.AE"
   },
   "DIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "yahoo:DIB.AE"
   },
   "SALIK": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "yahoo:SALIK.AE"
   },
   "DEWA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "yahoo:DEWA.AE"
   },
   "TALABAT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "yahoo:TALABAT.AE"
   },
   "AIRARABIA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "yahoo:AIRARABIA.AE"
   },
   "ALDAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ALDAR"
   },
   "FAB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "tradingview:ADX:FAB"
   },
   "ADCB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADCB"
   },
   "IHC": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "tradingview:ADX:IHC"
   },
   "EAND": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ETISALAT"
   },
   "ADNOCGAS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCGAS"
   },
   "ADIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADIB"
   },
   "EMAARDEV": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "yahoo:EMAARDEV.AE"
   },
   "DU": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "yahoo:DU.AE"
   },
   "TECOM": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "yahoo:TECOM.AE"
   },
   "ADNOCDRILL": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-21T07:09:54+00:00",
+   "last_ok_utc": "2026-12-21T07:19:31+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCDRILL"
   }
@@ -2354,7 +2353,7 @@
   },
   {
    "id": "uae-waters-tanker-strikes",
-   "title": "Escalation at sea: drones hit tankers at the outer Fujairah anchorage (~12 nm off the UAE coast) Dec 15-16 (Ocean Loyalty damaged, one crew hurt; at least six vessels struck in the region); IRGC announces a 'new phase' in Hormuz; attacks off Iraq - no strike on UAE land; no US-Iran talks",
+   "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)",
    "gate": "info",
    "targets": [
     "uae"
@@ -2394,7 +2393,7 @@
   },
   {
    "id": "binance-kucoin-eu-2027-01-07",
-   "title": "Binance stopped processing transfers with KuCoin Global and other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18); KuCoin's EU wind-down deadline Jan 7 - do not send USDT between Binance and KuCoin",
+   "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin",
    "gate": "info",
    "targets": [
     "crypto"
@@ -2403,11 +2402,11 @@
  ],
  "context": {
   "stale": false,
-  "generated_at_utc": "2026-12-20T07:20:51+00:00",
-  "items_used": 9
+  "generated_at_utc": "2026-12-21T07:18:21+00:00",
+  "items_used": 8
  },
  "forecasts": {
-  "open": 180,
+  "open": 186,
   "resolved": 60,
   "brier": 0.2133,
   "brier_climatology": 0.217,

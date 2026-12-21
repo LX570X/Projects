@@ -1,6 +1,20 @@
 {
- "generated_at_utc": "2026-12-21T07:10:26+00:00",
+ "generated_at_utc": "2026-12-21T07:20:03+00:00",
  "items": [
+  {
+   "id": "a26725315a2d",
+   "title": "Vessels Go as Far as India for Transshipment Amid Surge in Attacks in Strait of Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zcVA0Um9ScTFocW4zcW5BMHY4eUxMd3NIS2p1eVJDZks5SVViaGlyeHJjbXZNckdQaThOUjJkMC04dFhvMngzSEVaaGU1ZDRicmlZZkpaVkNPMEZobFgtTXBHMEFRWWtYV3BZNXhn?oc=5",
+   "source": "news.sbs.co.kr",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-21T07:10:37+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-21T07:20:03+00:00"
+  },
   {
    "id": "bbfe957d9614",
    "title": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
@@ -1670,6 +1684,22 @@
    "tickers": [],
    "feed": "gnews_gulf",
    "first_seen_utc": "2026-12-21T07:10:26+00:00"
+  },
+  {
+   "id": "530c5f6c9b9a",
+   "title": "Fake Tether, Bitcoin Used to Trick Sellers in Payments… Binance Warns of Counterfeit Token Scam",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55by1vWFJVeWRwaURDZmY5QklsT21qdkV4TlY1R09FUlY0dEJpYXpCaS1ONkFzYkJTekR4S2t1OWsyakVHTFJpZGlzdEJJQ01VbnhhWG04X19EVlRVdm1vX3lZZHkwVGRFNlNDSldjcHpaWmdIT1E?oc=5",
+   "source": "BigGo Finance",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-19T19:03:47+00:00",
+   "tags": [
+    "stablecoin"
+   ],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "gnews_tether",
+   "first_seen_utc": "2026-12-21T07:20:03+00:00"
   },
   {
    "id": "731d89b47bb4",
@@ -10496,32 +10526,6 @@
    "tickers": [],
    "feed": "gnews_uae",
    "first_seen_utc": "2026-12-17T07:10:29+00:00"
-  },
-  {
-   "id": "4a515f96ba1d",
-   "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
-   "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
-   "source": "The Block",
-   "source_tier": "secondary",
-   "published_utc": "2026-12-16T18:12:13+00:00",
-   "tags": [],
-   "tickers": [
-    "BTCUSDT"
-   ],
-   "feed": "theblock",
-   "first_seen_utc": "2026-12-17T07:10:29+00:00"
-  },
-  {
-   "id": "213b54330b04",
-   "title": "How Investors Are Reacting To GlobalFoundries (GFS) New Fab Deal",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX3d3aGhnSktOckJVNDhTYjFkUnN5RS1SS1pTRXZjT25iMDdWX1FaV1AyVXlkTG1RckVaWFltTkp2aTVSSFotLUR5UW9yTmVMZFlNZW95aFNVU3lsSWVOTUp3dXM0M3hQR2JoejJyUnlSYjNzRjFvTHFhTl96Wkd0aVpOeElPZFU3MlpLUnhvREZITjI3eVprNnA5UXhBSlBDRE40MmRVREZxVmc?oc=5",
-   "source": "Yahoo Finance",
-   "source_tier": "tertiary",
-   "published_utc": "2026-12-16T18:10:55+00:00",
-   "tags": [],
-   "tickers": [],
-   "feed": "gnews_uae",
-   "first_seen_utc": "2026-12-17T07:10:29+00:00"
   }
  ],
  "feeds": {
@@ -10547,7 +10551,7 @@
   },
   "gnews_binance": {
    "ok": true,
-   "count": 52,
+   "count": 51,
    "error": null
   },
   "gnews_tether": {
@@ -10562,7 +10566,7 @@
   },
   "gnews_gulf": {
    "ok": true,
-   "count": 56,
+   "count": 57,
    "error": null
   }
  }
