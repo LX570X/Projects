@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-20T07:22:46+00:00",
+ "generated_at_utc": "2026-12-21T07:10:27+00:00",
  "window": {
   "start": "2026-07-17",
-  "end": "2026-12-19"
+  "end": "2026-12-20"
  },
  "by_band": {
   "crypto": {
@@ -43,27 +43,27 @@
     "n_rows": 133
    },
    "SELL": {
-    "n": 370,
-    "n_days": 86,
-    "mean_fwd7": -5.0926,
-    "hit7": 0.2811,
-    "mean_fwd30": -15.1586,
-    "hit30": 0.2332,
-    "median_fwd7": -5.1246,
-    "n30": 223,
-    "n_days30": 67,
-    "n_rows": 437
+    "n": 379,
+    "n_days": 87,
+    "mean_fwd7": -4.9225,
+    "hit7": 0.2902,
+    "mean_fwd30": -15.1265,
+    "hit30": 0.2304,
+    "median_fwd7": -4.9324,
+    "n30": 230,
+    "n_days30": 68,
+    "n_rows": 448
    },
    "STRONG SELL": {
-    "n": 274,
-    "n_days": 82,
-    "mean_fwd7": -4.0343,
-    "hit7": 0.1533,
-    "mean_fwd30": -16.6868,
-    "hit30": 0.203,
-    "median_fwd7": -4.3686,
-    "n30": 202,
-    "n_days30": 69,
+    "n": 276,
+    "n_days": 83,
+    "mean_fwd7": -3.9702,
+    "hit7": 0.1594,
+    "mean_fwd30": -16.699,
+    "hit30": 0.199,
+    "median_fwd7": -4.3148,
+    "n30": 206,
+    "n_days30": 70,
     "n_rows": 284
    }
   },
@@ -194,13 +194,13 @@
  },
  "base": {
   "crypto": {
-   "mean_fwd7": -0.9545,
-   "hit7": 0.3811,
-   "mean_fwd30": -3.7567,
-   "hit30": 0.4409,
-   "n": 1417,
-   "n_days": 132,
-   "n30": 1175
+   "mean_fwd7": -0.9274,
+   "hit7": 0.3838,
+   "mean_fwd30": -3.8635,
+   "hit30": 0.4376,
+   "n": 1428,
+   "n_days": 133,
+   "n30": 1186
   },
   "DFM": {
    "mean_fwd7": 0.9786,
@@ -222,18 +222,18 @@
   }
  },
  "flips_per_30d": {
-  "crypto": 5.702,
+  "crypto": 5.665,
   "DFM": 4.651,
   "ADX": 4.084
  },
  "ic": {
   "crypto": {
-   "ic7": -0.0278,
-   "n_dates": 128,
-   "share_pos": 0.453,
+   "ic7": -0.0311,
+   "n_dates": 129,
+   "share_pos": 0.45,
    "ci90": [
-    -0.094,
-    0.0208
+    -0.0971,
+    0.0216
    ]
   },
   "DFM": {
@@ -262,20 +262,20 @@
  },
  "spread": {
   "crypto": {
-   "buy_minus_sell_fwd7": 7.4191,
+   "buy_minus_sell_fwd7": 7.2981,
    "ci90": [
-    3.6985,
-    11.5094
+    3.6246,
+    11.0392
    ],
    "n_buy": 640,
-   "n_sell": 644,
-   "n_days": 132,
+   "n_sell": 655,
+   "n_days": 133,
    "buy_minus_date_mean_fwd7": -0.0846,
    "n_dates_selection": 83,
    "verdict_basis": {
     "since_utc": "2026-12-07T08:00:00+00:00",
-    "rows": 143,
-    "n_days": 6,
+    "rows": 154,
+    "n_days": 7,
     "buy_minus_sell_fwd7": null,
     "ci90": [
      null,
@@ -344,11 +344,11 @@
   }
  },
  "notes": [
-  "crypto: 1494 rated rows, 132 dates with a 7-day outcome, 128 IC dates, flips averaged over 11 tickers",
+  "crypto: 1505 rated rows, 133 dates with a 7-day outcome, 129 IC dates, flips averaged over 11 tickers",
   "DFM: 966 rated rows, 93 dates with a 7-day outcome, 93 IC dates, flips averaged over 10 tickers",
   "ADX: 847 rated rows, 93 dates with a 7-day outcome, 93 IC dates, flips averaged over 10 tickers",
-  "rows read 6316, after dedupe by (ticker, bar_date) 4114; unrated/not RATED 43; unknown market 0; UAE weekend/holiday-dated rows dropped 749; frozen UAE quotes dropped 15; implausible ratios dropped 0",
-  "exit prices: 5736 from completed bars, 17 from later history rows' last",
+  "rows read 6345, after dedupe by (ticker, bar_date) 4125; unrated/not RATED 43; unknown market 0; UAE weekend/holiday-dated rows dropped 749; frozen UAE quotes dropped 15; implausible ratios dropped 0",
+  "exit prices: 5758 from completed bars, 17 from later history rows' last",
   "entry = row 'last' (price when the rating was published); exit = first completed close on/after bar_date + h calendar days (max 7d later); mean_fwd* in percent, hit* as fractions",
   "verdict: judged only on rows published since 2026-12-07T08:00:00+00:00 (the current engine; older/backfilled rows are descriptive only); 'insufficient data' if < 40 dates; 'positive spread' needs BUY+ minus SELL+ mean fwd7 > 0 AND BUY+ minus the same-date mean > 0, each with a 7-day block-bootstrap 90% interval above 0 (500 resamples, seed 20261207); 'timing only' = the bands time the market but do not select assets"
  ]
