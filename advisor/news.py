@@ -310,6 +310,20 @@ _NEW_INCIDENT = _rx(r"\bagain\b|\b(?:new|fresh|another|second|latest)\s+(?:\w+\s
 # details ...") is a retrospective. 2026-12-14: four such headlines in 6 h set
 # venue_health to 'warn'.
 _YEAR = _rx(r"\b(20\d\d)\b")
+# Recovery / remediation stories ("Binance recovers $20.51M in ETH and ARB frozen
+# by Arbitrum following October hack", "Arbitrum breaks crypto's core rule again
+# to recover stolen Binance funds") are good news about a PAST incident, even when
+# they say "frozen", "stolen" or "again". 2026-12-22: two such headlines in 6 h set
+# venue_health to 'warn'. They stay a venue incident if they also signal a NEW
+# incident next to an incident word, or a withdrawal halt.
+_RECOVERY = _rx(r"\b(recover(?:s|ed|ing|y)?|return(?:s|ed|ing)?|refund(?:s|ed|ing)?|reclaim\w*|"
+                r"claw(?:s|ed|ing)? back|seiz(?:e|es|ed|ure)|forfeit\w*|unfr(?:eez\w*|oze\w*)|restitution)\b")
+_NEW_INCIDENT_STRICT = _rx(r"\b(?:new|fresh|another|second|latest)\s+(?:\w+\s+)?"
+                           r"(?:hack|breach|exploit|attack|incident|halt|outage|suspension|freeze|drain)\w*|"
+                           r"\b(?:hack|breach|exploit|attack|halt|suspend|outage|drain|freez|froze)\w*\s+(?:\w+\s+){0,2}again\b|"
+                           r"\bagain\s+(?:\w+\s+){0,1}(?:hack|breach|exploit|attack|halt|suspend|outage|drain|freez|froze)\w*")
+_WITHDRAWAL_HALT = _rx(r"\b(?:halt|suspend|paus|freez|froze|stop|block|disrupt|delay)\w*\s+(?:\w+\s+){0,2}withdrawals?\b|"
+                       r"\bwithdrawals?\s+(?:\w+\s+){0,2}(?:halt|suspend|paus|frozen|froze|stop|block|disrupt|delay)\w*")
 # "Binance will suspend MUUB deposits, withdrawals and some conversions": a
 # scheduled notice for ONE token (network upgrade, dividend, delisting) - not a
 # venue incident, unless the token is a stablecoin the user holds.
@@ -451,7 +465,9 @@ def tag_item(title, watchlist):
         syms = [m for m in _TOKEN_SYM.findall(t) if m not in _NOT_A_TOKEN]
         single_token = bool(_SINGLE_TOKEN_NOTICE.search(t)) and len(syms) == 1 \
             and not _VENUE_STRONG.search(t) and not re.search(r"\b(USDT|USDC|FDUSD)\b", t)
-        if not (follow_up or retrospective or single_token):
+        recovery = bool(_RECOVERY.search(t)) and not _NEW_INCIDENT_STRICT.search(t) \
+            and not _WITHDRAWAL_HALT.search(t)
+        if not (follow_up or retrospective or single_token or recovery):
             tags.add("venue")
     if _STABLE_ENTITY.search(t) or _STABLE_CS.search(t) or (_USDT_SOLO.search(t) and _STABLE_RISK.search(t)):
         tags.add("stablecoin")

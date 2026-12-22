@@ -276,6 +276,30 @@ class PostHackAndHackerMoves(unittest.TestCase):
             self.assertIn("venue", news.tag_item(t, self.WL)[0], t)
 
 
+class RecoveryStories(unittest.TestCase):
+    """2026-12-22: two 'Arbitrum returns frozen hack funds to Binance' headlines
+    in 6 h set venue_health to 'warn'."""
+    WL = {"uae_stocks": [], "crypto": []}
+
+    def test_recoveries_are_not_incidents(self):
+        for t in ("Binance Recovers $20.51M in ETH and ARB Frozen by Arbitrum Following October Hack",
+                  "Arbitrum Breaks Crypto\u2019s Core Rule Again to Recover Stolen Binance Funds",
+                  "Arbitrum returns $20.51 million in frozen ETH and ARB to Binance after October hack",
+                  "Binance Asks Optimism to Return 44.2M OP Frozen After Hack",
+                  "Binance Recovers $20.51 Million Assets Frozen After October Hack",
+                  "US moves to seize crypto stolen in Binance heist"):
+            self.assertNotIn("venue", news.tag_item(t, self.WL)[0], t)
+
+    def test_new_incident_or_halt_still_counts(self):
+        for t in ("Binance hacked again, recovers part of the stolen funds",
+                  "Binance suspends withdrawals while it works to recover stolen funds",
+                  "Binance hit by new breach, vows to refund users",
+                  "Binance freezes withdrawals again as it seeks to return funds",
+                  "Binance halts withdrawals after exploit",
+                  "Binance hot wallet drained in fresh exploit"):
+            self.assertIn("venue", news.tag_item(t, self.WL)[0], t)
+
+
 class PrevSessionByLocalDate(unittest.TestCase):
     def test_monday_bar_not_merged_away(self):
         import fetch_external as fe

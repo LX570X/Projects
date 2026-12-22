@@ -768,7 +768,11 @@ def fetch_yahoo(name):
     sym, scale = YAHOO[name]
     url = URLS["yahoo"].format(sym=sym)
     p = parse_yahoo_chart(get_json(url), scale_over=scale)
-    return {name: record(name, p["value"], source=url, asof=iso(p["asof_ts"]),
+    # The last few daily bars, kept for diagnosis: on 2026-12-21/22 Brent's d1
+    # (-2.7%, -2.3%) disagreed with its own day-to-day readings (+1.0%), which
+    # looks like the live quote and the bar series being on different contracts.
+    tail = [[iso(t), round(v, 4)] for t, v in p["series"][-3:]]
+    return {name: record(name, p["value"], source=url, asof=iso(p["asof_ts"]), bars_tail=tail,
                          **changes(p["series"], p["value"], p["asof_ts"], trading=True,
                                    gmtoffset=p.get("gmtoffset")))}
 
