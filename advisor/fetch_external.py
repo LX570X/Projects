@@ -93,6 +93,32 @@ YAHOO = {  # feed -> (url-encoded symbol, divide-by-10-above)
     "spx": ("%5EGSPC", None),
     "dfmgi": ("DFMGI.AE", None),
 }
+# Feeds whose live Yahoo quote (and the current day's bar) can sit on a different
+# futures contract than the settled bars. 2026-12-19/22: BZ=F quoted ~87.6-88.5
+# live while ICE Brent front-month settled 90.02 (Dec 18) and 90.61 (Dec 21);
+# Yahoo later rewrote those bars to the settlements, so the 1-day change read
+# -2.3% to -2.7% on days Brent rose. Use completed (prior-day) bars only.
+SETTLED_ONLY = {"brent"}
+
+
+def settled_view(p):
+    """Value/asof/series from bars dated (exchange-local) before the live quote's
+    day - i.e. the last settlement - for SETTLED_ONLY feeds. Unchanged if none."""
+    series, asof = p.get("series") or [], p.get("asof_ts")
+    if not series or asof is None:
+        return p
+    off = _f(p.get("gmtoffset")) or 0.0
+
+    def day(t):
+        return datetime.fromtimestamp(t + off, timezone.utc).date()
+    prior = [(t, v) for t, v in series if day(t) < day(asof)]
+    if not prior:
+        return p
+    out = dict(p)
+    out["value"], out["asof_ts"] = prior[-1][1], prior[-1][0]
+    out["series"] = prior
+    out["basis"] = "last settlement (live quote can be another contract)"
+    return out
 TV_INDEX = {"dfmgi": "DFM:DFMGI", "fadgi": "ADX:FADGI"}
 TV_COLS = ["name", "close", "change", "Perf.W", "Perf.1M"]
 TV_COLS_MIN = ["name", "close", "change"]
@@ -768,11 +794,15 @@ def fetch_yahoo(name):
     sym, scale = YAHOO[name]
     url = URLS["yahoo"].format(sym=sym)
     p = parse_yahoo_chart(get_json(url), scale_over=scale)
-    # The last few daily bars, kept for diagnosis: on 2026-12-21/22 Brent's d1
-    # (-2.7%, -2.3%) disagreed with its own day-to-day readings (+1.0%), which
-    # looks like the live quote and the bar series being on different contracts.
+    # The last few daily bars as fetched, kept for diagnosis (2026-12-22: they
+    # showed BZ=F's live quote on another contract than its settled bars).
     tail = [[iso(t), round(v, 4)] for t, v in p["series"][-3:]]
-    return {name: record(name, p["value"], source=url, asof=iso(p["asof_ts"]), bars_tail=tail,
+    extra = {}
+    if name in SETTLED_ONLY:
+        p = settled_view(p)
+        if p.get("basis"):
+            extra["basis"] = p["basis"]
+    return {name: record(name, p["value"], source=url, asof=iso(p["asof_ts"]), bars_tail=tail, **extra,
                          **changes(p["series"], p["value"], p["asof_ts"], trading=True,
                                    gmtoffset=p.get("gmtoffset")))}
 

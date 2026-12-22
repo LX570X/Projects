@@ -509,7 +509,7 @@ def ext_value(name, f):
     if name in ("us10y", "real_yield_10y", "btc_dominance"):
         return f"{v:.2f}%"
     if name == "brent":
-        return f"${v:,.2f}"
+        return f"${v:,.2f}" + (' <span class="muted">last settle</span>' if f.get("basis") else "")
     return fmt(v)
 
 

@@ -313,6 +313,43 @@ class PrevSessionByLocalDate(unittest.TestCase):
                                -1.182, places=2)
 
 
+class BrentSettledBarsOnly(unittest.TestCase):
+    """2026-12-22: BZ=F's live quote (88.53) sat on another contract than the
+    settled bars (90.02 Dec 18, 90.61 Dec 21), so d1 read -2.3% on an up day."""
+
+    def _payload(self, price, ptime, bars):
+        return {"chart": {"result": [{"meta": {"regularMarketPrice": price, "regularMarketTime": ptime,
+                                                "symbol": "BZ=F", "gmtoffset": -18000},
+                                       "timestamp": [t for t, _ in bars],
+                                       "indicators": {"quote": [{"close": [v for _, v in bars]}]}}]}}
+
+    def test_brent_uses_last_settlement(self):
+        import fetch_external as fe
+        ts = lambda y, m, d, h, mi=0: int(datetime(y, m, d, h, mi, tzinfo=timezone.utc).timestamp())
+        bars = [(ts(2026, 12, 17, 5), 89.66), (ts(2026, 12, 18, 5), 90.02), (ts(2026, 12, 21, 5), 90.61),
+                (ts(2026, 12, 22, 5), 88.53)]
+        orig = fe.get_json
+        fe.get_json = lambda url: self._payload(88.53, ts(2026, 12, 22, 7, 11), bars)
+        try:
+            b = fe.fetch_yahoo("brent")["brent"]
+            s = fe.fetch_yahoo("spx")["spx"]
+        finally:
+            fe.get_json = orig
+        self.assertEqual(b["value"], 90.61)
+        self.assertAlmostEqual(b["d1"], 0.655, places=2)
+        self.assertEqual(b["asof"], "2026-12-21T05:00:00+00:00")
+        self.assertIn("settlement", b["basis"])
+        self.assertEqual(len(b["bars_tail"]), 3)
+        # other Yahoo feeds keep the live quote
+        self.assertEqual(s["value"], 88.53)
+        self.assertNotIn("basis", s)
+
+    def test_no_prior_bar_leaves_quote(self):
+        import fetch_external as fe
+        p = {"value": 88.5, "asof_ts": 1000, "series": [(990, 88.5)], "gmtoffset": 0}
+        self.assertIs(fe.settled_view(p), p)
+
+
 class DfmChangesFromTradingView(unittest.TestCase):
     """2026-12-18/20: Yahoo's short DFMGI.AE series left d1 empty, so it was filled
     from our own daily snapshots (intraday vs yesterday's run; 0.0 on weekends)."""
