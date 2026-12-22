@@ -1,17 +1,11 @@
 {
- "generated_at_utc": "2026-12-22T07:22:51+00:00",
+ "generated_at_utc": "2026-12-22T07:25:41+00:00",
  "alerts": [
   {
-   "ticker": "BINANCE",
+   "ticker": "XRPUSDT",
    "severity": "info",
-   "type": "venue_health",
-   "msg": "BINANCE venue checks back to normal (was warn)."
-  },
-  {
-   "ticker": "*",
-   "severity": "info",
-   "type": "event_gate",
-   "msg": "Event window open: Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21) (optimism-op-vote-2026-12-24) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
+   "type": "big_move",
+   "msg": "XRPUSDT moved -4.0% in the last day (now 0.7396 USD)"
   }
  ]
 }
