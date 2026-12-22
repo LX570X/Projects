@@ -1,6 +1,20 @@
 {
- "generated_at_utc": "2026-12-22T07:10:39+00:00",
+ "generated_at_utc": "2026-12-22T07:22:50+00:00",
  "items": [
+  {
+   "id": "14d6dfde1fb2",
+   "title": "Oil Prices Steady as Hormuz Attack Fears Offset Rising Saudi Exports",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONC1UcjV6b05jM1F6YUtXYlIwdzhycXFlU1F1Wk81bmpUSDY2QjZIZnE0dVlZLW8zNHBvTzlBVmVaeUI5c0h0eHlnRERlVzNXZ2xHUGFyQ0JiYmlsejNoQnZxZkUtMC1EbWU3Y3pfMU1TU1dxazBFbUFqU2t1UkROUTlka0hzM1VheXI3Yk1RWFZ5Qmp6NDltSWtJWXZPQ0EwVDYtaC1fWDNtbFlpdFA5MjRGaFB3aU9ROFljTg?oc=5",
+   "source": "Jordan News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-22T07:16:02+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-22T07:22:50+00:00"
+  },
   {
    "id": "2c6697921096",
    "title": "Aldar generates AED5.5 billion in sales at launch of The Grounds in Dubai",
@@ -37,9 +51,7 @@
    "source": "FinanceFeeds",
    "source_tier": "tertiary",
    "published_utc": "2026-12-22T06:54:05+00:00",
-   "tags": [
-    "venue"
-   ],
+   "tags": [],
    "tickers": [
     "ETHUSDT"
    ],
@@ -124,6 +136,18 @@
    "feed": "binance_announcements",
    "first_seen_utc": "2026-12-22T07:10:39+00:00",
    "catalog": "Latest Binance News"
+  },
+  {
+   "id": "043a2bf5f6f7",
+   "title": "Here’s what happened in crypto today",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2026-12-22T06:00:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2026-12-22T07:22:50+00:00"
   },
   {
    "id": "47e79cba215b",
@@ -317,9 +341,7 @@
    "source": "Crypto Economy",
    "source_tier": "tertiary",
    "published_utc": "2026-12-22T01:45:12+00:00",
-   "tags": [
-    "venue"
-   ],
+   "tags": [],
    "tickers": [],
    "feed": "gnews_binance",
    "first_seen_utc": "2026-12-22T07:10:39+00:00"
@@ -441,6 +463,20 @@
    ],
    "feed": "gnews_binance",
    "first_seen_utc": "2026-12-22T07:10:39+00:00"
+  },
+  {
+   "id": "633d05616f62",
+   "title": "Three sailors injured, two missing after missile strikes vessel travelling from Somalia to UAE",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRDlwdG1WemNISnppLU0yel9hZ1JqdldVSEFnZzBidXlrdUZWdXktVzM3SVJGWWhYTmJVaXFUQWFqNTljRTRlNkFVT0tYaEhxc1YtY3JNb3hBejNNSVpsU0wySXpRY3BNd2UwbmtWTi1mNl8wQWlPVU02V1dlNmp2ZFJoZFBWT2hyYnFKMDFSSkxqYzFvRnViU3VwSXRkU3JjX2QzMXNMeGZwTG9QTmFPcG1qQjhFeTUwUGFBZWRYV096V3o0ZXdBeEEtRDNyOEhpS1RpUEdOS0VBR2pNWU5scGp3?oc=5",
+   "source": "Hiiraan Online",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-21T23:20:07+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-22T07:22:50+00:00"
   },
   {
    "id": "9ed36aadde3b",
@@ -597,9 +633,7 @@
    "source": "FXDailyReport.Com",
    "source_tier": "tertiary",
    "published_utc": "2026-12-21T20:35:49+00:00",
-   "tags": [
-    "venue"
-   ],
+   "tags": [],
    "tickers": [],
    "feed": "gnews_binance",
    "first_seen_utc": "2026-12-22T07:10:39+00:00"
@@ -715,9 +749,7 @@
    "source": "DD News",
    "source_tier": "tertiary",
    "published_utc": "2026-12-21T19:14:10+00:00",
-   "tags": [
-    "venue"
-   ],
+   "tags": [],
    "tickers": [],
    "feed": "gnews_binance",
    "first_seen_utc": "2026-12-22T07:10:39+00:00"
@@ -769,9 +801,7 @@
    "source": "CoinMarketCap",
    "source_tier": "tertiary",
    "published_utc": "2026-12-21T18:45:00+00:00",
-   "tags": [
-    "venue"
-   ],
+   "tags": [],
    "tickers": [],
    "feed": "gnews_binance",
    "first_seen_utc": "2026-12-22T07:10:39+00:00"
@@ -875,9 +905,7 @@
    "source": "Cryptonews.net",
    "source_tier": "tertiary",
    "published_utc": "2026-12-21T17:45:53+00:00",
-   "tags": [
-    "venue"
-   ],
+   "tags": [],
    "tickers": [
     "ETHUSDT"
    ],
@@ -2006,6 +2034,20 @@
    "tickers": [],
    "feed": "gnews_gulf",
    "first_seen_utc": "2026-12-22T07:10:39+00:00"
+  },
+  {
+   "id": "ed2a2228ba0f",
+   "title": "Dubai and Middle East flight disruption: Saudi Arabia continues to face aerial attacks and DXB issues advice to passengers",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYlM1YV9zQ25fUmxTRWlQQi1GbnRURkIyM2YzbGZ6QndPYWhvN3c4MzVDdkdYaWEtamxjcTdjUzhSejExbUFVY1RjOUFhMEVqLW1VZTdRVXRjWVcyeVB3ZlpZbEdJTURWcFZDbFhVMGpWSU0zczRyQTlGcF9TMldVWGNwSWdVcTg0bnNEeVhpTTFzMGhUclNqQ0pmeFY5YkZoZU9ZLVJZbm9wZzFiQjJSWUxGN3djekRMQjAtY1pyVDE0bUJSSjhYb1ZRRGhfeE5meFdBVndtaV9Ea0U?oc=5",
+   "source": "Condé Nast Traveller Middle East",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-21T10:11:19+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-22T07:22:50+00:00"
   },
   {
    "id": "caa663e0e79c",
@@ -3692,6 +3734,20 @@
    "tickers": [],
    "feed": "gnews_binance",
    "first_seen_utc": "2026-12-21T07:10:26+00:00"
+  },
+  {
+   "id": "40ffc1adc334",
+   "title": "Bitcoin Hits 6-Week Low After Binance Hack, Triggering $1.6B In Liquidations",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaGdVeVk3QUJIUGZaWGFiNkgtTUQ2M1pWcXlZdmJQZzM4Vi02ekE0VWtrTXZSZDViMkVnZFBUSDRtd1Jlc3RvQWpKRElTSzl3amt6d1pldExlTmRKY0JGMjN5aktkcElRWlY2cjh3b2g0RUotUHV6aTBiZ3BaQnRlSElYYVlBa2hJRVh1WE5WVkhXNTBDTWpTMnE2ZVI5dE43Q1FUcWd0ZHNZdHNZU2FlcVZwVGNpYkpmdFFUUlE1OXdxVnJxVE5GWlpB?oc=5",
+   "source": "Stocktwits",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-20T14:24:03+00:00",
+   "tags": [],
+   "tickers": [
+    "BTCUSDT"
+   ],
+   "feed": "gnews_binance",
+   "first_seen_utc": "2026-12-22T07:22:50+00:00"
   },
   {
    "id": "da373b4441ea",
@@ -5946,9 +6002,7 @@
    "source": "GovInfoSecurity",
    "source_tier": "tertiary",
    "published_utc": "2026-12-19T02:35:14+00:00",
-   "tags": [
-    "venue"
-   ],
+   "tags": [],
    "tickers": [],
    "feed": "gnews_binance",
    "first_seen_utc": "2026-12-20T07:22:45+00:00"
@@ -10553,74 +10607,6 @@
    "tickers": [],
    "feed": "gnews_gulf",
    "first_seen_utc": "2026-12-18T07:10:28+00:00"
-  },
-  {
-   "id": "2d6196229eb2",
-   "title": "Brent tops 87 dollars after fresh attacks around Strait of Hormuz",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUHBvT2x4amVma0NCRU1HOFRuQlI5ZDNaelFxeG9jSkY3RHlqSVpVbk5mUDRCYmo5R20zUWZyNm1UeHYtRUJPSE8zMWV4MU91cXEzTzRBd0FKQ0szWXlSajczdFFsQjRIYXQ2aHhxXzdaQmdyV3RpRzNweU4zU05NdjR2U3Z1U0hwaVUtTFVkMlFFU0hKaEE?oc=5",
-   "source": "energynews.pro",
-   "source_tier": "tertiary",
-   "published_utc": "2026-12-17T13:31:49+00:00",
-   "tags": [
-    "gulf_security"
-   ],
-   "tickers": [],
-   "feed": "gnews_gulf",
-   "first_seen_utc": "2026-12-18T07:10:28+00:00"
-  },
-  {
-   "id": "204799bf70ab",
-   "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
-   "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
-   "source": "The Block",
-   "source_tier": "secondary",
-   "published_utc": "2026-12-17T13:31:40+00:00",
-   "tags": [],
-   "tickers": [
-    "ETHUSDT"
-   ],
-   "feed": "theblock",
-   "first_seen_utc": "2026-12-18T07:10:28+00:00"
-  },
-  {
-   "id": "c2d1d1953fd0",
-   "title": "The funds which helped Wren Sterling’s DFM during tech selloff",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZTVYWHowY0VmLUhMYy10ejlkOEEyWWc3NGhiTzZnOVZNWlFITTBTdVptZHpHWTVCVmFrbTdXQmh2TlFDS193MlhTVUl2R04wV3VvNGRzTXhQMVNzWVdFTGZwRHdIcTJMa28tRFEzNU9GLXZ2cHFFTFVsZ0hvaGE5aWxGNFVneS1pQmtaU3lpLUV4d3VReEZMWUc1QUlPc003cXdGNjQ2V2ZkYUZMZmhSblU5ME14QQ?oc=5",
-   "source": "Citywire",
-   "source_tier": "tertiary",
-   "published_utc": "2026-12-17T13:29:41+00:00",
-   "tags": [],
-   "tickers": [],
-   "feed": "gnews_uae",
-   "first_seen_utc": "2026-12-19T07:10:36+00:00"
-  },
-  {
-   "id": "4be4b767b445",
-   "title": "Oil Price Today: Brent $88.83 After Tanker Attacks Near Fujairah and Basra",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQXZnRlkzMUJPX2hzSUdaM0RYYzRFc292cUoyLXBxLUdZQno3V1g5YmhRbnk0TG1vX2hqZDA1NVc2RDRIWDc4YXlTa21xTlBuY1d4WDdrVzl5VkhKTUtQcmpMZUY1MEVSRXk5OE1jOXdLUXNOc3RvTS0wTG9jV3dqMEMyb3A3cUVsMUVjRDdqaXBhWEo2QTR3OC1MNWxicHBmYjNqSHF3cGd5V3M?oc=5",
-   "source": "FinanceFeeds",
-   "source_tier": "tertiary",
-   "published_utc": "2026-12-17T13:27:35+00:00",
-   "tags": [
-    "gulf_security"
-   ],
-   "tickers": [],
-   "feed": "gnews_gulf",
-   "first_seen_utc": "2026-12-18T07:10:28+00:00"
-  },
-  {
-   "id": "6877446b7315",
-   "title": "UKMTO reports more Hormuz attacks as Iranian pressure builds",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS2FvZFNXM21ONXVPRk5CX3pvSURZQ1o0WkVkVFdMaVEtamNpclctaDZpQk14Q0llalg4UWZqVzhLTmttb1Jua1lSeGMzSVNuYTBnSFhoVnEtQ0t1SjBJM1F6N2hNYzdnemVKczU3WnpCMlZ3dFB2eU1XQmd5R2d2Ym1DcGIwOGV5dkE5d2dxeVhQeGc4Tm4ySE9obnlIa2x6dVdpYkxn?oc=5",
-   "source": "Quantum Commodity Intelligence",
-   "source_tier": "tertiary",
-   "published_utc": "2026-12-17T13:16:09+00:00",
-   "tags": [
-    "gulf_security"
-   ],
-   "tickers": [],
-   "feed": "gnews_gulf",
-   "first_seen_utc": "2026-12-18T07:10:28+00:00"
   }
  ],
  "feeds": {
@@ -10656,12 +10642,12 @@
   },
   "gnews_uae": {
    "ok": true,
-   "count": 80,
+   "count": 79,
    "error": null
   },
   "gnews_gulf": {
    "ok": true,
-   "count": 94,
+   "count": 91,
    "error": null
   }
  }

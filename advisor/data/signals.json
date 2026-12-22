@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-22T07:10:40+00:00",
+ "generated_at_utc": "2026-12-22T07:22:51+00:00",
  "signals": [
   {
    "ticker": "BTCUSDT",
@@ -8,8 +8,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 44820.06,
-   "change24h_pct": -2.238,
+   "last": 44889.48,
+   "change24h_pct": -2.4,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -26,9 +26,9 @@
    "macd_cross": null,
    "pct_b": 0.342,
    "atr14": 2368.191428571428,
-   "stop_suggest": 42451.86857142857,
-   "target1": 51924.63428571428,
-   "target2": 56661.017142857134,
+   "stop_suggest": 42486.662142857145,
+   "target1": 51994.05428571429,
+   "target2": 56730.43714285715,
    "hi52": 87395.67,
    "lo52": 40832.87,
    "hi20": 58934.83,
@@ -36,8 +36,8 @@
    "core_score": -35,
    "prev_close": 45047.52,
    "hi52_bars": 260,
-   "off_52w_high_pct": -48.72,
-   "off_window_high_pct": -48.72,
+   "off_52w_high_pct": -48.64,
+   "off_window_high_pct": -48.64,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
    "bar_close": 45047.52,
@@ -46,7 +46,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 3.0,
+   "rr": 2.96,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -64,9 +64,14 @@
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
+    },
+    {
+     "id": "optimism-op-vote-2026-12-24",
+     "gate": "info",
+     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -88,8 +93,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 1450.89,
-   "change24h_pct": -4.452,
+   "last": 1452.92,
+   "change24h_pct": -4.497,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -116,8 +121,8 @@
    "core_score": -35,
    "prev_close": 1487.46,
    "hi52_bars": 260,
-   "off_52w_high_pct": -48.32,
-   "off_window_high_pct": -48.32,
+   "off_52w_high_pct": -48.25,
+   "off_window_high_pct": -48.25,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
    "bar_close": 1487.46,
@@ -126,7 +131,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.38,
+   "rr": 1.34,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -139,9 +144,14 @@
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
+    },
+    {
+     "id": "optimism-op-vote-2026-12-24",
+     "gate": "info",
+     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -163,8 +173,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 437.3,
-   "change24h_pct": -2.148,
+   "last": 438.1,
+   "change24h_pct": -2.166,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -181,9 +191,9 @@
    "macd_cross": null,
    "pct_b": 0.408,
    "atr14": 17.751428571428562,
-   "stop_suggest": 419.54857142857145,
-   "target1": 490.5542857142857,
-   "target2": 526.0571428571428,
+   "stop_suggest": 420.34857142857146,
+   "target1": 491.3542857142857,
+   "target2": 526.8571428571429,
    "hi52": 809.99,
    "lo52": 398.65,
    "hi20": 559.0,
@@ -191,8 +201,8 @@
    "core_score": -35,
    "prev_close": 441.4,
    "hi52_bars": 260,
-   "off_52w_high_pct": -46.01,
-   "off_window_high_pct": -46.01,
+   "off_52w_high_pct": -45.91,
+   "off_window_high_pct": -45.91,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
    "bar_close": 441.4,
@@ -214,9 +224,14 @@
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
+    },
+    {
+     "id": "optimism-op-vote-2026-12-24",
+     "gate": "info",
+     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -238,8 +253,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 56.67,
-   "change24h_pct": -4.274,
+   "last": 56.87,
+   "change24h_pct": -4.017,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -257,7 +272,7 @@
    "pct_b": 0.432,
    "atr14": 3.185,
    "stop_suggest": 53.41375,
-   "target1": 66.225,
+   "target1": 66.425,
    "target2": 70.4081999999998,
    "hi52": 124.95,
    "lo52": 52.0,
@@ -266,8 +281,8 @@
    "core_score": -35,
    "prev_close": 58.03,
    "hi52_bars": 260,
-   "off_52w_high_pct": -54.65,
-   "off_window_high_pct": -54.65,
+   "off_52w_high_pct": -54.49,
+   "off_window_high_pct": -54.49,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
    "bar_close": 58.03,
@@ -276,7 +291,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.93,
+   "rr": 2.76,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -289,9 +304,14 @@
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
+    },
+    {
+     "id": "optimism-op-vote-2026-12-24",
+     "gate": "info",
+     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -313,8 +333,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.7385,
-   "change24h_pct": -4.054,
+   "last": 0.7398,
+   "change24h_pct": -3.984,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -331,9 +351,9 @@
    "macd_cross": null,
    "pct_b": 0.35,
    "atr14": 0.03540000000000001,
-   "stop_suggest": 0.7031000000000001,
-   "target1": 0.8447,
-   "target2": 0.9155000000000001,
+   "stop_suggest": 0.7044,
+   "target1": 0.8460000000000001,
+   "target2": 0.9168000000000001,
    "hi52": 1.6999,
    "lo52": 0.6461,
    "hi20": 0.9273,
@@ -341,8 +361,8 @@
    "core_score": -35,
    "prev_close": 0.7544,
    "hi52_bars": 260,
-   "off_52w_high_pct": -56.56,
-   "off_window_high_pct": -56.56,
+   "off_52w_high_pct": -56.48,
+   "off_window_high_pct": -56.48,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
    "bar_close": 0.7544,
@@ -364,9 +384,14 @@
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
+    },
+    {
+     "id": "optimism-op-vote-2026-12-24",
+     "gate": "info",
+     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -388,8 +413,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.0469,
-   "change24h_pct": -3.577,
+   "last": 0.04712,
+   "change24h_pct": -3.205,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -407,7 +432,7 @@
    "pct_b": 0.463,
    "atr14": 0.002502142857142857,
    "stop_suggest": 0.04344446428571428,
-   "target1": 0.054406428571428564,
+   "target1": 0.054626428571428576,
    "target2": 0.05691280000000004,
    "hi52": 0.11861,
    "lo52": 0.04156,
@@ -416,8 +441,8 @@
    "core_score": -35,
    "prev_close": 0.04777,
    "hi52_bars": 260,
-   "off_52w_high_pct": -60.46,
-   "off_window_high_pct": -60.46,
+   "off_52w_high_pct": -60.27,
+   "off_window_high_pct": -60.27,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
    "bar_close": 0.04777,
@@ -426,7 +451,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.17,
+   "rr": 2.04,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -439,9 +464,14 @@
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
+    },
+    {
+     "id": "optimism-op-vote-2026-12-24",
+     "gate": "info",
+     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -463,8 +493,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 7.501,
-   "change24h_pct": -4.251,
+   "last": 7.516,
+   "change24h_pct": -4.133,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -482,7 +512,7 @@
    "pct_b": 0.589,
    "atr14": 0.4002142857142855,
    "stop_suggest": 6.790946428571429,
-   "target1": 8.701642857142858,
+   "target1": 8.716642857142856,
    "target2": 8.810900000000009,
    "hi52": 15.777,
    "lo52": 6.71,
@@ -491,8 +521,8 @@
    "core_score": -35,
    "prev_close": 7.697,
    "hi52_bars": 260,
-   "off_52w_high_pct": -52.46,
-   "off_window_high_pct": -52.46,
+   "off_52w_high_pct": -52.36,
+   "off_window_high_pct": -52.36,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
    "bar_close": 7.697,
@@ -501,7 +531,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.69,
+   "rr": 1.66,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -514,9 +544,14 @@
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
+    },
+    {
+     "id": "optimism-op-vote-2026-12-24",
+     "gate": "info",
+     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -538,8 +573,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 5.64,
-   "change24h_pct": -5.13,
+   "last": 5.653,
+   "change24h_pct": -4.976,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -566,8 +601,8 @@
    "core_score": -35,
    "prev_close": 5.734,
    "hi52_bars": 260,
-   "off_52w_high_pct": -53.03,
-   "off_window_high_pct": -53.03,
+   "off_52w_high_pct": -52.92,
+   "off_window_high_pct": -52.92,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
    "bar_close": 5.734,
@@ -576,7 +611,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.09,
+   "rr": 1.98,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -589,9 +624,14 @@
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
+    },
+    {
+     "id": "optimism-op-vote-2026-12-24",
+     "gate": "info",
+     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -613,8 +653,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.1232,
-   "change24h_pct": -5.666,
+   "last": 0.1234,
+   "change24h_pct": -5.657,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -632,7 +672,7 @@
    "pct_b": 0.446,
    "atr14": 0.006642857142857143,
    "stop_suggest": 0.11603928571428572,
-   "target1": 0.14312857142857144,
+   "target1": 0.14332857142857142,
    "target2": 0.1438,
    "hi52": 0.2887,
    "lo52": 0.1104,
@@ -641,8 +681,8 @@
    "core_score": -35,
    "prev_close": 0.1261,
    "hi52_bars": 260,
-   "off_52w_high_pct": -57.33,
-   "off_window_high_pct": -57.33,
+   "off_52w_high_pct": -57.26,
+   "off_window_high_pct": -57.26,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
    "bar_close": 0.1261,
@@ -651,7 +691,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.78,
+   "rr": 2.71,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -664,9 +704,14 @@
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
+    },
+    {
+     "id": "optimism-op-vote-2026-12-24",
+     "gate": "info",
+     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -688,8 +733,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.708,
-   "change24h_pct": -6.101,
+   "last": 0.709,
+   "change24h_pct": -5.968,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -706,9 +751,9 @@
    "macd_cross": null,
    "pct_b": 0.27,
    "atr14": 0.043285714285714316,
-   "stop_suggest": 0.6647142857142856,
-   "target1": 0.8378571428571429,
-   "target2": 0.9244285714285716,
+   "stop_suggest": 0.6657142857142857,
+   "target1": 0.838857142857143,
+   "target2": 0.9254285714285715,
    "hi52": 1.843,
    "lo52": 0.626,
    "hi20": 0.929,
@@ -717,7 +762,7 @@
    "prev_close": 0.722,
    "hi52_bars": 174,
    "off_52w_high_pct": null,
-   "off_window_high_pct": -61.58,
+   "off_window_high_pct": -61.53,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
    "bar_close": 0.722,
@@ -739,9 +784,14 @@
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
+    },
+    {
+     "id": "optimism-op-vote-2026-12-24",
+     "gate": "info",
+     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -763,8 +813,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 41.11,
-   "change24h_pct": -3.271,
+   "last": 41.18,
+   "change24h_pct": -3.288,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -781,7 +831,7 @@
    "macd_cross": null,
    "pct_b": 0.722,
    "atr14": 2.344285714285714,
-   "stop_suggest": 36.42142857142857,
+   "stop_suggest": 36.49142857142857,
    "target1": 43.466000000000065,
    "target2": 43.86,
    "hi52": 75.0,
@@ -791,8 +841,8 @@
    "core_score": -35,
    "prev_close": 41.69,
    "hi52_bars": 260,
-   "off_52w_high_pct": -45.19,
-   "off_window_high_pct": -45.19,
+   "off_52w_high_pct": -45.09,
+   "off_window_high_pct": -45.09,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
    "bar_close": 41.69,
@@ -801,7 +851,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.5,
+   "rr": 0.49,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -814,9 +864,14 @@
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
+    },
+    {
+     "id": "optimism-op-vote-2026-12-24",
+     "gate": "info",
+     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -838,8 +893,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:EMAAR.AE",
-   "last": 14.48,
-   "change24h_pct": 0.5555582193681463,
+   "last": 14.44,
+   "change24h_pct": 0.2777804342317669,
    "score": 40,
    "signal": "STRONG BUY",
    "reasons": [
@@ -850,7 +905,7 @@
     "fresh MACD bearish cross (last 3 sessions)",
     "RSI 72 overbought \u2014 pullback risk (timing hint, not scored)",
     "score 40 is within the 10-point hysteresis margin of STRONG BUY \u2014 band held (raw BUY)",
-    "live (unfinished bar at 14.48): would read BUY (score 25) if the session closed here \u2014 provisional, not the rating"
+    "live (unfinished bar at 14.44): would read BUY (score 25) if the session closed here \u2014 provisional, not the rating"
    ],
    "rsi": 71.9,
    "sma20": 13.864,
@@ -859,9 +914,9 @@
    "macd_cross": "bearish",
    "pct_b": 0.735,
    "atr14": 0.3185714285714281,
-   "stop_suggest": 13.842857142857143,
+   "stop_suggest": 13.802857142857142,
    "target1": 14.9,
-   "target2": 16.072857142857142,
+   "target2": 16.03285714285714,
    "hi52": 17.25,
    "lo52": 10.15,
    "hi20": 14.9,
@@ -869,8 +924,8 @@
    "core_score": 40,
    "prev_close": 14.52,
    "hi52_bars": 260,
-   "off_52w_high_pct": -16.06,
-   "off_window_high_pct": -16.06,
+   "off_52w_high_pct": -16.29,
+   "off_window_high_pct": -16.29,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
    "bar_close": 14.56,
@@ -879,7 +934,7 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "extended - wait",
-   "rr": 0.66,
+   "rr": 0.72,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -889,7 +944,7 @@
      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -957,7 +1012,7 @@
      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -977,8 +1032,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:DIB.AE",
-   "last": 10.04,
-   "change24h_pct": -0.5940631604312463,
+   "last": 10.0,
+   "change24h_pct": -0.990102749433508,
    "score": 25,
    "signal": "BUY",
    "reasons": [
@@ -996,7 +1051,7 @@
    "macd_cross": "bearish",
    "pct_b": 0.658,
    "atr14": 0.2557142857142856,
-   "stop_suggest": 9.528571428571428,
+   "stop_suggest": 9.48857142857143,
    "target1": 10.3,
    "target2": 10.38,
    "hi52": 10.38,
@@ -1006,8 +1061,8 @@
    "core_score": 25,
    "prev_close": 9.96,
    "hi52_bars": 260,
-   "off_52w_high_pct": -3.28,
-   "off_window_high_pct": -3.28,
+   "off_52w_high_pct": -3.66,
+   "off_window_high_pct": -3.66,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
    "bar_close": 10.08,
@@ -1016,7 +1071,7 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.51,
+   "rr": 0.59,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -1031,7 +1086,7 @@
      "title": "DIB shareholders APPROVED buying Emirates Islamic on Sat Dec 19 (holders of 63.8% of capital present; ~3.49bn new DIB shares, ENBD to own 32.5% and exempted from the 10% cap). CBUAE/CMA approval still needed; completion expected ~Feb 2027 (unconfirmed). Vote block lifted - context only"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-dib-ei-deal",
     "ctx-2026-12-08-gulf-shipping"
@@ -1102,7 +1157,7 @@
      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1122,8 +1177,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:DEWA.AE",
-   "last": 2.97,
-   "change24h_pct": -0.3355711077007051,
+   "last": 2.98,
+   "change24h_pct": -6.400498686609524e-07,
    "score": 40,
    "signal": "STRONG BUY",
    "reasons": [
@@ -1134,7 +1189,7 @@
     "fresh MACD bearish cross (last 3 sessions)",
     "RSI 62 neutral",
     "score 40 is within the 10-point hysteresis margin of STRONG BUY \u2014 band held (raw BUY)",
-    "live (unfinished bar at 2.97): would read BUY (score 25) if the session closed here \u2014 provisional, not the rating"
+    "live (unfinished bar at 2.98): would read BUY (score 25) if the session closed here \u2014 provisional, not the rating"
    ],
    "rsi": 62.0,
    "sma20": 2.942499999999998,
@@ -1143,7 +1198,7 @@
    "macd_cross": "bearish",
    "pct_b": 0.652,
    "atr14": 0.05499999999999994,
-   "stop_suggest": 2.8600000000000003,
+   "stop_suggest": 2.87,
    "target1": 3.03,
    "target2": 3.15,
    "hi52": 3.15,
@@ -1153,8 +1208,8 @@
    "core_score": 40,
    "prev_close": 3.0,
    "hi52_bars": 260,
-   "off_52w_high_pct": -5.71,
-   "off_window_high_pct": -5.71,
+   "off_52w_high_pct": -5.4,
+   "off_window_high_pct": -5.4,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
    "bar_close": 2.98,
@@ -1163,7 +1218,7 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.55,
+   "rr": 0.45,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -1173,7 +1228,7 @@
      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1241,7 +1296,7 @@
      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1261,8 +1316,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:AIRARABIA.AE",
-   "last": 5.26,
-   "change24h_pct": -0.18975295944414494,
+   "last": 5.25,
+   "change24h_pct": -0.3795062808140126,
    "score": 25,
    "signal": "BUY",
    "reasons": [
@@ -1280,9 +1335,9 @@
    "macd_cross": "bearish",
    "pct_b": 0.563,
    "atr14": 0.11357142857142895,
-   "stop_suggest": 5.032857142857142,
+   "stop_suggest": 5.022857142857142,
    "target1": 5.48,
-   "target2": 5.827857142857145,
+   "target2": 5.817857142857145,
    "hi52": 5.89,
    "lo52": 3.74,
    "hi20": 5.48,
@@ -1290,8 +1345,8 @@
    "core_score": 25,
    "prev_close": 5.32,
    "hi52_bars": 260,
-   "off_52w_high_pct": -10.7,
-   "off_window_high_pct": -10.7,
+   "off_52w_high_pct": -10.87,
+   "off_window_high_pct": -10.87,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
    "bar_close": 5.29,
@@ -1300,7 +1355,7 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.97,
+   "rr": 1.01,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -1310,7 +1365,7 @@
      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1335,7 +1390,7 @@
    "score": 35,
    "signal": "EVENT-PINNED",
    "reasons": [
-    "EVENT-PINNED: pinned near the offer/settlement price 15 (Emaar Development: Dh15 offer closed Dec 10 (16.83% tendered, Emaar ~97%); settlement Dec 22; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting) \u2014 the event sets the price, not the chart; not rated, no stop or targets",
+    "EVENT-PINNED: pinned near the offer/settlement price 15 (Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); settlement expected Dec 22 (no DFM payment notice yet at 07:20 UTC); compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting) \u2014 the event sets the price, not the chart; not rated, no stop or targets",
     "price above 50-day average (13.98) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "50-day average sloping up",
@@ -1376,7 +1431,7 @@
     {
      "id": "emaardev-offer",
      "gate": "not_rated",
-     "title": "Emaar Development: Dh15 offer closed Dec 10 (16.83% tendered, Emaar ~97%); settlement Dec 22; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting"
+     "title": "Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); settlement expected Dec 22 (no DFM payment notice yet at 07:20 UTC); compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting"
     },
     {
      "id": "uae-waters-tanker-strikes",
@@ -1384,7 +1439,7 @@
      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-emaardev-offer",
     "ctx-2026-12-08-gulf-shipping"
@@ -1456,7 +1511,7 @@
      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1524,7 +1579,7 @@
      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1544,28 +1599,28 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ALDAR",
-   "last": 9.9,
-   "change24h_pct": -0.20161290322580072,
+   "last": 9.88,
+   "change24h_pct": -0.40322580645160144,
    "score": 50,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-21 reading (score 50); live reading STRONG BUY (score 50) is provisional",
     "price above 50-day average (8.682) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum flat (not scored)",
     "TradingView technical consensus bullish",
     "RSI 67 neutral"
    ],
-   "rsi": 67.4,
-   "sma20": 9.522,
-   "sma50": 8.682,
-   "macd_hist": -0.008201885680267695,
+   "rsi": 66.6,
+   "sma20": 9.521,
+   "sma50": 8.6816,
+   "macd_hist": -0.009478238956622032,
    "macd_cross": null,
-   "pct_b": 0.708,
+   "pct_b": 0.698,
    "atr14": 0.2367559751727739,
-   "stop_suggest": 9.426488049654452,
+   "stop_suggest": 9.406488049654453,
    "target1": 10.46,
-   "target2": 11.08377987586387,
+   "target2": 11.06377987586387,
    "hi52": 11.8,
    "lo52": 7.03,
    "hi20": 10.46,
@@ -1573,7 +1628,7 @@
    "core_score": 50,
    "prev_close": 9.92,
    "hi52_bars": null,
-   "off_52w_high_pct": -16.1,
+   "off_52w_high_pct": -16.27,
    "off_window_high_pct": null,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
@@ -1583,7 +1638,7 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.18,
+   "rr": 1.22,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -1593,7 +1648,7 @@
      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1613,28 +1668,28 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:FAB",
-   "last": 21.96,
-   "change24h_pct": -0.5434782608695565,
+   "last": 21.98,
+   "change24h_pct": -0.45289855072462304,
    "score": 25,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-21 reading (score 25); live reading BUY (score 25) is provisional",
     "price above 50-day average (20.72) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
-    "RSI 50 neutral",
+    "RSI 51 neutral",
     "new buys blocked by event window: FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027"
    ],
-   "rsi": 50.5,
-   "sma20": 22.419999999999998,
-   "sma50": 20.718400000000003,
-   "macd_hist": -0.19281632535330706,
+   "rsi": 50.7,
+   "sma20": 22.421,
+   "sma50": 20.7188,
+   "macd_hist": -0.19153997207695128,
    "macd_cross": null,
-   "pct_b": 0.28,
+   "pct_b": 0.288,
    "atr14": 0.5024686565557561,
    "stop_suggest": 21.13438283586106,
-   "target1": 23.46740596966727,
-   "target2": 23.52,
+   "target1": 23.487405969667268,
+   "target2": 24.49234328277878,
    "hi52": 23.52,
    "lo52": 15.96,
    "hi20": 23.52,
@@ -1642,7 +1697,7 @@
    "core_score": 25,
    "prev_close": 22.08,
    "hi52_bars": null,
-   "off_52w_high_pct": -6.63,
+   "off_52w_high_pct": -6.55,
    "off_window_high_pct": null,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
@@ -1652,7 +1707,7 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.83,
+   "rr": 1.78,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -1667,7 +1722,7 @@
      "title": "FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027"
     }
    ],
-   "score_ctx": -10,
+   "score_ctx": -11,
    "ctx_items": [
     "ctx-2026-12-07-fab-rights",
     "ctx-2026-12-08-gulf-shipping"
@@ -1679,7 +1734,7 @@
    "prev_band": "BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
-   "stale_runs": 1
+   "stale_runs": 0
   },
   {
    "ticker": "ADCB",
@@ -1693,7 +1748,7 @@
    "score": 35,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-21 reading (score 35); live reading BUY (score 35) is provisional",
     "price above 50-day average (17.64) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
@@ -1737,7 +1792,7 @@
      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1762,7 +1817,7 @@
    "score": -25,
    "signal": "SELL",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-21 reading (score -25); live reading SELL (score -25) is provisional",
     "price below 50-day average (325.9) \u2014 downtrend",
     "20-day avg below 50-day avg (bearish structure)",
     "MACD momentum positive",
@@ -1805,7 +1860,7 @@
      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1830,7 +1885,7 @@
    "score": 50,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-21 reading (score 50); live reading STRONG BUY (score 50) is provisional",
     "price above 50-day average (22.89) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum flat (not scored)",
@@ -1843,10 +1898,10 @@
    "macd_hist": -0.01792511853503731,
    "macd_cross": null,
    "pct_b": 0.692,
-   "atr14": 0.5788896896470043,
-   "stop_suggest": 24.54222062070599,
+   "atr14": 0.5860325467898615,
+   "stop_suggest": 24.527934906420278,
    "target1": 26.6,
-   "target2": 28.59444844823502,
+   "target2": 28.630162733949305,
    "hi52": 26.6,
    "lo52": 17.6,
    "hi20": 26.6,
@@ -1864,7 +1919,7 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.78,
+   "rr": 0.77,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -1874,7 +1929,7 @@
      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1899,13 +1954,12 @@
    "score": 35,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-21 reading (score 35); live reading STRONG BUY (score 35) is provisional",
     "price above 50-day average (3.4) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
     "TradingView technical consensus bullish",
-    "RSI 67 neutral",
-    "score 35 is within the 10-point hysteresis margin of STRONG BUY \u2014 band held (raw BUY)"
+    "RSI 67 neutral"
    ],
    "rsi": 66.8,
    "sma20": 3.594,
@@ -1944,7 +1998,7 @@
      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1964,27 +2018,27 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADIB",
-   "last": 23.52,
-   "change24h_pct": 0.08510638297871687,
+   "last": 23.48,
+   "change24h_pct": -0.08510638297871687,
    "score": 25,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-21 reading (score 25); live reading BUY (score 25) is provisional",
     "price above 50-day average (23.02) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
     "RSI 48 neutral"
    ],
-   "rsi": 48.2,
-   "sma20": 24.15,
-   "sma50": 23.024414170599997,
-   "macd_hist": -0.18937886632589446,
+   "rsi": 47.8,
+   "sma20": 24.148,
+   "sma50": 23.0236141706,
+   "macd_hist": -0.19193157287860307,
    "macd_cross": null,
-   "pct_b": 0.223,
+   "pct_b": 0.208,
    "atr14": 0.5467361591494954,
    "stop_suggest": 22.563315960212627,
-   "target1": 25.16,
-   "target2": 26.253680795747478,
+   "target1": 25.120208477448486,
+   "target2": 26.21368079574748,
    "hi52": 27.79358152,
    "lo52": 18.17119707,
    "hi20": 25.16,
@@ -1992,7 +2046,7 @@
    "core_score": 25,
    "prev_close": 23.5,
    "hi52_bars": null,
-   "off_52w_high_pct": -15.38,
+   "off_52w_high_pct": -15.52,
    "off_window_high_pct": null,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
@@ -2002,8 +2056,8 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.71,
-   "rr_basis": "level",
+   "rr": 1.79,
+   "rr_basis": "atr_cap",
    "buy_allowed": true,
    "gates": [
     {
@@ -2012,7 +2066,7 @@
      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping",
     "ctx-2026-12-17-adib-rights-demand"
@@ -2033,28 +2087,27 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADNOCDRILL",
-   "last": 5.97,
-   "change24h_pct": -0.6655574043261225,
+   "last": 5.98,
+   "change24h_pct": -0.4991680532445808,
    "score": 40,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
-    "price above 50-day average (5.818) \u2014 uptrend",
+    "UAE session in progress: rating held at the 2026-12-21 reading (score 40); live reading STRONG BUY (score 40) is provisional",
+    "price above 50-day average (5.819) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum flat (not scored)",
-    "RSI 52 neutral",
-    "score 40 is within the 10-point hysteresis margin of STRONG BUY \u2014 band held (raw BUY)"
+    "RSI 53 neutral"
    ],
-   "rsi": 52.3,
-   "sma20": 5.944,
-   "sma50": 5.8184000000000005,
-   "macd_hist": -0.004970247516524015,
+   "rsi": 53.0,
+   "sma20": 5.9445,
+   "sma50": 5.8186,
+   "macd_hist": -0.004332070878347569,
    "macd_cross": null,
-   "pct_b": 0.545,
+   "pct_b": 0.561,
    "atr14": 0.0893214623579175,
-   "stop_suggest": 5.791357075284164,
+   "stop_suggest": 5.801357075284165,
    "target1": 6.23,
-   "target2": 6.416607311789587,
+   "target2": 6.426607311789588,
    "hi52": 6.67,
    "lo52": 4.51,
    "hi20": 6.23,
@@ -2062,7 +2115,7 @@
    "core_score": 40,
    "prev_close": 6.01,
    "hi52_bars": null,
-   "off_52w_high_pct": -10.49,
+   "off_52w_high_pct": -10.34,
    "off_window_high_pct": null,
    "bar_date": "2026-12-21",
    "session_date": "2026-12-21",
@@ -2072,7 +2125,7 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.46,
+   "rr": 1.4,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -2082,7 +2135,7 @@
      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -2097,8 +2150,8 @@
   }
  ],
  "portfolio": [],
- "engine_version": "98cdc81efc05b94a63549f34d4d70f4bb69573e4",
- "data_ref_utc": "2026-12-22T07:10:06+00:00",
+ "engine_version": "60ebac886450595eeea1e485cc06adc0ae16b5a0",
+ "data_ref_utc": "2026-12-22T07:22:17+00:00",
  "regime": {
   "crypto": {
    "state": "risk_off",
@@ -2139,7 +2192,7 @@
     {
      "id": "gulf_security",
      "label": "Gulf security headlines",
-     "detail": "86 gulf_security headlines in 48h",
+     "detail": "89 gulf_security headlines in 48h",
      "kind": "risk"
     },
     {
@@ -2156,190 +2209,189 @@
   }
  },
  "venue_health": {
-  "status": "warn",
-  "usdt_usd_kraken": 0.99882,
-  "usdc_usdt_binance": 1.00097,
-  "btc_gap_pct": 0.005,
+  "status": "ok",
+  "usdt_usd_kraken": 0.99885,
+  "usdc_usdt_binance": 1.00094,
+  "btc_gap_pct": -0.007,
   "btc_gap_basis": "same-moment quotes",
-  "binance_cex_assets_d1": -1.045,
+  "binance_cex_assets_d1": -2.013,
   "notes": [
-   "2 venue headlines from 2 sources in 6h",
-   "status changed from ok to warn"
+   "status changed from warn to ok"
   ],
-  "prev_status": "ok"
+  "prev_status": "warn"
  },
  "data_health": {
   "BTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ETHUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "binance"
   },
   "BNBUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "binance"
   },
   "SOLUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "binance"
   },
   "XRPUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "binance"
   },
   "DOGEUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LINKUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "binance"
   },
   "AVAXUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ADAUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "binance"
   },
   "GRAMUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "binance"
   },
   "EMAAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "yahoo:EMAAR.AE"
   },
   "EMIRATESNBD": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "yahoo:EMIRATESNBD.AE"
   },
   "DIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "yahoo:DIB.AE"
   },
   "SALIK": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "yahoo:SALIK.AE"
   },
   "DEWA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "yahoo:DEWA.AE"
   },
   "TALABAT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "yahoo:TALABAT.AE"
   },
   "AIRARABIA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "yahoo:AIRARABIA.AE"
   },
   "ALDAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ALDAR"
   },
   "FAB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "tradingview:ADX:FAB"
   },
   "ADCB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADCB"
   },
   "IHC": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "tradingview:ADX:IHC"
   },
   "EAND": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ETISALAT"
   },
   "ADNOCGAS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCGAS"
   },
   "ADIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADIB"
   },
   "EMAARDEV": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "yahoo:EMAARDEV.AE"
   },
   "DU": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "yahoo:DU.AE"
   },
   "TECOM": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "yahoo:TECOM.AE"
   },
   "ADNOCDRILL": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-22T07:10:06+00:00",
+   "last_ok_utc": "2026-12-22T07:22:17+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCDRILL"
   }
@@ -2355,7 +2407,7 @@
   },
   {
    "id": "emaardev-offer",
-   "title": "Emaar Development: Dh15 offer closed Dec 10 (16.83% tendered, Emaar ~97%); settlement Dec 22; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting",
+   "title": "Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); settlement expected Dec 22 (no DFM payment notice yet at 07:20 UTC); compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting",
    "gate": "not_rated",
    "targets": [
     "EMAARDEV"
@@ -2408,15 +2460,23 @@
    "targets": [
     "crypto"
    ]
+  },
+  {
+   "id": "optimism-op-vote-2026-12-24",
+   "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)",
+   "gate": "info",
+   "targets": [
+    "crypto"
+   ]
   }
  ],
  "context": {
   "stale": false,
-  "generated_at_utc": "2026-12-21T07:18:21+00:00",
+  "generated_at_utc": "2026-12-22T07:20:49+00:00",
   "items_used": 8
  },
  "forecasts": {
-  "open": 189,
+  "open": 195,
   "resolved": 69,
   "brier": 0.2227,
   "brier_climatology": 0.2239,
