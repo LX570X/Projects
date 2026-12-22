@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_utc": "2026-12-21T07:18:21+00:00",
+  "updated_utc": "2026-12-22T07:20:49+00:00",
   "events": [
     {
       "id": "adports-compulsory",
@@ -20,7 +20,7 @@
     {
       "id": "emaardev-offer",
       "type": "offer",
-      "title": "Emaar Development: Dh15 offer closed Dec 10 (16.83% tendered, Emaar ~97%); settlement Dec 22; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting",
+      "title": "Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); settlement expected Dec 22 (no DFM payment notice yet at 07:20 UTC); compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting",
       "targets": [
         "EMAARDEV"
       ],
@@ -123,9 +123,24 @@
       "source": "https://theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938"
     },
     {
+      "id": "optimism-op-vote-2026-12-24",
+      "type": "venue",
+      "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2026-12-18T06:52:00Z",
+      "end_utc": "2026-12-24T06:52:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://www.cryptopolitan.com/optimism-vote-to-return-to-binance-quorum/"
+    },
+    {
       "id": "us-gdp-pce-2026-12-23",
       "type": "macro",
-      "title": "US Q3 GDP (third estimate) + November personal income/PCE inflation, Wed Dec 23 8:30 ET - both confirmed by several 2026 calendars (BEA schedule); durable goods same slot (unconfirmed). Last big inflation input before the January Fed decision (hike ~84% priced)",
+      "title": "US Q3 GDP (third estimate) + November PCE inflation, Wed Dec 23 8:30 ET - confirmed for 2026; weekly jobless claims moved to the same slot for Christmas, durable goods likely too. Last big inflation input before the January Fed decision (hike ~84% priced). Conference Board confidence Tue Dec 22 15:00 UTC",
       "targets": [
         "crypto"
       ],
@@ -288,5 +303,5 @@
       "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
     }
   ],
-  "generated_at_utc": "2026-12-21T07:18:21+00:00"
+  "generated_at_utc": "2026-12-22T07:20:49+00:00"
 }
