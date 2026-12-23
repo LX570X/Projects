@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-23T07:10:49+00:00",
+ "generated_at_utc": "2026-12-23T07:20:37+00:00",
  "window": {
   "start": "2026-07-17",
   "end": "2026-12-22"
@@ -347,7 +347,7 @@
   "crypto: 1527 rated rows, 135 dates with a 7-day outcome, 131 IC dates, flips averaged over 11 tickers",
   "DFM: 983 rated rows, 95 dates with a 7-day outcome, 95 IC dates, flips averaged over 10 tickers",
   "ADX: 863 rated rows, 95 dates with a 7-day outcome, 95 IC dates, flips averaged over 10 tickers",
-  "rows read 6490, after dedupe by (ticker, bar_date) 4182; unrated/not RATED 45; unknown market 0; UAE weekend/holiday-dated rows dropped 749; frozen UAE quotes dropped 15; implausible ratios dropped 0",
+  "rows read 6519, after dedupe by (ticker, bar_date) 4182; unrated/not RATED 45; unknown market 0; UAE weekend/holiday-dated rows dropped 749; frozen UAE quotes dropped 15; implausible ratios dropped 0",
   "exit prices: 5870 from completed bars, 17 from later history rows' last",
   "entry = row 'last' (price when the rating was published); exit = first completed close on/after bar_date + h calendar days (max 7d later); mean_fwd* in percent, hit* as fractions",
   "verdict: judged only on rows published since 2026-12-07T08:00:00+00:00 (the current engine; older/backfilled rows are descriptive only); 'insufficient data' if < 40 dates; 'positive spread' needs BUY+ minus SELL+ mean fwd7 > 0 AND BUY+ minus the same-date mean > 0, each with a 7-day block-bootstrap 90% interval above 0 (500 resamples, seed 20261207); 'timing only' = the bands time the market but do not select assets"

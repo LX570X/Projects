@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-23T07:10:49+00:00",
+ "generated_at_utc": "2026-12-23T07:20:37+00:00",
  "signals": [
   {
    "ticker": "BTCUSDT",
@@ -8,8 +8,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 47361.74,
-   "change24h_pct": 5.671,
+   "last": 47386.02,
+   "change24h_pct": 5.59,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -36,8 +36,8 @@
    "core_score": -35,
    "prev_close": 48033.77,
    "hi52_bars": 260,
-   "off_52w_high_pct": -45.81,
-   "off_window_high_pct": -45.81,
+   "off_52w_high_pct": -45.78,
+   "off_window_high_pct": -45.78,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 48033.77,
@@ -46,7 +46,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.11,
+   "rr": 1.1,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -63,19 +63,20 @@
     {
      "id": "optimism-op-vote-2026-12-24",
      "gate": "info",
-     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
+     "title": "Optimism vote on returning 44.2M frozen OP (~$2.7M) to Binance closes Dec 23 22:52-Dec 24 06:52 UTC (sources differ) - ~4% of quorum, will likely fail; a recovery, not an incident"
     },
     {
      "id": "us-gdp-pce-2026-12-23",
      "gate": "info",
-     "title": "US Q3 GDP (third estimate) + November PCE inflation, Wed Dec 23 8:30 ET - confirmed for 2026; weekly jobless claims moved to the same slot for Christmas, durable goods likely too. Last big inflation input before the January Fed decision (hike ~84% priced). Conference Board confidence Tue Dec 22 15:00 UTC"
+     "title": "TODAY 13:30 UTC: US November PCE (consensus core +0.2% m/m, 3.3% y/y; a 0.4% core print would make a January hike near-certain), Q3 GDP third estimate, durable goods; jobless claims today or Thu 13:30 UTC (sources differ); new home sales 15:00 UTC. Comes after a sharp drop in consumer confidence (92.2)"
     }
    ],
    "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening"
+    "ctx-2026-12-18-global-tightening",
+    "ctx-2026-12-23-quantum-relief"
    ],
    "stretch_points": 0,
    "band_sessions": 10,
@@ -93,8 +94,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 1526.21,
-   "change24h_pct": 5.178,
+   "last": 1524.69,
+   "change24h_pct": 4.93,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -111,7 +112,7 @@
    "macd_cross": null,
    "pct_b": 0.805,
    "atr14": 92.09428571428569,
-   "stop_suggest": 1342.0214285714287,
+   "stop_suggest": 1340.5014285714287,
    "target1": 1614.46,
    "target2": 1709.8227999999995,
    "hi52": 2807.34,
@@ -121,8 +122,8 @@
    "core_score": -35,
    "prev_close": 1546.79,
    "hi52_bars": 260,
-   "off_52w_high_pct": -45.64,
-   "off_window_high_pct": -45.64,
+   "off_52w_high_pct": -45.69,
+   "off_window_high_pct": -45.69,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 1546.79,
@@ -131,7 +132,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.48,
+   "rr": 0.49,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -148,19 +149,20 @@
     {
      "id": "optimism-op-vote-2026-12-24",
      "gate": "info",
-     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
+     "title": "Optimism vote on returning 44.2M frozen OP (~$2.7M) to Binance closes Dec 23 22:52-Dec 24 06:52 UTC (sources differ) - ~4% of quorum, will likely fail; a recovery, not an incident"
     },
     {
      "id": "us-gdp-pce-2026-12-23",
      "gate": "info",
-     "title": "US Q3 GDP (third estimate) + November PCE inflation, Wed Dec 23 8:30 ET - confirmed for 2026; weekly jobless claims moved to the same slot for Christmas, durable goods likely too. Last big inflation input before the January Fed decision (hike ~84% priced). Conference Board confidence Tue Dec 22 15:00 UTC"
+     "title": "TODAY 13:30 UTC: US November PCE (consensus core +0.2% m/m, 3.3% y/y; a 0.4% core print would make a January hike near-certain), Q3 GDP third estimate, durable goods; jobless claims today or Thu 13:30 UTC (sources differ); new home sales 15:00 UTC. Comes after a sharp drop in consumer confidence (92.2)"
     }
    ],
    "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening"
+    "ctx-2026-12-18-global-tightening",
+    "ctx-2026-12-23-quantum-relief"
    ],
    "stretch_points": 0,
    "band_sessions": 13,
@@ -178,8 +180,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 451.0,
-   "change24h_pct": 3.133,
+   "last": 451.4,
+   "change24h_pct": 3.036,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -197,7 +199,7 @@
    "pct_b": 0.674,
    "atr14": 19.034999999999993,
    "stop_suggest": 420.37125,
-   "target1": 508.10499999999996,
+   "target1": 508.50499999999994,
    "target2": 519.16,
    "hi52": 809.99,
    "lo52": 398.65,
@@ -206,8 +208,8 @@
    "core_score": -35,
    "prev_close": 461.2,
    "hi52_bars": 260,
-   "off_52w_high_pct": -44.32,
-   "off_window_high_pct": -44.32,
+   "off_52w_high_pct": -44.27,
+   "off_window_high_pct": -44.27,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 461.2,
@@ -216,7 +218,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.86,
+   "rr": 1.84,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -233,19 +235,20 @@
     {
      "id": "optimism-op-vote-2026-12-24",
      "gate": "info",
-     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
+     "title": "Optimism vote on returning 44.2M frozen OP (~$2.7M) to Binance closes Dec 23 22:52-Dec 24 06:52 UTC (sources differ) - ~4% of quorum, will likely fail; a recovery, not an incident"
     },
     {
      "id": "us-gdp-pce-2026-12-23",
      "gate": "info",
-     "title": "US Q3 GDP (third estimate) + November PCE inflation, Wed Dec 23 8:30 ET - confirmed for 2026; weekly jobless claims moved to the same slot for Christmas, durable goods likely too. Last big inflation input before the January Fed decision (hike ~84% priced). Conference Board confidence Tue Dec 22 15:00 UTC"
+     "title": "TODAY 13:30 UTC: US November PCE (consensus core +0.2% m/m, 3.3% y/y; a 0.4% core print would make a January hike near-certain), Q3 GDP third estimate, durable goods; jobless claims today or Thu 13:30 UTC (sources differ); new home sales 15:00 UTC. Comes after a sharp drop in consumer confidence (92.2)"
     }
    ],
    "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening"
+    "ctx-2026-12-18-global-tightening",
+    "ctx-2026-12-23-quantum-relief"
    ],
    "stretch_points": 0,
    "band_sessions": 10,
@@ -263,8 +266,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 58.74,
-   "change24h_pct": 3.634,
+   "last": 58.8,
+   "change24h_pct": 3.376,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -291,8 +294,8 @@
    "core_score": -35,
    "prev_close": 60.41,
    "hi52_bars": 260,
-   "off_52w_high_pct": -52.99,
-   "off_window_high_pct": -52.99,
+   "off_52w_high_pct": -52.94,
+   "off_window_high_pct": -52.94,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 60.41,
@@ -301,7 +304,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.86,
+   "rr": 1.83,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -318,19 +321,20 @@
     {
      "id": "optimism-op-vote-2026-12-24",
      "gate": "info",
-     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
+     "title": "Optimism vote on returning 44.2M frozen OP (~$2.7M) to Binance closes Dec 23 22:52-Dec 24 06:52 UTC (sources differ) - ~4% of quorum, will likely fail; a recovery, not an incident"
     },
     {
      "id": "us-gdp-pce-2026-12-23",
      "gate": "info",
-     "title": "US Q3 GDP (third estimate) + November PCE inflation, Wed Dec 23 8:30 ET - confirmed for 2026; weekly jobless claims moved to the same slot for Christmas, durable goods likely too. Last big inflation input before the January Fed decision (hike ~84% priced). Conference Board confidence Tue Dec 22 15:00 UTC"
+     "title": "TODAY 13:30 UTC: US November PCE (consensus core +0.2% m/m, 3.3% y/y; a 0.4% core print would make a January hike near-certain), Q3 GDP third estimate, durable goods; jobless claims today or Thu 13:30 UTC (sources differ); new home sales 15:00 UTC. Comes after a sharp drop in consumer confidence (92.2)"
     }
    ],
    "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening"
+    "ctx-2026-12-18-global-tightening",
+    "ctx-2026-12-23-quantum-relief"
    ],
    "stretch_points": 0,
    "band_sessions": 6,
@@ -348,8 +352,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.7667,
-   "change24h_pct": 3.833,
+   "last": 0.7689,
+   "change24h_pct": 4.004,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -376,8 +380,8 @@
    "core_score": -35,
    "prev_close": 0.7795,
    "hi52_bars": 260,
-   "off_52w_high_pct": -54.9,
-   "off_window_high_pct": -54.9,
+   "off_52w_high_pct": -54.77,
+   "off_window_high_pct": -54.77,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 0.7795,
@@ -386,7 +390,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.97,
+   "rr": 1.82,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -403,19 +407,20 @@
     {
      "id": "optimism-op-vote-2026-12-24",
      "gate": "info",
-     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
+     "title": "Optimism vote on returning 44.2M frozen OP (~$2.7M) to Binance closes Dec 23 22:52-Dec 24 06:52 UTC (sources differ) - ~4% of quorum, will likely fail; a recovery, not an incident"
     },
     {
      "id": "us-gdp-pce-2026-12-23",
      "gate": "info",
-     "title": "US Q3 GDP (third estimate) + November PCE inflation, Wed Dec 23 8:30 ET - confirmed for 2026; weekly jobless claims moved to the same slot for Christmas, durable goods likely too. Last big inflation input before the January Fed decision (hike ~84% priced). Conference Board confidence Tue Dec 22 15:00 UTC"
+     "title": "TODAY 13:30 UTC: US November PCE (consensus core +0.2% m/m, 3.3% y/y; a 0.4% core print would make a January hike near-certain), Q3 GDP third estimate, durable goods; jobless claims today or Thu 13:30 UTC (sources differ); new home sales 15:00 UTC. Comes after a sharp drop in consumer confidence (92.2)"
     }
    ],
    "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening"
+    "ctx-2026-12-18-global-tightening",
+    "ctx-2026-12-23-quantum-relief"
    ],
    "stretch_points": 0,
    "band_sessions": 10,
@@ -433,8 +438,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.04928,
-   "change24h_pct": 5.052,
+   "last": 0.04932,
+   "change24h_pct": 4.713,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -451,9 +456,9 @@
    "macd_cross": null,
    "pct_b": 0.806,
    "atr14": 0.0028157142857142855,
-   "stop_suggest": 0.043648571428571425,
+   "stop_suggest": 0.04368857142857143,
    "target1": 0.05643,
-   "target2": 0.06335857142857143,
+   "target2": 0.06339857142857143,
    "hi52": 0.11861,
    "lo52": 0.04156,
    "hi20": 0.05643,
@@ -461,8 +466,8 @@
    "core_score": -35,
    "prev_close": 0.05125,
    "hi52_bars": 260,
-   "off_52w_high_pct": -58.45,
-   "off_window_high_pct": -58.45,
+   "off_52w_high_pct": -58.42,
+   "off_window_high_pct": -58.42,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 0.05125,
@@ -471,7 +476,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.27,
+   "rr": 1.26,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -488,19 +493,20 @@
     {
      "id": "optimism-op-vote-2026-12-24",
      "gate": "info",
-     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
+     "title": "Optimism vote on returning 44.2M frozen OP (~$2.7M) to Binance closes Dec 23 22:52-Dec 24 06:52 UTC (sources differ) - ~4% of quorum, will likely fail; a recovery, not an incident"
     },
     {
      "id": "us-gdp-pce-2026-12-23",
      "gate": "info",
-     "title": "US Q3 GDP (third estimate) + November PCE inflation, Wed Dec 23 8:30 ET - confirmed for 2026; weekly jobless claims moved to the same slot for Christmas, durable goods likely too. Last big inflation input before the January Fed decision (hike ~84% priced). Conference Board confidence Tue Dec 22 15:00 UTC"
+     "title": "TODAY 13:30 UTC: US November PCE (consensus core +0.2% m/m, 3.3% y/y; a 0.4% core print would make a January hike near-certain), Q3 GDP third estimate, durable goods; jobless claims today or Thu 13:30 UTC (sources differ); new home sales 15:00 UTC. Comes after a sharp drop in consumer confidence (92.2)"
     }
    ],
    "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening"
+    "ctx-2026-12-18-global-tightening",
+    "ctx-2026-12-23-quantum-relief"
    ],
    "stretch_points": 0,
    "band_sessions": 6,
@@ -518,8 +524,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 7.662,
-   "change24h_pct": 2.146,
+   "last": 7.677,
+   "change24h_pct": 2.196,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -536,7 +542,7 @@
    "macd_cross": null,
    "pct_b": 0.751,
    "atr14": 0.42257142857142843,
-   "stop_suggest": 6.816857142857143,
+   "stop_suggest": 6.831857142857142,
    "target1": 8.598,
    "target2": 8.745900000000008,
    "hi52": 15.777,
@@ -546,8 +552,8 @@
    "core_score": -35,
    "prev_close": 7.878,
    "hi52_bars": 260,
-   "off_52w_high_pct": -51.44,
-   "off_window_high_pct": -51.44,
+   "off_52w_high_pct": -51.34,
+   "off_window_high_pct": -51.34,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 7.878,
@@ -556,7 +562,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.11,
+   "rr": 1.09,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -573,19 +579,20 @@
     {
      "id": "optimism-op-vote-2026-12-24",
      "gate": "info",
-     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
+     "title": "Optimism vote on returning 44.2M frozen OP (~$2.7M) to Binance closes Dec 23 22:52-Dec 24 06:52 UTC (sources differ) - ~4% of quorum, will likely fail; a recovery, not an incident"
     },
     {
      "id": "us-gdp-pce-2026-12-23",
      "gate": "info",
-     "title": "US Q3 GDP (third estimate) + November PCE inflation, Wed Dec 23 8:30 ET - confirmed for 2026; weekly jobless claims moved to the same slot for Christmas, durable goods likely too. Last big inflation input before the January Fed decision (hike ~84% priced). Conference Board confidence Tue Dec 22 15:00 UTC"
+     "title": "TODAY 13:30 UTC: US November PCE (consensus core +0.2% m/m, 3.3% y/y; a 0.4% core print would make a January hike near-certain), Q3 GDP third estimate, durable goods; jobless claims today or Thu 13:30 UTC (sources differ); new home sales 15:00 UTC. Comes after a sharp drop in consumer confidence (92.2)"
     }
    ],
    "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening"
+    "ctx-2026-12-18-global-tightening",
+    "ctx-2026-12-23-quantum-relief"
    ],
    "stretch_points": 0,
    "band_sessions": 6,
@@ -603,8 +610,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 5.694,
-   "change24h_pct": 0.957,
+   "last": 5.701,
+   "change24h_pct": 0.885,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -631,8 +638,8 @@
    "core_score": -35,
    "prev_close": 5.82,
    "hi52_bars": 260,
-   "off_52w_high_pct": -52.58,
-   "off_window_high_pct": -52.58,
+   "off_52w_high_pct": -52.52,
+   "off_window_high_pct": -52.52,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 5.82,
@@ -641,7 +648,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.32,
+   "rr": 1.28,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -658,19 +665,20 @@
     {
      "id": "optimism-op-vote-2026-12-24",
      "gate": "info",
-     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
+     "title": "Optimism vote on returning 44.2M frozen OP (~$2.7M) to Binance closes Dec 23 22:52-Dec 24 06:52 UTC (sources differ) - ~4% of quorum, will likely fail; a recovery, not an incident"
     },
     {
      "id": "us-gdp-pce-2026-12-23",
      "gate": "info",
-     "title": "US Q3 GDP (third estimate) + November PCE inflation, Wed Dec 23 8:30 ET - confirmed for 2026; weekly jobless claims moved to the same slot for Christmas, durable goods likely too. Last big inflation input before the January Fed decision (hike ~84% priced). Conference Board confidence Tue Dec 22 15:00 UTC"
+     "title": "TODAY 13:30 UTC: US November PCE (consensus core +0.2% m/m, 3.3% y/y; a 0.4% core print would make a January hike near-certain), Q3 GDP third estimate, durable goods; jobless claims today or Thu 13:30 UTC (sources differ); new home sales 15:00 UTC. Comes after a sharp drop in consumer confidence (92.2)"
     }
    ],
    "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening"
+    "ctx-2026-12-18-global-tightening",
+    "ctx-2026-12-23-quantum-relief"
    ],
    "stretch_points": 0,
    "band_sessions": 12,
@@ -688,8 +696,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.1261,
-   "change24h_pct": 2.354,
+   "last": 0.1264,
+   "change24h_pct": 2.348,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -716,8 +724,8 @@
    "core_score": -35,
    "prev_close": 0.1304,
    "hi52_bars": 260,
-   "off_52w_high_pct": -56.32,
-   "off_window_high_pct": -56.32,
+   "off_52w_high_pct": -56.22,
+   "off_window_high_pct": -56.22,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 0.1304,
@@ -726,7 +734,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.38,
+   "rr": 1.31,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -743,19 +751,20 @@
     {
      "id": "optimism-op-vote-2026-12-24",
      "gate": "info",
-     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
+     "title": "Optimism vote on returning 44.2M frozen OP (~$2.7M) to Binance closes Dec 23 22:52-Dec 24 06:52 UTC (sources differ) - ~4% of quorum, will likely fail; a recovery, not an incident"
     },
     {
      "id": "us-gdp-pce-2026-12-23",
      "gate": "info",
-     "title": "US Q3 GDP (third estimate) + November PCE inflation, Wed Dec 23 8:30 ET - confirmed for 2026; weekly jobless claims moved to the same slot for Christmas, durable goods likely too. Last big inflation input before the January Fed decision (hike ~84% priced). Conference Board confidence Tue Dec 22 15:00 UTC"
+     "title": "TODAY 13:30 UTC: US November PCE (consensus core +0.2% m/m, 3.3% y/y; a 0.4% core print would make a January hike near-certain), Q3 GDP third estimate, durable goods; jobless claims today or Thu 13:30 UTC (sources differ); new home sales 15:00 UTC. Comes after a sharp drop in consumer confidence (92.2)"
     }
    ],
    "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening"
+    "ctx-2026-12-18-global-tightening",
+    "ctx-2026-12-23-quantum-relief"
    ],
    "stretch_points": 0,
    "band_sessions": 13,
@@ -773,8 +782,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.72,
-   "change24h_pct": 1.695,
+   "last": 0.722,
+   "change24h_pct": 1.834,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -791,8 +800,8 @@
    "macd_cross": null,
    "pct_b": 0.388,
    "atr14": 0.04342857142857146,
-   "stop_suggest": 0.6765714285714285,
-   "target1": 0.8502857142857143,
+   "stop_suggest": 0.677142857142857,
+   "target1": 0.8522857142857143,
    "target2": 0.865,
    "hi52": 1.843,
    "lo52": 0.626,
@@ -802,7 +811,7 @@
    "prev_close": 0.744,
    "hi52_bars": 175,
    "off_52w_high_pct": null,
-   "off_window_high_pct": -60.93,
+   "off_window_high_pct": -60.82,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 0.744,
@@ -811,7 +820,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 3.0,
+   "rr": 2.9,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
@@ -828,19 +837,20 @@
     {
      "id": "optimism-op-vote-2026-12-24",
      "gate": "info",
-     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
+     "title": "Optimism vote on returning 44.2M frozen OP (~$2.7M) to Binance closes Dec 23 22:52-Dec 24 06:52 UTC (sources differ) - ~4% of quorum, will likely fail; a recovery, not an incident"
     },
     {
      "id": "us-gdp-pce-2026-12-23",
      "gate": "info",
-     "title": "US Q3 GDP (third estimate) + November PCE inflation, Wed Dec 23 8:30 ET - confirmed for 2026; weekly jobless claims moved to the same slot for Christmas, durable goods likely too. Last big inflation input before the January Fed decision (hike ~84% priced). Conference Board confidence Tue Dec 22 15:00 UTC"
+     "title": "TODAY 13:30 UTC: US November PCE (consensus core +0.2% m/m, 3.3% y/y; a 0.4% core print would make a January hike near-certain), Q3 GDP third estimate, durable goods; jobless claims today or Thu 13:30 UTC (sources differ); new home sales 15:00 UTC. Comes after a sharp drop in consumer confidence (92.2)"
     }
    ],
    "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening"
+    "ctx-2026-12-18-global-tightening",
+    "ctx-2026-12-23-quantum-relief"
    ],
    "stretch_points": 0,
    "band_sessions": 7,
@@ -858,8 +868,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 41.7,
-   "change24h_pct": 1.46,
+   "last": 41.79,
+   "change24h_pct": 1.481,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -876,7 +886,7 @@
    "macd_cross": null,
    "pct_b": 0.778,
    "atr14": 2.4464285714285703,
-   "stop_suggest": 36.807142857142864,
+   "stop_suggest": 36.89714285714286,
    "target1": 43.242200000000075,
    "target2": 43.86,
    "hi52": 75.0,
@@ -886,8 +896,8 @@
    "core_score": -35,
    "prev_close": 42.53,
    "hi52_bars": 260,
-   "off_52w_high_pct": -44.4,
-   "off_window_high_pct": -44.4,
+   "off_52w_high_pct": -44.28,
+   "off_window_high_pct": -44.28,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 42.53,
@@ -896,7 +906,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.32,
+   "rr": 0.3,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -913,19 +923,20 @@
     {
      "id": "optimism-op-vote-2026-12-24",
      "gate": "info",
-     "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)"
+     "title": "Optimism vote on returning 44.2M frozen OP (~$2.7M) to Binance closes Dec 23 22:52-Dec 24 06:52 UTC (sources differ) - ~4% of quorum, will likely fail; a recovery, not an incident"
     },
     {
      "id": "us-gdp-pce-2026-12-23",
      "gate": "info",
-     "title": "US Q3 GDP (third estimate) + November PCE inflation, Wed Dec 23 8:30 ET - confirmed for 2026; weekly jobless claims moved to the same slot for Christmas, durable goods likely too. Last big inflation input before the January Fed decision (hike ~84% priced). Conference Board confidence Tue Dec 22 15:00 UTC"
+     "title": "TODAY 13:30 UTC: US November PCE (consensus core +0.2% m/m, 3.3% y/y; a 0.4% core print would make a January hike near-certain), Q3 GDP third estimate, durable goods; jobless claims today or Thu 13:30 UTC (sources differ); new home sales 15:00 UTC. Comes after a sharp drop in consumer confidence (92.2)"
     }
    ],
    "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening"
+    "ctx-2026-12-18-global-tightening",
+    "ctx-2026-12-23-quantum-relief"
    ],
    "stretch_points": 0,
    "band_sessions": 11,
@@ -989,10 +1000,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1012,8 +1023,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:EMIRATESNBD.AE",
-   "last": 36.8,
-   "change24h_pct": -0.7015687092726375,
+   "last": 36.86,
+   "change24h_pct": -0.5396690930377424,
    "score": 35,
    "signal": "BUY",
    "reasons": [
@@ -1030,7 +1041,7 @@
    "macd_cross": null,
    "pct_b": 0.544,
    "atr14": 0.7471442857142863,
-   "stop_suggest": 35.30571142857143,
+   "stop_suggest": 35.36571142857143,
    "target1": 38.080002,
    "target2": 38.220001,
    "hi52": 38.220001,
@@ -1040,8 +1051,8 @@
    "core_score": 35,
    "prev_close": 37.060001,
    "hi52_bars": 260,
-   "off_52w_high_pct": -3.72,
-   "off_window_high_pct": -3.72,
+   "off_52w_high_pct": -3.56,
+   "off_window_high_pct": -3.56,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 36.900002,
@@ -1050,17 +1061,17 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.86,
+   "rr": 0.82,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1080,8 +1091,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:DIB.AE",
-   "last": 9.98,
-   "change24h_pct": -0.3992061470683761,
+   "last": 10.02,
+   "change24h_pct": -4.568499512025426e-06,
    "score": 35,
    "signal": "BUY",
    "reasons": [
@@ -1098,7 +1109,7 @@
    "macd_cross": null,
    "pct_b": 0.617,
    "atr14": 0.24857142857142847,
-   "stop_suggest": 9.482857142857144,
+   "stop_suggest": 9.522857142857143,
    "target1": 10.3,
    "target2": 10.38,
    "hi52": 10.38,
@@ -1108,8 +1119,8 @@
    "core_score": 35,
    "prev_close": 10.02,
    "hi52_bars": 260,
-   "off_52w_high_pct": -3.85,
-   "off_window_high_pct": -3.85,
+   "off_52w_high_pct": -3.47,
+   "off_window_high_pct": -3.47,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 10.0,
@@ -1118,14 +1129,14 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.64,
+   "rr": 0.56,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "dib-ei-deal",
@@ -1133,7 +1144,7 @@
      "title": "DIB shareholders APPROVED buying Emirates Islamic on Sat Dec 19 (holders of 63.8% of capital present; ~3.49bn new DIB shares, ENBD to own 32.5% and exempted from the 10% cap). CBUAE/CMA approval still needed; completion expected ~Feb 2027 (unconfirmed). Vote block lifted - context only"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-dib-ei-deal",
     "ctx-2026-12-08-gulf-shipping"
@@ -1154,8 +1165,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:SALIK.AE",
-   "last": 6.1,
-   "change24h_pct": 1.5634005423592612e-06,
+   "last": 6.11,
+   "change24h_pct": 0.16393599219299837,
    "score": 40,
    "signal": "STRONG BUY",
    "reasons": [
@@ -1174,9 +1185,9 @@
    "macd_cross": "bearish",
    "pct_b": 0.719,
    "atr14": 0.10499999999999998,
-   "stop_suggest": 5.89,
-   "target1": 6.414999999999999,
-   "target2": 6.625,
+   "stop_suggest": 5.9,
+   "target1": 6.425000000000001,
+   "target2": 6.635,
    "hi52": 6.78,
    "lo52": 4.96,
    "hi20": 6.11,
@@ -1184,8 +1195,8 @@
    "core_score": 40,
    "prev_close": 6.1,
    "hi52_bars": 260,
-   "off_52w_high_pct": -10.03,
-   "off_window_high_pct": -10.03,
+   "off_52w_high_pct": -9.88,
+   "off_window_high_pct": -9.88,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 6.1,
@@ -1201,10 +1212,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1215,7 +1226,7 @@
    "prev_band": "STRONG BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
-   "stale_runs": 1
+   "stale_runs": 0
   },
   {
    "ticker": "DEWA",
@@ -1224,8 +1235,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:DEWA.AE",
-   "last": 2.96,
-   "change24h_pct": -1.003344797359762,
+   "last": 2.97,
+   "change24h_pct": -0.6688966378913697,
    "score": 25,
    "signal": "BUY",
    "reasons": [
@@ -1243,7 +1254,7 @@
    "macd_cross": "bearish",
    "pct_b": 0.589,
    "atr14": 0.05071428571428565,
-   "stop_suggest": 2.8585714285714285,
+   "stop_suggest": 2.8685714285714288,
    "target1": 3.03,
    "target2": 3.15,
    "hi52": 3.15,
@@ -1253,8 +1264,8 @@
    "core_score": 25,
    "prev_close": 2.99,
    "hi52_bars": 260,
-   "off_52w_high_pct": -6.03,
-   "off_window_high_pct": -6.03,
+   "off_52w_high_pct": -5.71,
+   "off_window_high_pct": -5.71,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 2.97,
@@ -1263,17 +1274,17 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.69,
+   "rr": 0.59,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1293,8 +1304,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:TALABAT.AE",
-   "last": 1.165,
-   "change24h_pct": 0.8658033643236251,
+   "last": 1.16,
+   "change24h_pct": 0.4329029206999069,
    "score": 35,
    "signal": "BUY",
    "reasons": [
@@ -1312,9 +1323,9 @@
    "macd_cross": null,
    "pct_b": -0.0,
    "atr14": 0.01571428571428573,
-   "stop_suggest": 1.1460714285714284,
+   "stop_suggest": 1.1442857142857141,
    "target1": 1.19,
-   "target2": 1.2435714285714288,
+   "target2": 1.2385714285714287,
    "hi52": 1.34,
    "lo52": 0.627,
    "hi20": 1.19,
@@ -1322,8 +1333,8 @@
    "core_score": 35,
    "prev_close": 1.155,
    "hi52_bars": 260,
-   "off_52w_high_pct": -13.06,
-   "off_window_high_pct": -13.06,
+   "off_52w_high_pct": -13.43,
+   "off_window_high_pct": -13.43,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 1.15,
@@ -1332,17 +1343,17 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.32,
+   "rr": 1.91,
    "rr_basis": "level",
-   "buy_allowed": false,
+   "buy_allowed": true,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1407,10 +1418,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1430,12 +1441,12 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:EMAARDEV.AE",
-   "last": 14.64,
-   "change24h_pct": -0.40816197308600755,
+   "last": 14.66,
+   "change24h_pct": -0.2721075495519809,
    "score": 35,
    "signal": "EVENT-PINNED",
    "reasons": [
-    "EVENT-PINNED: pinned near the offer/settlement price 15 (Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); settlement expected Dec 22 (no DFM payment notice yet at 07:20 UTC); compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting) \u2014 the event sets the price, not the chart; not rated, no stop or targets",
+    "EVENT-PINNED: pinned near the offer/settlement price 15 (Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); settlement was expected Dec 22 - no DFM confirmation found yet; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting) \u2014 the event sets the price, not the chart; not rated, no stop or targets",
     "price above 50-day average (14.01) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "50-day average sloping up",
@@ -1459,8 +1470,8 @@
    "core_score": 35,
    "prev_close": 14.7,
    "hi52_bars": 260,
-   "off_52w_high_pct": -27.16,
-   "off_window_high_pct": -27.16,
+   "off_52w_high_pct": -27.06,
+   "off_window_high_pct": -27.06,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 14.6,
@@ -1476,15 +1487,15 @@
     {
      "id": "emaardev-offer",
      "gate": "not_rated",
-     "title": "Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); settlement expected Dec 22 (no DFM payment notice yet at 07:20 UTC); compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting"
+     "title": "Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); settlement was expected Dec 22 - no DFM confirmation found yet; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting"
     },
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-emaardev-offer",
     "ctx-2026-12-08-gulf-shipping"
@@ -1505,8 +1516,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:DU.AE",
-   "last": 15.08,
-   "change24h_pct": -0.9198440510680639,
+   "last": 15.14,
+   "change24h_pct": -0.5256259239503014,
    "score": 25,
    "signal": "BUY",
    "reasons": [
@@ -1524,7 +1535,7 @@
    "macd_cross": "bearish",
    "pct_b": 0.599,
    "atr14": 0.4828570714285717,
-   "stop_suggest": 14.114285857142857,
+   "stop_suggest": 14.174285857142857,
    "target1": 16.1,
    "target2": 16.16,
    "hi52": 16.16,
@@ -1534,8 +1545,8 @@
    "core_score": 25,
    "prev_close": 15.22,
    "hi52_bars": 260,
-   "off_52w_high_pct": -6.68,
-   "off_window_high_pct": -6.68,
+   "off_52w_high_pct": -6.31,
+   "off_window_high_pct": -6.31,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": 15.16,
@@ -1544,17 +1555,17 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.06,
+   "rr": 0.99,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1619,10 +1630,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1642,27 +1653,27 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ALDAR",
-   "last": 9.71,
-   "change24h_pct": -0.9183673469387754,
+   "last": 9.72,
+   "change24h_pct": -0.8163265306122436,
    "score": 25,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-22 reading (score 25); live reading BUY (score 25) is provisional",
     "price above 50-day average (8.713) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
-    "RSI 60 neutral"
+    "RSI 61 neutral"
    ],
-   "rsi": 60.2,
-   "sma20": 9.565999999999999,
-   "sma50": 8.7126,
-   "macd_hist": -0.037582519906223744,
+   "rsi": 60.5,
+   "sma20": 9.566500000000001,
+   "sma50": 8.7128,
+   "macd_hist": -0.0369443432680473,
    "macd_cross": null,
-   "pct_b": 0.587,
+   "pct_b": 0.592,
    "atr14": 0.24004891572165737,
-   "stop_suggest": 9.229902168556686,
-   "target1": 10.430146747164972,
-   "target2": 10.46,
+   "stop_suggest": 9.239902168556686,
+   "target1": 10.440146747164972,
+   "target2": 10.920244578608287,
    "hi52": 11.8,
    "lo52": 7.03,
    "hi20": 10.46,
@@ -1670,7 +1681,7 @@
    "core_score": 25,
    "prev_close": 9.8,
    "hi52_bars": null,
-   "off_52w_high_pct": -17.71,
+   "off_52w_high_pct": -17.63,
    "off_window_high_pct": null,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
@@ -1687,12 +1698,13 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": 0,
    "ctx_items": [
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-23-aldar-grounds"
    ],
    "stretch_points": 0,
    "band_sessions": 1,
@@ -1710,27 +1722,27 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:FAB",
-   "last": 21.74,
-   "change24h_pct": -1.0018214936247882,
+   "last": 21.78,
+   "change24h_pct": -0.8196721311475419,
    "score": 25,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-22 reading (score 25); live reading BUY (score 25) is provisional",
     "price above 50-day average (20.78) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
-    "RSI 48 neutral",
+    "RSI 49 neutral",
     "new buys blocked by event window: FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027"
    ],
-   "rsi": 48.1,
-   "sma20": 22.428,
-   "sma50": 20.7828,
-   "macd_hist": -0.21831226323133246,
+   "rsi": 48.5,
+   "sma20": 22.43,
+   "sma50": 20.7836,
+   "macd_hist": -0.21575955667862667,
    "macd_cross": null,
-   "pct_b": 0.163,
+   "pct_b": 0.18,
    "atr14": 0.4929045688425901,
-   "stop_suggest": 21.24709543115741,
-   "target1": 23.21871370652777,
+   "stop_suggest": 21.28709543115741,
+   "target1": 23.25871370652777,
    "target2": 23.52,
    "hi52": 23.52,
    "lo52": 15.96,
@@ -1739,7 +1751,7 @@
    "core_score": 25,
    "prev_close": 21.96,
    "hi52_bars": null,
-   "off_52w_high_pct": -7.57,
+   "off_52w_high_pct": -7.4,
    "off_window_high_pct": null,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
@@ -1756,7 +1768,7 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "fab-rights-2026",
@@ -1764,7 +1776,7 @@
      "title": "FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027"
     }
    ],
-   "score_ctx": -10,
+   "score_ctx": -11,
    "ctx_items": [
     "ctx-2026-12-07-fab-rights",
     "ctx-2026-12-08-gulf-shipping"
@@ -1785,28 +1797,27 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADCB",
-   "last": 19.3,
-   "change24h_pct": 0.0,
+   "last": 19.26,
+   "change24h_pct": -0.2072538860103612,
    "score": 35,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-22 reading (score 35); live reading BUY (score 25) is provisional",
     "price above 50-day average (17.71) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
-    "TradingView technical consensus bullish",
-    "RSI 63 neutral"
+    "RSI 62 neutral"
    ],
-   "rsi": 63.1,
-   "sma20": 19.208000000000002,
-   "sma50": 17.7076,
-   "macd_hist": -0.10056478641633881,
+   "rsi": 62.0,
+   "sma20": 19.206,
+   "sma50": 17.7068,
+   "macd_hist": -0.10311749296904749,
    "macd_cross": null,
-   "pct_b": 0.564,
-   "atr14": 0.39185552822958186,
-   "stop_suggest": 18.516288943540836,
+   "pct_b": 0.537,
+   "atr14": 0.39328409965815325,
+   "stop_suggest": 18.473431800683695,
    "target1": 19.88,
-   "target2": 21.25927764114791,
+   "target2": 21.226420498290768,
    "hi52": 19.88,
    "lo52": 11.58,
    "hi20": 19.88,
@@ -1814,27 +1825,27 @@
    "core_score": 35,
    "prev_close": 19.3,
    "hi52_bars": null,
-   "off_52w_high_pct": -2.92,
+   "off_52w_high_pct": -3.12,
    "off_window_high_pct": null,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
    "bar_close": null,
    "signal_live": "BUY",
-   "score_live": 35,
+   "score_live": 25,
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.74,
+   "rr": 0.79,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1859,7 +1870,7 @@
    "score": -25,
    "signal": "SELL",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-22 reading (score -25); live reading SELL (score -25) is provisional",
     "price below 50-day average (325.0) \u2014 downtrend",
     "20-day avg below 50-day avg (bearish structure)",
     "MACD momentum positive",
@@ -1899,10 +1910,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1922,28 +1933,28 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ETISALAT",
-   "last": 25.94,
-   "change24h_pct": -0.15396458814472824,
+   "last": 26.0,
+   "change24h_pct": 0.07698229407235857,
    "score": 50,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-22 reading (score 50); live reading STRONG BUY (score 50) is provisional",
     "price above 50-day average (22.99) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum flat (not scored)",
     "TradingView technical consensus bullish",
-    "RSI 69 neutral"
+    "RSI 70 neutral"
    ],
-   "rsi": 69.0,
-   "sma20": 25.088,
-   "sma50": 22.9852,
-   "macd_hist": -0.03021959507759897,
+   "rsi": 69.5,
+   "sma20": 25.09,
+   "sma50": 22.986,
+   "macd_hist": -0.0276668885248903,
    "macd_cross": null,
-   "pct_b": 0.725,
-   "atr14": 0.5674383852844632,
-   "stop_suggest": 24.805123229431075,
+   "pct_b": 0.74,
+   "atr14": 0.5688669567130347,
+   "stop_suggest": 24.862266086573932,
    "target1": 26.6,
-   "target2": 28.77719192642232,
+   "target2": 28.844334783565174,
    "hi52": 26.6,
    "lo52": 17.6,
    "hi20": 26.6,
@@ -1951,7 +1962,7 @@
    "core_score": 50,
    "prev_close": 25.98,
    "hi52_bars": null,
-   "off_52w_high_pct": -2.48,
+   "off_52w_high_pct": -2.26,
    "off_window_high_pct": null,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
@@ -1961,17 +1972,17 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.58,
+   "rr": 0.53,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1996,13 +2007,12 @@
    "score": 35,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-22 reading (score 35); live reading STRONG BUY (score 35) is provisional",
     "price above 50-day average (3.408) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
     "TradingView technical consensus bullish",
-    "RSI 69 neutral",
-    "score 35 is within the 10-point hysteresis margin of STRONG BUY \u2014 band held (raw BUY)"
+    "RSI 69 neutral"
    ],
    "rsi": 68.7,
    "sma20": 3.6079999999999997,
@@ -2038,10 +2048,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -2061,26 +2071,26 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADIB",
-   "last": 23.32,
-   "change24h_pct": -0.1712328767123239,
+   "last": 23.34,
+   "change24h_pct": -0.08561643835616195,
    "score": 25,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-22 reading (score 25); live reading BUY (score 25) is provisional",
     "price above 50-day average (23.05) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
     "RSI 46 neutral"
    ],
-   "rsi": 46.1,
-   "sma20": 24.125999999999998,
-   "sma50": 23.0498354402,
-   "macd_hist": -0.1866968071905665,
+   "rsi": 46.3,
+   "sma20": 24.127000000000002,
+   "sma50": 23.050235440199998,
+   "macd_hist": -0.1854204539142136,
    "macd_cross": null,
-   "pct_b": 0.162,
+   "pct_b": 0.169,
    "atr14": 0.5225815355367762,
    "stop_suggest": 22.569354616115806,
-   "target1": 24.88774460661033,
+   "target1": 24.90774460661033,
    "target2": 25.16,
    "hi52": 27.79358152,
    "lo52": 18.17119707,
@@ -2089,7 +2099,7 @@
    "core_score": 25,
    "prev_close": 23.36,
    "hi52_bars": null,
-   "off_52w_high_pct": -16.1,
+   "off_52w_high_pct": -16.02,
    "off_window_high_pct": null,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
@@ -2099,17 +2109,17 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.09,
+   "rr": 2.03,
    "rr_basis": "atr_cap",
    "buy_allowed": true,
    "gates": [
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping",
     "ctx-2026-12-17-adib-rights-demand"
@@ -2130,27 +2140,27 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADNOCDRILL",
-   "last": 5.96,
-   "change24h_pct": 0.1680672268907557,
+   "last": 5.95,
+   "change24h_pct": 0.0,
    "score": 25,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
-    "price above 50-day average (5.826) \u2014 uptrend",
+    "UAE session in progress: rating held at the 2026-12-22 reading (score 25); live reading BUY (score 25) is provisional",
+    "price above 50-day average (5.825) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
-    "RSI 52 neutral"
+    "RSI 51 neutral"
    ],
-   "rsi": 51.6,
-   "sma20": 5.9555,
-   "sma50": 5.8256000000000006,
-   "macd_hist": -0.011997284221787058,
+   "rsi": 50.9,
+   "sma20": 5.955,
+   "sma50": 5.825399999999999,
+   "macd_hist": -0.012635460859963504,
    "macd_cross": null,
-   "pct_b": 0.508,
+   "pct_b": 0.491,
    "atr14": 0.0884515619854132,
-   "stop_suggest": 5.783096876029173,
-   "target1": 6.22535468595624,
-   "target2": 6.402257809927066,
+   "stop_suggest": 5.773096876029173,
+   "target1": 6.21535468595624,
+   "target2": 6.23,
    "hi52": 6.67,
    "lo52": 4.51,
    "hi20": 6.23,
@@ -2158,7 +2168,7 @@
    "core_score": 25,
    "prev_close": 5.95,
    "hi52_bars": null,
-   "off_52w_high_pct": -10.64,
+   "off_52w_high_pct": -10.79,
    "off_window_high_pct": null,
    "bar_date": "2026-12-22",
    "session_date": "2026-12-22",
@@ -2175,10 +2185,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -2193,8 +2203,8 @@
   }
  ],
  "portfolio": [],
- "engine_version": "2a2724f699f1b5bf106afd7c7d2d142a0b9b0c67",
- "data_ref_utc": "2026-12-23T07:10:15+00:00",
+ "engine_version": "8a06af0f5ff3e4a14ca1ebca32238b867cf73a43",
+ "data_ref_utc": "2026-12-23T07:20:05+00:00",
  "regime": {
   "crypto": {
    "state": "risk_off",
@@ -2220,7 +2230,7 @@
     {
      "id": "event_window",
      "label": "Event window",
-     "detail": "US Q3 GDP (third estimate) + November PCE inflation, Wed Dec 23 8:30 ET - confirmed for 2026; weekly jobless claims moved to the same slot for Christmas, durable goods likely too. Last big inflation input before the January Fed decision (hike ~84% priced). Conference Board confidence Tue Dec 22 15:00 UTC",
+     "detail": "TODAY 13:30 UTC: US November PCE (consensus core +0.2% m/m, 3.3% y/y; a 0.4% core print would make a January hike near-certain), Q3 GDP third estimate, durable goods; jobless claims today or Thu 13:30 UTC (sources differ); new home sales 15:00 UTC. Comes after a sharp drop in consumer confidence (92.2)",
      "kind": "context"
     }
    ],
@@ -2235,13 +2245,13 @@
     {
      "id": "gulf_security",
      "label": "Gulf security headlines",
-     "detail": "103 gulf_security headlines in 48h",
+     "detail": "104 gulf_security headlines in 48h",
      "kind": "risk"
     },
     {
      "id": "event_window",
      "label": "Event window",
-     "detail": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)",
+     "detail": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)",
      "kind": "context"
     }
    ],
@@ -2253,9 +2263,9 @@
  },
  "venue_health": {
   "status": "ok",
-  "usdt_usd_kraken": 0.99879,
-  "usdc_usdt_binance": 1.00105,
-  "btc_gap_pct": -0.001,
+  "usdt_usd_kraken": 0.99877,
+  "usdc_usdt_binance": 1.00106,
+  "btc_gap_pct": 0.01,
   "btc_gap_basis": "same-moment quotes",
   "binance_cex_assets_d1": 1.947,
   "notes": [],
@@ -2264,175 +2274,175 @@
  "data_health": {
   "BTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ETHUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "binance"
   },
   "BNBUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "binance"
   },
   "SOLUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "binance"
   },
   "XRPUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "binance"
   },
   "DOGEUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LINKUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "binance"
   },
   "AVAXUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ADAUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "binance"
   },
   "GRAMUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "binance"
   },
   "EMAAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "yahoo:EMAAR.AE"
   },
   "EMIRATESNBD": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "yahoo:EMIRATESNBD.AE"
   },
   "DIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "yahoo:DIB.AE"
   },
   "SALIK": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "yahoo:SALIK.AE"
   },
   "DEWA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "yahoo:DEWA.AE"
   },
   "TALABAT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "yahoo:TALABAT.AE"
   },
   "AIRARABIA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "yahoo:AIRARABIA.AE"
   },
   "ALDAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ALDAR"
   },
   "FAB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "tradingview:ADX:FAB"
   },
   "ADCB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADCB"
   },
   "IHC": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "tradingview:ADX:IHC"
   },
   "EAND": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ETISALAT"
   },
   "ADNOCGAS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCGAS"
   },
   "ADIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADIB"
   },
   "EMAARDEV": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "yahoo:EMAARDEV.AE"
   },
   "DU": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "yahoo:DU.AE"
   },
   "TECOM": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "yahoo:TECOM.AE"
   },
   "ADNOCDRILL": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-23T07:10:15+00:00",
+   "last_ok_utc": "2026-12-23T07:20:05+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCDRILL"
   }
@@ -2448,7 +2458,7 @@
   },
   {
    "id": "emaardev-offer",
-   "title": "Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); settlement expected Dec 22 (no DFM payment notice yet at 07:20 UTC); compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting",
+   "title": "Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); settlement was expected Dec 22 - no DFM confirmation found yet; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting",
    "gate": "not_rated",
    "targets": [
     "EMAARDEV"
@@ -2456,7 +2466,7 @@
   },
   {
    "id": "uae-waters-tanker-strikes",
-   "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)",
+   "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)",
    "gate": "info",
    "targets": [
     "uae"
@@ -2496,7 +2506,7 @@
   },
   {
    "id": "optimism-op-vote-2026-12-24",
-   "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)",
+   "title": "Optimism vote on returning 44.2M frozen OP (~$2.7M) to Binance closes Dec 23 22:52-Dec 24 06:52 UTC (sources differ) - ~4% of quorum, will likely fail; a recovery, not an incident",
    "gate": "info",
    "targets": [
     "crypto"
@@ -2504,7 +2514,7 @@
   },
   {
    "id": "us-gdp-pce-2026-12-23",
-   "title": "US Q3 GDP (third estimate) + November PCE inflation, Wed Dec 23 8:30 ET - confirmed for 2026; weekly jobless claims moved to the same slot for Christmas, durable goods likely too. Last big inflation input before the January Fed decision (hike ~84% priced). Conference Board confidence Tue Dec 22 15:00 UTC",
+   "title": "TODAY 13:30 UTC: US November PCE (consensus core +0.2% m/m, 3.3% y/y; a 0.4% core print would make a January hike near-certain), Q3 GDP third estimate, durable goods; jobless claims today or Thu 13:30 UTC (sources differ); new home sales 15:00 UTC. Comes after a sharp drop in consumer confidence (92.2)",
    "gate": "info",
    "targets": [
     "crypto"
@@ -2513,11 +2523,11 @@
  ],
  "context": {
   "stale": false,
-  "generated_at_utc": "2026-12-22T07:20:49+00:00",
-  "items_used": 8
+  "generated_at_utc": "2026-12-23T07:18:46+00:00",
+  "items_used": 10
  },
  "forecasts": {
-  "open": 198,
+  "open": 204,
   "resolved": 78,
   "brier": 0.2387,
   "brier_climatology": 0.2349,
