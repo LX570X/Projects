@@ -1,11 +1,53 @@
 {
- "generated_at_utc": "2026-12-22T07:25:41+00:00",
+ "generated_at_utc": "2026-12-23T07:10:49+00:00",
  "alerts": [
   {
-   "ticker": "XRPUSDT",
+   "ticker": "BTCUSDT",
    "severity": "info",
    "type": "big_move",
-   "msg": "XRPUSDT moved -4.0% in the last day (now 0.7396 USD)"
+   "msg": "BTCUSDT moved +5.7% in the last day (now 47361.7 USD)"
+  },
+  {
+   "ticker": "DOGEUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "DOGEUSDT moved +5.1% in the last day (now 0.04928 USD)"
+  },
+  {
+   "ticker": "EMAAR",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "EMAAR: STRONG BUY -> BUY (score 40 -> 25)"
+  },
+  {
+   "ticker": "DEWA",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "DEWA: STRONG BUY -> BUY (score 40 -> 25)"
+  },
+  {
+   "ticker": "DU",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "DU: STRONG BUY -> BUY (score 40 -> 25)"
+  },
+  {
+   "ticker": "ALDAR",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "ALDAR: STRONG BUY -> BUY (score 50 -> 25)"
+  },
+  {
+   "ticker": "ADNOCDRILL",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "ADNOCDRILL: STRONG BUY -> BUY (score 40 -> 25)"
+  },
+  {
+   "ticker": "*",
+   "severity": "info",
+   "type": "event_gate",
+   "msg": "Event window open: US Q3 GDP (third estimate) + November PCE inflation, Wed Dec 23 8:30 ET - confirmed for 2026; weekly jobless claims moved to the same slot for Christmas, durable goods likely too. Last big inflation input before the January Fed decision (hike ~84% priced). Conference Board confidence Tue Dec 22 15:00 UTC (us-gdp-pce-2026-12-23) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
   }
  ]
 }
