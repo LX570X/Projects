@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_utc": "2026-12-22T07:20:49+00:00",
+  "updated_utc": "2026-12-23T07:18:46+00:00",
   "events": [
     {
       "id": "adports-compulsory",
@@ -20,7 +20,7 @@
     {
       "id": "emaardev-offer",
       "type": "offer",
-      "title": "Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); settlement expected Dec 22 (no DFM payment notice yet at 07:20 UTC); compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting",
+      "title": "Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); settlement was expected Dec 22 - no DFM confirmation found yet; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting",
       "targets": [
         "EMAARDEV"
       ],
@@ -35,7 +35,7 @@
     {
       "id": "uae-waters-tanker-strikes",
       "type": "geopolitical",
-      "title": "Sea war around Hormuz widening: ~200 ship attacks since the war began; tankers hit at the outer Fujairah anchorage and STS area Dec 15-17; ships at anchor now targeted; Houthis hit a Saudi power station (Jazan). No strike on UAE land; Rubio (Dec 21): US not close to ending the war - context only (a land strike would pause all UAE buys)",
+      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)",
       "targets": [
         "uae"
       ],
@@ -125,7 +125,7 @@
     {
       "id": "optimism-op-vote-2026-12-24",
       "type": "venue",
-      "title": "Optimism governance vote on returning 44.2M frozen OP to Binance (Oct 29 hack funds) closes ~Dec 24 06:52 UTC - far short of quorum, likely fails; a recovery, not an incident (Arbitrum returned ~$20.5M Dec 21)",
+      "title": "Optimism vote on returning 44.2M frozen OP (~$2.7M) to Binance closes Dec 23 22:52-Dec 24 06:52 UTC (sources differ) - ~4% of quorum, will likely fail; a recovery, not an incident",
       "targets": [
         "crypto"
       ],
@@ -140,7 +140,7 @@
     {
       "id": "us-gdp-pce-2026-12-23",
       "type": "macro",
-      "title": "US Q3 GDP (third estimate) + November PCE inflation, Wed Dec 23 8:30 ET - confirmed for 2026; weekly jobless claims moved to the same slot for Christmas, durable goods likely too. Last big inflation input before the January Fed decision (hike ~84% priced). Conference Board confidence Tue Dec 22 15:00 UTC",
+      "title": "TODAY 13:30 UTC: US November PCE (consensus core +0.2% m/m, 3.3% y/y; a 0.4% core print would make a January hike near-certain), Q3 GDP third estimate, durable goods; jobless claims today or Thu 13:30 UTC (sources differ); new home sales 15:00 UTC. Comes after a sharp drop in consumer confidence (92.2)",
       "targets": [
         "crypto"
       ],
@@ -303,5 +303,5 @@
       "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
     }
   ],
-  "generated_at_utc": "2026-12-22T07:20:49+00:00"
+  "generated_at_utc": "2026-12-23T07:18:46+00:00"
 }
