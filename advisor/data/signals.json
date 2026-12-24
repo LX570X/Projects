@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-24T07:10:56+00:00",
+ "generated_at_utc": "2026-12-24T07:21:14+00:00",
  "signals": [
   {
    "ticker": "BTCUSDT",
@@ -8,8 +8,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 47766.92,
-   "change24h_pct": 0.872,
+   "last": 47740.69,
+   "change24h_pct": 0.755,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -26,7 +26,7 @@
    "macd_cross": null,
    "pct_b": 0.606,
    "atr14": 2419.2935714285713,
-   "stop_suggest": 42928.33285714286,
+   "stop_suggest": 42902.10285714286,
    "target1": 50433.05,
    "target2": 57822.450600000055,
    "hi52": 87395.67,
@@ -36,8 +36,8 @@
    "core_score": -35,
    "prev_close": 47067.71,
    "hi52_bars": 260,
-   "off_52w_high_pct": -45.34,
-   "off_window_high_pct": -45.34,
+   "off_52w_high_pct": -45.37,
+   "off_window_high_pct": -45.37,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
    "bar_close": 47067.71,
@@ -46,7 +46,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.55,
+   "rr": 0.56,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -61,9 +61,10 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief"
    ],
@@ -83,8 +84,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 1544.05,
-   "change24h_pct": 1.176,
+   "last": 1545.2,
+   "change24h_pct": 1.341,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -101,7 +102,7 @@
    "macd_cross": null,
    "pct_b": 0.777,
    "atr14": 86.8992857142857,
-   "stop_suggest": 1370.2514285714285,
+   "stop_suggest": 1371.4014285714286,
    "target1": 1564.01,
    "target2": 1694.8525999999993,
    "hi52": 2807.34,
@@ -111,8 +112,8 @@
    "core_score": -35,
    "prev_close": 1526.26,
    "hi52_bars": 260,
-   "off_52w_high_pct": -45.0,
-   "off_window_high_pct": -45.0,
+   "off_52w_high_pct": -44.96,
+   "off_window_high_pct": -44.96,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
    "bar_close": 1526.26,
@@ -136,9 +137,10 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief"
    ],
@@ -158,8 +160,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 457.2,
-   "change24h_pct": 1.352,
+   "last": 457.7,
+   "change24h_pct": 1.373,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -176,7 +178,7 @@
    "macd_cross": null,
    "pct_b": 0.728,
    "atr14": 18.361428571428565,
-   "stop_suggest": 420.53964285714284,
+   "stop_suggest": 420.97714285714284,
    "target1": 461.2,
    "target2": 539.3859999999992,
    "hi52": 809.99,
@@ -186,8 +188,8 @@
    "core_score": -35,
    "prev_close": 454.0,
    "hi52_bars": 260,
-   "off_52w_high_pct": -43.55,
-   "off_window_high_pct": -43.55,
+   "off_52w_high_pct": -43.49,
+   "off_window_high_pct": -43.49,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
    "bar_close": 454.0,
@@ -196,7 +198,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.11,
+   "rr": 0.1,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -211,9 +213,10 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief"
    ],
@@ -233,8 +236,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 59.68,
-   "change24h_pct": 1.618,
+   "last": 59.67,
+   "change24h_pct": 1.445,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -286,9 +289,10 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief"
    ],
@@ -308,8 +312,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.7873,
-   "change24h_pct": 2.673,
+   "last": 0.7858,
+   "change24h_pct": 2.158,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -336,8 +340,8 @@
    "core_score": -35,
    "prev_close": 0.7752,
    "hi52_bars": 260,
-   "off_52w_high_pct": -53.69,
-   "off_window_high_pct": -53.69,
+   "off_52w_high_pct": -53.77,
+   "off_window_high_pct": -53.77,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
    "bar_close": 0.7752,
@@ -346,7 +350,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.45,
+   "rr": 0.48,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -361,9 +365,10 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief"
    ],
@@ -384,7 +389,7 @@
    "currency": "USD",
    "source": "binance",
    "last": 0.04997,
-   "change24h_pct": 1.441,
+   "change24h_pct": 1.256,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -436,9 +441,10 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief"
    ],
@@ -458,8 +464,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 7.768,
-   "change24h_pct": 1.41,
+   "last": 7.791,
+   "change24h_pct": 1.445,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -476,7 +482,7 @@
    "macd_cross": null,
    "pct_b": 0.727,
    "atr14": 0.40614285714285703,
-   "stop_suggest": 6.9557142857142855,
+   "stop_suggest": 6.978714285714286,
    "target1": 7.908,
    "target2": 8.679660000000007,
    "hi52": 15.777,
@@ -486,8 +492,8 @@
    "core_score": -35,
    "prev_close": 7.716,
    "hi52_bars": 260,
-   "off_52w_high_pct": -50.76,
-   "off_window_high_pct": -50.76,
+   "off_52w_high_pct": -50.62,
+   "off_window_high_pct": -50.62,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
    "bar_close": 7.716,
@@ -496,7 +502,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.17,
+   "rr": 0.14,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -511,9 +517,10 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief"
    ],
@@ -533,8 +540,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 5.859,
-   "change24h_pct": 2.916,
+   "last": 5.868,
+   "change24h_pct": 2.875,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -561,8 +568,8 @@
    "core_score": -35,
    "prev_close": 5.852,
    "hi52_bars": 260,
-   "off_52w_high_pct": -51.21,
-   "off_window_high_pct": -51.21,
+   "off_52w_high_pct": -51.13,
+   "off_window_high_pct": -51.13,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
    "bar_close": 5.852,
@@ -571,7 +578,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.5,
+   "rr": 0.47,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -586,9 +593,10 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief"
    ],
@@ -608,8 +616,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.1285,
-   "change24h_pct": 1.984,
+   "last": 0.1286,
+   "change24h_pct": 1.58,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -636,8 +644,8 @@
    "core_score": -35,
    "prev_close": 0.1275,
    "hi52_bars": 260,
-   "off_52w_high_pct": -55.49,
-   "off_window_high_pct": -55.49,
+   "off_52w_high_pct": -55.46,
+   "off_window_high_pct": -55.46,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
    "bar_close": 0.1275,
@@ -646,7 +654,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.39,
+   "rr": 0.38,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -661,9 +669,10 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief"
    ],
@@ -683,8 +692,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.725,
-   "change24h_pct": 0.834,
+   "last": 0.724,
+   "change24h_pct": 0.138,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -712,7 +721,7 @@
    "prev_close": 0.723,
    "hi52_bars": 176,
    "off_52w_high_pct": null,
-   "off_window_high_pct": -60.66,
+   "off_window_high_pct": -60.72,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
    "bar_close": 0.723,
@@ -721,7 +730,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.49,
+   "rr": 1.55,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -736,9 +745,10 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief"
    ],
@@ -758,8 +768,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 42.43,
-   "change24h_pct": 1.751,
+   "last": 42.4,
+   "change24h_pct": 1.387,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -776,7 +786,7 @@
    "macd_cross": null,
    "pct_b": 0.747,
    "atr14": 2.417142857142856,
-   "stop_suggest": 37.59571428571429,
+   "stop_suggest": 37.565714285714286,
    "target1": 43.00220000000007,
    "target2": 43.86,
    "hi52": 75.0,
@@ -786,8 +796,8 @@
    "core_score": -35,
    "prev_close": 42.3,
    "hi52_bars": 260,
-   "off_52w_high_pct": -43.43,
-   "off_window_high_pct": -43.43,
+   "off_52w_high_pct": -43.47,
+   "off_window_high_pct": -43.47,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
    "bar_close": 42.3,
@@ -811,9 +821,10 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief"
    ],
@@ -833,8 +844,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:EMAAR.AE",
-   "last": 14.46,
-   "change24h_pct": -0.5502060664574482,
+   "last": 14.44,
+   "change24h_pct": -0.6877576486615355,
    "score": 25,
    "signal": "BUY",
    "reasons": [
@@ -852,9 +863,9 @@
    "macd_cross": "bearish",
    "pct_b": 0.667,
    "atr14": 0.28142857142857103,
-   "stop_suggest": 13.897142857142859,
+   "stop_suggest": 13.877142857142857,
    "target1": 14.9,
-   "target2": 15.867142857142856,
+   "target2": 15.847142857142854,
    "hi52": 17.25,
    "lo52": 10.15,
    "hi20": 14.9,
@@ -862,8 +873,8 @@
    "core_score": 25,
    "prev_close": 14.54,
    "hi52_bars": 260,
-   "off_52w_high_pct": -16.17,
-   "off_window_high_pct": -16.17,
+   "off_52w_high_pct": -16.29,
+   "off_window_high_pct": -16.29,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
    "bar_close": 14.46,
@@ -872,7 +883,7 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.78,
+   "rr": 0.82,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -882,7 +893,7 @@
      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -893,7 +904,7 @@
    "prev_band": "BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
-   "stale_runs": 1
+   "stale_runs": 0
   },
   {
    "ticker": "EMIRATESNBD",
@@ -902,8 +913,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:EMIRATESNBD.AE",
-   "last": 38.18,
-   "change24h_pct": 3.693645617729202,
+   "last": 38.24,
+   "change24h_pct": 3.8566005348864563,
    "score": 35,
    "signal": "BUY",
    "reasons": [
@@ -920,9 +931,9 @@
    "macd_cross": null,
    "pct_b": 0.518,
    "atr14": 0.6914300714285722,
-   "stop_suggest": 36.79713985714285,
+   "stop_suggest": 36.857139857142855,
    "target1": 39.0,
-   "target2": 41.63715035714286,
+   "target2": 41.69715035714286,
    "hi52": 39.0,
    "lo52": 24.450001,
    "hi20": 38.080002,
@@ -930,8 +941,8 @@
    "core_score": 35,
    "prev_close": 36.82,
    "hi52_bars": 260,
-   "off_52w_high_pct": -2.1,
-   "off_window_high_pct": -2.1,
+   "off_52w_high_pct": -1.95,
+   "off_window_high_pct": -1.95,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
    "bar_close": 36.860001,
@@ -940,7 +951,7 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.59,
+   "rr": 0.55,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -948,10 +959,16 @@
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+    },
+    {
+     "id": "enbd-icd-dib-swap",
+     "gate": "info",
+     "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps its entire ~2.02bn DIB shares (~28%) for ~469M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (signed Dec 23). Needs CBUAE/CMA, an ENBD shareholder vote (date TBA - a buy pause will apply around it) and completion of the EI deal (~Feb 2027). Reported CMA exemption from a mandatory offer to DIB minorities is unconfirmed - context for now"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": 5,
    "ctx_items": [
+    "ctx-2026-12-08-dib-ei-deal",
     "ctx-2026-12-08-gulf-shipping"
    ],
    "stretch_points": 0,
@@ -970,8 +987,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:DIB.AE",
-   "last": 10.28,
-   "change24h_pct": 2.8000000000000025,
+   "last": 10.24,
+   "change24h_pct": 2.400000000000002,
    "score": 35,
    "signal": "BUY",
    "reasons": [
@@ -988,9 +1005,9 @@
    "macd_cross": null,
    "pct_b": 0.611,
    "atr14": 0.2285714285714284,
-   "stop_suggest": 9.822857142857142,
-   "target1": 10.38,
-   "target2": 11.422857142857142,
+   "stop_suggest": 9.782857142857143,
+   "target1": 10.3,
+   "target2": 10.38,
    "hi52": 10.38,
    "lo52": 6.91,
    "hi20": 10.3,
@@ -998,8 +1015,8 @@
    "core_score": 35,
    "prev_close": 10.0,
    "hi52_bars": 260,
-   "off_52w_high_pct": -0.96,
-   "off_window_high_pct": -0.96,
+   "off_52w_high_pct": -1.35,
+   "off_window_high_pct": -1.35,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
    "bar_close": 10.02,
@@ -1008,7 +1025,7 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.22,
+   "rr": 0.13,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -1021,9 +1038,14 @@
      "id": "dib-ei-deal",
      "gate": "info",
      "title": "DIB shareholders APPROVED buying Emirates Islamic on Sat Dec 19 (holders of 63.8% of capital present; ~3.49bn new DIB shares, ENBD to own 32.5% and exempted from the 10% cap). CBUAE/CMA approval still needed; completion expected ~Feb 2027 (unconfirmed). Vote block lifted - context only"
+    },
+    {
+     "id": "enbd-icd-dib-swap",
+     "gate": "info",
+     "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps its entire ~2.02bn DIB shares (~28%) for ~469M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (signed Dec 23). Needs CBUAE/CMA, an ENBD shareholder vote (date TBA - a buy pause will apply around it) and completion of the EI deal (~Feb 2027). Reported CMA exemption from a mandatory offer to DIB minorities is unconfirmed - context for now"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": 5,
    "ctx_items": [
     "ctx-2026-12-08-dib-ei-deal",
     "ctx-2026-12-08-gulf-shipping"
@@ -1092,7 +1114,7 @@
      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1161,7 +1183,7 @@
      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1230,7 +1252,7 @@
      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1298,7 +1320,7 @@
      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1323,7 +1345,7 @@
    "score": 35,
    "signal": "EVENT-PINNED",
    "reasons": [
-    "EVENT-PINNED: pinned near the offer/settlement price 15 (Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); settlement was expected Dec 22 - no DFM confirmation found yet; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting) \u2014 the event sets the price, not the chart; not rated, no stop or targets",
+    "EVENT-PINNED: pinned near the offer/settlement price 15 (Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); removed from DFM indices Dec 21; settlement (expected Dec 22) not yet confirmed; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting) \u2014 the event sets the price, not the chart; not rated, no stop or targets",
     "price above 50-day average (14.05) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "50-day average sloping up",
@@ -1364,7 +1386,7 @@
     {
      "id": "emaardev-offer",
      "gate": "not_rated",
-     "title": "Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); settlement was expected Dec 22 - no DFM confirmation found yet; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting"
+     "title": "Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); removed from DFM indices Dec 21; settlement (expected Dec 22) not yet confirmed; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting"
     },
     {
      "id": "uae-waters-tanker-strikes",
@@ -1372,7 +1394,7 @@
      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-emaardev-offer",
     "ctx-2026-12-08-gulf-shipping"
@@ -1393,8 +1415,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:DU.AE",
-   "last": 15.1,
-   "change24h_pct": -1.3071907728208876,
+   "last": 15.08,
+   "change24h_pct": -1.4379097254396567,
    "score": 25,
    "signal": "BUY",
    "reasons": [
@@ -1412,7 +1434,7 @@
    "macd_cross": "bearish",
    "pct_b": 0.57,
    "atr14": 0.4814285000000003,
-   "stop_suggest": 14.137142999999998,
+   "stop_suggest": 14.117142999999999,
    "target1": 16.1,
    "target2": 16.16,
    "hi52": 16.16,
@@ -1422,8 +1444,8 @@
    "core_score": 25,
    "prev_close": 15.3,
    "hi52_bars": 260,
-   "off_52w_high_pct": -6.56,
-   "off_window_high_pct": -6.56,
+   "off_52w_high_pct": -6.68,
+   "off_window_high_pct": -6.68,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
    "bar_close": 15.14,
@@ -1432,7 +1454,7 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.04,
+   "rr": 1.06,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -1442,7 +1464,7 @@
      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1462,8 +1484,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:TECOM.AE",
-   "last": 3.44,
-   "change24h_pct": 0.2915432375560245,
+   "last": 3.48,
+   "change24h_pct": 1.4577239728764457,
    "score": 40,
    "signal": "STRONG BUY",
    "reasons": [
@@ -1482,9 +1504,9 @@
    "macd_cross": "bearish",
    "pct_b": 0.702,
    "atr14": 0.04571428571428572,
-   "stop_suggest": 3.3485714285714283,
+   "stop_suggest": 3.3885714285714283,
    "target1": 3.49,
-   "target2": 3.6685714285714286,
+   "target2": 3.7085714285714286,
    "hi52": 4.15,
    "lo52": 2.96,
    "hi20": 3.49,
@@ -1492,17 +1514,17 @@
    "core_score": 40,
    "prev_close": 3.43,
    "hi52_bars": 260,
-   "off_52w_high_pct": -17.11,
-   "off_window_high_pct": -17.11,
+   "off_52w_high_pct": -16.14,
+   "off_window_high_pct": -16.14,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
    "bar_close": 3.45,
    "signal_live": "STRONG BUY",
-   "score_live": 40,
+   "score_live": 60,
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.55,
+   "rr": 0.11,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -1512,7 +1534,7 @@
      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1537,7 +1559,7 @@
    "score": 25,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-23 reading (score 25); live reading BUY (score 25) is provisional",
     "price above 50-day average (8.743) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
@@ -1601,27 +1623,27 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:FAB",
-   "last": 21.62,
-   "change24h_pct": -0.9165902841429818,
+   "last": 21.64,
+   "change24h_pct": -0.8249312557286892,
    "score": 25,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-23 reading (score 25); live reading BUY (score 25) is provisional",
     "price above 50-day average (20.84) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
     "RSI 47 neutral",
     "new buys blocked by event window: FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027"
    ],
-   "rsi": 46.7,
-   "sma20": 22.423,
-   "sma50": 20.8396,
-   "macd_hist": -0.23258571284960083,
+   "rsi": 46.9,
+   "sma20": 22.424,
+   "sma50": 20.84,
+   "macd_hist": -0.2313093595732451,
    "macd_cross": null,
-   "pct_b": 0.112,
+   "pct_b": 0.12,
    "atr14": 0.47892158943546637,
-   "stop_suggest": 21.141078410564536,
-   "target1": 23.0567647683064,
+   "stop_suggest": 21.161078410564535,
+   "target1": 23.0767647683064,
    "target2": 23.52,
    "hi52": 23.52,
    "lo52": 15.96,
@@ -1630,7 +1652,7 @@
    "core_score": 25,
    "prev_close": 21.82,
    "hi52_bars": null,
-   "off_52w_high_pct": -8.08,
+   "off_52w_high_pct": -7.99,
    "off_window_high_pct": null,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
@@ -1655,7 +1677,7 @@
      "title": "FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027"
     }
    ],
-   "score_ctx": -10,
+   "score_ctx": -11,
    "ctx_items": [
     "ctx-2026-12-07-fab-rights",
     "ctx-2026-12-08-gulf-shipping"
@@ -1676,27 +1698,27 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADCB",
-   "last": 19.1,
-   "change24h_pct": -0.9336099585062207,
+   "last": 19.08,
+   "change24h_pct": -1.0373443983402675,
    "score": 25,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-23 reading (score 25); live reading BUY (score 25) is provisional",
     "price above 50-day average (17.78) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
-    "RSI 58 neutral"
+    "RSI 57 neutral"
    ],
-   "rsi": 57.6,
-   "sma20": 19.238,
-   "sma50": 17.7756,
-   "macd_hist": -0.11749161144300346,
+   "rsi": 57.1,
+   "sma20": 19.237000000000002,
+   "sma50": 17.775199999999998,
+   "macd_hist": -0.11876796471935636,
    "macd_cross": null,
-   "pct_b": 0.393,
+   "pct_b": 0.379,
    "atr14": 0.38488625580502017,
-   "stop_suggest": 18.330227488389962,
+   "stop_suggest": 18.31022748838996,
    "target1": 19.88,
-   "target2": 21.0244312790251,
+   "target2": 21.0044312790251,
    "hi52": 19.88,
    "lo52": 11.58,
    "hi20": 19.88,
@@ -1704,7 +1726,7 @@
    "core_score": 25,
    "prev_close": 19.28,
    "hi52_bars": null,
-   "off_52w_high_pct": -3.92,
+   "off_52w_high_pct": -4.02,
    "off_window_high_pct": null,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
@@ -1714,7 +1736,7 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.01,
+   "rr": 1.04,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -1724,7 +1746,7 @@
      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1744,28 +1766,27 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:IHC",
-   "last": 308.9,
-   "change24h_pct": -0.03236245954693073,
+   "last": 309.0,
+   "change24h_pct": 0.0,
    "score": -35,
    "signal": "SELL",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-23 reading (score -35); live reading SELL (score -25) is provisional",
     "price below 50-day average (324.1) \u2014 downtrend",
     "20-day avg below 50-day avg (bearish structure)",
     "MACD momentum positive",
-    "TradingView technical consensus bearish",
     "RSI 34 neutral"
    ],
-   "rsi": 34.2,
-   "sma20": 311.625,
-   "sma50": 324.068,
-   "macd_hist": 0.7286037773331833,
+   "rsi": 34.3,
+   "sma20": 311.63,
+   "sma50": 324.07,
+   "macd_hist": 0.7349855437149477,
    "macd_cross": null,
-   "pct_b": 0.197,
+   "pct_b": 0.207,
    "atr14": 3.8265284709445733,
-   "stop_suggest": 305.0734715290554,
-   "target1": 320.3795854128337,
-   "target2": 324.068,
+   "stop_suggest": 305.1734715290554,
+   "target1": 320.4795854128337,
+   "target2": 324.07,
    "hi52": 404.0,
    "lo52": 308.0,
    "hi20": 332.0,
@@ -1773,13 +1794,13 @@
    "core_score": -35,
    "prev_close": 309.0,
    "hi52_bars": null,
-   "off_52w_high_pct": -23.54,
+   "off_52w_high_pct": -23.51,
    "off_window_high_pct": null,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
    "bar_close": null,
    "signal_live": "SELL",
-   "score_live": -35,
+   "score_live": -25,
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
@@ -1793,7 +1814,7 @@
      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1813,29 +1834,28 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ETISALAT",
-   "last": 25.86,
-   "change24h_pct": -0.5384615384615432,
+   "last": 25.94,
+   "change24h_pct": -0.2307692307692233,
    "score": 35,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-23 reading (score 35); live reading STRONG BUY (score 35) is provisional",
     "price above 50-day average (23.08) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
     "TradingView technical consensus bullish",
-    "RSI 67 neutral",
-    "score 35 is within the 10-point hysteresis margin of STRONG BUY \u2014 band held (raw BUY)"
+    "RSI 68 neutral"
    ],
-   "rsi": 66.8,
-   "sma20": 25.203,
-   "sma50": 23.075599999999998,
-   "macd_hist": -0.06105845491151973,
+   "rsi": 68.3,
+   "sma20": 25.207,
+   "sma50": 23.077199999999998,
+   "macd_hist": -0.05595304180610816,
    "macd_cross": null,
-   "pct_b": 0.683,
-   "atr14": 0.5395601332743485,
-   "stop_suggest": 24.780879733451304,
+   "pct_b": 0.703,
+   "atr14": 0.5409887047029198,
+   "stop_suggest": 24.85802259059416,
    "target1": 26.6,
-   "target2": 28.55780066637174,
+   "target2": 28.6449435235146,
    "hi52": 26.6,
    "lo52": 17.6,
    "hi20": 26.6,
@@ -1843,7 +1863,7 @@
    "core_score": 35,
    "prev_close": 26.0,
    "hi52_bars": null,
-   "off_52w_high_pct": -2.78,
+   "off_52w_high_pct": -2.48,
    "off_window_high_pct": null,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
@@ -1853,7 +1873,7 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.69,
+   "rr": 0.61,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -1863,7 +1883,7 @@
      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1883,27 +1903,26 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADNOCGAS",
-   "last": 3.69,
-   "change24h_pct": 0.0,
+   "last": 3.68,
+   "change24h_pct": -0.27100271002709064,
    "score": 35,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-23 reading (score 35); live reading STRONG BUY (score 35) is provisional",
     "price above 50-day average (3.417) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
     "TradingView technical consensus bullish",
-    "RSI 70 neutral",
-    "score 35 is within the 10-point hysteresis margin of STRONG BUY \u2014 band held (raw BUY)"
+    "RSI 68 neutral"
    ],
-   "rsi": 69.6,
-   "sma20": 3.621,
-   "sma50": 3.4168000000000003,
-   "macd_hist": -0.006866173585200863,
+   "rsi": 67.6,
+   "sma20": 3.6205,
+   "sma50": 3.4166000000000003,
+   "macd_hist": -0.0075043502233776704,
    "macd_cross": null,
-   "pct_b": 0.752,
-   "atr14": 0.049686865383430305,
-   "stop_suggest": 3.590626269233139,
+   "pct_b": 0.719,
+   "atr14": 0.050401151097716,
+   "stop_suggest": 3.579197697804568,
    "target1": 3.72,
    "target2": 3.76,
    "hi52": 3.76,
@@ -1913,7 +1932,7 @@
    "core_score": 35,
    "prev_close": 3.69,
    "hi52_bars": null,
-   "off_52w_high_pct": -1.86,
+   "off_52w_high_pct": -2.13,
    "off_window_high_pct": null,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
@@ -1923,7 +1942,7 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.3,
+   "rr": 0.4,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -1933,7 +1952,7 @@
      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1953,26 +1972,26 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADIB",
-   "last": 23.16,
-   "change24h_pct": -0.5154639175257825,
+   "last": 23.26,
+   "change24h_pct": -0.0859106529209619,
    "score": 25,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-23 reading (score 25); live reading BUY (score 25) is provisional",
     "price above 50-day average (23.07) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
-    "RSI 44 neutral"
+    "RSI 45 neutral"
    ],
-   "rsi": 44.4,
-   "sma20": 24.052,
-   "sma50": 23.072866233,
-   "macd_hist": -0.1822290311035895,
+   "rsi": 45.5,
+   "sma20": 24.057,
+   "sma50": 23.074866232999998,
+   "macd_hist": -0.17584726472182505,
    "macd_cross": null,
-   "pct_b": 0.142,
+   "pct_b": 0.177,
    "atr14": 0.5276012217739456,
    "stop_suggest": 22.568099694556512,
-   "target1": 24.742803665321837,
+   "target1": 24.84280366532184,
    "target2": 25.16,
    "hi52": 27.79358152,
    "lo52": 18.17119707,
@@ -1981,7 +2000,7 @@
    "core_score": 25,
    "prev_close": 23.28,
    "hi52_bars": null,
-   "off_52w_high_pct": -16.67,
+   "off_52w_high_pct": -16.31,
    "off_window_high_pct": null,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
@@ -1991,7 +2010,7 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.67,
+   "rr": 2.29,
    "rr_basis": "atr_cap",
    "buy_allowed": true,
    "gates": [
@@ -2001,7 +2020,7 @@
      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -2021,26 +2040,26 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADNOCDRILL",
-   "last": 5.9,
-   "change24h_pct": 0.8547008547008739,
+   "last": 5.91,
+   "change24h_pct": 1.0256410256410442,
    "score": 25,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
-    "price above 50-day average (5.829) \u2014 uptrend",
+    "UAE session in progress: rating held at the 2026-12-23 reading (score 25); live reading BUY (score 25) is provisional",
+    "price above 50-day average (5.83) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
-    "RSI 48 neutral"
+    "RSI 49 neutral"
    ],
-   "rsi": 47.9,
-   "sma20": 5.955,
-   "sma50": 5.829400000000001,
-   "macd_hist": -0.023449820850258575,
+   "rsi": 48.6,
+   "sma20": 5.9555,
+   "sma50": 5.8296,
+   "macd_hist": -0.022811644212081414,
    "macd_cross": null,
-   "pct_b": 0.397,
+   "pct_b": 0.415,
    "atr14": 0.09509277694563882,
    "stop_suggest": 5.7262268057635906,
-   "target1": 6.185278330836917,
+   "target1": 6.195278330836917,
    "target2": 6.23,
    "hi52": 6.67,
    "lo52": 4.51,
@@ -2049,7 +2068,7 @@
    "core_score": 25,
    "prev_close": 5.85,
    "hi52_bars": null,
-   "off_52w_high_pct": -11.54,
+   "off_52w_high_pct": -11.39,
    "off_window_high_pct": null,
    "bar_date": "2026-12-23",
    "session_date": "2026-12-23",
@@ -2059,7 +2078,7 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.64,
+   "rr": 1.55,
    "rr_basis": "atr_cap",
    "buy_allowed": true,
    "gates": [
@@ -2069,9 +2088,10 @@
      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": 0,
    "ctx_items": [
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2026-12-24-adnocdrill-award"
    ],
    "stretch_points": 0,
    "band_sessions": 2,
@@ -2084,8 +2104,8 @@
   }
  ],
  "portfolio": [],
- "engine_version": "5d2b3ce28dce773a74d4aa17bc9e46883b3ddd3b",
- "data_ref_utc": "2026-12-24T07:10:22+00:00",
+ "engine_version": "07780f3ea1e7eb903a1e2f494eab7a4d03e371ce",
+ "data_ref_utc": "2026-12-24T07:20:39+00:00",
  "regime": {
   "crypto": {
    "state": "risk_off",
@@ -2120,7 +2140,7 @@
     {
      "id": "gulf_security",
      "label": "Gulf security headlines",
-     "detail": "70 gulf_security headlines in 48h",
+     "detail": "74 gulf_security headlines in 48h",
      "kind": "risk"
     },
     {
@@ -2140,184 +2160,184 @@
   "status": "ok",
   "usdt_usd_kraken": 0.9988,
   "usdc_usdt_binance": 1.00098,
-  "btc_gap_pct": 0.009,
+  "btc_gap_pct": -0.001,
   "btc_gap_basis": "same-moment quotes",
-  "binance_cex_assets_d1": -0.177,
+  "binance_cex_assets_d1": null,
   "notes": [],
   "prev_status": "ok"
  },
  "data_health": {
   "BTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ETHUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "binance"
   },
   "BNBUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "binance"
   },
   "SOLUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "binance"
   },
   "XRPUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "binance"
   },
   "DOGEUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LINKUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "binance"
   },
   "AVAXUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ADAUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "binance"
   },
   "GRAMUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "binance"
   },
   "EMAAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "yahoo:EMAAR.AE"
   },
   "EMIRATESNBD": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "yahoo:EMIRATESNBD.AE"
   },
   "DIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "yahoo:DIB.AE"
   },
   "SALIK": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "yahoo:SALIK.AE"
   },
   "DEWA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "yahoo:DEWA.AE"
   },
   "TALABAT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "yahoo:TALABAT.AE"
   },
   "AIRARABIA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "yahoo:AIRARABIA.AE"
   },
   "ALDAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ALDAR"
   },
   "FAB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "tradingview:ADX:FAB"
   },
   "ADCB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADCB"
   },
   "IHC": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "tradingview:ADX:IHC"
   },
   "EAND": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ETISALAT"
   },
   "ADNOCGAS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCGAS"
   },
   "ADIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADIB"
   },
   "EMAARDEV": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "yahoo:EMAARDEV.AE"
   },
   "DU": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "yahoo:DU.AE"
   },
   "TECOM": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "yahoo:TECOM.AE"
   },
   "ADNOCDRILL": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-24T07:10:22+00:00",
+   "last_ok_utc": "2026-12-24T07:20:39+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCDRILL"
   }
@@ -2325,7 +2345,7 @@
  "calendar_active": [
   {
    "id": "emaardev-offer",
-   "title": "Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); settlement was expected Dec 22 - no DFM confirmation found yet; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting",
+   "title": "Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); removed from DFM indices Dec 21; settlement (expected Dec 22) not yet confirmed; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting",
    "gate": "not_rated",
    "targets": [
     "EMAARDEV"
@@ -2370,15 +2390,24 @@
    "targets": [
     "crypto"
    ]
+  },
+  {
+   "id": "enbd-icd-dib-swap",
+   "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps its entire ~2.02bn DIB shares (~28%) for ~469M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (signed Dec 23). Needs CBUAE/CMA, an ENBD shareholder vote (date TBA - a buy pause will apply around it) and completion of the EI deal (~Feb 2027). Reported CMA exemption from a mandatory offer to DIB minorities is unconfirmed - context for now",
+   "gate": "info",
+   "targets": [
+    "EMIRATESNBD",
+    "DIB"
+   ]
   }
  ],
  "context": {
   "stale": false,
-  "generated_at_utc": "2026-12-23T07:18:46+00:00",
-  "items_used": 8
+  "generated_at_utc": "2026-12-24T07:19:16+00:00",
+  "items_used": 10
  },
  "forecasts": {
-  "open": 207,
+  "open": 213,
   "resolved": 87,
   "brier": 0.2507,
   "brier_climatology": 0.2434,

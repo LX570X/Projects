@@ -1,23 +1,11 @@
 {
- "generated_at_utc": "2026-12-24T07:10:56+00:00",
+ "generated_at_utc": "2026-12-24T07:21:14+00:00",
  "alerts": [
   {
-   "ticker": "EMIRATESNBD",
+   "ticker": "*",
    "severity": "info",
-   "type": "big_move",
-   "msg": "EMIRATESNBD moved +3.7% in the last day (now 38.18 AED)"
-  },
-  {
-   "ticker": "DIB",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "DIB moved +2.8% in the last day (now 10.28 AED)"
-  },
-  {
-   "ticker": "TECOM",
-   "severity": "info",
-   "type": "macd",
-   "msg": "TECOM: MACD bearish cross"
+   "type": "event_gate",
+   "msg": "Event window open: Emirates NBD to take ~51.4% of DIB: ICD swaps its entire ~2.02bn DIB shares (~28%) for ~469M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (signed Dec 23). Needs CBUAE/CMA, an ENBD shareholder vote (date TBA - a buy pause will apply around it) and completion of the EI deal (~Feb 2027). Reported CMA exemption from a mandatory offer to DIB minorities is unconfirmed - context for now (enbd-icd-dib-swap) \u2014 for information for EMIRATESNBD, DIB"
   }
  ]
 }
