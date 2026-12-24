@@ -590,11 +590,11 @@
     "why_it_matters": "On a day when every asset on the crypto board fell and four names confirmed trend breaks, the system produced no trade. That is the design: the BTC stop is a single daily close below a fixed level and that level was not touched, and the satellite trigger needed a qualifying name and there was none. Both outcomes were computed, not decided."
   },
   "book_signal_state": {
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "for_the_user": "December list stands. Still waiting for 'done' and for an answer on the optional USDC split. No notification.",
-    "crypto": "BTC ~47.4k (+5.7%) on quantum-relief headlines and a short squeeze; ETFs still selling. All coins SELL, far below falling 50-day averages. No buy before or after PCE. Jan 1 DCA plan unchanged (re-check Dec 31).",
-    "uae": "DFM -0.3%, ADX -0.2%. No broker, so no action. SALIK, ALDAR (AED 5.5bn launch sales), ADIB, ADNOCDRILL pass the entry rules; five ratings eased to BUY; FAB paused (rights); EMAARDEV settlement unconfirmed. Ships hit off Khor Fakkan - no strike on UAE land.",
-    "macro": "S&P -0.4% to 7,318, VIX 17.4; US 10y 5.01%; DXY 106.3; Brent $93.90 settle (+3.6%). Consumer confidence 92.2 (big miss). January Fed hike ~83% priced. PCE today 13:30 UTC."
+    "crypto": "BTC ~47.8k (+0.9%), ETH ~1,544. All coins SELL, ~10-17% below falling 50-day averages. No buy. Options expiry Dec 25. Jan 1 DCA plan unchanged (re-check Dec 31).",
+    "uae": "DFM +0.2%, ADX -0.3%. No broker, so no action. ENBD +3.7%, DIB +2.8% on the ICD swap; ALDAR, ADIB, ADNOCDRILL ($1.2bn award) pass the entry rules; FAB paused (rights); EMAARDEV settling. No strike on UAE land. UAE closed Jan 1.",
+    "macro": "Core PCE 3.4% y/y (3-yr high), Q3 GDP 4.3%; January Fed hike ~85% priced. S&P +0.8% to 7,378, VIX 15.7; US 10y 5.03%; DXY 106.2; Brent $90.65 settle (-3.5%)."
   },
   "bookkeeping_correction": {
     "found": "2026-09-29",
@@ -1117,6 +1117,10 @@
     },
     "status_2026_12_23": {
       "venue_check": "venue_health ok (USDT/USD Kraken 0.99879; USDC/USDT 1.00105; BTC gap -0.001%; reserves +1.9% 1d). No Binance halt/hack/order; no new Tether statement; Optimism OP recovery vote likely to fail (small).",
+      "decision": "No venue event - no push. USDC split still a proposal awaiting the user."
+    },
+    "status_2026_12_24": {
+      "venue_check": "venue_health ok (USDT/USD Kraken 0.9988; USDC/USDT 1.00098; BTC gap +0.009%; reserves -0.18% 1d). No Binance halt/hack/order; Monitoring Tag on 8 small tokens (routine); no new Tether statement.",
       "decision": "No venue event - no push. USDC split still a proposal awaiting the user."
     }
   },

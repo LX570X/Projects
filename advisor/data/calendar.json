@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_utc": "2026-12-23T07:18:46+00:00",
+  "updated_utc": "2026-12-24T07:19:16+00:00",
   "events": [
     {
       "id": "adports-compulsory",
@@ -20,7 +20,7 @@
     {
       "id": "emaardev-offer",
       "type": "offer",
-      "title": "Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); settlement was expected Dec 22 - no DFM confirmation found yet; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting",
+      "title": "Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); removed from DFM indices Dec 21; settlement (expected Dec 22) not yet confirmed; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting",
       "targets": [
         "EMAARDEV"
       ],
@@ -123,34 +123,20 @@
       "source": "https://theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938"
     },
     {
-      "id": "optimism-op-vote-2026-12-24",
-      "type": "venue",
-      "title": "Optimism vote on returning 44.2M frozen OP (~$2.7M) to Binance closes Dec 23 22:52-Dec 24 06:52 UTC (sources differ) - ~4% of quorum, will likely fail; a recovery, not an incident",
+      "id": "enbd-icd-dib-swap",
+      "type": "corporate_action",
+      "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps its entire ~2.02bn DIB shares (~28%) for ~469M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (signed Dec 23). Needs CBUAE/CMA, an ENBD shareholder vote (date TBA - a buy pause will apply around it) and completion of the EI deal (~Feb 2027). Reported CMA exemption from a mandatory offer to DIB minorities is unconfirmed - context for now",
       "targets": [
-        "crypto"
+        "EMIRATESNBD",
+        "DIB"
       ],
-      "start_utc": "2026-12-18T06:52:00Z",
-      "end_utc": "2026-12-24T06:52:00Z",
+      "start_utc": "2026-12-23T13:00:00Z",
+      "end_utc": "2027-02-28T00:00:00Z",
       "window_before_h": 0,
       "window_after_h": 0,
       "gate": "info",
       "pinned_price": null,
-      "source": "https://www.cryptopolitan.com/optimism-vote-to-return-to-binance-quorum/"
-    },
-    {
-      "id": "us-gdp-pce-2026-12-23",
-      "type": "macro",
-      "title": "TODAY 13:30 UTC: US November PCE (consensus core +0.2% m/m, 3.3% y/y; a 0.4% core print would make a January hike near-certain), Q3 GDP third estimate, durable goods; jobless claims today or Thu 13:30 UTC (sources differ); new home sales 15:00 UTC. Comes after a sharp drop in consumer confidence (92.2)",
-      "targets": [
-        "crypto"
-      ],
-      "start_utc": "2026-12-23T13:30:00Z",
-      "end_utc": null,
-      "window_before_h": 12,
-      "window_after_h": 12,
-      "gate": "info",
-      "pinned_price": null,
-      "source": "https://www.bea.gov/news/schedule"
+      "source": "https://www.wam.ae/en (\"Emirates NBD signs purchase agreement to acquire ICD's entire Dubai Islamic Bank stake in share swap\", Dec 23 2026); https://www.thenationalnews.com/business/banking/2026/12/23/dubai-consolidates-banks-as-emirates-nbd-moves-to-take-majority-stake-in-dib/"
     },
     {
       "id": "us-christmas-2026-12-24",
@@ -170,7 +156,7 @@
     {
       "id": "deribit-expiry-2026-12-25",
       "type": "options_expiry",
-      "title": "Deribit quarterly BTC/ETH options expiry (~$10B BTC notional)",
+      "title": "Christmas BTC/ETH quarterly options expiry Fri Dec 25 08:00 UTC: ~$10B on Deribit (~$12.4B incl. Binance/OKX) in holiday-thin trading",
       "targets": [
         "crypto"
       ],
@@ -196,6 +182,21 @@
       "gate": "info",
       "pinned_price": null,
       "source": "https://crypto.news/dubais-financial-center-tightens-stablecoin-reserve-rules-for-2027/"
+    },
+    {
+      "id": "uae-new-year-2027-01-01",
+      "type": "macro",
+      "title": "UAE New Year public holiday Fri Jan 1, 2027 - DFM/ADX expected closed (no exchange circular seen); last UAE session of 2026 is Thu Dec 31, next Mon Jan 4",
+      "targets": [
+        "uae"
+      ],
+      "start_utc": "2026-12-31T20:00:00Z",
+      "end_utc": "2027-01-01T20:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://gulfnews.com/uae/uae-new-year-holiday-2027-public-private-sectors-1.500782147"
     },
     {
       "id": "senate-psi-records-2027-01-04",
@@ -303,5 +304,5 @@
       "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
     }
   ],
-  "generated_at_utc": "2026-12-23T07:18:46+00:00"
+  "generated_at_utc": "2026-12-24T07:19:16+00:00"
 }

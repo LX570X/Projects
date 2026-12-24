@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-12-23T07:18:46+00:00",
+  "generated_at_utc": "2026-12-24T07:19:16+00:00",
   "items": [
     {
       "id": "ctx-2026-12-07-fab-rights",
@@ -18,7 +18,7 @@
         "https://gazewire.com/economy/fab-shareholders-back-aed15-billion-rights-issue-for-growth",
         "https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-board-approves-proposed-aed-15-billion-rights-issue"
       ],
-      "observed_at": "2026-12-23T07:18:46Z",
+      "observed_at": "2026-12-24T07:19:16Z",
       "expires_at": "2026-12-28T00:00:00Z",
       "half_life_days": 7,
       "mechanism": "AED 15bn rights issue at AED 13.52 (~30% discount), approved Dec 7, Mubadala taking up in full: the ex-rights adjustment is a mechanical gap the chart reads as a breakdown, and new supply overhangs the stock until subscription completes (mid-March 2027)."
@@ -39,7 +39,7 @@
         "https://www.khaleejtimes.com/business/emaar-closes-in-on-full-ownership-of-emaar-development",
         "https://www.emaar.com/en/investor-relations/emaar-development-acquisition-offer"
       ],
-      "observed_at": "2026-12-23T07:18:46Z",
+      "observed_at": "2026-12-24T07:19:16Z",
       "expires_at": "2026-12-28T00:00:00Z",
       "half_life_days": 7,
       "mechanism": "Emaar owns >97% after the Dh15 offer: settlement Dec 22, then squeeze-out of the rest at Dh15 and delisting (~Jan 8) - the price is fixed at the offer; no trade."
@@ -48,22 +48,23 @@
       "id": "ctx-2026-12-08-dib-ei-deal",
       "scope": "asset",
       "targets": [
-        "DIB"
+        "DIB",
+        "EMIRATESNBD"
       ],
       "type": "corporate_action",
-      "direction": 0,
+      "direction": 1,
       "magnitude": 2,
       "confidence": 0.8,
       "verified": true,
       "source_tier": "primary",
       "sources": [
-        "https://www.wam.ae/en/article/c3twpp3-dubai-islamic-bank-shareholders-approve-proposed",
-        "https://gulfnews.com/business/banking/dubai-islamic-bank-shareholders-approve-proposed-acquisition-of-emirates-islamic-bank-1.500789793"
+        "https://www.thenationalnews.com/business/banking/2026/12/23/dubai-consolidates-banks-as-emirates-nbd-moves-to-take-majority-stake-in-dib/",
+        "https://www.bloomberg.com/news/articles/2026-12-23/dubai-consolidates-stake-in-top-lender-in-4-8-billion-deal"
       ],
-      "observed_at": "2026-12-23T07:18:46Z",
-      "expires_at": "2026-12-29T00:00:00Z",
+      "observed_at": "2026-12-24T07:19:16Z",
+      "expires_at": "2027-01-06T00:00:00Z",
       "half_life_days": 7,
-      "mechanism": "DIB shareholders approved buying Emirates Islamic on Dec 19 (63.8% quorum): ~3.49bn new DIB shares to ENBD (32.5%). Vote overhang removed; CBUAE/CMA approval and integration/dilution remain (completion ~Feb 2027)."
+      "mechanism": "Dubai is consolidating its banks: after DIB holders approved buying Emirates Islamic (ENBD to get 32.5%), ICD agreed Dec 23 to swap its ~28% DIB stake for ~469M new ENBD shares, taking ENBD to ~51.4% of DIB. ENBD +3.7%, DIB +2.8%. Pending CBUAE/CMA and an ENBD vote; minority-offer question unresolved."
     },
     {
       "id": "ctx-2026-12-08-gulf-shipping",
@@ -78,13 +79,13 @@
       "verified": true,
       "source_tier": "secondary",
       "sources": [
-        "https://www.usnews.com/news/world/articles/2026-12-22/several-tankers-hit-off-iraq-and-uae-in-latest-gulf-escalation",
-        "https://www.thenationalnews.com/business/energy/2026/12/22/brent-tops-93-as-tanker-attacks-spread-to-iraqs-basra/"
+        "https://www.cnbc.com/2026/12/23/oil-price-today-wti-brent-hormuz.html",
+        "https://gulfnews.com/business/energy/oil-prices-slide-despite-gulf-tensions-what-uae-residents-need-to-know-today-dec-24-2026-1.500794794"
       ],
-      "observed_at": "2026-12-23T07:18:46Z",
+      "observed_at": "2026-12-24T07:19:16Z",
       "expires_at": "2027-01-02T00:00:00Z",
       "half_life_days": 5,
-      "mechanism": "Sea war spreading: Dec 22 tankers hit at Basra and in Iraqi waters, ships reported hit ~7-10 nm off Khor Fakkan in UAE waters, IRGC claims four tankers ablaze, Houthis hit Saudi energy sites; Brent +3.6% to $93.90. No strike on UAE land; no talks. Weighs on UAE risk appetite - five UAE ratings eased from STRONG BUY to BUY today."
+      "mechanism": "Sea war continues (ships hit off Khor Fakkan Dec 22; tankers near Basra Dec 23; Iran vows to answer an Iraq drone strike), but Trump said there are no immediate plans for military action against Iran - Brent -3.5% to $90.65 on Dec 23. No strike on UAE land; no talks."
     },
     {
       "id": "ctx-2026-12-08-tether-cushion",
@@ -102,10 +103,10 @@
         "https://www.blockhead.co/2026/12/07/tethers-reserve-cushion-may-have-shrunk-by-two-thirds/",
         "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny"
       ],
-      "observed_at": "2026-12-23T07:18:46Z",
+      "observed_at": "2026-12-24T07:19:16Z",
       "expires_at": "2026-12-29T00:00:00Z",
       "half_life_days": 5,
-      "mechanism": "USDT ~12 bp under $1 (Kraken 0.99879), unchanged; supply -0.13% 1d - steady redemptions (~$12B since October, paid in an orderly way), not a run. Tether's 'above $6B' cushion vs outside $2-3B unresolved until the late-January attestation. DIFC reserve rule Jan 1 (not a ban). Overhang, not an incident."
+      "mechanism": "USDT ~12 bp under $1 (Kraken 0.9988), steady; supply -0.12% 1d (Bitfinex moved ~$250M USDT to the Tether Treasury Dec 23 - routine before redemptions). Tether's 'above $6B' cushion vs outside estimates of $2-3B or less is unresolved until the late-January attestation. DIFC rule Jan 1 (not a ban). Overhang, not an incident."
     },
     {
       "id": "ctx-2026-12-15-dollar-riskoff",
@@ -120,34 +121,13 @@
       "verified": true,
       "source_tier": "secondary",
       "sources": [
-        "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
-        "https://investinglive.com/stocks/us-pce-preview-0-2-or-0-3-banks-core-inflation-forecasts-sit-on-a-knife-edge/"
+        "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report",
+        "https://crypto.news/bitcoin-etfs-snap-two-day-outflow-streak-as-blackrock-draws-58-7m/"
       ],
-      "observed_at": "2026-12-23T07:18:46Z",
-      "expires_at": "2026-12-24T00:00:00Z",
+      "observed_at": "2026-12-24T07:19:16Z",
+      "expires_at": "2026-12-31T00:00:00Z",
       "half_life_days": 3,
-      "mechanism": "US consumer confidence fell to 92.2 from 102.4 (expectations 73.8, below the Board's recession line) while the 10y holds ~5.01% and a January hike is ~83% priced. BTC ETFs -$77M Dec 22. PCE inflation today 13:30 UTC (core +0.2% m/m expected)."
-    },
-    {
-      "id": "ctx-2026-12-17-adib-rights-demand",
-      "scope": "asset",
-      "targets": [
-        "ADIB"
-      ],
-      "type": "corporate_action",
-      "direction": 0,
-      "magnitude": 1,
-      "confidence": 0.7,
-      "verified": true,
-      "source_tier": "primary",
-      "sources": [
-        "https://zawya.com/en/capital-markets/uaes-adibs-rights-shares-to-start-trading-on-adx-from-today-3034686",
-        "https://www.wam.ae/en/article/c3spulx-adibs-new-shares-begin-trading-adx-18th-december"
-      ],
-      "observed_at": "2026-12-23T07:18:46Z",
-      "expires_at": "2026-12-24T00:00:00Z",
-      "half_life_days": 3,
-      "mechanism": "ADIB's rights shares (106.4m at AED 16.45) have traded since Dec 18 - the event is done. ADIB recovered back above its 50-day (23.52 vs 23.02); the issue was >7.5x oversubscribed. No analyst note or other catalyst found."
+      "mechanism": "November core PCE rose to 3.4% y/y (a 3-year high, vs 3.3% expected; +0.25% m/m) and Q3 GDP held at 4.3%; January hike odds ~85%; 10y ~5.03%. Stocks still rose (S&P +0.8%, VIX 15.7). BTC ETFs +$19.8M Dec 23 but ~-$2B in December."
     },
     {
       "id": "ctx-2026-12-18-global-tightening",
@@ -165,10 +145,10 @@
         "https://www.fxstreet.com/news/us-dollar-index-softens-below-10650-as-traders-await-us-pce-inflation-release-202612210258",
         "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892"
       ],
-      "observed_at": "2026-12-23T07:18:46Z",
+      "observed_at": "2026-12-24T07:19:16Z",
       "expires_at": "2026-12-28T00:00:00Z",
       "half_life_days": 4,
-      "mechanism": "Rate rises keep coming: ECB 2.75%, BoJ 1.50%, BoE a hawkish 5-4 hold; CME FedWatch ~83% for a January Fed hike (eased from 85% after weak confidence data). Tighter money is a headwind for crypto."
+      "mechanism": "Rate rises keep coming: ECB 2.75%, BoJ 1.50%, BoE a hawkish 5-4 hold; after a 3-year-high core PCE, CME FedWatch ~85% for a January Fed hike. Tighter money is a headwind for crypto."
     },
     {
       "id": "ctx-2026-12-23-quantum-relief",
@@ -186,7 +166,7 @@
         "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
         "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
       ],
-      "observed_at": "2026-12-23T07:18:46Z",
+      "observed_at": "2026-12-24T07:19:16Z",
       "expires_at": "2026-12-30T00:00:00Z",
       "half_life_days": 2,
       "mechanism": "BTC jumped ~6-8% late Dec 22 after Anthropic posted experimental research notes on a quantum-resistant Bitcoin upgrade, read as easing the quantum fears behind part of December's selloff; ~$360M of BTC shorts liquidated. A headline-plus-squeeze move without ETF demand (-$77M) - fragile."
@@ -207,10 +187,31 @@
         "https://www.thenationalnews.com/business/property/2026/12/22/aldar-home-sales-dubai-project/",
         "https://www.marketscreener.com/news/aldar-properties-unveils-the-grounds-project-in-dubai-ce7850ded980f122"
       ],
-      "observed_at": "2026-12-23T07:18:46Z",
+      "observed_at": "2026-12-24T07:19:16Z",
       "expires_at": "2026-12-31T00:00:00Z",
       "half_life_days": 4,
       "mechanism": "Aldar launched The Grounds (AED 30bn), its largest Dubai project, and sold 1,575 homes worth AED 5.5bn at launch (Dec 22), 87% to first-time Aldar buyers - strong demand signal."
+    },
+    {
+      "id": "ctx-2026-12-24-adnocdrill-award",
+      "scope": "asset",
+      "targets": [
+        "ADNOCDRILL"
+      ],
+      "type": "corporate_action",
+      "direction": 1,
+      "magnitude": 1,
+      "confidence": 0.6,
+      "verified": true,
+      "source_tier": "secondary",
+      "sources": [
+        "https://www.thenationalnews.com/business/energy/2026/12/23/adnoc-drilling-secures-first-major-drill-to-operate-contract-worth-12bn/",
+        "https://forbesmiddleeast.com/industry/energy/adnoc-drilling-wins-$12b-contract-for-first-drill-to-operate-project"
+      ],
+      "observed_at": "2026-12-24T07:19:16Z",
+      "expires_at": "2027-01-03T00:00:00Z",
+      "half_life_days": 4,
+      "mechanism": "ADNOC Drilling won ~$1.2bn of four-year awards from ADNOC Onshore - its first Drill-to-Operate contract (wellhead tie-ins at five fields; ADX filing Dec 23; work from Jan 4)."
     }
   ]
 }
