@@ -1,41 +1,11 @@
 {
- "generated_at_utc": "2026-12-25T07:10:52+00:00",
+ "generated_at_utc": "2026-12-25T07:20:41+00:00",
  "alerts": [
   {
-   "ticker": "BTCUSDT",
+   "ticker": "XRPUSDT",
    "severity": "info",
    "type": "big_move",
-   "msg": "BTCUSDT moved +4.3% in the last day (now 49822.1 USD)"
-  },
-  {
-   "ticker": "DIB",
-   "severity": "info",
-   "type": "rsi",
-   "msg": "DIB: RSI crossed above 70 (now 72.1)"
-  },
-  {
-   "ticker": "TALABAT",
-   "severity": "info",
-   "type": "signal_change",
-   "msg": "TALABAT: BUY -> HOLD (score 35 -> -15) - HAIRLINE 50-day cross: price is only 0.06% below the average, inside the 0.5% buffer, so no trend change was confirmed"
-  },
-  {
-   "ticker": "ADNOCGAS",
-   "severity": "info",
-   "type": "rsi",
-   "msg": "ADNOCGAS: RSI crossed above 70 (now 71.4)"
-  },
-  {
-   "ticker": "*",
-   "severity": "info",
-   "type": "event_gate",
-   "msg": "Event window open: US stocks close early Thu Dec 24 (1:00 pm ET) and are shut Fri Dec 25 - no ETF flows, holiday-thin crypto trading (us-christmas-2026-12-24) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
-  },
-  {
-   "ticker": "*",
-   "severity": "info",
-   "type": "event_gate",
-   "msg": "Event window open: Christmas BTC/ETH quarterly options expiry Fri Dec 25 08:00 UTC: ~$10B on Deribit (~$12.4B incl. Binance/OKX) in holiday-thin trading (deribit-expiry-2026-12-25) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
+   "msg": "XRPUSDT moved +4.0% in the last day (now 0.8172 USD)"
   }
  ]
 }
