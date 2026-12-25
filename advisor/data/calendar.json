@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_utc": "2026-12-24T07:19:16+00:00",
+  "updated_utc": "2026-12-25T07:18:49+00:00",
   "events": [
     {
       "id": "adports-compulsory",
@@ -156,7 +156,7 @@
     {
       "id": "deribit-expiry-2026-12-25",
       "type": "options_expiry",
-      "title": "Christmas BTC/ETH quarterly options expiry Fri Dec 25 08:00 UTC: ~$10B on Deribit (~$12.4B incl. Binance/OKX) in holiday-thin trading",
+      "title": "Christmas BTC/ETH quarterly options expiry Fri Dec 25 08:00 UTC (TWAP 07:30-08:00): ~$10-12B; max pain ~$58-60k, far above spot - holiday-thin trading",
       "targets": [
         "crypto"
       ],
@@ -167,6 +167,36 @@
       "gate": "info",
       "pinned_price": null,
       "source": "https://www.deribit.com"
+    },
+    {
+      "id": "fomc-minutes-2026-12-30",
+      "type": "macro",
+      "title": "Fed minutes of the Dec 8-9 meeting, Wed Dec 30 2:00 pm ET (Fed calendar) - read for January-hike signals (~85% priced)",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2026-12-30T19:00:00Z",
+      "end_utc": null,
+      "window_before_h": 0,
+      "window_after_h": 12,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "id": "us-new-year-2027-01-01",
+      "type": "macro",
+      "title": "US markets closed Fri Jan 1 (no ETF flows); US jobless claims moved to Thu Dec 31 13:30 UTC - holiday-thin crypto trading into the Jan 1 contribution",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2026-12-31T13:30:00Z",
+      "end_utc": "2027-01-02T00:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://www.cnbc.com/2026/12/24/stock-market-next-week-outlook-for-dec-28-2026-jan-1-2027.html"
     },
     {
       "id": "dfsa-fiat-token-2027-01-01",
@@ -304,5 +334,5 @@
       "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
     }
   ],
-  "generated_at_utc": "2026-12-24T07:19:16+00:00"
+  "generated_at_utc": "2026-12-25T07:18:49+00:00"
 }
