@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-12-25T07:18:49+00:00",
+  "generated_at_utc": "2026-12-26T07:18:10+00:00",
   "items": [
     {
       "id": "ctx-2026-12-07-fab-rights",
@@ -18,7 +18,7 @@
         "https://gazewire.com/economy/fab-shareholders-back-aed15-billion-rights-issue-for-growth",
         "https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-board-approves-proposed-aed-15-billion-rights-issue"
       ],
-      "observed_at": "2026-12-25T07:18:49Z",
+      "observed_at": "2026-12-26T07:18:10Z",
       "expires_at": "2026-12-28T00:00:00Z",
       "half_life_days": 7,
       "mechanism": "AED 15bn rights issue at AED 13.52 (~30% discount), approved Dec 7, Mubadala taking up in full: the ex-rights adjustment is a mechanical gap the chart reads as a breakdown, and new supply overhangs the stock until subscription completes (mid-March 2027)."
@@ -39,7 +39,7 @@
         "https://www.khaleejtimes.com/business/emaar-closes-in-on-full-ownership-of-emaar-development",
         "https://www.emaar.com/en/investor-relations/emaar-development-acquisition-offer"
       ],
-      "observed_at": "2026-12-25T07:18:49Z",
+      "observed_at": "2026-12-26T07:18:10Z",
       "expires_at": "2026-12-28T00:00:00Z",
       "half_life_days": 7,
       "mechanism": "Emaar owns >97% after the Dh15 offer: settlement Dec 22, then squeeze-out of the rest at Dh15 and delisting (~Jan 8) - the price is fixed at the offer; no trade."
@@ -61,10 +61,10 @@
         "https://www.thenationalnews.com/business/banking/2026/12/23/dubai-consolidates-banks-as-emirates-nbd-moves-to-take-majority-stake-in-dib/",
         "https://www.bloomberg.com/news/articles/2026-12-23/dubai-consolidates-stake-in-top-lender-in-4-8-billion-deal"
       ],
-      "observed_at": "2026-12-25T07:18:49Z",
+      "observed_at": "2026-12-26T07:18:10Z",
       "expires_at": "2027-01-06T00:00:00Z",
       "half_life_days": 7,
-      "mechanism": "Dubai is consolidating its banks: after DIB holders approved buying Emirates Islamic (ENBD to get 32.5%), ICD agreed Dec 23 to swap its ~28% DIB stake for ~469M new ENBD shares, taking ENBD to ~51.4% of DIB. ENBD +3.7%, DIB +2.8%. Pending CBUAE/CMA and an ENBD vote; minority-offer question unresolved."
+      "mechanism": "Dubai bank consolidation: DIB holders approved buying Emirates Islamic (Dec 19); ICD to swap its DIB stake for 469.0M new ENBD shares (SPA Dec 23) - ENBD to ~51.4% of DIB. ENBD vote (TBA), CBUAE/CMA and the minority-offer question pending - buys paused under the event table."
     },
     {
       "id": "ctx-2026-12-08-gulf-shipping",
@@ -79,13 +79,13 @@
       "verified": true,
       "source_tier": "secondary",
       "sources": [
-        "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
-        "https://www.seatrade-maritime.com/security/gaslog-lng-carrier-hit-off-khor-fakkan"
+        "https://english.news.cn/20261226/cdbc968530a1442ea79d54233237fdcf/c.html",
+        "https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829"
       ],
-      "observed_at": "2026-12-25T07:18:49Z",
+      "observed_at": "2026-12-26T07:18:10Z",
       "expires_at": "2027-01-02T00:00:00Z",
       "half_life_days": 5,
-      "mechanism": "Sea attacks continue (Khor Fakkan Dec 22; Gulf-wide Dec 23; tankers off Sohar, Oman Dec 21-22); the UAE condemned Iran; Trump rules out immediate strikes but warns of more. No strike on UAE land; no talks. Brent ~$90.65."
+      "mechanism": "Sea war continues: Khor Fakkan hits Dec 22; IRGC claims tankers hit mines near Ghanam Island (Omani waters) Dec 25-26; militia drone attack on a US base in Kuwait claimed. No strike on UAE land; Araghchi: no serious ceasefire talks. Brent ~$90.65."
     },
     {
       "id": "ctx-2026-12-08-tether-cushion",
@@ -100,13 +100,13 @@
       "verified": true,
       "source_tier": "secondary",
       "sources": [
-        "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-        "https://cryptonews.net/news/altcoins/33945687/"
+        "https://cryptonews.net/news/finance/33885225/",
+        "https://www.livebitcoinnews.com/usdt-redemptions-stablecoin-supply-36-9b-may-peak/"
       ],
-      "observed_at": "2026-12-25T07:18:49Z",
+      "observed_at": "2026-12-26T07:18:10Z",
       "expires_at": "2026-12-29T00:00:00Z",
       "half_life_days": 5,
-      "mechanism": "USDT discount narrowed to ~6 bp (Kraken 0.99938); total stablecoin supply +0.19% 1d after USDT redemptions of ~$2.55B in the week to Dec 23. Tether's 'above $6B' cushion vs outside $2-3B unresolved until the late-January attestation. DIFC rule Jan 1 (not a ban). Overhang, not an incident."
+      "mechanism": "USDT ~9 bp under $1 (Kraken 0.99913) - slow redemptions (~$4.9B over 30 days to ~$170B; supply +0.05% today). Tether's 'above $6B' cushion was given to CoinDesk but is in no Tether document; outside estimates $2-3B; next attestation expected late January (date not announced). DIFC rule Jan 1 (not a ban). Overhang, not an incident."
     },
     {
       "id": "ctx-2026-12-15-dollar-riskoff",
@@ -124,10 +124,10 @@
         "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report",
         "https://farside.co.uk/btc/"
       ],
-      "observed_at": "2026-12-25T07:18:49Z",
+      "observed_at": "2026-12-26T07:18:10Z",
       "expires_at": "2026-12-31T00:00:00Z",
       "half_life_days": 3,
-      "mechanism": "Mixed: core PCE 3.4% (3-yr high) keeps a January hike ~85% priced and the 10y ~5.03%, but BTC ETFs turned to inflows (+$19.8M Dec 23, +$281.7M Dec 24 - the largest in weeks) and the dollar eased (DXY 106.1). Stocks at highs (S&P 7,431, VIX 14.8)."
+      "mechanism": "Mixed: core PCE 3.4% keeps a January hike ~85% priced and the 10y ~5.03%; BTC ETFs +$281.7M Dec 24 but the holiday week netted only ~+$8M after -$902M the week before. BTC failed at $50k after the Christmas expiry (settled ~$49.7k). Fed minutes Dec 30."
     },
     {
       "id": "ctx-2026-12-18-global-tightening",
@@ -145,7 +145,7 @@
         "https://www.fxstreet.com/news/us-dollar-index-softens-below-10650-as-traders-await-us-pce-inflation-release-202612210258",
         "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892"
       ],
-      "observed_at": "2026-12-25T07:18:49Z",
+      "observed_at": "2026-12-26T07:18:10Z",
       "expires_at": "2026-12-28T00:00:00Z",
       "half_life_days": 4,
       "mechanism": "Rate rises keep coming: ECB 2.75%, BoJ 1.50%, BoE a hawkish 5-4 hold; after a 3-year-high core PCE, CME FedWatch ~85% for a January Fed hike. Tighter money is a headwind for crypto."
@@ -166,7 +166,7 @@
         "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
         "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
       ],
-      "observed_at": "2026-12-25T07:18:49Z",
+      "observed_at": "2026-12-26T07:18:10Z",
       "expires_at": "2026-12-30T00:00:00Z",
       "half_life_days": 2,
       "mechanism": "BTC jumped ~6-8% late Dec 22 after Anthropic posted experimental research notes on a quantum-resistant Bitcoin upgrade, read as easing the quantum fears behind part of December's selloff; ~$360M of BTC shorts liquidated. A headline-plus-squeeze move without ETF demand (-$77M) - fragile."
@@ -187,7 +187,7 @@
         "https://www.thenationalnews.com/business/property/2026/12/22/aldar-home-sales-dubai-project/",
         "https://www.marketscreener.com/news/aldar-properties-unveils-the-grounds-project-in-dubai-ce7850ded980f122"
       ],
-      "observed_at": "2026-12-25T07:18:49Z",
+      "observed_at": "2026-12-26T07:18:10Z",
       "expires_at": "2026-12-31T00:00:00Z",
       "half_life_days": 4,
       "mechanism": "Aldar launched The Grounds (AED 30bn), its largest Dubai project, and sold 1,575 homes worth AED 5.5bn at launch (Dec 22), 87% to first-time Aldar buyers - strong demand signal."
@@ -208,7 +208,7 @@
         "https://www.thenationalnews.com/business/energy/2026/12/23/adnoc-drilling-secures-first-major-drill-to-operate-contract-worth-12bn/",
         "https://forbesmiddleeast.com/industry/energy/adnoc-drilling-wins-$12b-contract-for-first-drill-to-operate-project"
       ],
-      "observed_at": "2026-12-25T07:18:49Z",
+      "observed_at": "2026-12-26T07:18:10Z",
       "expires_at": "2027-01-03T00:00:00Z",
       "half_life_days": 4,
       "mechanism": "ADNOC Drilling won ~$1.2bn of four-year awards from ADNOC Onshore - its first Drill-to-Operate contract (wellhead tie-ins at five fields; ADX filing Dec 23; work from Jan 4)."
@@ -229,10 +229,31 @@
         "https://www.usnews.com/news/politics/articles/2026-12-23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
         "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
       ],
-      "observed_at": "2026-12-25T07:18:49Z",
+      "observed_at": "2026-12-26T07:18:10Z",
       "expires_at": "2027-01-04T00:00:00Z",
       "half_life_days": 3,
       "mechanism": "The US and China extended their trade truce six months to July 10, 2027 (announced Dec 23; export controls excluded) - a risk-on push behind BTC's move toward $50k and record US stocks, helped by short covering."
+    },
+    {
+      "id": "ctx-2026-12-26-binance-dprk-intrusions",
+      "scope": "venue",
+      "targets": [
+        "crypto"
+      ],
+      "type": "venue_incident",
+      "direction": -1,
+      "magnitude": 1,
+      "confidence": 0.5,
+      "verified": true,
+      "source_tier": "secondary",
+      "sources": [
+        "https://cryptobriefing.com/north-korean-hackers-binance-employee-computers/",
+        "https://www.chaincatcher.com/en/article/2315544"
+      ],
+      "observed_at": "2026-12-26T07:18:10Z",
+      "expires_at": "2027-01-05T00:00:00Z",
+      "half_life_days": 3,
+      "mechanism": "WSJ (Dec 25): North Korean hackers (FaceStealer) had access to at least five Binance employees' computers, two of them executives, going back about a year; Binance says the intrusions were found and fixed with no losses and no link to the Oct 29 theft. Old intrusions, not a new incident - but a governance overhang for the FSRA review."
     }
   ]
 }

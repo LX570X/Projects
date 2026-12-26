@@ -1,22 +1,7 @@
 {
   "schema": 1,
-  "updated_utc": "2026-12-25T07:18:49+00:00",
+  "updated_utc": "2026-12-26T07:18:10+00:00",
   "events": [
-    {
-      "id": "adports-compulsory",
-      "type": "offer",
-      "title": "AD Ports (removed from the watchlist Dec 16): delisted from ADX Wed Dec 16 (last trade Dec 7) after the L'imad/ADQ buyout; squeeze-out at AED 6.25, cash to remaining holders pending",
-      "targets": [
-        "ADPORTS"
-      ],
-      "start_utc": "2026-08-17T00:00:00Z",
-      "end_utc": "2026-12-24T00:00:00Z",
-      "window_before_h": 0,
-      "window_after_h": 0,
-      "gate": "not_rated",
-      "pinned_price": 6.25,
-      "source": "https://apigateway.adx.ae/adx/cdn/1.0/content/download/5531775; https://gulfnews.com/business/markets/adq-to-acquire-remaining-abu-dhabi-ports-shares-and-delist-company-1.500765997"
-    },
     {
       "id": "emaardev-offer",
       "type": "offer",
@@ -35,7 +20,7 @@
     {
       "id": "uae-waters-tanker-strikes",
       "type": "geopolitical",
-      "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)",
+      "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)",
       "targets": [
         "uae"
       ],
@@ -78,21 +63,6 @@
       "source": "https://gazewire.com/economy/fab-shareholders-back-aed15-billion-rights-issue-for-growth; https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-board-approves-proposed-aed-15-billion-rights-issue"
     },
     {
-      "id": "nasdaq100-recon-2026-12-11",
-      "type": "macro",
-      "title": "Nasdaq-100 reconstitution (announced Dec 11, effective before the open Mon Dec 21; funds rebalance at the Dec 18 close): adds Anthropic, GM, Hilton, Kimberly-Clark, Medline; removes Alnylam, CoreWeave, DexCom, Microchip, Old Dominion - Strategy (MSTR) and Coinbase stay",
-      "targets": [
-        "BTCUSDT"
-      ],
-      "start_utc": "2026-12-11T21:00:00Z",
-      "end_utc": "2026-12-21T14:30:00Z",
-      "window_before_h": 0,
-      "window_after_h": 24,
-      "gate": "info",
-      "pinned_price": null,
-      "source": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
-    },
-    {
       "id": "dib-ei-deal",
       "type": "corporate_action",
       "title": "DIB shareholders APPROVED buying Emirates Islamic on Sat Dec 19 (holders of 63.8% of capital present; ~3.49bn new DIB shares, ENBD to own 32.5% and exempted from the 10% cap). CBUAE/CMA approval still needed; completion expected ~Feb 2027 (unconfirmed). Vote block lifted - context only",
@@ -125,33 +95,18 @@
     {
       "id": "enbd-icd-dib-swap",
       "type": "corporate_action",
-      "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps its entire ~2.02bn DIB shares (~28%) for ~469M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (signed Dec 23). Needs CBUAE/CMA, an ENBD shareholder vote (date TBA - a buy pause will apply around it) and completion of the EI deal (~Feb 2027). Reported CMA exemption from a mandatory offer to DIB minorities is unconfirmed - context for now",
+      "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps its ~2.02bn DIB shares for 469.0M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (SPA signed Dec 23). Pending: CBUAE/CMA, an ENBD shareholder vote (date TBA) and the EI completion (~Feb 2027); the DIB minority-offer question is unanswered. Vote pending -> new ENBD/DIB buys paused (review when the EGM is dated)",
       "targets": [
         "EMIRATESNBD",
         "DIB"
       ],
       "start_utc": "2026-12-23T13:00:00Z",
-      "end_utc": "2027-02-28T00:00:00Z",
+      "end_utc": "2027-01-31T00:00:00Z",
       "window_before_h": 0,
       "window_after_h": 0,
-      "gate": "info",
+      "gate": "block_new_buys",
       "pinned_price": null,
       "source": "https://www.wam.ae/en (\"Emirates NBD signs purchase agreement to acquire ICD's entire Dubai Islamic Bank stake in share swap\", Dec 23 2026); https://www.thenationalnews.com/business/banking/2026/12/23/dubai-consolidates-banks-as-emirates-nbd-moves-to-take-majority-stake-in-dib/"
-    },
-    {
-      "id": "us-christmas-2026-12-24",
-      "type": "macro",
-      "title": "US stocks close early Thu Dec 24 (1:00 pm ET) and are shut Fri Dec 25 - no ETF flows, holiday-thin crypto trading",
-      "targets": [
-        "crypto"
-      ],
-      "start_utc": "2026-12-24T18:00:00Z",
-      "end_utc": "2026-12-26T00:00:00Z",
-      "window_before_h": 0,
-      "window_after_h": 0,
-      "gate": "info",
-      "pinned_price": null,
-      "source": "https://www.nyse.com/markets/hours-calendars"
     },
     {
       "id": "deribit-expiry-2026-12-25",
@@ -334,5 +289,5 @@
       "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
     }
   ],
-  "generated_at_utc": "2026-12-25T07:18:49+00:00"
+  "generated_at_utc": "2026-12-26T07:18:10+00:00"
 }

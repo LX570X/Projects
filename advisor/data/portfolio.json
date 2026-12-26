@@ -590,11 +590,11 @@
     "why_it_matters": "On a day when every asset on the crypto board fell and four names confirmed trend breaks, the system produced no trade. That is the design: the BTC stop is a single daily close below a fixed level and that level was not touched, and the satellite trigger needed a qualifying name and there was none. Both outcomes were computed, not decided."
   },
   "book_signal_state": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "for_the_user": "December list stands. Still waiting for 'done' and for an answer on the optional USDC split. No notification.",
-    "crypto": "BTC ~49.8k (+4.3%), ETH ~1,577; ETF inflows +$19.8M and +$281.7M (Dec 23-24). All coins SELL, still below falling 50-day averages (BTC 50-day ~57.2k). No buy. Jan 1 DCA plan unchanged (re-check Dec 31).",
-    "uae": "Friday session open. No broker, so no action. ENBD +4.2% (DIB control deal), DIB +2%; ALDAR and ADIB pass the entry rules; TALABAT hairline HOLD; FAB paused (rights); EMAARDEV settling. No strike on UAE land. UAE closed Jan 1.",
-    "macro": "US-China truce extended to Jul 2027. S&P +0.7% to a record 7,431, VIX 14.8; US 10y 5.03%; DXY 106.1; Brent $90.65 (Dec 23 settle). Core PCE 3.4%; January hike ~85% priced. Fed minutes Dec 30."
+    "crypto": "BTC ~48.9k (-1.8%) after a failed $50k test; ETH ~1,559. All coins SELL, below falling 50-day averages (BTC 50-day ~56.7k). No buy. Jan 1 DCA plan unchanged (re-check Dec 31).",
+    "uae": "Weekend - markets reopen Mon Dec 28. No broker, so no action. TALABAT, ALDAR, ADIB pass the entry rules; ENBD/DIB paused (vote pending); FAB paused (rights); EMAARDEV settling. No strike on UAE land. UAE closed Jan 1.",
+    "macro": "S&P record 7,431 (Dec 24), VIX 14.8; US 10y 5.03%; DXY 106.1; Brent $90.65 (Dec 23 settle). Core PCE 3.4%; January hike ~85% priced. Fed minutes Dec 30."
   },
   "bookkeeping_correction": {
     "found": "2026-09-29",
@@ -1126,6 +1126,10 @@
     "status_2026_12_25": {
       "venue_check": "venue_health ok (USDT/USD Kraken 0.99938; USDC/USDT 1.00044; BTC gap -0.005%; reserves +2.8% 1d). No Binance halt/hack/order (a '$6.36B theft' headline is an Oct 29 recap); no new Tether statement.",
       "decision": "No venue event - no push. USDC split still a proposal awaiting the user."
+    },
+    "status_2026_12_26": {
+      "venue_check": "venue_health ok (USDT/USD Kraken 0.99913; USDC/USDT 1.00069; BTC gap -0.003%; reserves -0.24% 1d). WSJ: old North Korean intrusions at Binance staff computers (fixed, no losses). No halt/hack/order; no new Tether statement.",
+      "decision": "No venue event - no push. USDC split still a proposal awaiting the user. Security hygiene reminder added."
     }
   },
   "pre_uae_trade_fixes": [
