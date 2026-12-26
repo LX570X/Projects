@@ -1,11 +1,23 @@
 {
- "generated_at_utc": "2026-12-25T07:20:41+00:00",
+ "generated_at_utc": "2026-12-26T07:10:42+00:00",
  "alerts": [
   {
-   "ticker": "XRPUSDT",
+   "ticker": "DU",
    "severity": "info",
    "type": "big_move",
-   "msg": "XRPUSDT moved +4.0% in the last day (now 0.8172 USD)"
+   "msg": "DU moved -2.6% in the last day (now 14.88 AED)"
+  },
+  {
+   "ticker": "TECOM",
+   "severity": "info",
+   "type": "macd",
+   "msg": "TECOM: MACD bearish cross"
+  },
+  {
+   "ticker": "EAND",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "EAND: STRONG BUY -> BUY (score 35 -> 25)"
   }
  ]
 }
