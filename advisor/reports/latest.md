@@ -1,11 +1,11 @@
 # Trading Advisor — Signal Report
 
-- Data fetched: 2026-12-26T07:10:08+00:00 UTC
-- Report time: 2026-12-26 11:10 Dubai time
+- Data fetched: 2026-12-26T07:19:28+00:00 UTC
+- Report time: 2026-12-26 11:20 Dubai time
 - UAE market (DFM/ADX): CLOSED (hours Mon–Fri 10:00–15:00 Dubai)
 - Regime (display only): crypto risk_off (Stablecoin supply shrinking, Macro risk-off, Downtrend breadth); UAE neutral (Gulf security headlines, Event window)
 - Binance venue health: ok
-- Event windows: Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); removed from DFM indices Dec 21; settlement (expected Dec 22) not yet confirmed; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting [not_rated]; Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys) [info]; Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message [info]; FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027 [block_new_buys]; DIB shareholders APPROVED buying Emirates Islamic on Sat Dec 19 (holders of 63.8% of capital present; ~3.49bn new DIB shares, ENBD to own 32.5% and exempted from the 10% cap). CBUAE/CMA approval still needed; completion expected ~Feb 2027 (unconfirmed). Vote block lifted - context only [info]; Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin [info]; Emirates NBD to take ~51.4% of DIB: ICD swaps its entire ~2.02bn DIB shares (~28%) for ~469M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (signed Dec 23). Needs CBUAE/CMA, an ENBD shareholder vote (date TBA - a buy pause will apply around it) and completion of the EI deal (~Feb 2027). Reported CMA exemption from a mandatory offer to DIB minorities is unconfirmed - context for now [info]
+- Event windows: Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); removed from DFM indices Dec 21; settlement (expected Dec 22) not yet confirmed; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting [not_rated]; Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys) [info]; Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message [info]; FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027 [block_new_buys]; DIB shareholders APPROVED buying Emirates Islamic on Sat Dec 19 (holders of 63.8% of capital present; ~3.49bn new DIB shares, ENBD to own 32.5% and exempted from the 10% cap). CBUAE/CMA approval still needed; completion expected ~Feb 2027 (unconfirmed). Vote block lifted - context only [info]; Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin [info]; Emirates NBD to take ~51.4% of DIB: ICD swaps its ~2.02bn DIB shares for 469.0M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (SPA signed Dec 23). Pending: CBUAE/CMA, an ENBD shareholder vote (date TBA) and the EI completion (~Feb 2027); the DIB minority-offer question is unanswered. Vote pending -> new ENBD/DIB buys paused (review when the EGM is dated) [block_new_buys]
 - Ratings use completed daily bars only; 'live' readings are provisional.
 
 > Educational, rules-based technical screen — not licensed financial advice. Markets can move against any signal; never risk money you cannot afford to lose.
@@ -14,17 +14,17 @@
 
 | Asset | Price | 24h/1d | Signal | Score | Live | RSI | Stop | Target 1 | Target 2 | R:R | Hint |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| BTCUSDT (Bitcoin) | 48,944.08 USD | -1.8% | **SELL** | -35 | = | 49.1 | 44,227.50 | 50,433.05 | 56,673.01 | 0.3 | neutral |
-| ETHUSDT (Ethereum) | 1,558.69 USD | -1.1% | **SELL** | -35 | = | 53.3 | 1,381.58 | 1,589.23 | 1,664.60 | 0.2 | neutral |
-| BNBUSDT (BNB) | 463.20 USD | -1.1% | **SELL** | -35 | = | 46.6 | 426.43 | 467.90 | 529.83 | 0.1 | neutral |
-| SOLUSDT (Solana) | 59.77 USD | -3.4% | **SELL** | -35 | = | 48.2 | 53.46 | 62.36 | 67.86 | 0.4 | neutral |
-| XRPUSDT (XRP) | 0.8012 USD | -1.9% | **SELL** | -35 | = | 49.8 | 0.7265 | 0.8191 | 0.8902 | 0.2 | neutral |
-| DOGEUSDT (Dogecoin) | 0.04915 USD | -2.7% | **SELL** | -35 | = | 48.6 | 0.04358 | 0.05125 | 0.05499 | 0.4 | neutral |
-| LINKUSDT (Chainlink) | 7.804 USD | -1.8% | **SELL** | -35 | = | 50.2 | 7 | 7.954 | 8.555 | 0.2 | neutral |
-| AVAXUSDT (Avalanche) | 5.774 USD | -3.4% | **SELL** | -35 | = | 46.6 | 5.428 | 6.145 | 6.55 | 1.1 | neutral |
-| ADAUSDT (Cardano) | 0.1278 USD | -3.2% | **SELL** | -35 | = | 46.9 | 0.1155 | 0.1336 | 0.143 | 0.5 | neutral |
-| GRAMUSDT (Gram (ex-Toncoin)) | 0.723 USD | -2.2% | **SELL** | -35 | = | 40.6 | 0.6838 | 0.796 | 0.9007 | 1.9 | neutral |
-| LTCUSDT (Litecoin) | 41.63 USD | -2.2% | **SELL** | -35 | = | 52.9 | 37.29 | 42.54 | 43.86 | 0.2 | neutral |
+| BTCUSDT (Bitcoin) | 49,023.22 USD | -1.5% | **SELL** | -35 | = | 49.1 | 44,306.64 | 50,433.05 | 56,673.01 | 0.3 | neutral |
+| ETHUSDT (Ethereum) | 1,560.42 USD | -1.0% | **SELL** | -35 | = | 53.3 | 1,383.31 | 1,589.23 | 1,664.60 | 0.2 | neutral |
+| BNBUSDT (BNB) | 463.70 USD | -0.9% | **SELL** | -35 | = | 46.6 | 426.93 | 467.90 | 529.83 | 0.1 | neutral |
+| SOLUSDT (Solana) | 59.81 USD | -3.3% | **SELL** | -35 | = | 48.2 | 53.5 | 62.36 | 67.86 | 0.4 | neutral |
+| XRPUSDT (XRP) | 0.8035 USD | -1.7% | **SELL** | -35 | = | 49.8 | 0.7288 | 0.8191 | 0.8902 | 0.2 | neutral |
+| DOGEUSDT (Dogecoin) | 0.04931 USD | -2.4% | **SELL** | -35 | = | 48.6 | 0.04374 | 0.05125 | 0.05499 | 0.3 | neutral |
+| LINKUSDT (Chainlink) | 7.814 USD | -1.6% | **SELL** | -35 | = | 50.2 | 7.01 | 7.954 | 8.555 | 0.2 | neutral |
+| AVAXUSDT (Avalanche) | 5.782 USD | -3.2% | **SELL** | -35 | = | 46.6 | 5.428 | 6.145 | 6.55 | 1.0 | neutral |
+| ADAUSDT (Cardano) | 0.1279 USD | -3.0% | **SELL** | -35 | = | 46.9 | 0.1155 | 0.1336 | 0.143 | 0.5 | neutral |
+| GRAMUSDT (Gram (ex-Toncoin)) | 0.723 USD | -3.0% | **SELL** | -35 | = | 40.6 | 0.6838 | 0.796 | 0.9007 | 1.9 | neutral |
+| LTCUSDT (Litecoin) | 41.72 USD | -1.9% | **SELL** | -35 | = | 52.9 | 37.38 | 42.54 | 43.86 | 0.2 | neutral |
 
 **BTCUSDT** — SELL (score -35): price below 50-day average (56,673) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 49 neutral.
 **ETHUSDT** — SELL (score -35): price below 50-day average (1,665) — downtrend; 20-day avg below 50-day avg (bearish structure); 50-day average sloping down; MACD momentum positive; RSI 53 neutral.
@@ -64,8 +64,8 @@
 **ADNOCGAS** — STRONG BUY (score 50): price above 50-day average (3.426) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum flat (not scored); TradingView technical consensus bullish; RSI 71 overbought — pullback risk (timing hint, not scored).
 **TECOM** — STRONG BUY (score 40): price above 50-day average (3.329) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum flat (not scored); fresh MACD bearish cross (last 3 sessions); RSI 54 neutral; score 40 is within the 10-point hysteresis margin of STRONG BUY — band held (raw BUY).
 **EMAAR** — BUY (score 35): price above 50-day average (12.93) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum negative; RSI 66 neutral.
-**EMIRATESNBD** — BUY (score 35): price above 50-day average (34.42) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum negative; RSI 66 neutral.
-**DIB** — BUY (score 35): price above 50-day average (8.475) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum negative; RSI 74 overbought — pullback risk (timing hint, not scored); price above upper Bollinger band (stretched up; not scored).
+**EMIRATESNBD** — BUY (score 35): price above 50-day average (34.42) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum negative; RSI 66 neutral; new buys blocked by event window: Emirates NBD to take ~51.4% of DIB: ICD swaps its ~2.02bn DIB shares for 469.0M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (SPA signed Dec 23). Pending: CBUAE/CMA, an ENBD shareholder vote (date TBA) and the EI completion (~Feb 2027); the DIB minority-offer question is unanswered. Vote pending -> new ENBD/DIB buys paused (review when the EGM is dated).
+**DIB** — BUY (score 35): price above 50-day average (8.475) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum negative; RSI 74 overbought — pullback risk (timing hint, not scored); price above upper Bollinger band (stretched up; not scored); new buys blocked by event window: Emirates NBD to take ~51.4% of DIB: ICD swaps its ~2.02bn DIB shares for 469.0M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (SPA signed Dec 23). Pending: CBUAE/CMA, an ENBD shareholder vote (date TBA) and the EI completion (~Feb 2027); the DIB minority-offer question is unanswered. Vote pending -> new ENBD/DIB buys paused (review when the EGM is dated).
 **SALIK** — STRONG BUY (score 35): price above 50-day average (5.604) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum negative; RSI 62 neutral; score 35 is within the 10-point hysteresis margin of STRONG BUY — band held (raw BUY).
 **DEWA** — BUY (score 35): price above 50-day average (2.828) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum negative; RSI 55 neutral.
 **TALABAT** — BUY (score 35): price above 50-day average (1.152) — uptrend; 20-day avg above 50-day avg (bullish structure); 50-day average sloping up; MACD momentum negative; RSI 48 neutral.
@@ -79,11 +79,6 @@
 **EAND** — BUY (score 25): price above 50-day average (23.17) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum negative; RSI 66 neutral.
 **ADIB** — BUY (score 25): price above 50-day average (23.09) — uptrend; 20-day avg above 50-day avg (bullish structure); MACD momentum negative; RSI 44 neutral.
 **IHC** — SELL (score -25): price below 50-day average (323.2) — downtrend; 20-day avg below 50-day avg (bearish structure); MACD momentum positive; RSI 37 neutral.
-
-## Alerts (changes since previous run)
-- [info] DU moved -2.6% in the last day (now 14.88 AED)
-- [info] TECOM: MACD bearish cross
-- [actionable] EAND: STRONG BUY -> BUY (score 35 -> 25)
 
 Position sizing: risk no more than 1–2% of capital per idea; the suggested stop defines the risk per unit.
 

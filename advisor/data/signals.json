@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-26T07:10:42+00:00",
+ "generated_at_utc": "2026-12-26T07:20:01+00:00",
  "signals": [
   {
    "ticker": "BTCUSDT",
@@ -8,8 +8,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 48944.08,
-   "change24h_pct": -1.762,
+   "last": 49023.22,
+   "change24h_pct": -1.508,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -26,7 +26,7 @@
    "macd_cross": null,
    "pct_b": 0.95,
    "atr14": 2358.287857142857,
-   "stop_suggest": 44227.50428571429,
+   "stop_suggest": 44306.64428571429,
    "target1": 50433.05,
    "target2": 56673.01140000008,
    "hi52": 87395.67,
@@ -36,8 +36,8 @@
    "core_score": -35,
    "prev_close": 49907.12,
    "hi52_bars": 260,
-   "off_52w_high_pct": -44.0,
-   "off_window_high_pct": -44.0,
+   "off_52w_high_pct": -43.91,
+   "off_window_high_pct": -43.91,
    "bar_date": "2026-12-25",
    "session_date": "2026-12-25",
    "bar_close": 49907.12,
@@ -46,7 +46,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.32,
+   "rr": 0.3,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -61,13 +61,14 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief",
-    "ctx-2026-12-25-us-china-truce"
+    "ctx-2026-12-25-us-china-truce",
+    "ctx-2026-12-26-binance-dprk-intrusions"
    ],
    "stretch_points": 0,
    "band_sessions": 13,
@@ -85,8 +86,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 1558.69,
-   "change24h_pct": -1.12,
+   "last": 1560.42,
+   "change24h_pct": -0.966,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -103,7 +104,7 @@
    "macd_cross": null,
    "pct_b": 0.94,
    "atr14": 88.55571428571427,
-   "stop_suggest": 1381.5785714285714,
+   "stop_suggest": 1383.3085714285714,
    "target1": 1589.23,
    "target2": 1664.6027999999997,
    "hi52": 2807.34,
@@ -113,11 +114,401 @@
    "core_score": -35,
    "prev_close": 1589.23,
    "hi52_bars": 260,
-   "off_52w_high_pct": -44.48,
-   "off_window_high_pct": -44.48,
+   "off_52w_high_pct": -44.42,
+   "off_window_high_pct": -44.42,
    "bar_date": "2026-12-25",
    "session_date": "2026-12-25",
    "bar_close": 1589.23,
+   "signal_live": "SELL",
+   "score_live": -35,
+   "band_raw": "SELL",
+   "status": "RATED",
+   "entry_hint": "neutral",
+   "rr": 0.16,
+   "rr_basis": "level",
+   "buy_allowed": false,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    },
+    {
+     "id": "binance-kucoin-eu-2027-01-07",
+     "gate": "info",
+     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
+    }
+   ],
+   "score_ctx": -5,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
+    "ctx-2026-12-18-global-tightening",
+    "ctx-2026-12-23-quantum-relief",
+    "ctx-2026-12-25-us-china-truce",
+    "ctx-2026-12-26-binance-dprk-intrusions"
+   ],
+   "stretch_points": 0,
+   "band_sessions": 16,
+   "pinned_price": null,
+   "intraday": true,
+   "prev_band": "SELL",
+   "prev_trend_state": "below",
+   "trend_state": "below",
+   "stale_runs": 0
+  },
+  {
+   "ticker": "BNBUSDT",
+   "name": "BNB",
+   "market": "BINANCE",
+   "kind": "crypto",
+   "currency": "USD",
+   "source": "binance",
+   "last": 463.7,
+   "change24h_pct": -0.898,
+   "score": -35,
+   "signal": "SELL",
+   "reasons": [
+    "price below 50-day average (529.8) \u2014 downtrend",
+    "20-day avg below 50-day avg (bearish structure)",
+    "50-day average sloping down",
+    "MACD momentum positive",
+    "RSI 47 neutral"
+   ],
+   "rsi": 46.6,
+   "sma20": 448.39799999999985,
+   "sma50": 529.8297999999992,
+   "macd_hist": 9.307640038957608,
+   "macd_cross": null,
+   "pct_b": 0.966,
+   "atr14": 18.38642857142856,
+   "stop_suggest": 426.9271428571429,
+   "target1": 467.9,
+   "target2": 529.8297999999992,
+   "hi52": 809.99,
+   "lo52": 398.65,
+   "hi20": 467.9,
+   "lo20": 430.38,
+   "core_score": -35,
+   "prev_close": 467.9,
+   "hi52_bars": 260,
+   "off_52w_high_pct": -42.75,
+   "off_window_high_pct": -42.75,
+   "bar_date": "2026-12-25",
+   "session_date": "2026-12-25",
+   "bar_close": 467.9,
+   "signal_live": "SELL",
+   "score_live": -35,
+   "band_raw": "SELL",
+   "status": "RATED",
+   "entry_hint": "neutral",
+   "rr": 0.11,
+   "rr_basis": "level",
+   "buy_allowed": false,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    },
+    {
+     "id": "binance-kucoin-eu-2027-01-07",
+     "gate": "info",
+     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
+    }
+   ],
+   "score_ctx": -5,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
+    "ctx-2026-12-18-global-tightening",
+    "ctx-2026-12-23-quantum-relief",
+    "ctx-2026-12-25-us-china-truce",
+    "ctx-2026-12-26-binance-dprk-intrusions"
+   ],
+   "stretch_points": 0,
+   "band_sessions": 13,
+   "pinned_price": null,
+   "intraday": true,
+   "prev_band": "SELL",
+   "prev_trend_state": "below",
+   "trend_state": "below",
+   "stale_runs": 0
+  },
+  {
+   "ticker": "SOLUSDT",
+   "name": "Solana",
+   "market": "BINANCE",
+   "kind": "crypto",
+   "currency": "USD",
+   "source": "binance",
+   "last": 59.81,
+   "change24h_pct": -3.251,
+   "score": -35,
+   "signal": "SELL",
+   "reasons": [
+    "price below 50-day average (67.86) \u2014 downtrend",
+    "20-day avg below 50-day avg (bearish structure)",
+    "50-day average sloping down",
+    "MACD momentum positive",
+    "RSI 48 neutral"
+   ],
+   "rsi": 48.2,
+   "sma20": 58.56050000000009,
+   "sma50": 67.85819999999978,
+   "macd_hist": 1.2964597735988335,
+   "macd_cross": null,
+   "pct_b": 0.819,
+   "atr14": 3.1557142857142857,
+   "stop_suggest": 53.49857142857143,
+   "target1": 62.36,
+   "target2": 67.85819999999978,
+   "hi52": 124.95,
+   "lo52": 52.0,
+   "hi20": 62.36,
+   "lo20": 54.21,
+   "core_score": -35,
+   "prev_close": 61.38,
+   "hi52_bars": 260,
+   "off_52w_high_pct": -52.13,
+   "off_window_high_pct": -52.13,
+   "bar_date": "2026-12-25",
+   "session_date": "2026-12-25",
+   "bar_close": 61.38,
+   "signal_live": "SELL",
+   "score_live": -35,
+   "band_raw": "SELL",
+   "status": "RATED",
+   "entry_hint": "neutral",
+   "rr": 0.4,
+   "rr_basis": "level",
+   "buy_allowed": false,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    },
+    {
+     "id": "binance-kucoin-eu-2027-01-07",
+     "gate": "info",
+     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
+    }
+   ],
+   "score_ctx": -5,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
+    "ctx-2026-12-18-global-tightening",
+    "ctx-2026-12-23-quantum-relief",
+    "ctx-2026-12-25-us-china-truce",
+    "ctx-2026-12-26-binance-dprk-intrusions"
+   ],
+   "stretch_points": 0,
+   "band_sessions": 9,
+   "pinned_price": null,
+   "intraday": true,
+   "prev_band": "SELL",
+   "prev_trend_state": "below",
+   "trend_state": "below",
+   "stale_runs": 0
+  },
+  {
+   "ticker": "XRPUSDT",
+   "name": "XRP",
+   "market": "BINANCE",
+   "kind": "crypto",
+   "currency": "USD",
+   "source": "binance",
+   "last": 0.8035,
+   "change24h_pct": -1.664,
+   "score": -35,
+   "signal": "SELL",
+   "reasons": [
+    "price below 50-day average (0.8902) \u2014 downtrend",
+    "20-day avg below 50-day avg (bearish structure)",
+    "50-day average sloping down",
+    "MACD momentum positive",
+    "RSI 50 neutral"
+   ],
+   "rsi": 49.8,
+   "sma20": 0.7773049999999995,
+   "sma50": 0.8901540000000017,
+   "macd_hist": 0.01569875439602307,
+   "macd_cross": null,
+   "pct_b": 0.968,
+   "atr14": 0.03732857142857143,
+   "stop_suggest": 0.7288428571428571,
+   "target1": 0.8191,
+   "target2": 0.8901540000000017,
+   "hi52": 1.6999,
+   "lo52": 0.6461,
+   "hi20": 0.8191,
+   "lo20": 0.7336,
+   "core_score": -35,
+   "prev_close": 0.8191,
+   "hi52_bars": 260,
+   "off_52w_high_pct": -52.73,
+   "off_window_high_pct": -52.73,
+   "bar_date": "2026-12-25",
+   "session_date": "2026-12-25",
+   "bar_close": 0.8191,
+   "signal_live": "SELL",
+   "score_live": -35,
+   "band_raw": "SELL",
+   "status": "RATED",
+   "entry_hint": "neutral",
+   "rr": 0.21,
+   "rr_basis": "level",
+   "buy_allowed": false,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    },
+    {
+     "id": "binance-kucoin-eu-2027-01-07",
+     "gate": "info",
+     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
+    }
+   ],
+   "score_ctx": -5,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
+    "ctx-2026-12-18-global-tightening",
+    "ctx-2026-12-23-quantum-relief",
+    "ctx-2026-12-25-us-china-truce",
+    "ctx-2026-12-26-binance-dprk-intrusions"
+   ],
+   "stretch_points": 0,
+   "band_sessions": 13,
+   "pinned_price": null,
+   "intraday": true,
+   "prev_band": "SELL",
+   "prev_trend_state": "below",
+   "trend_state": "below",
+   "stale_runs": 0
+  },
+  {
+   "ticker": "DOGEUSDT",
+   "name": "Dogecoin",
+   "market": "BINANCE",
+   "kind": "crypto",
+   "currency": "USD",
+   "source": "binance",
+   "last": 0.04931,
+   "change24h_pct": -2.376,
+   "score": -35,
+   "signal": "SELL",
+   "reasons": [
+    "price below 50-day average (0.05499) \u2014 downtrend",
+    "20-day avg below 50-day avg (bearish structure)",
+    "50-day average sloping down",
+    "MACD momentum positive",
+    "RSI 49 neutral"
+   ],
+   "rsi": 48.6,
+   "sma20": 0.04806249999999995,
+   "sma50": 0.05498980000000007,
+   "macd_hist": 0.0010285713029110793,
+   "macd_cross": null,
+   "pct_b": 0.788,
+   "atr14": 0.002787142857142857,
+   "stop_suggest": 0.04373571428571429,
+   "target1": 0.05125,
+   "target2": 0.05498980000000007,
+   "hi52": 0.11861,
+   "lo52": 0.04156,
+   "hi20": 0.05125,
+   "lo20": 0.04407,
+   "core_score": -35,
+   "prev_close": 0.05029,
+   "hi52_bars": 260,
+   "off_52w_high_pct": -58.43,
+   "off_window_high_pct": -58.43,
+   "bar_date": "2026-12-25",
+   "session_date": "2026-12-25",
+   "bar_close": 0.05029,
+   "signal_live": "SELL",
+   "score_live": -35,
+   "band_raw": "SELL",
+   "status": "RATED",
+   "entry_hint": "neutral",
+   "rr": 0.35,
+   "rr_basis": "level",
+   "buy_allowed": false,
+   "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
+    },
+    {
+     "id": "binance-kucoin-eu-2027-01-07",
+     "gate": "info",
+     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
+    }
+   ],
+   "score_ctx": -5,
+   "ctx_items": [
+    "ctx-2026-12-08-tether-cushion",
+    "ctx-2026-12-15-dollar-riskoff",
+    "ctx-2026-12-18-global-tightening",
+    "ctx-2026-12-23-quantum-relief",
+    "ctx-2026-12-25-us-china-truce",
+    "ctx-2026-12-26-binance-dprk-intrusions"
+   ],
+   "stretch_points": 0,
+   "band_sessions": 9,
+   "pinned_price": null,
+   "intraday": true,
+   "prev_band": "SELL",
+   "prev_trend_state": "below",
+   "trend_state": "below",
+   "stale_runs": 0
+  },
+  {
+   "ticker": "LINKUSDT",
+   "name": "Chainlink",
+   "market": "BINANCE",
+   "kind": "crypto",
+   "currency": "USD",
+   "source": "binance",
+   "last": 7.814,
+   "change24h_pct": -1.575,
+   "score": -35,
+   "signal": "SELL",
+   "reasons": [
+    "price below 50-day average (8.555) \u2014 downtrend",
+    "20-day avg below 50-day avg (bearish structure)",
+    "50-day average sloping down",
+    "MACD momentum positive",
+    "RSI 50 neutral"
+   ],
+   "rsi": 50.2,
+   "sma20": 7.478450000000008,
+   "sma50": 8.554780000000008,
+   "macd_hist": 0.16079924442846572,
+   "macd_cross": null,
+   "pct_b": 0.838,
+   "atr14": 0.40192857142857136,
+   "stop_suggest": 7.010142857142857,
+   "target1": 7.954,
+   "target2": 8.554780000000008,
+   "hi52": 15.777,
+   "lo52": 6.71,
+   "hi20": 7.954,
+   "lo20": 6.891,
+   "core_score": -35,
+   "prev_close": 7.954,
+   "hi52_bars": 260,
+   "off_52w_high_pct": -50.47,
+   "off_window_high_pct": -50.47,
+   "bar_date": "2026-12-25",
+   "session_date": "2026-12-25",
+   "bar_close": 7.954,
    "signal_live": "SELL",
    "score_live": -35,
    "band_raw": "SELL",
@@ -138,398 +529,14 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief",
-    "ctx-2026-12-25-us-china-truce"
-   ],
-   "stretch_points": 0,
-   "band_sessions": 16,
-   "pinned_price": null,
-   "intraday": true,
-   "prev_band": "SELL",
-   "prev_trend_state": "below",
-   "trend_state": "below",
-   "stale_runs": 0
-  },
-  {
-   "ticker": "BNBUSDT",
-   "name": "BNB",
-   "market": "BINANCE",
-   "kind": "crypto",
-   "currency": "USD",
-   "source": "binance",
-   "last": 463.2,
-   "change24h_pct": -1.11,
-   "score": -35,
-   "signal": "SELL",
-   "reasons": [
-    "price below 50-day average (529.8) \u2014 downtrend",
-    "20-day avg below 50-day avg (bearish structure)",
-    "50-day average sloping down",
-    "MACD momentum positive",
-    "RSI 47 neutral"
-   ],
-   "rsi": 46.6,
-   "sma20": 448.39799999999985,
-   "sma50": 529.8297999999992,
-   "macd_hist": 9.307640038957608,
-   "macd_cross": null,
-   "pct_b": 0.966,
-   "atr14": 18.38642857142856,
-   "stop_suggest": 426.4271428571429,
-   "target1": 467.9,
-   "target2": 529.8297999999992,
-   "hi52": 809.99,
-   "lo52": 398.65,
-   "hi20": 467.9,
-   "lo20": 430.38,
-   "core_score": -35,
-   "prev_close": 467.9,
-   "hi52_bars": 260,
-   "off_52w_high_pct": -42.81,
-   "off_window_high_pct": -42.81,
-   "bar_date": "2026-12-25",
-   "session_date": "2026-12-25",
-   "bar_close": 467.9,
-   "signal_live": "SELL",
-   "score_live": -35,
-   "band_raw": "SELL",
-   "status": "RATED",
-   "entry_hint": "neutral",
-   "rr": 0.13,
-   "rr_basis": "level",
-   "buy_allowed": false,
-   "gates": [
-    {
-     "id": "binance-pq-wallet-migration",
-     "gate": "info",
-     "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
-    },
-    {
-     "id": "binance-kucoin-eu-2027-01-07",
-     "gate": "info",
-     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
-    }
-   ],
-   "score_ctx": -3,
-   "ctx_items": [
-    "ctx-2026-12-08-tether-cushion",
-    "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening",
-    "ctx-2026-12-23-quantum-relief",
-    "ctx-2026-12-25-us-china-truce"
-   ],
-   "stretch_points": 0,
-   "band_sessions": 13,
-   "pinned_price": null,
-   "intraday": true,
-   "prev_band": "SELL",
-   "prev_trend_state": "below",
-   "trend_state": "below",
-   "stale_runs": 0
-  },
-  {
-   "ticker": "SOLUSDT",
-   "name": "Solana",
-   "market": "BINANCE",
-   "kind": "crypto",
-   "currency": "USD",
-   "source": "binance",
-   "last": 59.77,
-   "change24h_pct": -3.379,
-   "score": -35,
-   "signal": "SELL",
-   "reasons": [
-    "price below 50-day average (67.86) \u2014 downtrend",
-    "20-day avg below 50-day avg (bearish structure)",
-    "50-day average sloping down",
-    "MACD momentum positive",
-    "RSI 48 neutral"
-   ],
-   "rsi": 48.2,
-   "sma20": 58.56050000000009,
-   "sma50": 67.85819999999978,
-   "macd_hist": 1.2964597735988335,
-   "macd_cross": null,
-   "pct_b": 0.819,
-   "atr14": 3.1557142857142857,
-   "stop_suggest": 53.45857142857143,
-   "target1": 62.36,
-   "target2": 67.85819999999978,
-   "hi52": 124.95,
-   "lo52": 52.0,
-   "hi20": 62.36,
-   "lo20": 54.21,
-   "core_score": -35,
-   "prev_close": 61.38,
-   "hi52_bars": 260,
-   "off_52w_high_pct": -52.16,
-   "off_window_high_pct": -52.16,
-   "bar_date": "2026-12-25",
-   "session_date": "2026-12-25",
-   "bar_close": 61.38,
-   "signal_live": "SELL",
-   "score_live": -35,
-   "band_raw": "SELL",
-   "status": "RATED",
-   "entry_hint": "neutral",
-   "rr": 0.41,
-   "rr_basis": "level",
-   "buy_allowed": false,
-   "gates": [
-    {
-     "id": "binance-pq-wallet-migration",
-     "gate": "info",
-     "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
-    },
-    {
-     "id": "binance-kucoin-eu-2027-01-07",
-     "gate": "info",
-     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
-    }
-   ],
-   "score_ctx": -3,
-   "ctx_items": [
-    "ctx-2026-12-08-tether-cushion",
-    "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening",
-    "ctx-2026-12-23-quantum-relief",
-    "ctx-2026-12-25-us-china-truce"
-   ],
-   "stretch_points": 0,
-   "band_sessions": 9,
-   "pinned_price": null,
-   "intraday": true,
-   "prev_band": "SELL",
-   "prev_trend_state": "below",
-   "trend_state": "below",
-   "stale_runs": 0
-  },
-  {
-   "ticker": "XRPUSDT",
-   "name": "XRP",
-   "market": "BINANCE",
-   "kind": "crypto",
-   "currency": "USD",
-   "source": "binance",
-   "last": 0.8012,
-   "change24h_pct": -1.922,
-   "score": -35,
-   "signal": "SELL",
-   "reasons": [
-    "price below 50-day average (0.8902) \u2014 downtrend",
-    "20-day avg below 50-day avg (bearish structure)",
-    "50-day average sloping down",
-    "MACD momentum positive",
-    "RSI 50 neutral"
-   ],
-   "rsi": 49.8,
-   "sma20": 0.7773049999999995,
-   "sma50": 0.8901540000000017,
-   "macd_hist": 0.01569875439602307,
-   "macd_cross": null,
-   "pct_b": 0.968,
-   "atr14": 0.03732857142857143,
-   "stop_suggest": 0.7265428571428572,
-   "target1": 0.8191,
-   "target2": 0.8901540000000017,
-   "hi52": 1.6999,
-   "lo52": 0.6461,
-   "hi20": 0.8191,
-   "lo20": 0.7336,
-   "core_score": -35,
-   "prev_close": 0.8191,
-   "hi52_bars": 260,
-   "off_52w_high_pct": -52.87,
-   "off_window_high_pct": -52.87,
-   "bar_date": "2026-12-25",
-   "session_date": "2026-12-25",
-   "bar_close": 0.8191,
-   "signal_live": "SELL",
-   "score_live": -35,
-   "band_raw": "SELL",
-   "status": "RATED",
-   "entry_hint": "neutral",
-   "rr": 0.24,
-   "rr_basis": "level",
-   "buy_allowed": false,
-   "gates": [
-    {
-     "id": "binance-pq-wallet-migration",
-     "gate": "info",
-     "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
-    },
-    {
-     "id": "binance-kucoin-eu-2027-01-07",
-     "gate": "info",
-     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
-    }
-   ],
-   "score_ctx": -3,
-   "ctx_items": [
-    "ctx-2026-12-08-tether-cushion",
-    "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening",
-    "ctx-2026-12-23-quantum-relief",
-    "ctx-2026-12-25-us-china-truce"
-   ],
-   "stretch_points": 0,
-   "band_sessions": 13,
-   "pinned_price": null,
-   "intraday": true,
-   "prev_band": "SELL",
-   "prev_trend_state": "below",
-   "trend_state": "below",
-   "stale_runs": 0
-  },
-  {
-   "ticker": "DOGEUSDT",
-   "name": "Dogecoin",
-   "market": "BINANCE",
-   "kind": "crypto",
-   "currency": "USD",
-   "source": "binance",
-   "last": 0.04915,
-   "change24h_pct": -2.712,
-   "score": -35,
-   "signal": "SELL",
-   "reasons": [
-    "price below 50-day average (0.05499) \u2014 downtrend",
-    "20-day avg below 50-day avg (bearish structure)",
-    "50-day average sloping down",
-    "MACD momentum positive",
-    "RSI 49 neutral"
-   ],
-   "rsi": 48.6,
-   "sma20": 0.04806249999999995,
-   "sma50": 0.05498980000000007,
-   "macd_hist": 0.0010285713029110793,
-   "macd_cross": null,
-   "pct_b": 0.788,
-   "atr14": 0.002787142857142857,
-   "stop_suggest": 0.04357571428571429,
-   "target1": 0.05125,
-   "target2": 0.05498980000000007,
-   "hi52": 0.11861,
-   "lo52": 0.04156,
-   "hi20": 0.05125,
-   "lo20": 0.04407,
-   "core_score": -35,
-   "prev_close": 0.05029,
-   "hi52_bars": 260,
-   "off_52w_high_pct": -58.56,
-   "off_window_high_pct": -58.56,
-   "bar_date": "2026-12-25",
-   "session_date": "2026-12-25",
-   "bar_close": 0.05029,
-   "signal_live": "SELL",
-   "score_live": -35,
-   "band_raw": "SELL",
-   "status": "RATED",
-   "entry_hint": "neutral",
-   "rr": 0.38,
-   "rr_basis": "level",
-   "buy_allowed": false,
-   "gates": [
-    {
-     "id": "binance-pq-wallet-migration",
-     "gate": "info",
-     "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
-    },
-    {
-     "id": "binance-kucoin-eu-2027-01-07",
-     "gate": "info",
-     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
-    }
-   ],
-   "score_ctx": -3,
-   "ctx_items": [
-    "ctx-2026-12-08-tether-cushion",
-    "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening",
-    "ctx-2026-12-23-quantum-relief",
-    "ctx-2026-12-25-us-china-truce"
-   ],
-   "stretch_points": 0,
-   "band_sessions": 9,
-   "pinned_price": null,
-   "intraday": true,
-   "prev_band": "SELL",
-   "prev_trend_state": "below",
-   "trend_state": "below",
-   "stale_runs": 0
-  },
-  {
-   "ticker": "LINKUSDT",
-   "name": "Chainlink",
-   "market": "BINANCE",
-   "kind": "crypto",
-   "currency": "USD",
-   "source": "binance",
-   "last": 7.804,
-   "change24h_pct": -1.836,
-   "score": -35,
-   "signal": "SELL",
-   "reasons": [
-    "price below 50-day average (8.555) \u2014 downtrend",
-    "20-day avg below 50-day avg (bearish structure)",
-    "50-day average sloping down",
-    "MACD momentum positive",
-    "RSI 50 neutral"
-   ],
-   "rsi": 50.2,
-   "sma20": 7.478450000000008,
-   "sma50": 8.554780000000008,
-   "macd_hist": 0.16079924442846572,
-   "macd_cross": null,
-   "pct_b": 0.838,
-   "atr14": 0.40192857142857136,
-   "stop_suggest": 7.0001428571428574,
-   "target1": 7.954,
-   "target2": 8.554780000000008,
-   "hi52": 15.777,
-   "lo52": 6.71,
-   "hi20": 7.954,
-   "lo20": 6.891,
-   "core_score": -35,
-   "prev_close": 7.954,
-   "hi52_bars": 260,
-   "off_52w_high_pct": -50.54,
-   "off_window_high_pct": -50.54,
-   "bar_date": "2026-12-25",
-   "session_date": "2026-12-25",
-   "bar_close": 7.954,
-   "signal_live": "SELL",
-   "score_live": -35,
-   "band_raw": "SELL",
-   "status": "RATED",
-   "entry_hint": "neutral",
-   "rr": 0.19,
-   "rr_basis": "level",
-   "buy_allowed": false,
-   "gates": [
-    {
-     "id": "binance-pq-wallet-migration",
-     "gate": "info",
-     "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message"
-    },
-    {
-     "id": "binance-kucoin-eu-2027-01-07",
-     "gate": "info",
-     "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
-    }
-   ],
-   "score_ctx": -3,
-   "ctx_items": [
-    "ctx-2026-12-08-tether-cushion",
-    "ctx-2026-12-15-dollar-riskoff",
-    "ctx-2026-12-18-global-tightening",
-    "ctx-2026-12-23-quantum-relief",
-    "ctx-2026-12-25-us-china-truce"
+    "ctx-2026-12-25-us-china-truce",
+    "ctx-2026-12-26-binance-dprk-intrusions"
    ],
    "stretch_points": 0,
    "band_sessions": 9,
@@ -547,8 +554,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 5.774,
-   "change24h_pct": -3.429,
+   "last": 5.782,
+   "change24h_pct": -3.23,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -575,8 +582,8 @@
    "core_score": -35,
    "prev_close": 5.938,
    "hi52_bars": 260,
-   "off_52w_high_pct": -51.92,
-   "off_window_high_pct": -51.92,
+   "off_52w_high_pct": -51.85,
+   "off_window_high_pct": -51.85,
    "bar_date": "2026-12-25",
    "session_date": "2026-12-25",
    "bar_close": 5.938,
@@ -585,7 +592,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.07,
+   "rr": 1.02,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -600,13 +607,14 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief",
-    "ctx-2026-12-25-us-china-truce"
+    "ctx-2026-12-25-us-china-truce",
+    "ctx-2026-12-26-binance-dprk-intrusions"
    ],
    "stretch_points": 0,
    "band_sessions": 15,
@@ -624,8 +632,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.1278,
-   "change24h_pct": -3.182,
+   "last": 0.1279,
+   "change24h_pct": -2.959,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -652,8 +660,8 @@
    "core_score": -35,
    "prev_close": 0.1307,
    "hi52_bars": 260,
-   "off_52w_high_pct": -55.73,
-   "off_window_high_pct": -55.73,
+   "off_52w_high_pct": -55.7,
+   "off_window_high_pct": -55.7,
    "bar_date": "2026-12-25",
    "session_date": "2026-12-25",
    "bar_close": 0.1307,
@@ -662,7 +670,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.47,
+   "rr": 0.46,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -677,13 +685,14 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief",
-    "ctx-2026-12-25-us-china-truce"
+    "ctx-2026-12-25-us-china-truce",
+    "ctx-2026-12-26-binance-dprk-intrusions"
    ],
    "stretch_points": 0,
    "band_sessions": 16,
@@ -702,7 +711,7 @@
    "currency": "USD",
    "source": "binance",
    "last": 0.723,
-   "change24h_pct": -2.165,
+   "change24h_pct": -2.953,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -754,13 +763,14 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief",
-    "ctx-2026-12-25-us-china-truce"
+    "ctx-2026-12-25-us-china-truce",
+    "ctx-2026-12-26-binance-dprk-intrusions"
    ],
    "stretch_points": 0,
    "band_sessions": 10,
@@ -778,8 +788,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 41.63,
-   "change24h_pct": -2.208,
+   "last": 41.72,
+   "change24h_pct": -1.905,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -796,7 +806,7 @@
    "macd_cross": null,
    "pct_b": 0.705,
    "atr14": 2.1699999999999986,
-   "stop_suggest": 37.290000000000006,
+   "stop_suggest": 37.38,
    "target1": 42.541800000000066,
    "target2": 43.86,
    "hi52": 75.0,
@@ -806,8 +816,8 @@
    "core_score": -35,
    "prev_close": 42.25,
    "hi52_bars": 260,
-   "off_52w_high_pct": -44.49,
-   "off_window_high_pct": -44.49,
+   "off_52w_high_pct": -44.37,
+   "off_window_high_pct": -44.37,
    "bar_date": "2026-12-25",
    "session_date": "2026-12-25",
    "bar_close": 42.25,
@@ -816,7 +826,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.21,
+   "rr": 0.19,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -831,13 +841,14 @@
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -3,
+   "score_ctx": -5,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-23-quantum-relief",
-    "ctx-2026-12-25-us-china-truce"
+    "ctx-2026-12-25-us-china-truce",
+    "ctx-2026-12-26-binance-dprk-intrusions"
    ],
    "stretch_points": 0,
    "band_sessions": 14,
@@ -900,10 +911,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -932,7 +943,8 @@
     "20-day avg above 50-day avg (bullish structure)",
     "50-day average sloping up",
     "MACD momentum negative",
-    "RSI 66 neutral"
+    "RSI 66 neutral",
+    "new buys blocked by event window: Emirates NBD to take ~51.4% of DIB: ICD swaps its ~2.02bn DIB shares for 469.0M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (SPA signed Dec 23). Pending: CBUAE/CMA, an ENBD shareholder vote (date TBA) and the EI completion (~Feb 2027); the DIB minority-offer question is unanswered. Vote pending -> new ENBD/DIB buys paused (review when the EGM is dated)"
    ],
    "rsi": 66.1,
    "sma20": 37.23600000000002,
@@ -968,12 +980,12 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "enbd-icd-dib-swap",
-     "gate": "info",
-     "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps its entire ~2.02bn DIB shares (~28%) for ~469M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (signed Dec 23). Needs CBUAE/CMA, an ENBD shareholder vote (date TBA - a buy pause will apply around it) and completion of the EI deal (~Feb 2027). Reported CMA exemption from a mandatory offer to DIB minorities is unconfirmed - context for now"
+     "gate": "block_new_buys",
+     "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps its ~2.02bn DIB shares for 469.0M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (SPA signed Dec 23). Pending: CBUAE/CMA, an ENBD shareholder vote (date TBA) and the EI completion (~Feb 2027); the DIB minority-offer question is unanswered. Vote pending -> new ENBD/DIB buys paused (review when the EGM is dated)"
     }
    ],
    "score_ctx": 5,
@@ -1007,7 +1019,8 @@
     "50-day average sloping up",
     "MACD momentum negative",
     "RSI 74 overbought \u2014 pullback risk (timing hint, not scored)",
-    "price above upper Bollinger band (stretched up; not scored)"
+    "price above upper Bollinger band (stretched up; not scored)",
+    "new buys blocked by event window: Emirates NBD to take ~51.4% of DIB: ICD swaps its ~2.02bn DIB shares for 469.0M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (SPA signed Dec 23). Pending: CBUAE/CMA, an ENBD shareholder vote (date TBA) and the EI completion (~Feb 2027); the DIB minority-offer question is unanswered. Vote pending -> new ENBD/DIB buys paused (review when the EGM is dated)"
    ],
    "rsi": 74.3,
    "sma20": 10.013,
@@ -1043,7 +1056,7 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "dib-ei-deal",
@@ -1052,8 +1065,8 @@
     },
     {
      "id": "enbd-icd-dib-swap",
-     "gate": "info",
-     "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps its entire ~2.02bn DIB shares (~28%) for ~469M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (signed Dec 23). Needs CBUAE/CMA, an ENBD shareholder vote (date TBA - a buy pause will apply around it) and completion of the EI deal (~Feb 2027). Reported CMA exemption from a mandatory offer to DIB minorities is unconfirmed - context for now"
+     "gate": "block_new_buys",
+     "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps its ~2.02bn DIB shares for 469.0M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (SPA signed Dec 23). Pending: CBUAE/CMA, an ENBD shareholder vote (date TBA) and the EI completion (~Feb 2027); the DIB minority-offer question is unanswered. Vote pending -> new ENBD/DIB buys paused (review when the EGM is dated)"
     }
    ],
    "score_ctx": 5,
@@ -1123,10 +1136,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1191,10 +1204,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1259,10 +1272,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1327,10 +1340,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1401,10 +1414,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-emaardev-offer",
     "ctx-2026-12-08-gulf-shipping"
@@ -1470,10 +1483,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1540,10 +1553,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1607,7 +1620,7 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     }
    ],
    "score_ctx": 0,
@@ -1676,7 +1689,7 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "fab-rights-2026",
@@ -1684,7 +1697,7 @@
      "title": "FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027"
     }
    ],
-   "score_ctx": -10,
+   "score_ctx": -11,
    "ctx_items": [
     "ctx-2026-12-07-fab-rights",
     "ctx-2026-12-08-gulf-shipping"
@@ -1749,10 +1762,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1816,10 +1829,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1883,10 +1896,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1951,10 +1964,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -2018,10 +2031,10 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -2086,7 +2099,7 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)"
+     "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)"
     }
    ],
    "score_ctx": 0,
@@ -2105,8 +2118,8 @@
   }
  ],
  "portfolio": [],
- "engine_version": "5b11d0957e35a7ec8dc2807a27cc2c69e2ace915",
- "data_ref_utc": "2026-12-26T07:10:08+00:00",
+ "engine_version": "0474485af688d83f9bd07f106ade0e7e4b7b1c75",
+ "data_ref_utc": "2026-12-26T07:19:28+00:00",
  "regime": {
   "crypto": {
    "state": "risk_off",
@@ -2141,13 +2154,13 @@
     {
      "id": "gulf_security",
      "label": "Gulf security headlines",
-     "detail": "55 gulf_security headlines in 48h",
+     "detail": "58 gulf_security headlines in 48h",
      "kind": "risk"
     },
     {
      "id": "event_window",
      "label": "Event window",
-     "detail": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)",
+     "detail": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)",
      "kind": "context"
     }
    ],
@@ -2160,8 +2173,8 @@
  "venue_health": {
   "status": "ok",
   "usdt_usd_kraken": 0.99913,
-  "usdc_usdt_binance": 1.00069,
-  "btc_gap_pct": -0.003,
+  "usdc_usdt_binance": 1.00067,
+  "btc_gap_pct": -0.008,
   "btc_gap_basis": "same-moment quotes",
   "binance_cex_assets_d1": -0.239,
   "notes": [],
@@ -2170,175 +2183,175 @@
  "data_health": {
   "BTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ETHUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "binance"
   },
   "BNBUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "binance"
   },
   "SOLUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "binance"
   },
   "XRPUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "binance"
   },
   "DOGEUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LINKUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "binance"
   },
   "AVAXUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ADAUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "binance"
   },
   "GRAMUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "binance"
   },
   "EMAAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "yahoo:EMAAR.AE"
   },
   "EMIRATESNBD": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "yahoo:EMIRATESNBD.AE"
   },
   "DIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "yahoo:DIB.AE"
   },
   "SALIK": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "yahoo:SALIK.AE"
   },
   "DEWA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "yahoo:DEWA.AE"
   },
   "TALABAT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "yahoo:TALABAT.AE"
   },
   "AIRARABIA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "yahoo:AIRARABIA.AE"
   },
   "ALDAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ALDAR"
   },
   "FAB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "tradingview:ADX:FAB"
   },
   "ADCB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADCB"
   },
   "IHC": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "tradingview:ADX:IHC"
   },
   "EAND": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ETISALAT"
   },
   "ADNOCGAS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCGAS"
   },
   "ADIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADIB"
   },
   "EMAARDEV": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "yahoo:EMAARDEV.AE"
   },
   "DU": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "yahoo:DU.AE"
   },
   "TECOM": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "yahoo:TECOM.AE"
   },
   "ADNOCDRILL": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:10:08+00:00",
+   "last_ok_utc": "2026-12-26T07:19:28+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCDRILL"
   }
@@ -2354,7 +2367,7 @@
   },
   {
    "id": "uae-waters-tanker-strikes",
-   "title": "Sea war spreading: Dec 22 tankers hit at Iraq's Basra and in Iraqi waters, and ships reported hit ~7-10 nm off Khor Fakkan (UAE waters; UKMTO/Reuters); IRGC claims four tankers ablaze; Houthis hit Saudi energy sites. Brent +3.6% to $93.90. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)",
+   "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)",
    "gate": "info",
    "targets": [
     "uae"
@@ -2394,8 +2407,8 @@
   },
   {
    "id": "enbd-icd-dib-swap",
-   "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps its entire ~2.02bn DIB shares (~28%) for ~469M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (signed Dec 23). Needs CBUAE/CMA, an ENBD shareholder vote (date TBA - a buy pause will apply around it) and completion of the EI deal (~Feb 2027). Reported CMA exemption from a mandatory offer to DIB minorities is unconfirmed - context for now",
-   "gate": "info",
+   "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps its ~2.02bn DIB shares for 469.0M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (SPA signed Dec 23). Pending: CBUAE/CMA, an ENBD shareholder vote (date TBA) and the EI completion (~Feb 2027); the DIB minority-offer question is unanswered. Vote pending -> new ENBD/DIB buys paused (review when the EGM is dated)",
+   "gate": "block_new_buys",
    "targets": [
     "EMIRATESNBD",
     "DIB"
@@ -2404,11 +2417,11 @@
  ],
  "context": {
   "stale": false,
-  "generated_at_utc": "2026-12-25T07:18:49+00:00",
-  "items_used": 11
+  "generated_at_utc": "2026-12-26T07:18:10+00:00",
+  "items_used": 12
  },
  "forecasts": {
-  "open": 219,
+  "open": 225,
   "resolved": 111,
   "brier": 0.2624,
   "brier_climatology": 0.2484,

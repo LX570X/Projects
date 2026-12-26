@@ -1,14 +1,14 @@
-OK   crypto BTCUSDT via binance (400 bars, last=48944.08)
-OK   crypto ETHUSDT via binance (400 bars, last=1558.69)
-OK   crypto BNBUSDT via binance (400 bars, last=463.2)
-OK   crypto SOLUSDT via binance (400 bars, last=59.77)
-OK   crypto XRPUSDT via binance (400 bars, last=0.8012)
-OK   crypto DOGEUSDT via binance (400 bars, last=0.04915)
-OK   crypto LINKUSDT via binance (400 bars, last=7.804)
-OK   crypto AVAXUSDT via binance (400 bars, last=5.774)
-OK   crypto ADAUSDT via binance (400 bars, last=0.1278)
+OK   crypto BTCUSDT via binance (400 bars, last=49023.22)
+OK   crypto ETHUSDT via binance (400 bars, last=1560.42)
+OK   crypto BNBUSDT via binance (400 bars, last=463.7)
+OK   crypto SOLUSDT via binance (400 bars, last=59.81)
+OK   crypto XRPUSDT via binance (400 bars, last=0.8035)
+OK   crypto DOGEUSDT via binance (400 bars, last=0.04931)
+OK   crypto LINKUSDT via binance (400 bars, last=7.814)
+OK   crypto AVAXUSDT via binance (400 bars, last=5.782)
+OK   crypto ADAUSDT via binance (400 bars, last=0.1279)
 OK   crypto GRAMUSDT via binance (178 bars, last=0.723)
-OK   crypto LTCUSDT via binance (400 bars, last=41.63)
+OK   crypto LTCUSDT via binance (400 bars, last=41.72)
 OK   stock EMAAR via yahoo EMAAR.AE (208 bars, last=14.46 AED)
 OK   stock EMIRATESNBD via yahoo EMIRATESNBD.AE (208 bars, last=38.62 AED)
 OK   stock DIB via yahoo DIB.AE (208 bars, last=10.4 AED)
@@ -39,6 +39,6 @@ uae store: ADNOCDRILL tradingview bar -> 2026-12-25 (weekend: snapshot is the pr
 index DFMGI: close=6841.36 change=-0.3153140026227645
 index FADGI: close=10116.2 change=0.04855958042939975
 uae store: saved 4525 bars for 22 tickers
-pegs: USDCUSDT=1.00069, FDUSDUSDT=0.9985
-scanner: 23 liquid USDT pairs on Binance
+pegs: USDCUSDT=1.00067, FDUSDUSDT=0.9984
+scanner: 21 liquid USDT pairs on Binance
 scanner: kept top 10 movers
