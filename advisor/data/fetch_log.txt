@@ -1,24 +1,24 @@
-OK   crypto BTCUSDT via binance (400 bars, last=49023.22)
-OK   crypto ETHUSDT via binance (400 bars, last=1560.42)
-OK   crypto BNBUSDT via binance (400 bars, last=463.7)
-OK   crypto SOLUSDT via binance (400 bars, last=59.81)
-OK   crypto XRPUSDT via binance (400 bars, last=0.8035)
-OK   crypto DOGEUSDT via binance (400 bars, last=0.04931)
-OK   crypto LINKUSDT via binance (400 bars, last=7.814)
-OK   crypto AVAXUSDT via binance (400 bars, last=5.782)
-OK   crypto ADAUSDT via binance (400 bars, last=0.1279)
-OK   crypto GRAMUSDT via binance (178 bars, last=0.723)
-OK   crypto LTCUSDT via binance (400 bars, last=41.72)
-OK   stock EMAAR via yahoo EMAAR.AE (208 bars, last=14.46 AED)
-OK   stock EMIRATESNBD via yahoo EMIRATESNBD.AE (208 bars, last=38.62 AED)
-OK   stock DIB via yahoo DIB.AE (208 bars, last=10.4 AED)
-OK   stock SALIK via yahoo SALIK.AE (208 bars, last=6.04 AED)
-OK   stock DEWA via yahoo DEWA.AE (208 bars, last=2.95 AED)
-OK   stock TALABAT via yahoo TALABAT.AE (208 bars, last=1.16 AED)
-OK   stock AIRARABIA via yahoo AIRARABIA.AE (208 bars, last=5.25 AED)
-OK   stock EMAARDEV via yahoo EMAARDEV.AE (208 bars, last=14.68 AED)
-OK   stock DU via yahoo DU.AE (208 bars, last=14.88 AED)
-OK   stock TECOM via yahoo TECOM.AE (208 bars, last=3.44 AED)
+OK   crypto BTCUSDT via binance (400 bars, last=49401.16)
+OK   crypto ETHUSDT via binance (400 bars, last=1584.28)
+OK   crypto BNBUSDT via binance (400 bars, last=470.3)
+OK   crypto SOLUSDT via binance (400 bars, last=60.12)
+OK   crypto XRPUSDT via binance (400 bars, last=0.8046)
+OK   crypto DOGEUSDT via binance (400 bars, last=0.04877)
+OK   crypto LINKUSDT via binance (400 bars, last=7.815)
+OK   crypto AVAXUSDT via binance (400 bars, last=5.758)
+OK   crypto ADAUSDT via binance (400 bars, last=0.1275)
+OK   crypto GRAMUSDT via binance (179 bars, last=0.725)
+OK   crypto LTCUSDT via binance (400 bars, last=41.96)
+OK   stock EMAAR via yahoo EMAAR.AE (206 bars, last=14.46 AED)
+OK   stock EMIRATESNBD via yahoo EMIRATESNBD.AE (206 bars, last=38.62 AED)
+OK   stock DIB via yahoo DIB.AE (206 bars, last=10.4 AED)
+OK   stock SALIK via yahoo SALIK.AE (206 bars, last=6.04 AED)
+OK   stock DEWA via yahoo DEWA.AE (206 bars, last=2.95 AED)
+OK   stock TALABAT via yahoo TALABAT.AE (206 bars, last=1.16 AED)
+OK   stock AIRARABIA via yahoo AIRARABIA.AE (206 bars, last=5.25 AED)
+OK   stock EMAARDEV via yahoo EMAARDEV.AE (206 bars, last=14.68 AED)
+OK   stock DU via yahoo DU.AE (206 bars, last=14.88 AED)
+OK   stock TECOM via yahoo TECOM.AE (206 bars, last=3.44 AED)
 uae store: 12 holiday dates detected (latest 2026-12-03), session today: False
 OK   stock ALDAR via tradingview ADX:ALDAR (precomputed indicators, last=9.69 AED)
 uae store: ALDAR tradingview bar -> 2026-12-25 (weekend: snapshot is the previous session)
@@ -39,6 +39,6 @@ uae store: ADNOCDRILL tradingview bar -> 2026-12-25 (weekend: snapshot is the pr
 index DFMGI: close=6841.36 change=-0.3153140026227645
 index FADGI: close=10116.2 change=0.04855958042939975
 uae store: saved 4525 bars for 22 tickers
-pegs: USDCUSDT=1.00067, FDUSDUSDT=0.9984
-scanner: 21 liquid USDT pairs on Binance
+pegs: USDCUSDT=1.00069, FDUSDUSDT=0.998
+scanner: 20 liquid USDT pairs on Binance
 scanner: kept top 10 movers

@@ -1,18 +1,10 @@
 {
- "fetched_at_utc": "2026-12-26T07:19:28+00:00",
- "fetched_at_epoch": 1798269568,
+ "fetched_at_utc": "2026-12-27T07:10:14+00:00",
+ "fetched_at_epoch": 1798355414,
  "failures": [],
  "assets": {
   "BTCUSDT": {
    "bars": [
-    {
-     "t": 1763769600,
-     "o": 85129.42,
-     "h": 85620.0,
-     "l": 83500.0,
-     "c": 84739.74,
-     "v": 14193.93263
-    },
     {
      "t": 1763856000,
      "o": 84739.75,
@@ -3201,16 +3193,24 @@
      "t": 1798243200,
      "o": 49907.11,
      "h": 50143.45,
-     "l": 48741.45,
-     "c": 49023.22,
-     "v": 6935.2482
+     "l": 48688.0,
+     "c": 49345.75,
+     "v": 14972.66079
+    },
+    {
+     "t": 1798329600,
+     "o": 49346.4,
+     "h": 49471.62,
+     "l": 49142.18,
+     "c": 49401.17,
+     "v": 1914.28596
     }
    ],
-   "last": 49023.22,
-   "change24h_pct": -1.508,
-   "high24h": 50704.68,
-   "low24h": 48741.45,
-   "quote_volume24h": 1230768355.4045737,
+   "last": 49401.16,
+   "change24h_pct": 0.927,
+   "high24h": 49733.96,
+   "low24h": 48688.0,
+   "quote_volume24h": 499814136.2298259,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -3220,14 +3220,6 @@
   },
   "ETHUSDT": {
    "bars": [
-    {
-     "t": 1763769600,
-     "o": 2765.86,
-     "h": 2799.01,
-     "l": 2704.33,
-     "c": 2770.12,
-     "v": 264691.3089
-    },
     {
      "t": 1763856000,
      "o": 2770.12,
@@ -6417,15 +6409,23 @@
      "o": 1589.22,
      "h": 1594.13,
      "l": 1552.07,
-     "c": 1560.52,
-     "v": 96747.9768
+     "c": 1579.52,
+     "v": 202856.8695
+    },
+    {
+     "t": 1798329600,
+     "o": 1579.51,
+     "h": 1587.49,
+     "l": 1574.16,
+     "c": 1584.28,
+     "v": 28405.8647
     }
    ],
-   "last": 1560.42,
-   "change24h_pct": -0.966,
-   "high24h": 1625.73,
-   "low24h": 1552.07,
-   "quote_volume24h": 566873174.933057,
+   "last": 1584.28,
+   "change24h_pct": 1.644,
+   "high24h": 1592.0,
+   "low24h": 1556.06,
+   "quote_volume24h": 213977584.535323,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -6435,14 +6435,6 @@
   },
   "BNBUSDT": {
    "bars": [
-    {
-     "t": 1763769600,
-     "o": 830.47,
-     "h": 842.93,
-     "l": 813.77,
-     "c": 833.78,
-     "v": 167225.62
-    },
     {
      "t": 1763856000,
      "o": 833.78,
@@ -9630,17 +9622,25 @@
     {
      "t": 1798243200,
      "o": 468.0,
-     "h": 468.6,
+     "h": 468.8,
      "l": 458.6,
-     "c": 463.8,
-     "v": 25987.479
+     "c": 467.2,
+     "v": 51738.432
+    },
+    {
+     "t": 1798329600,
+     "o": 467.2,
+     "h": 471.2,
+     "l": 465.1,
+     "c": 470.3,
+     "v": 9640.318
     }
    ],
-   "last": 463.7,
-   "change24h_pct": -0.898,
-   "high24h": 476.0,
-   "low24h": 458.6,
-   "quote_volume24h": 41938646.82968,
+   "last": 470.3,
+   "change24h_pct": 1.555,
+   "high24h": 471.2,
+   "low24h": 462.0,
+   "quote_volume24h": 16837159.151,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -9650,14 +9650,6 @@
   },
   "SOLUSDT": {
    "bars": [
-    {
-     "t": 1763769600,
-     "o": 128.69,
-     "h": 129.94,
-     "l": 125.08,
-     "c": 127.59,
-     "v": 2612487.859
-    },
     {
      "t": 1763856000,
      "o": 127.6,
@@ -12847,15 +12839,23 @@
      "o": 61.37,
      "h": 61.56,
      "l": 59.56,
-     "c": 59.81,
-     "v": 818524.154
+     "c": 59.98,
+     "v": 1641679.737
+    },
+    {
+     "t": 1798329600,
+     "o": 59.97,
+     "h": 60.25,
+     "l": 59.41,
+     "c": 60.12,
+     "v": 356798.811
     }
    ],
-   "last": 59.81,
-   "change24h_pct": -3.251,
-   "high24h": 62.69,
-   "low24h": 59.56,
-   "quote_volume24h": 165235574.21637,
+   "last": 60.12,
+   "change24h_pct": 0.602,
+   "high24h": 60.48,
+   "low24h": 59.41,
+   "quote_volume24h": 72849284.25184,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -12865,14 +12865,6 @@
   },
   "XRPUSDT": {
    "bars": [
-    {
-     "t": 1763769600,
-     "o": 1.9509,
-     "h": 1.9671,
-     "l": 1.889,
-     "c": 1.9509,
-     "v": 92507655.6
-    },
     {
      "t": 1763856000,
      "o": 1.9508,
@@ -16061,16 +16053,24 @@
      "t": 1798243200,
      "o": 0.819,
      "h": 0.8215,
-     "l": 0.7985,
-     "c": 0.8035,
-     "v": 26126603.7
+     "l": 0.7982,
+     "c": 0.8047,
+     "v": 54655731.1
+    },
+    {
+     "t": 1798329600,
+     "o": 0.8047,
+     "h": 0.8065,
+     "l": 0.7974,
+     "c": 0.8046,
+     "v": 9733644.4
     }
    ],
-   "last": 0.8035,
-   "change24h_pct": -1.664,
-   "high24h": 0.8329,
-   "low24h": 0.7985,
-   "quote_volume24h": 72809589.34193,
+   "last": 0.8046,
+   "change24h_pct": 0.449,
+   "high24h": 0.8098,
+   "low24h": 0.7974,
+   "quote_volume24h": 31347766.11395,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -16080,14 +16080,6 @@
   },
   "DOGEUSDT": {
    "bars": [
-    {
-     "t": 1763769600,
-     "o": 0.14029,
-     "h": 0.1424,
-     "l": 0.13549,
-     "c": 0.14027,
-     "v": 978144036.0
-    },
     {
      "t": 1763856000,
      "o": 0.14027,
@@ -19276,16 +19268,24 @@
      "t": 1798243200,
      "o": 0.05029,
      "h": 0.05042,
-     "l": 0.04887,
-     "c": 0.04931,
-     "v": 145163369.0
+     "l": 0.04859,
+     "c": 0.04892,
+     "v": 300298714.0
+    },
+    {
+     "t": 1798329600,
+     "o": 0.04892,
+     "h": 0.04893,
+     "l": 0.04823,
+     "c": 0.04877,
+     "v": 57257349.0
     }
    ],
-   "last": 0.04931,
-   "change24h_pct": -2.376,
-   "high24h": 0.05138,
-   "low24h": 0.04887,
-   "quote_volume24h": 25442936.36461,
+   "last": 0.04877,
+   "change24h_pct": -0.753,
+   "high24h": 0.04957,
+   "low24h": 0.04823,
+   "quote_volume24h": 10664511.0765,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -19295,14 +19295,6 @@
   },
   "LINKUSDT": {
    "bars": [
-    {
-     "t": 1763769600,
-     "o": 12.12,
-     "h": 12.31,
-     "l": 11.74,
-     "c": 12.17,
-     "v": 3456903.63
-    },
     {
      "t": 1763856000,
      "o": 12.17,
@@ -22491,16 +22483,24 @@
      "t": 1798243200,
      "o": 7.953,
      "h": 7.995,
-     "l": 7.761,
+     "l": 7.739,
+     "c": 7.823,
+     "v": 684663.73
+    },
+    {
+     "t": 1798329600,
+     "o": 7.822,
+     "h": 7.837,
+     "l": 7.756,
      "c": 7.815,
-     "v": 292289.64
+     "v": 130373.38
     }
    ],
-   "last": 7.814,
-   "change24h_pct": -1.575,
-   "high24h": 8.086,
-   "low24h": 7.761,
-   "quote_volume24h": 9136602.05599,
+   "last": 7.815,
+   "change24h_pct": 0.154,
+   "high24h": 7.873,
+   "low24h": 7.739,
+   "quote_volume24h": 4155485.17982,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -22510,14 +22510,6 @@
   },
   "AVAXUSDT": {
    "bars": [
-    {
-     "t": 1763769600,
-     "o": 13.29,
-     "h": 13.39,
-     "l": 13.03,
-     "c": 13.23,
-     "v": 2893129.28
-    },
     {
      "t": 1763856000,
      "o": 13.24,
@@ -25706,16 +25698,24 @@
      "t": 1798243200,
      "o": 5.936,
      "h": 5.939,
-     "l": 5.735,
-     "c": 5.782,
-     "v": 390083.37
+     "l": 5.684,
+     "c": 5.759,
+     "v": 939747.56
+    },
+    {
+     "t": 1798329600,
+     "o": 5.759,
+     "h": 5.769,
+     "l": 5.7,
+     "c": 5.758,
+     "v": 100216.44
     }
    ],
-   "last": 5.782,
-   "change24h_pct": -3.23,
-   "high24h": 6.081,
-   "low24h": 5.735,
-   "quote_volume24h": 6261821.81034,
+   "last": 5.758,
+   "change24h_pct": -0.277,
+   "high24h": 5.795,
+   "low24h": 5.684,
+   "quote_volume24h": 3762906.46138,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -25725,14 +25725,6 @@
   },
   "ADAUSDT": {
    "bars": [
-    {
-     "t": 1763769600,
-     "o": 0.4091,
-     "h": 0.4132,
-     "l": 0.3907,
-     "c": 0.4046,
-     "v": 98873706.6
-    },
     {
      "t": 1763856000,
      "o": 0.4045,
@@ -28921,16 +28913,24 @@
      "t": 1798243200,
      "o": 0.1307,
      "h": 0.1313,
-     "l": 0.1262,
-     "c": 0.1279,
-     "v": 27352926.4
+     "l": 0.1259,
+     "c": 0.1271,
+     "v": 63357368.6
+    },
+    {
+     "t": 1798329600,
+     "o": 0.1271,
+     "h": 0.1279,
+     "l": 0.1256,
+     "c": 0.1275,
+     "v": 10165640.8
     }
    ],
-   "last": 0.1279,
-   "change24h_pct": -2.959,
-   "high24h": 0.1343,
-   "low24h": 0.1262,
-   "quote_volume24h": 12482333.77029,
+   "last": 0.1275,
+   "change24h_pct": -0.313,
+   "high24h": 0.1282,
+   "low24h": 0.1256,
+   "quote_volume24h": 5938901.05352,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -30359,17 +30359,25 @@
     {
      "t": 1798243200,
      "o": 0.737,
-     "h": 0.737,
-     "l": 0.719,
-     "c": 0.723,
-     "v": 935802.01
+     "h": 0.744,
+     "l": 0.716,
+     "c": 0.727,
+     "v": 3533503.37
+    },
+    {
+     "t": 1798329600,
+     "o": 0.727,
+     "h": 0.727,
+     "l": 0.717,
+     "c": 0.725,
+     "v": 578518.85
     }
    ],
-   "last": 0.723,
-   "change24h_pct": -2.953,
-   "high24h": 0.755,
-   "low24h": 0.719,
-   "quote_volume24h": 3635176.45772,
+   "last": 0.725,
+   "change24h_pct": 0.277,
+   "high24h": 0.744,
+   "low24h": 0.716,
+   "quote_volume24h": 2344671.69722,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -30379,14 +30387,6 @@
   },
   "LTCUSDT": {
    "bars": [
-    {
-     "t": 1763769600,
-     "o": 82.64,
-     "h": 83.9,
-     "l": 80.82,
-     "c": 82.12,
-     "v": 390908.66
-    },
     {
      "t": 1763856000,
      "o": 82.11,
@@ -33576,15 +33576,23 @@
      "o": 42.25,
      "h": 42.46,
      "l": 41.49,
-     "c": 41.72,
-     "v": 58996.319
+     "c": 42.19,
+     "v": 172848.003
+    },
+    {
+     "t": 1798329600,
+     "o": 42.19,
+     "h": 42.26,
+     "l": 41.66,
+     "c": 41.96,
+     "v": 48531.263
     }
    ],
-   "last": 41.72,
-   "change24h_pct": -1.905,
-   "high24h": 42.91,
-   "low24h": 41.37,
-   "quote_volume24h": 10102880.06374,
+   "last": 41.96,
+   "change24h_pct": 0.817,
+   "high24h": 42.4,
+   "low24h": 41.55,
+   "quote_volume24h": 6865789.0851,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -76600,19 +76608,19 @@
   }
  },
  "pegs": {
-  "USDCUSDT": 1.00067,
-  "FDUSDUSDT": 0.9984
+  "USDCUSDT": 1.00069,
+  "FDUSDUSDT": 0.998
  },
  "pegs_range": {
   "USDCUSDT": {
-   "last": 1.00067,
-   "high": 1.00082,
-   "low": 1.00016
+   "last": 1.00069,
+   "high": 1.00088,
+   "low": 1.00065
   },
   "FDUSDUSDT": {
-   "last": 0.9984,
-   "high": 0.9989,
-   "low": 0.9977
+   "last": 0.998,
+   "high": 0.9987,
+   "low": 0.9978
   }
  },
  "indices": {
@@ -76640,175 +76648,175 @@
  "data_health": {
   "BTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ETHUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "binance"
   },
   "BNBUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "binance"
   },
   "SOLUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "binance"
   },
   "XRPUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "binance"
   },
   "DOGEUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LINKUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "binance"
   },
   "AVAXUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ADAUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "binance"
   },
   "GRAMUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "binance"
   },
   "EMAAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "yahoo:EMAAR.AE"
   },
   "EMIRATESNBD": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "yahoo:EMIRATESNBD.AE"
   },
   "DIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "yahoo:DIB.AE"
   },
   "SALIK": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "yahoo:SALIK.AE"
   },
   "DEWA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "yahoo:DEWA.AE"
   },
   "TALABAT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "yahoo:TALABAT.AE"
   },
   "AIRARABIA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "yahoo:AIRARABIA.AE"
   },
   "ALDAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ALDAR"
   },
   "FAB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "tradingview:ADX:FAB"
   },
   "ADCB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADCB"
   },
   "IHC": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "tradingview:ADX:IHC"
   },
   "EAND": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ETISALAT"
   },
   "ADNOCGAS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCGAS"
   },
   "ADIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADIB"
   },
   "EMAARDEV": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "yahoo:EMAARDEV.AE"
   },
   "DU": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "yahoo:DU.AE"
   },
   "TECOM": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "yahoo:TECOM.AE"
   },
   "ADNOCDRILL": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-26T07:19:28+00:00",
+   "last_ok_utc": "2026-12-27T07:10:14+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCDRILL"
   }
