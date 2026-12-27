@@ -300,6 +300,26 @@ class RecoveryStories(unittest.TestCase):
             self.assertIn("venue", news.tag_item(t, self.WL)[0], t)
 
 
+class WsjIntrusionCoverage(unittest.TestCase):
+    """2026-12-27: two headlines on the WSJ report of old North Korean access to
+    Binance staff computers set venue_health to 'warn'."""
+    WL = {"uae_stocks": [], "crypto": []}
+
+    def test_coverage_is_not_an_incident(self):
+        for t in ("WSJ: North Korean Hackers Breached Binance Staff Computers",
+                  "New Binance Hack Details: What the Exchange Didn\u2019t Say",
+                  "Binance Employees Hacked Before the Big Heist, But by Which Team?",
+                  "North Korean hackers accessed Binance employees' computers for a year, WSJ says"):
+            self.assertNotIn("venue", news.tag_item(t, self.WL)[0], t)
+
+    def test_real_new_incidents_still_count(self):
+        for t in ("Binance hit by new hack, withdrawals paused",
+                  "Binance halts withdrawals after hackers breach staff computers",
+                  "Binance suffers fresh exploit as hot wallet is drained",
+                  "Binance hacked again"):
+            self.assertIn("venue", news.tag_item(t, self.WL)[0], t)
+
+
 class PrevSessionByLocalDate(unittest.TestCase):
     def test_monday_bar_not_merged_away(self):
         import fetch_external as fe

@@ -300,12 +300,18 @@ _VENUE_ROUTINE = _rx(r"\b(network upgrade|upgrade|hard ?fork|maintenance|token s
 # halt/suspend/freeze/new/again stays a venue incident.
 _KNOWN_INCIDENT = _rx(r"(\$\s?6\.3\d?\s?(?:b|bn|billion)\b|\b6\.3\d?\s?(?:b|bn|billion)\b|october hack|oct(?:ober)? 29|"
                       r"binance hack(?:er|ers)?\b|hack-linked|tied to (?:the )?binance hack|after (?:the |its |record )?"
-                      r"(?:\$?6\.3\d?\s?(?:b|bn|billion) )?(?:crypto )?hack)")
+                      r"(?:\$?6\.3\d?\s?(?:b|bn|billion) )?(?:crypto )?hack|"
+                      # 2026-12-27: the WSJ report (Dec 25) on North Korean access to Binance
+                      # staff computers over the past year - fixed, no losses - is a known story.
+                      r"staff computers|employees?(?:'s|s'|\u2019s|s\u2019)? (?:computers|laptops|devices)|facestealer|"
+                      r"employees (?:were )?hacked|before the (?:big |record )?heist)")
 # A NEW incident is signalled by "again" or by new/another/second... next to an
 # incident noun - not by "another" alone ("hack wallet sells another $38M ETH"
 # is the old hacker moving coins).
+# "New Binance hack details" / "latest hack report" is new COVERAGE of a known hack.
+_COVERAGE = r"(?!\s+(?:details?|revelations?|reports?|findings|probe|claims|questions|timeline|analysis)\b)"
 _NEW_INCIDENT = _rx(r"\bagain\b|\b(?:new|fresh|another|second|latest)\s+(?:\w+\s+)?"
-                    r"(?:hack|breach|exploit|attack|incident|halt|outage|suspension|freeze|drain)\w*")
+                    r"(?:hack|breach|exploit|attack|incident|halt|outage|suspension|freeze|drain)\w*\b" + _COVERAGE)
 # A headline about a hack in an EARLIER year ("Binance 2019 hack: ex-employee
 # details ...") is a retrospective. 2026-12-14: four such headlines in 6 h set
 # venue_health to 'warn'.
@@ -319,7 +325,7 @@ _YEAR = _rx(r"\b(20\d\d)\b")
 _RECOVERY = _rx(r"\b(recover(?:s|ed|ing|y)?|return(?:s|ed|ing)?|refund(?:s|ed|ing)?|reclaim\w*|"
                 r"claw(?:s|ed|ing)? back|seiz(?:e|es|ed|ure)|forfeit\w*|unfr(?:eez\w*|oze\w*)|restitution)\b")
 _NEW_INCIDENT_STRICT = _rx(r"\b(?:new|fresh|another|second|latest)\s+(?:\w+\s+)?"
-                           r"(?:hack|breach|exploit|attack|incident|halt|outage|suspension|freeze|drain)\w*|"
+                           r"(?:hack|breach|exploit|attack|incident|halt|outage|suspension|freeze|drain)\w*\b" + _COVERAGE + r"|"
                            r"\b(?:hack|breach|exploit|attack|halt|suspend|outage|drain|freez|froze)\w*\s+(?:\w+\s+){0,2}again\b|"
                            r"\bagain\s+(?:\w+\s+){0,1}(?:hack|breach|exploit|attack|halt|suspend|outage|drain|freez|froze)\w*")
 _WITHDRAWAL_HALT = _rx(r"\b(?:halt|suspend|paus|freez|froze|stop|block|disrupt|delay)\w*\s+(?:\w+\s+){0,2}withdrawals?\b|"
