@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_utc": "2026-12-26T07:18:10+00:00",
+  "updated_utc": "2026-12-27T07:18:55+00:00",
   "events": [
     {
       "id": "emaardev-offer",
@@ -20,7 +20,7 @@
     {
       "id": "uae-waters-tanker-strikes",
       "type": "geopolitical",
-      "title": "Sea war continues: last UAE-adjacent hits Dec 22 off Khor Fakkan; IRGC claims tankers hit mines north of Ghanam Island (Omani Musandam) Dec 25-26; a militia drone attack on a US base in Kuwait claimed Dec 26. No strike on UAE land; Araghchi (Dec 26): no serious ceasefire talks - context only (a land strike would pause all UAE buys)",
+      "title": "Gulf spillover widening: Kuwait intercepted drones from Iraq (Dec 24) and a militia claimed an attack on a US base there (Dec 25); tankers hit off Saudi Arabia and south of Basra, a Qatari LNG tanker attacked (Dec 26); IRGC mine claims (the US calls them a lie). Last UAE-coast hit Dec 22 off Khor Fakkan. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)",
       "targets": [
         "uae"
       ],
@@ -95,33 +95,18 @@
     {
       "id": "enbd-icd-dib-swap",
       "type": "corporate_action",
-      "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps its ~2.02bn DIB shares for 469.0M new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (SPA signed Dec 23). Pending: CBUAE/CMA, an ENBD shareholder vote (date TBA) and the EI completion (~Feb 2027); the DIB minority-offer question is unanswered. Vote pending -> new ENBD/DIB buys paused (review when the EGM is dated)",
+      "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps 2,024,955,636 DIB shares for 469,035,597 new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (SPA Dec 23). Pending: CBUAE/CMA, an ENBD shareholder vote (one outlet says Jan 14, unconfirmed) and the EI completion; completion ~Mar 12, 2027. DIB minority-offer question unanswered. Vote pending -> new ENBD/DIB buys paused",
       "targets": [
         "EMIRATESNBD",
         "DIB"
       ],
       "start_utc": "2026-12-23T13:00:00Z",
-      "end_utc": "2027-01-31T00:00:00Z",
+      "end_utc": "2027-03-12T00:00:00Z",
       "window_before_h": 0,
       "window_after_h": 0,
       "gate": "block_new_buys",
       "pinned_price": null,
       "source": "https://www.wam.ae/en (\"Emirates NBD signs purchase agreement to acquire ICD's entire Dubai Islamic Bank stake in share swap\", Dec 23 2026); https://www.thenationalnews.com/business/banking/2026/12/23/dubai-consolidates-banks-as-emirates-nbd-moves-to-take-majority-stake-in-dib/"
-    },
-    {
-      "id": "deribit-expiry-2026-12-25",
-      "type": "options_expiry",
-      "title": "Christmas BTC/ETH quarterly options expiry Fri Dec 25 08:00 UTC (TWAP 07:30-08:00): ~$10-12B; max pain ~$58-60k, far above spot - holiday-thin trading",
-      "targets": [
-        "crypto"
-      ],
-      "start_utc": "2026-12-25T08:00:00Z",
-      "end_utc": null,
-      "window_before_h": 12,
-      "window_after_h": 12,
-      "gate": "info",
-      "pinned_price": null,
-      "source": "https://www.deribit.com"
     },
     {
       "id": "fomc-minutes-2026-12-30",
@@ -171,7 +156,7 @@
     {
       "id": "uae-new-year-2027-01-01",
       "type": "macro",
-      "title": "UAE New Year public holiday Fri Jan 1, 2027 - DFM/ADX expected closed (no exchange circular seen); last UAE session of 2026 is Thu Dec 31, next Mon Jan 4",
+      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4",
       "targets": [
         "uae"
       ],
@@ -181,7 +166,7 @@
       "window_after_h": 0,
       "gate": "info",
       "pinned_price": null,
-      "source": "https://gulfnews.com/uae/uae-new-year-holiday-2027-public-private-sectors-1.500782147"
+      "source": "CMA holiday announcement (~Dec 24, 2026; via verifier); https://gulfnews.com/uae/uae-new-year-holiday-2027-public-private-sectors-1.500782147"
     },
     {
       "id": "senate-psi-records-2027-01-04",
@@ -289,5 +274,5 @@
       "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
     }
   ],
-  "generated_at_utc": "2026-12-26T07:18:10+00:00"
+  "generated_at_utc": "2026-12-27T07:18:55+00:00"
 }
