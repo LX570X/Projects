@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-27T07:10:46+00:00",
+ "generated_at_utc": "2026-12-27T07:20:42+00:00",
  "items": [
   {
    "id": "f3448ede7e6a",
@@ -128,9 +128,7 @@
    "source": "Coindoo",
    "source_tier": "tertiary",
    "published_utc": "2026-12-27T03:37:50+00:00",
-   "tags": [
-    "venue"
-   ],
+   "tags": [],
    "tickers": [],
    "feed": "gnews_binance",
    "first_seen_utc": "2026-12-27T07:10:46+00:00"
@@ -180,9 +178,7 @@
    "source": "The Defiant",
    "source_tier": "tertiary",
    "published_utc": "2026-12-27T01:18:15+00:00",
-   "tags": [
-    "venue"
-   ],
+   "tags": [],
    "tickers": [],
    "feed": "gnews_binance",
    "first_seen_utc": "2026-12-27T07:10:46+00:00"
@@ -434,6 +430,20 @@
    "tickers": [],
    "feed": "theblock",
    "first_seen_utc": "2026-12-27T07:10:46+00:00"
+  },
+  {
+   "id": "09da55d0d5b4",
+   "title": "Drone attack injures four at Dubai Airport as Iran escalates Gulf operations",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQlMtamRoYTR6SVlmVkhud0JRZWpndXpPZjZZUDFGd3phSE9jRE8yQTJ4RHNWLVczNXdRdHM4VjVFbmkzNkYxakplYy1DSXNCZFZLN3hvY19oY19VN3MyVS1VbTcyQzFKZE54SVVVbm1Ib1E5SUp5WHhqR3c1S3p6bFJDZ1YzWUNjcFp6Ym5qLXJiQ2V4cy1RYUxvZG9zSE5TTmRJZw?oc=5",
+   "source": "DD News",
+   "source_tier": "tertiary",
+   "published_utc": "2026-12-26T18:44:45+00:00",
+   "tags": [
+    "gulf_security"
+   ],
+   "tickers": [],
+   "feed": "gnews_gulf",
+   "first_seen_utc": "2026-12-27T07:20:42+00:00"
   },
   {
    "id": "bd6a4753aaa5",
@@ -1023,9 +1033,7 @@
    "source": "CoinGabbar",
    "source_tier": "tertiary",
    "published_utc": "2026-12-26T05:05:00+00:00",
-   "tags": [
-    "venue"
-   ],
+   "tags": [],
    "tickers": [],
    "feed": "gnews_binance",
    "first_seen_utc": "2026-12-26T07:10:41+00:00"
@@ -10769,21 +10777,6 @@
    "tickers": [],
    "feed": "gnews_binance",
    "first_seen_utc": "2026-12-22T07:10:39+00:00"
-  },
-  {
-   "id": "d1f5042e6de0",
-   "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-   "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-   "source": "The Block",
-   "source_tier": "secondary",
-   "published_utc": "2026-12-22T04:45:00+00:00",
-   "tags": [],
-   "tickers": [
-    "BTCUSDT",
-    "ETHUSDT"
-   ],
-   "feed": "theblock",
-   "first_seen_utc": "2026-12-22T07:10:39+00:00"
   }
  ],
  "feeds": {
@@ -10809,7 +10802,7 @@
   },
   "gnews_binance": {
    "ok": true,
-   "count": 49,
+   "count": 48,
    "error": null
   },
   "gnews_tether": {
@@ -10824,7 +10817,7 @@
   },
   "gnews_gulf": {
    "ok": true,
-   "count": 51,
+   "count": 49,
    "error": null
   }
  }
