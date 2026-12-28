@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_utc": "2026-12-27T07:18:55+00:00",
+  "updated_utc": "2026-12-28T07:18:26+00:00",
   "events": [
     {
       "id": "emaardev-offer",
@@ -20,7 +20,7 @@
     {
       "id": "uae-waters-tanker-strikes",
       "type": "geopolitical",
-      "title": "Gulf spillover widening: Kuwait intercepted drones from Iraq (Dec 24) and a militia claimed an attack on a US base there (Dec 25); tankers hit off Saudi Arabia and south of Basra, a Qatari LNG tanker attacked (Dec 26); IRGC mine claims (the US calls them a lie). Last UAE-coast hit Dec 22 off Khor Fakkan. No strike on UAE land; no talks - context only (a land strike would pause all UAE buys)",
+      "title": "Gulf spillover: a tug hit near Shinas, Oman and a tanker attacked NE of Khasab (UKMTO 268-26, Dec 24); Kuwait drone attacks Dec 24-25; tankers hit off Saudi Arabia and Basra, a Qatari LNG tanker attacked (Dec 26). Last UAE-coast hit Dec 22 (Khor Fakkan). No strike on UAE land; Araghchi (Dec 26): no serious talks - context only (a land strike would pause all UAE buys)",
       "targets": [
         "uae"
       ],
@@ -63,21 +63,6 @@
       "source": "https://gazewire.com/economy/fab-shareholders-back-aed15-billion-rights-issue-for-growth; https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-board-approves-proposed-aed-15-billion-rights-issue"
     },
     {
-      "id": "dib-ei-deal",
-      "type": "corporate_action",
-      "title": "DIB shareholders APPROVED buying Emirates Islamic on Sat Dec 19 (holders of 63.8% of capital present; ~3.49bn new DIB shares, ENBD to own 32.5% and exempted from the 10% cap). CBUAE/CMA approval still needed; completion expected ~Feb 2027 (unconfirmed). Vote block lifted - context only",
-      "targets": [
-        "DIB"
-      ],
-      "start_utc": "2026-12-15T00:00:00Z",
-      "end_utc": "2026-12-28T00:00:00Z",
-      "window_before_h": 0,
-      "window_after_h": 0,
-      "gate": "info",
-      "pinned_price": null,
-      "source": "https://gulfnews.com/business/banking/dubai-islamic-bank-shareholders-approve-proposed-acquisition-of-emirates-islamic-bank-1.500789793; https://gulfbusiness.com/en/2026/news/dubai-islamic-bank-board-approves-acquisition-of-emirates-islamic-in-all-share-deal/"
-    },
-    {
       "id": "binance-kucoin-eu-2027-01-07",
       "type": "venue",
       "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin",
@@ -95,18 +80,18 @@
     {
       "id": "enbd-icd-dib-swap",
       "type": "corporate_action",
-      "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps 2,024,955,636 DIB shares for 469,035,597 new ENBD shares (~$4.8bn), on top of the 32.5% from the Emirates Islamic deal (SPA Dec 23). Pending: CBUAE/CMA, an ENBD shareholder vote (one outlet says Jan 14, unconfirmed) and the EI completion; completion ~Mar 12, 2027. DIB minority-offer question unanswered. Vote pending -> new ENBD/DIB buys paused",
+      "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps 2,024,955,636 DIB shares for 469,035,597 new ENBD shares (~$4.8bn) on top of the 32.5% from the Emirates Islamic deal (SPA Dec 23). ENBD shareholder vote Thu Jan 14, 2027 (needs 75% of shares represented; per Enterprise, Dec 25); CBUAE/CMA pending; completion ~Mar 12. DIB minority-offer question unanswered. New ENBD/DIB buys paused through the vote",
       "targets": [
         "EMIRATESNBD",
         "DIB"
       ],
       "start_utc": "2026-12-23T13:00:00Z",
-      "end_utc": "2027-03-12T00:00:00Z",
+      "end_utc": "2027-01-15T06:00:00Z",
       "window_before_h": 0,
       "window_after_h": 0,
       "gate": "block_new_buys",
       "pinned_price": null,
-      "source": "https://www.wam.ae/en (\"Emirates NBD signs purchase agreement to acquire ICD's entire Dubai Islamic Bank stake in share swap\", Dec 23 2026); https://www.thenationalnews.com/business/banking/2026/12/23/dubai-consolidates-banks-as-emirates-nbd-moves-to-take-majority-stake-in-dib/"
+      "source": "https://www.wam.ae/en (\"Emirates NBD signs purchase agreement to acquire ICD's entire Dubai Islamic Bank stake in share swap\", Dec 23 2026); https://www.thenationalnews.com/business/banking/2026/12/23/dubai-consolidates-banks-as-emirates-nbd-moves-to-take-majority-stake-in-dib/; https://enterpriseam.com (Dec 25, 2026: ENBD EGM Jan 14)"
     },
     {
       "id": "fomc-minutes-2026-12-30",
@@ -274,5 +259,5 @@
       "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
     }
   ],
-  "generated_at_utc": "2026-12-27T07:18:55+00:00"
+  "generated_at_utc": "2026-12-28T07:18:26+00:00"
 }
