@@ -1,8 +1,8 @@
 {
- "generated_at_utc": "2026-12-27T07:20:43+00:00",
+ "generated_at_utc": "2026-12-28T07:10:43+00:00",
  "window": {
   "start": "2026-07-17",
-  "end": "2026-12-26"
+  "end": "2026-12-27"
  },
  "by_band": {
   "crypto": {
@@ -43,16 +43,16 @@
     "n_rows": 133
    },
    "SELL": {
-    "n": 437,
-    "n_days": 93,
-    "mean_fwd7": -3.8097,
-    "hit7": 0.3524,
-    "mean_fwd30": -14.5531,
-    "hit30": 0.2021,
-    "median_fwd7": -3.4195,
-    "n30": 282,
-    "n_days30": 74,
-    "n_rows": 514
+    "n": 448,
+    "n_days": 94,
+    "mean_fwd7": -3.7158,
+    "hit7": 0.3549,
+    "mean_fwd30": -14.6524,
+    "hit30": 0.1945,
+    "median_fwd7": -3.3215,
+    "n30": 293,
+    "n_days30": 75,
+    "n_rows": 525
    },
    "STRONG SELL": {
     "n": 284,
@@ -194,13 +194,13 @@
  },
  "base": {
   "crypto": {
-   "mean_fwd7": -0.707,
-   "hit7": 0.4016,
-   "mean_fwd30": -4.3112,
-   "hit30": 0.4185,
-   "n": 1494,
-   "n_days": 139,
-   "n30": 1252
+   "mean_fwd7": -0.7017,
+   "hit7": 0.402,
+   "mean_fwd30": -4.4235,
+   "hit30": 0.4149,
+   "n": 1505,
+   "n_days": 140,
+   "n30": 1263
   },
   "DFM": {
    "mean_fwd7": 0.9178,
@@ -222,7 +222,7 @@
   }
  },
  "flips_per_30d": {
-  "crypto": 5.454,
+  "crypto": 5.42,
   "DFM": 4.579,
   "ADX": 4.008
  },
@@ -262,20 +262,20 @@
  },
  "spread": {
   "crypto": {
-   "buy_minus_sell_fwd7": 6.5123,
+   "buy_minus_sell_fwd7": 6.4559,
    "ci90": [
-    2.7331,
-    10.8431
+    2.6787,
+    10.3472
    ],
    "n_buy": 640,
-   "n_sell": 721,
-   "n_days": 139,
+   "n_sell": 732,
+   "n_days": 140,
    "buy_minus_date_mean_fwd7": -0.0846,
    "n_dates_selection": 83,
    "verdict_basis": {
     "since_utc": "2026-12-07T08:00:00+00:00",
-    "rows": 220,
-    "n_days": 13,
+    "rows": 231,
+    "n_days": 14,
     "buy_minus_sell_fwd7": null,
     "ci90": [
      null,
@@ -344,11 +344,11 @@
   }
  },
  "notes": [
-  "crypto: 1571 rated rows, 139 dates with a 7-day outcome, 135 IC dates, flips averaged over 11 tickers",
+  "crypto: 1582 rated rows, 140 dates with a 7-day outcome, 135 IC dates, flips averaged over 11 tickers",
   "DFM: 1010 rated rows, 98 dates with a 7-day outcome, 98 IC dates, flips averaged over 10 tickers",
   "ADX: 887 rated rows, 98 dates with a 7-day outcome, 98 IC dates, flips averaged over 10 tickers",
-  "rows read 6751, after dedupe by (ticker, bar_date) 4280; unrated/not RATED 48; unknown market 0; UAE weekend/holiday-dated rows dropped 749; frozen UAE quotes dropped 15; implausible ratios dropped 0",
-  "exit prices: 6060 from completed bars, 17 from later history rows' last",
+  "rows read 6780, after dedupe by (ticker, bar_date) 4291; unrated/not RATED 48; unknown market 0; UAE weekend/holiday-dated rows dropped 749; frozen UAE quotes dropped 15; implausible ratios dropped 0",
+  "exit prices: 6082 from completed bars, 17 from later history rows' last",
   "entry = row 'last' (price when the rating was published); exit = first completed close on/after bar_date + h calendar days (max 7d later); mean_fwd* in percent, hit* as fractions",
   "verdict: judged only on rows published since 2026-12-07T08:00:00+00:00 (the current engine; older/backfilled rows are descriptive only); 'insufficient data' if < 40 dates; 'positive spread' needs BUY+ minus SELL+ mean fwd7 > 0 AND BUY+ minus the same-date mean > 0, each with a 7-day block-bootstrap 90% interval above 0 (500 resamples, seed 20261207); 'timing only' = the bands time the market but do not select assets"
  ]

@@ -1,18 +1,10 @@
 {
- "fetched_at_utc": "2026-12-27T07:20:09+00:00",
- "fetched_at_epoch": 1798356009,
+ "fetched_at_utc": "2026-12-28T07:10:10+00:00",
+ "fetched_at_epoch": 1798441810,
  "failures": [],
  "assets": {
   "BTCUSDT": {
    "bars": [
-    {
-     "t": 1763856000,
-     "o": 84739.75,
-     "h": 88127.64,
-     "l": 84667.57,
-     "c": 86830.0,
-     "v": 19734.46418
-    },
     {
      "t": 1763942400,
      "o": 86830.0,
@@ -3200,17 +3192,25 @@
     {
      "t": 1798329600,
      "o": 49346.4,
-     "h": 49585.62,
-     "l": 49142.18,
-     "c": 49503.42,
-     "v": 2051.65549
+     "h": 50419.29,
+     "l": 48915.44,
+     "c": 49282.2,
+     "v": 15196.66303
+    },
+    {
+     "t": 1798416000,
+     "o": 49282.2,
+     "h": 49442.39,
+     "l": 48101.21,
+     "c": 48236.02,
+     "v": 5441.75903
     }
    ],
-   "last": 49503.42,
-   "change24h_pct": 0.99,
-   "high24h": 49733.96,
-   "low24h": 48688.0,
-   "quote_volume24h": 497209842.7794509,
+   "last": 48236.02,
+   "change24h_pct": -2.347,
+   "high24h": 50419.29,
+   "low24h": 48101.21,
+   "quote_volume24h": 925826262.4326055,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -3220,14 +3220,6 @@
   },
   "ETHUSDT": {
    "bars": [
-    {
-     "t": 1763856000,
-     "o": 2770.12,
-     "h": 2858.16,
-     "l": 2768.29,
-     "c": 2802.16,
-     "v": 409808.5734
-    },
     {
      "t": 1763942400,
      "o": 2802.16,
@@ -6415,17 +6407,25 @@
     {
      "t": 1798329600,
      "o": 1579.51,
-     "h": 1589.45,
-     "l": 1574.16,
-     "c": 1586.3,
-     "v": 30643.3184
+     "h": 1617.99,
+     "l": 1566.92,
+     "c": 1578.97,
+     "v": 196592.4161
+    },
+    {
+     "t": 1798416000,
+     "o": 1578.97,
+     "h": 1583.89,
+     "l": 1541.58,
+     "c": 1542.67,
+     "v": 73604.4224
     }
    ],
-   "last": 1586.15,
-   "change24h_pct": 1.652,
-   "high24h": 1592.0,
-   "low24h": 1556.06,
-   "quote_volume24h": 215469658.053584,
+   "last": 1542.65,
+   "change24h_pct": -2.628,
+   "high24h": 1617.99,
+   "low24h": 1541.58,
+   "quote_volume24h": 382845123.631588,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -6435,14 +6435,6 @@
   },
   "BNBUSDT": {
    "bars": [
-    {
-     "t": 1763856000,
-     "o": 833.78,
-     "h": 855.46,
-     "l": 833.28,
-     "c": 843.6,
-     "v": 167524.177
-    },
     {
      "t": 1763942400,
      "o": 843.6,
@@ -9630,17 +9622,25 @@
     {
      "t": 1798329600,
      "o": 467.2,
-     "h": 471.2,
-     "l": 465.1,
-     "c": 469.8,
-     "v": 10197.276
+     "h": 473.0,
+     "l": 461.6,
+     "c": 464.3,
+     "v": 56946.826
+    },
+    {
+     "t": 1798416000,
+     "o": 464.3,
+     "h": 466.3,
+     "l": 456.5,
+     "c": 456.7,
+     "v": 18670.276
     }
    ],
-   "last": 469.7,
-   "change24h_pct": 1.272,
-   "high24h": 471.2,
-   "low24h": 462.0,
-   "quote_volume24h": 16756785.8376,
+   "last": 456.7,
+   "change24h_pct": -2.892,
+   "high24h": 473.0,
+   "low24h": 456.5,
+   "quote_volume24h": 30807227.3882,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -9650,14 +9650,6 @@
   },
   "SOLUSDT": {
    "bars": [
-    {
-     "t": 1763856000,
-     "o": 127.6,
-     "h": 133.54,
-     "l": 127.56,
-     "c": 130.58,
-     "v": 2818715.19
-    },
     {
      "t": 1763942400,
      "o": 130.58,
@@ -12845,17 +12837,25 @@
     {
      "t": 1798329600,
      "o": 59.97,
-     "h": 60.33,
-     "l": 59.41,
-     "c": 60.16,
-     "v": 368781.609
+     "h": 61.34,
+     "l": 59.22,
+     "c": 59.79,
+     "v": 1570096.237
+    },
+    {
+     "t": 1798416000,
+     "o": 59.79,
+     "h": 60.12,
+     "l": 58.73,
+     "c": 58.75,
+     "v": 587882.237
     }
    ],
-   "last": 60.16,
-   "change24h_pct": 0.568,
-   "high24h": 60.48,
-   "low24h": 59.41,
-   "quote_volume24h": 71402345.30547,
+   "last": 58.74,
+   "change24h_pct": -2.295,
+   "high24h": 61.34,
+   "low24h": 58.73,
+   "quote_volume24h": 108173745.32144,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -12865,14 +12865,6 @@
   },
   "XRPUSDT": {
    "bars": [
-    {
-     "t": 1763856000,
-     "o": 1.9508,
-     "h": 2.0846,
-     "l": 1.9497,
-     "c": 2.0491,
-     "v": 136024600.0
-    },
     {
      "t": 1763942400,
      "o": 2.0491,
@@ -16060,17 +16052,25 @@
     {
      "t": 1798329600,
      "o": 0.8047,
-     "h": 0.807,
-     "l": 0.7974,
-     "c": 0.8053,
-     "v": 10096764.7
+     "h": 0.8106,
+     "l": 0.7855,
+     "c": 0.7895,
+     "v": 51128340.3
+    },
+    {
+     "t": 1798416000,
+     "o": 0.7895,
+     "h": 0.7931,
+     "l": 0.7737,
+     "c": 0.774,
+     "v": 19574677.3
     }
    ],
-   "last": 0.8053,
-   "change24h_pct": 0.224,
-   "high24h": 0.8098,
-   "low24h": 0.7974,
-   "quote_volume24h": 31036644.39775,
+   "last": 0.774,
+   "change24h_pct": -3.839,
+   "high24h": 0.8106,
+   "low24h": 0.7737,
+   "quote_volume24h": 48468453.67119,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -16080,14 +16080,6 @@
   },
   "DOGEUSDT": {
    "bars": [
-    {
-     "t": 1763856000,
-     "o": 0.14027,
-     "h": 0.14775,
-     "l": 0.13966,
-     "c": 0.145,
-     "v": 846522905.0
-    },
     {
      "t": 1763942400,
      "o": 0.145,
@@ -19275,17 +19267,25 @@
     {
      "t": 1798329600,
      "o": 0.04892,
-     "h": 0.04893,
-     "l": 0.04823,
-     "c": 0.04875,
-     "v": 58658857.0
+     "h": 0.0493,
+     "l": 0.04767,
+     "c": 0.04804,
+     "v": 332583847.0
+    },
+    {
+     "t": 1798416000,
+     "o": 0.04804,
+     "h": 0.04844,
+     "l": 0.0473,
+     "c": 0.04741,
+     "v": 126346307.0
     }
    ],
-   "last": 0.04875,
-   "change24h_pct": -1.136,
-   "high24h": 0.04957,
-   "low24h": 0.04823,
-   "quote_volume24h": 10475513.37931,
+   "last": 0.04741,
+   "change24h_pct": -2.809,
+   "high24h": 0.0493,
+   "low24h": 0.0473,
+   "quote_volume24h": 19429454.62307,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -19295,14 +19295,6 @@
   },
   "LINKUSDT": {
    "bars": [
-    {
-     "t": 1763856000,
-     "o": 12.17,
-     "h": 12.75,
-     "l": 12.11,
-     "c": 12.53,
-     "v": 4334135.56
-    },
     {
      "t": 1763942400,
      "o": 12.52,
@@ -22490,17 +22482,25 @@
     {
      "t": 1798329600,
      "o": 7.822,
-     "h": 7.837,
-     "l": 7.756,
-     "c": 7.815,
-     "v": 136780.54
+     "h": 7.96,
+     "l": 7.631,
+     "c": 7.704,
+     "v": 870739.85
+    },
+    {
+     "t": 1798416000,
+     "o": 7.703,
+     "h": 7.731,
+     "l": 7.511,
+     "c": 7.519,
+     "v": 232501.25
     }
    ],
-   "last": 7.815,
-   "change24h_pct": -0.013,
-   "high24h": 7.873,
-   "low24h": 7.739,
-   "quote_volume24h": 4133760.79979,
+   "last": 7.519,
+   "change24h_pct": -3.775,
+   "high24h": 7.96,
+   "low24h": 7.511,
+   "quote_volume24h": 7578465.91881,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -22510,14 +22510,6 @@
   },
   "AVAXUSDT": {
    "bars": [
-    {
-     "t": 1763856000,
-     "o": 13.24,
-     "h": 13.47,
-     "l": 13.21,
-     "c": 13.27,
-     "v": 2262185.57
-    },
     {
      "t": 1763942400,
      "o": 13.28,
@@ -25705,17 +25697,25 @@
     {
      "t": 1798329600,
      "o": 5.759,
-     "h": 5.769,
-     "l": 5.7,
-     "c": 5.756,
-     "v": 103366.71
+     "h": 5.843,
+     "l": 5.661,
+     "c": 5.708,
+     "v": 575173.61
+    },
+    {
+     "t": 1798416000,
+     "o": 5.708,
+     "h": 5.728,
+     "l": 5.56,
+     "c": 5.562,
+     "v": 190424.17
     }
    ],
-   "last": 5.756,
-   "change24h_pct": -0.467,
-   "high24h": 5.786,
-   "low24h": 5.684,
-   "quote_volume24h": 3745678.61677,
+   "last": 5.562,
+   "change24h_pct": -3.404,
+   "high24h": 5.843,
+   "low24h": 5.56,
+   "quote_volume24h": 3813219.23281,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -25725,14 +25725,6 @@
   },
   "ADAUSDT": {
    "bars": [
-    {
-     "t": 1763856000,
-     "o": 0.4045,
-     "h": 0.4185,
-     "l": 0.4016,
-     "c": 0.4085,
-     "v": 112961442.4
-    },
     {
      "t": 1763942400,
      "o": 0.4085,
@@ -28920,17 +28912,25 @@
     {
      "t": 1798329600,
      "o": 0.1271,
-     "h": 0.1279,
-     "l": 0.1256,
-     "c": 0.1273,
-     "v": 10535669.2
+     "h": 0.1283,
+     "l": 0.1225,
+     "c": 0.1237,
+     "v": 77212703.0
+    },
+    {
+     "t": 1798416000,
+     "o": 0.1237,
+     "h": 0.1245,
+     "l": 0.1224,
+     "c": 0.1229,
+     "v": 25746143.8
     }
    ],
-   "last": 0.1273,
-   "change24h_pct": -0.391,
-   "high24h": 0.1282,
-   "low24h": 0.1256,
-   "quote_volume24h": 5914858.8612,
+   "last": 0.1229,
+   "change24h_pct": -3.683,
+   "high24h": 0.1283,
+   "low24h": 0.1224,
+   "quote_volume24h": 11615968.79539,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -30367,17 +30367,25 @@
     {
      "t": 1798329600,
      "o": 0.727,
-     "h": 0.727,
-     "l": 0.717,
-     "c": 0.724,
-     "v": 591654.2
+     "h": 0.736,
+     "l": 0.712,
+     "c": 0.716,
+     "v": 3089767.07
+    },
+    {
+     "t": 1798416000,
+     "o": 0.717,
+     "h": 0.72,
+     "l": 0.701,
+     "c": 0.708,
+     "v": 1396804.76
     }
    ],
-   "last": 0.724,
-   "change24h_pct": 0.138,
-   "high24h": 0.744,
-   "low24h": 0.716,
-   "quote_volume24h": 2323935.1931,
+   "last": 0.708,
+   "change24h_pct": -2.345,
+   "high24h": 0.736,
+   "low24h": 0.701,
+   "quote_volume24h": 2819398.90793,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -30387,14 +30395,6 @@
   },
   "LTCUSDT": {
    "bars": [
-    {
-     "t": 1763856000,
-     "o": 82.11,
-     "h": 84.45,
-     "l": 81.85,
-     "c": 83.09,
-     "v": 403125.549
-    },
     {
      "t": 1763942400,
      "o": 83.09,
@@ -33582,17 +33582,25 @@
     {
      "t": 1798329600,
      "o": 42.19,
-     "h": 42.26,
-     "l": 41.66,
-     "c": 41.97,
-     "v": 49669.752
+     "h": 42.98,
+     "l": 41.39,
+     "c": 41.85,
+     "v": 243826.831
+    },
+    {
+     "t": 1798416000,
+     "o": 41.85,
+     "h": 41.89,
+     "l": 40.66,
+     "c": 40.66,
+     "v": 62385.23
     }
    ],
-   "last": 41.97,
-   "change24h_pct": 0.599,
-   "high24h": 42.4,
-   "low24h": 41.55,
-   "quote_volume24h": 6863672.66098,
+   "last": 40.67,
+   "change24h_pct": -3.074,
+   "high24h": 42.98,
+   "low24h": 40.66,
+   "quote_volume24h": 10872272.14171,
    "source": "binance",
    "currency": "USD",
    "kind": "crypto",
@@ -36684,13 +36692,23 @@
      "v": 4583166.0,
      "settled": true,
      "src": "yahoo"
+    },
+    {
+     "t": 1798437600,
+     "o": 14.44,
+     "h": 14.56,
+     "l": 14.42,
+     "c": 14.52,
+     "v": 2486132.0,
+     "settled": false,
+     "src": "yahoo"
     }
    ],
-   "last": 14.46,
-   "change24h_pct": -0.8230452674897082,
-   "high24h": 14.6,
-   "low24h": 14.46,
-   "quote_volume24h": 4583166,
+   "last": 14.52,
+   "change24h_pct": 0.4149377593360981,
+   "high24h": 14.56,
+   "low24h": 14.42,
+   "quote_volume24h": 2486132,
    "currency": "AED",
    "yahoo_symbol": "EMAAR.AE",
    "exchange_name": "DFM",
@@ -36699,10 +36717,10 @@
    "name": "Emaar Properties",
    "market": "DFM",
    "ticker": "EMAAR",
-   "prev_session_close": 14.58,
-   "prev_session_date": "2026-12-24",
+   "prev_session_close": 14.46,
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "EMIRATESNBD": {
@@ -39789,13 +39807,23 @@
      "v": 112142.0,
      "settled": true,
      "src": "yahoo"
+    },
+    {
+     "t": 1798437600,
+     "o": 38.860001,
+     "h": 39.32,
+     "l": 38.720001,
+     "c": 39.0,
+     "v": 379461.0,
+     "settled": false,
+     "src": "yahoo"
     }
    ],
-   "last": 38.62,
-   "change24h_pct": -0.9743589743589798,
-   "high24h": 39.0,
-   "low24h": 38.22,
-   "quote_volume24h": 112142,
+   "last": 39.0,
+   "change24h_pct": 0.9839487567050442,
+   "high24h": 39.32,
+   "low24h": 38.72,
+   "quote_volume24h": 379461,
    "currency": "AED",
    "yahoo_symbol": "EMIRATESNBD.AE",
    "exchange_name": "DFM",
@@ -39804,10 +39832,10 @@
    "name": "Emirates NBD",
    "market": "DFM",
    "ticker": "EMIRATESNBD",
-   "prev_session_close": 39.0,
-   "prev_session_date": "2026-12-24",
+   "prev_session_close": 38.619999,
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "DIB": {
@@ -42894,13 +42922,23 @@
      "v": 4471532.0,
      "settled": true,
      "src": "yahoo"
+    },
+    {
+     "t": 1798437600,
+     "o": 10.42,
+     "h": 10.84,
+     "l": 10.4,
+     "c": 10.82,
+     "v": 6534123.0,
+     "settled": false,
+     "src": "yahoo"
     }
    ],
-   "last": 10.4,
-   "change24h_pct": 0.5802707930367523,
-   "high24h": 10.48,
-   "low24h": 10.26,
-   "quote_volume24h": 4471532,
+   "last": 10.82,
+   "change24h_pct": 4.038461538461546,
+   "high24h": 10.84,
+   "low24h": 10.4,
+   "quote_volume24h": 6534123,
    "currency": "AED",
    "yahoo_symbol": "DIB.AE",
    "exchange_name": "DFM",
@@ -42909,10 +42947,10 @@
    "name": "Dubai Islamic Bank",
    "market": "DFM",
    "ticker": "DIB",
-   "prev_session_close": 10.34,
-   "prev_session_date": "2026-12-24",
+   "prev_session_close": 10.4,
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "SALIK": {
@@ -45999,13 +46037,23 @@
      "v": 170897.0,
      "settled": true,
      "src": "yahoo"
+    },
+    {
+     "t": 1798437600,
+     "o": 6.04,
+     "h": 6.05,
+     "l": 6.01,
+     "c": 6.04,
+     "v": 125677.0,
+     "settled": false,
+     "src": "yahoo"
     }
    ],
    "last": 6.04,
    "change24h_pct": 0.0,
-   "high24h": 6.07,
+   "high24h": 6.05,
    "low24h": 6.01,
-   "quote_volume24h": 170897,
+   "quote_volume24h": 125677,
    "currency": "AED",
    "yahoo_symbol": "SALIK.AE",
    "exchange_name": "DFM",
@@ -46015,9 +46063,9 @@
    "market": "DFM",
    "ticker": "SALIK",
    "prev_session_close": 6.04,
-   "prev_session_date": "2026-12-24",
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "DEWA": {
@@ -49104,13 +49152,23 @@
      "v": 1060481.0,
      "settled": true,
      "src": "yahoo"
+    },
+    {
+     "t": 1798437600,
+     "o": 2.95,
+     "h": 2.97,
+     "l": 2.93,
+     "c": 2.96,
+     "v": 1111548.0,
+     "settled": false,
+     "src": "yahoo"
     }
    ],
-   "last": 2.95,
-   "change24h_pct": -0.33783783783782884,
-   "high24h": 2.96,
-   "low24h": 2.94,
-   "quote_volume24h": 1060481,
+   "last": 2.96,
+   "change24h_pct": 0.3389830508474523,
+   "high24h": 2.97,
+   "low24h": 2.93,
+   "quote_volume24h": 1111548,
    "currency": "AED",
    "yahoo_symbol": "DEWA.AE",
    "exchange_name": "DFM",
@@ -49119,10 +49177,10 @@
    "name": "Dubai Electricity & Water Authority",
    "market": "DFM",
    "ticker": "DEWA",
-   "prev_session_close": 2.96,
-   "prev_session_date": "2026-12-24",
+   "prev_session_close": 2.95,
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "TALABAT": {
@@ -52209,13 +52267,23 @@
      "v": 15206635.0,
      "settled": true,
      "src": "yahoo"
+    },
+    {
+     "t": 1798437600,
+     "o": 1.16,
+     "h": 1.18,
+     "l": 1.16,
+     "c": 1.17,
+     "v": 5649172.0,
+     "settled": false,
+     "src": "yahoo"
     }
    ],
-   "last": 1.16,
-   "change24h_pct": 0.8695652173912993,
-   "high24h": 1.16,
-   "low24h": 1.14,
-   "quote_volume24h": 15206635,
+   "last": 1.17,
+   "change24h_pct": 0.8620689655172376,
+   "high24h": 1.18,
+   "low24h": 1.16,
+   "quote_volume24h": 5649172,
    "currency": "AED",
    "yahoo_symbol": "TALABAT.AE",
    "exchange_name": "DFM",
@@ -52224,10 +52292,10 @@
    "name": "Talabat Holding",
    "market": "DFM",
    "ticker": "TALABAT",
-   "prev_session_close": 1.15,
-   "prev_session_date": "2026-12-24",
+   "prev_session_close": 1.16,
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "AIRARABIA": {
@@ -55314,13 +55382,23 @@
      "v": 275923.0,
      "settled": true,
      "src": "yahoo"
+    },
+    {
+     "t": 1798437600,
+     "o": 5.26,
+     "h": 5.26,
+     "l": 5.24,
+     "c": 5.25,
+     "v": 99432.0,
+     "settled": false,
+     "src": "yahoo"
     }
    ],
    "last": 5.25,
-   "change24h_pct": -0.7561436672967825,
-   "high24h": 5.29,
-   "low24h": 5.23,
-   "quote_volume24h": 275923,
+   "change24h_pct": 0.0,
+   "high24h": 5.26,
+   "low24h": 5.24,
+   "quote_volume24h": 99432,
    "currency": "AED",
    "yahoo_symbol": "AIRARABIA.AE",
    "exchange_name": "DFM",
@@ -55329,10 +55407,10 @@
    "name": "Air Arabia",
    "market": "DFM",
    "ticker": "AIRARABIA",
-   "prev_session_close": 5.29,
-   "prev_session_date": "2026-12-24",
+   "prev_session_close": 5.25,
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "EMAARDEV": {
@@ -58399,13 +58477,23 @@
      "v": 218850.0,
      "settled": true,
      "src": "yahoo"
+    },
+    {
+     "t": 1798437600,
+     "o": 14.68,
+     "h": 14.74,
+     "l": 14.68,
+     "c": 14.74,
+     "v": 458.0,
+     "settled": false,
+     "src": "yahoo"
     }
    ],
-   "last": 14.68,
-   "change24h_pct": -0.1360544217687054,
-   "high24h": 14.78,
+   "last": 14.74,
+   "change24h_pct": 0.4087193460490468,
+   "high24h": 14.74,
    "low24h": 14.68,
-   "quote_volume24h": 218850,
+   "quote_volume24h": 458,
    "currency": "AED",
    "yahoo_symbol": "EMAARDEV.AE",
    "exchange_name": "DFM",
@@ -58414,10 +58502,10 @@
    "name": "Emaar Development",
    "market": "DFM",
    "ticker": "EMAARDEV",
-   "prev_session_close": 14.7,
-   "prev_session_date": "2026-12-24",
+   "prev_session_close": 14.68,
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "DU": {
@@ -61484,13 +61572,23 @@
      "v": 627451.0,
      "settled": true,
      "src": "yahoo"
+    },
+    {
+     "t": 1798437600,
+     "o": 14.98,
+     "h": 15.0,
+     "l": 14.86,
+     "c": 14.96,
+     "v": 51726.0,
+     "settled": false,
+     "src": "yahoo"
     }
    ],
-   "last": 14.88,
-   "change24h_pct": -2.617801047120405,
-   "high24h": 15.26,
-   "low24h": 14.88,
-   "quote_volume24h": 627451,
+   "last": 14.96,
+   "change24h_pct": 0.5376344086021501,
+   "high24h": 15.0,
+   "low24h": 14.86,
+   "quote_volume24h": 51726,
    "currency": "AED",
    "yahoo_symbol": "DU.AE",
    "exchange_name": "DFM",
@@ -61499,10 +61597,10 @@
    "name": "Emirates Integrated Telecom (du)",
    "market": "DFM",
    "ticker": "DU",
-   "prev_session_close": 15.28,
-   "prev_session_date": "2026-12-24",
+   "prev_session_close": 14.88,
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "TECOM": {
@@ -64569,13 +64667,23 @@
      "v": 28392.0,
      "settled": true,
      "src": "yahoo"
+    },
+    {
+     "t": 1798437600,
+     "o": 3.44,
+     "h": 3.44,
+     "l": 3.41,
+     "c": 3.42,
+     "v": 95949.0,
+     "settled": false,
+     "src": "yahoo"
     }
    ],
-   "last": 3.44,
-   "change24h_pct": 1.17647058823529,
+   "last": 3.42,
+   "change24h_pct": -0.5813953488372103,
    "high24h": 3.44,
    "low24h": 3.41,
-   "quote_volume24h": 28392,
+   "quote_volume24h": 95949,
    "currency": "AED",
    "yahoo_symbol": "TECOM.AE",
    "exchange_name": "DFM",
@@ -64584,10 +64692,10 @@
    "name": "TECOM Group",
    "market": "DFM",
    "ticker": "TECOM",
-   "prev_session_close": 3.4,
-   "prev_session_date": "2026-12-24",
+   "prev_session_close": 3.44,
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "ALDAR": {
@@ -65614,38 +65722,48 @@
      "v": 786400.0,
      "settled": true,
      "src": "tradingview"
+    },
+    {
+     "t": 1798437600,
+     "o": 9.73,
+     "h": 9.74,
+     "l": 9.67,
+     "c": 9.68,
+     "v": 548922.0,
+     "settled": false,
+     "src": "tradingview"
     }
    ],
-   "last": 9.69,
-   "change24h_pct": -0.10309278350515427,
-   "high24h": 9.76,
-   "low24h": 9.69,
-   "quote_volume24h": 786400.0,
+   "last": 9.68,
+   "change24h_pct": -0.10319917440659854,
+   "high24h": 9.74,
+   "low24h": 9.67,
+   "quote_volume24h": 548922.0,
    "currency": "AED",
    "precomputed": {
-    "rsi": 58.84466655437661,
-    "sma20": 9.648,
-    "sma50": 8.777000000000001,
-    "macd": 0.28392352414398303,
-    "macd_signal": 0.35102554192753227,
-    "atr": 0.22164567587370312,
-    "bb_upper": 10.319612983793558,
-    "bb_lower": 8.976387016206441,
+    "rsi": 58.454333580304855,
+    "sma20": 9.690999999999999,
+    "sma50": 8.81,
+    "macd": 0.258896106845949,
+    "macd_signal": 0.3325996549112156,
+    "atr": 0.21081384188272434,
+    "bb_upper": 10.244855576842973,
+    "bb_lower": 9.137144423157025,
     "hi52": 11.8,
     "lo52": 7.03,
     "hi20": 10.46,
-    "lo20": 8.76,
-    "tv_recommend": 0.28787878787878785
+    "lo20": 8.94,
+    "tv_recommend": 0.15454545454545454
    },
    "kind": "stock",
    "name": "Aldar Properties",
    "market": "ADX",
    "ticker": "ALDAR",
    "source": "tradingview:ADX:ALDAR",
-   "prev_session_close": 9.7,
-   "prev_session_date": "2026-12-24",
+   "prev_session_close": 9.69,
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "FAB": {
@@ -66672,38 +66790,48 @@
      "v": 314749.0,
      "settled": true,
      "src": "tradingview"
+    },
+    {
+     "t": 1798437600,
+     "o": 21.86,
+     "h": 21.94,
+     "l": 21.82,
+     "c": 21.88,
+     "v": 861872.0,
+     "settled": false,
+     "src": "tradingview"
     }
    ],
-   "last": 21.84,
-   "change24h_pct": 0.09165902841430373,
-   "high24h": 21.86,
-   "low24h": 21.52,
-   "quote_volume24h": 314749.0,
+   "last": 21.88,
+   "change24h_pct": 0.1831501831501825,
+   "high24h": 21.94,
+   "low24h": 21.82,
+   "quote_volume24h": 861872.0,
    "currency": "AED",
    "precomputed": {
-    "rsi": 49.194088475541555,
-    "sma20": 22.43,
-    "sma50": 20.895599999999998,
-    "macd": 0.22515511285191891,
-    "macd_signal": 0.4408344386414986,
-    "atr": 0.4729782105982391,
-    "bb_upper": 23.444021696020403,
-    "bb_lower": 21.415978303979596,
+    "rsi": 49.74172269399883,
+    "sma20": 22.436,
+    "sma50": 20.9452,
+    "macd": 0.18678106963850993,
+    "macd_signal": 0.3900237648409009,
+    "atr": 0.4477654812697935,
+    "bb_upper": 23.435407824664203,
+    "bb_lower": 21.436592175335797,
     "hi52": 23.52,
     "lo52": 15.96,
     "hi20": 23.52,
     "lo20": 21.52,
-    "tv_recommend": 0.1575757575757576
+    "tv_recommend": 0.06666666666666667
    },
    "kind": "stock",
    "name": "First Abu Dhabi Bank",
    "market": "ADX",
    "ticker": "FAB",
    "source": "tradingview:ADX:FAB",
-   "prev_session_close": 21.82,
-   "prev_session_date": "2026-12-24",
+   "prev_session_close": 21.84,
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "ADCB": {
@@ -69680,38 +69808,48 @@
      "v": 469123.0,
      "settled": true,
      "src": "tradingview"
+    },
+    {
+     "t": 1798437600,
+     "o": 19.1,
+     "h": 19.32,
+     "l": 19.1,
+     "c": 19.28,
+     "v": 193321.0,
+     "settled": false,
+     "src": "tradingview"
     }
    ],
-   "last": 19.1,
-   "change24h_pct": -0.5208333333333259,
-   "high24h": 19.22,
-   "low24h": 19.04,
-   "quote_volume24h": 469123.0,
+   "last": 19.28,
+   "change24h_pct": 0.9424083769633551,
+   "high24h": 19.32,
+   "low24h": 19.1,
+   "quote_volume24h": 193321.0,
    "currency": "AED",
    "precomputed": {
-    "rsi": 57.41372084995041,
-    "sma20": 19.261000000000003,
-    "sma50": 17.8444,
-    "macd": 0.3760009680934715,
-    "macd_signal": 0.49829910280916845,
-    "atr": 0.3702515232475187,
-    "bb_upper": 19.86518209175686,
-    "bb_lower": 18.656817908243145,
+    "rsi": 60.9663097976922,
+    "sma20": 19.31,
+    "sma50": 17.909200000000002,
+    "macd": 0.3533548704038587,
+    "macd_signal": 0.4693102563281065,
+    "atr": 0.35951927158698155,
+    "bb_upper": 19.72327956639583,
+    "bb_lower": 18.896720433604166,
     "hi52": 19.88,
     "lo52": 11.58,
     "hi20": 19.88,
-    "lo20": 18.3,
-    "tv_recommend": 0.04242424242424242
+    "lo20": 18.7,
+    "tv_recommend": 0.28787878787878785
    },
    "kind": "stock",
    "name": "Abu Dhabi Commercial Bank",
    "market": "ADX",
    "ticker": "ADCB",
    "source": "tradingview:ADX:ADCB",
-   "prev_session_close": 19.2,
-   "prev_session_date": "2026-12-24",
+   "prev_session_close": 19.1,
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "IHC": {
@@ -70738,38 +70876,48 @@
      "v": 3564.0,
      "settled": true,
      "src": "tradingview"
+    },
+    {
+     "t": 1798437600,
+     "o": 309.0,
+     "h": 309.0,
+     "l": 307.1,
+     "c": 307.1,
+     "v": 197108.0,
+     "settled": false,
+     "src": "tradingview"
     }
    ],
-   "last": 309.9,
-   "change24h_pct": 0.2912621359223211,
-   "high24h": 310.0,
-   "low24h": 309.0,
-   "quote_volume24h": 3564.0,
+   "last": 307.1,
+   "change24h_pct": -0.9035172636334132,
+   "high24h": 309.0,
+   "low24h": 307.1,
+   "quote_volume24h": 197108.0,
    "currency": "AED",
    "precomputed": {
-    "rsi": 37.41885608585943,
-    "sma20": 311.495,
-    "sma50": 323.188,
-    "macd": -3.6141347203436,
-    "macd_signal": -4.3901215968561065,
-    "atr": 3.677694804652611,
-    "bb_upper": 316.0184831711851,
-    "bb_lower": 306.9715168288149,
+    "rsi": 32.350861122223876,
+    "sma20": 311.25,
+    "sma50": 322.27,
+    "macd": -3.6121945403979225,
+    "macd_signal": -4.23453618556447,
+    "atr": 3.6150023186059927,
+    "bb_upper": 316.1524483679061,
+    "bb_lower": 306.3475516320939,
     "hi52": 404.0,
-    "lo52": 308.0,
+    "lo52": 307.1,
     "hi20": 332.0,
-    "lo20": 308.0,
-    "tv_recommend": -0.17272727272727276
+    "lo20": 307.1,
+    "tv_recommend": -0.4666666666666667
    },
    "kind": "stock",
    "name": "International Holding Company",
    "market": "ADX",
    "ticker": "IHC",
    "source": "tradingview:ADX:IHC",
-   "prev_session_close": 309.0,
-   "prev_session_date": "2026-12-24",
+   "prev_session_close": 309.9,
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "EAND": {
@@ -73407,27 +73555,37 @@
      "v": 117141.0,
      "settled": true,
      "src": "tradingview"
+    },
+    {
+     "t": 1798437600,
+     "o": 25.76,
+     "h": 25.86,
+     "l": 25.72,
+     "c": 25.86,
+     "v": 248135.0,
+     "settled": false,
+     "src": "tradingview"
     }
    ],
-   "last": 25.84,
-   "change24h_pct": -0.6153846153846176,
-   "high24h": 26.0,
-   "low24h": 25.66,
-   "quote_volume24h": 117141.0,
+   "last": 25.86,
+   "change24h_pct": 0.07739938080495445,
+   "high24h": 25.86,
+   "low24h": 25.72,
+   "quote_volume24h": 248135.0,
    "currency": "AED",
    "precomputed": {
-    "rsi": 66.22885335223,
-    "sma20": 25.317,
-    "sma50": 23.1732,
-    "macd": 0.8261863489389611,
-    "macd_signal": 0.9096007387996106,
-    "atr": 0.5279588992649561,
-    "bb_upper": 27.003381925899316,
-    "bb_lower": 23.630618074100685,
+    "rsi": 66.44272397164904,
+    "sma20": 25.429,
+    "sma50": 23.275199999999998,
+    "macd": 0.7775129960424749,
+    "macd_signal": 0.8831831902481835,
+    "atr": 0.5002475493174593,
+    "bb_upper": 26.93787905413267,
+    "bb_lower": 23.92012094586733,
     "hi52": 26.6,
     "lo52": 17.6,
     "hi20": 26.6,
-    "lo20": 23.5,
+    "lo20": 23.66,
     "tv_recommend": 0.2424242424242424
    },
    "kind": "stock",
@@ -73436,10 +73594,10 @@
    "ticker": "EAND",
    "source": "tradingview:ADX:ETISALAT",
    "tv_symbol_resolved": "ADX:ETISALAT",
-   "prev_session_close": 26.0,
-   "prev_session_date": "2026-12-24",
+   "prev_session_close": 25.84,
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "ADNOCGAS": {
@@ -74466,28 +74624,38 @@
      "v": 11654292.0,
      "settled": true,
      "src": "tradingview"
+    },
+    {
+     "t": 1798437600,
+     "o": 3.71,
+     "h": 3.75,
+     "l": 3.71,
+     "c": 3.75,
+     "v": 25713400.0,
+     "settled": false,
+     "src": "tradingview"
     }
    ],
-   "last": 3.71,
-   "change24h_pct": 0.0,
-   "high24h": 3.73,
-   "low24h": 3.7,
-   "quote_volume24h": 11654292.0,
+   "last": 3.75,
+   "change24h_pct": 1.0781671159029615,
+   "high24h": 3.75,
+   "low24h": 3.71,
+   "quote_volume24h": 25713400.0,
    "currency": "AED",
    "precomputed": {
-    "rsi": 71.38737911404387,
-    "sma20": 3.6335,
-    "sma50": 3.4263999999999997,
-    "macd": 0.07219553470508,
-    "macd_signal": 0.07714584954547361,
-    "atr": 0.0489439260193077,
-    "bb_upper": 3.7612928010491746,
-    "bb_lower": 3.5057071989508257,
+    "rsi": 74.76208080957319,
+    "sma20": 3.646,
+    "sma50": 3.4362,
+    "macd": 0.07409510085814963,
+    "macd_signal": 0.07653569980800881,
+    "atr": 0.04830507416078572,
+    "bb_upper": 3.767885191881577,
+    "bb_lower": 3.524114808118423,
     "hi52": 3.76,
     "lo52": 3.11,
-    "hi20": 3.73,
-    "lo20": 3.46,
-    "tv_recommend": 0.5121212121212121
+    "hi20": 3.75,
+    "lo20": 3.47,
+    "tv_recommend": 0.4666666666666667
    },
    "kind": "stock",
    "name": "ADNOC Gas",
@@ -74495,9 +74663,9 @@
    "ticker": "ADNOCGAS",
    "source": "tradingview:ADX:ADNOCGAS",
    "prev_session_close": 3.71,
-   "prev_session_date": "2026-12-24",
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "ADIB": {
@@ -75524,38 +75692,48 @@
      "v": 227248.0,
      "settled": true,
      "src": "tradingview"
+    },
+    {
+     "t": 1798437600,
+     "o": 23.18,
+     "h": 23.3,
+     "l": 23.12,
+     "c": 23.2,
+     "v": 101835.0,
+     "settled": false,
+     "src": "tradingview"
     }
    ],
-   "last": 23.14,
-   "change24h_pct": -0.08635578583764403,
+   "last": 23.2,
+   "change24h_pct": 0.2592912705272177,
    "high24h": 23.3,
-   "low24h": 23.1,
-   "quote_volume24h": 227248.0,
+   "low24h": 23.12,
+   "quote_volume24h": 101835.0,
    "currency": "AED",
    "precomputed": {
-    "rsi": 44.15170966309271,
-    "sma20": 23.957,
-    "sma50": 23.085163688399998,
-    "macd": -0.07011969098761739,
-    "macd_signal": 0.10074050080824226,
-    "atr": 0.5121603181778476,
-    "bb_upper": 25.17816501751394,
-    "bb_lower": 22.73583498248606,
+    "rsi": 45.056478801715116,
+    "sma20": 23.867,
+    "sma50": 23.094684951999998,
+    "macd": -0.08909327677789847,
+    "macd_signal": 0.06277374529101412,
+    "atr": 0.48843458116514415,
+    "bb_upper": 25.031424321285012,
+    "bb_lower": 22.70257567871499,
     "hi52": 27.79358152,
     "lo52": 18.17119707,
-    "hi20": 25.16,
+    "hi20": 25.14,
     "lo20": 22.7,
-    "tv_recommend": -0.17878787878787877
+    "tv_recommend": -0.1575757575757576
    },
    "kind": "stock",
    "name": "Abu Dhabi Islamic Bank",
    "market": "ADX",
    "ticker": "ADIB",
    "source": "tradingview:ADX:ADIB",
-   "prev_session_close": 23.16,
-   "prev_session_date": "2026-12-24",
+   "prev_session_close": 23.14,
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   },
   "ADNOCDRILL": {
@@ -76572,75 +76750,85 @@
      "v": 3141327.0,
      "settled": true,
      "src": "tradingview"
+    },
+    {
+     "t": 1798437600,
+     "o": 5.98,
+     "h": 6.02,
+     "l": 5.97,
+     "c": 6.02,
+     "v": 1064357.0,
+     "settled": false,
+     "src": "tradingview"
     }
    ],
-   "last": 5.97,
-   "change24h_pct": 1.0152284263959421,
-   "high24h": 6.0,
-   "low24h": 5.9,
-   "quote_volume24h": 3141327.0,
+   "last": 6.02,
+   "change24h_pct": 0.8375209380234505,
+   "high24h": 6.02,
+   "low24h": 5.97,
+   "quote_volume24h": 1064357.0,
    "currency": "AED",
    "precomputed": {
-    "rsi": 52.501084012389924,
-    "sma20": 5.965,
-    "sma50": 5.8382000000000005,
-    "macd": 0.03595438238826976,
-    "macd_signal": 0.056683427408610355,
-    "atr": 0.09610655818421561,
-    "bb_upper": 6.219990195890023,
-    "bb_lower": 5.710009804109976,
+    "rsi": 55.52816828237125,
+    "sma20": 5.975,
+    "sma50": 5.849,
+    "macd": 0.037104739661852015,
+    "macd_signal": 0.052767689859258685,
+    "atr": 0.09281323259962877,
+    "bb_upper": 6.2220222662028934,
+    "bb_lower": 5.727977733797106,
     "hi52": 6.67,
     "lo52": 4.51,
     "hi20": 6.23,
     "lo20": 5.75,
-    "tv_recommend": 0.3787878787878788
+    "tv_recommend": 0.5121212121212121
    },
    "kind": "stock",
    "name": "ADNOC Drilling",
    "market": "ADX",
    "ticker": "ADNOCDRILL",
    "source": "tradingview:ADX:ADNOCDRILL",
-   "prev_session_close": 5.91,
-   "prev_session_date": "2026-12-24",
+   "prev_session_close": 5.97,
+   "prev_session_date": "2026-12-25",
    "sessions_spanned": 1,
-   "session_date": "2026-12-25",
+   "session_date": "2026-12-28",
    "prev_session_basis": "store"
   }
  },
  "pegs": {
-  "USDCUSDT": 1.00068,
-  "FDUSDUSDT": 0.998
+  "USDCUSDT": 1.0007,
+  "FDUSDUSDT": 0.9963
  },
  "pegs_range": {
   "USDCUSDT": {
-   "last": 1.00068,
+   "last": 1.0007,
    "high": 1.00088,
-   "low": 1.00065
+   "low": 1.00034
   },
   "FDUSDUSDT": {
-   "last": 0.998,
-   "high": 0.9987,
-   "low": 0.9978
+   "last": 0.9963,
+   "high": 0.9981,
+   "low": 0.9961
   }
  },
  "indices": {
   "DFMGI": {
-   "close": 6841.36,
-   "change": -0.3153140026227645,
-   "open": 6863.0,
-   "high": 6867.03,
-   "low": 6833.2,
-   "session_date": "2026-12-25",
+   "close": 6894.35,
+   "change": 0.7745535975303258,
+   "open": 6842.1,
+   "high": 6894.35,
+   "low": 6836.07,
+   "session_date": "2026-12-28",
    "ok": true,
    "src": "tradingview:DFM:DFMGI"
   },
   "FADGI": {
-   "close": 10116.2,
-   "change": 0.04855958042939975,
-   "open": 10111.29,
-   "high": 10136.42,
-   "low": 10088.13,
-   "session_date": "2026-12-25",
+   "close": 10105.86,
+   "change": -0.10221229315355712,
+   "open": 10116.2,
+   "high": 10123.7,
+   "low": 10090.61,
+   "session_date": "2026-12-28",
    "ok": true,
    "src": "tradingview:ADX:FADGI"
   }
@@ -76648,175 +76836,175 @@
  "data_health": {
   "BTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ETHUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "binance"
   },
   "BNBUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "binance"
   },
   "SOLUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "binance"
   },
   "XRPUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "binance"
   },
   "DOGEUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LINKUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "binance"
   },
   "AVAXUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ADAUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "binance"
   },
   "GRAMUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "binance"
   },
   "EMAAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "yahoo:EMAAR.AE"
   },
   "EMIRATESNBD": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "yahoo:EMIRATESNBD.AE"
   },
   "DIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "yahoo:DIB.AE"
   },
   "SALIK": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "yahoo:SALIK.AE"
   },
   "DEWA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "yahoo:DEWA.AE"
   },
   "TALABAT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "yahoo:TALABAT.AE"
   },
   "AIRARABIA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "yahoo:AIRARABIA.AE"
   },
   "ALDAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ALDAR"
   },
   "FAB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "tradingview:ADX:FAB"
   },
   "ADCB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADCB"
   },
   "IHC": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "tradingview:ADX:IHC"
   },
   "EAND": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ETISALAT"
   },
   "ADNOCGAS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCGAS"
   },
   "ADIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADIB"
   },
   "EMAARDEV": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "yahoo:EMAARDEV.AE"
   },
   "DU": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "yahoo:DU.AE"
   },
   "TECOM": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "yahoo:TECOM.AE"
   },
   "ADNOCDRILL": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-27T07:20:09+00:00",
+   "last_ok_utc": "2026-12-28T07:10:10+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCDRILL"
   }
