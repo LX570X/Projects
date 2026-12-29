@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_utc": "2026-12-28T07:18:26+00:00",
+  "updated_utc": "2026-12-29T07:18:42+00:00",
   "events": [
     {
       "id": "emaardev-offer",
@@ -20,7 +20,7 @@
     {
       "id": "uae-waters-tanker-strikes",
       "type": "geopolitical",
-      "title": "Gulf spillover: a tug hit near Shinas, Oman and a tanker attacked NE of Khasab (UKMTO 268-26, Dec 24); Kuwait drone attacks Dec 24-25; tankers hit off Saudi Arabia and Basra, a Qatari LNG tanker attacked (Dec 26). Last UAE-coast hit Dec 22 (Khor Fakkan). No strike on UAE land; Araghchi (Dec 26): no serious talks - context only (a land strike would pause all UAE buys)",
+      "title": "Gulf: last UAE-coast hit Dec 22 (Khor Fakkan); incidents off Oman, Kuwait, Saudi Arabia and Qatar Dec 24-26. Iran confirmed receiving a US letter (Vance/Bessent, dated Dec 5, delivered via an Emirati envoy) seeking direct talks but refuses talks until sanctions and the naval blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)",
       "targets": [
         "uae"
       ],
@@ -80,7 +80,7 @@
     {
       "id": "enbd-icd-dib-swap",
       "type": "corporate_action",
-      "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps 2,024,955,636 DIB shares for 469,035,597 new ENBD shares (~$4.8bn) on top of the 32.5% from the Emirates Islamic deal (SPA Dec 23). ENBD shareholder vote Thu Jan 14, 2027 (needs 75% of shares represented; per Enterprise, Dec 25); CBUAE/CMA pending; completion ~Mar 12. DIB minority-offer question unanswered. New ENBD/DIB buys paused through the vote",
+      "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps 2,024,955,636 DIB shares for 469,035,597 new ENBD shares (~0.23 ENBD per DIB) on top of the 32.5% from the Emirates Islamic deal (SPA Dec 23). The CMA exempted ENBD from the mandatory-offer rules - no tender to DIB minorities. ENBD shareholder vote Thu Jan 14 (75% needed); CBUAE/CMA pending; completion ~Mar 12. New ENBD/DIB buys paused through the vote",
       "targets": [
         "EMIRATESNBD",
         "DIB"
@@ -96,7 +96,7 @@
     {
       "id": "fomc-minutes-2026-12-30",
       "type": "macro",
-      "title": "Fed minutes of the Dec 8-9 meeting, Wed Dec 30 2:00 pm ET (Fed calendar) - read for January-hike signals (~85% priced)",
+      "title": "Fed minutes of the Dec 8-9 meeting (hike to 4.00-4.25%), Wed Dec 30 2:00 pm ET - watch how many officials want more hikes; January hike ~82-86% priced, March ~61%",
       "targets": [
         "crypto"
       ],
@@ -259,5 +259,5 @@
       "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
     }
   ],
-  "generated_at_utc": "2026-12-28T07:18:26+00:00"
+  "generated_at_utc": "2026-12-29T07:18:42+00:00"
 }
