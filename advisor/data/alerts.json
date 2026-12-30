@@ -1,35 +1,4 @@
 {
- "generated_at_utc": "2026-12-30T07:11:01+00:00",
- "alerts": [
-  {
-   "ticker": "EMIRATESNBD",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "EMIRATESNBD: BUY -> STRONG BUY (score 50 -> 60)"
-  },
-  {
-   "ticker": "EMIRATESNBD",
-   "severity": "info",
-   "type": "macd",
-   "msg": "EMIRATESNBD: MACD bullish cross"
-  },
-  {
-   "ticker": "DIB",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "DIB: BUY -> STRONG BUY (score 35 -> 60)"
-  },
-  {
-   "ticker": "DIB",
-   "severity": "info",
-   "type": "macd",
-   "msg": "DIB: MACD bullish cross"
-  },
-  {
-   "ticker": "TECOM",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "TECOM moved +3.3% in the last day (now 3.49 AED)"
-  }
- ]
+ "generated_at_utc": "2026-12-30T07:22:23+00:00",
+ "alerts": []
 }
