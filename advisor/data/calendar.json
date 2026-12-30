@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_utc": "2026-12-29T07:18:42+00:00",
+  "updated_utc": "2026-12-30T07:19:18+00:00",
   "events": [
     {
       "id": "emaardev-offer",
@@ -80,7 +80,7 @@
     {
       "id": "enbd-icd-dib-swap",
       "type": "corporate_action",
-      "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps 2,024,955,636 DIB shares for 469,035,597 new ENBD shares (~0.23 ENBD per DIB) on top of the 32.5% from the Emirates Islamic deal (SPA Dec 23). The CMA exempted ENBD from the mandatory-offer rules - no tender to DIB minorities. ENBD shareholder vote Thu Jan 14 (75% needed); CBUAE/CMA pending; completion ~Mar 12. New ENBD/DIB buys paused through the vote",
+      "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps ~2.02bn DIB shares for 469.0M new ENBD shares (a related-party ratio, ~0.23 ENBD per DIB - not offered to minorities) on top of the 32.5% from the Emirates Islamic deal. CMA exempted ENBD from a mandatory offer. ENBD EGM Thu Jan 14 (75% of represented shares; adjourned if under 50% attend); EI completion ~Feb 19, swap ~Mar 12. New ENBD/DIB buys paused through the vote",
       "targets": [
         "EMIRATESNBD",
         "DIB"
@@ -96,7 +96,7 @@
     {
       "id": "fomc-minutes-2026-12-30",
       "type": "macro",
-      "title": "Fed minutes of the Dec 8-9 meeting (hike to 4.00-4.25%), Wed Dec 30 2:00 pm ET - watch how many officials want more hikes; January hike ~82-86% priced, March ~61%",
+      "title": "TODAY 19:00 UTC: Fed minutes of the Dec 8-9 meeting (12-0 hike to 4.00-4.25%; dots signal 2+ hikes in 2027) - January hike ~83-85% priced, a second hike by March ~62%",
       "targets": [
         "crypto"
       ],
@@ -259,5 +259,5 @@
       "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
     }
   ],
-  "generated_at_utc": "2026-12-29T07:18:42+00:00"
+  "generated_at_utc": "2026-12-30T07:19:18+00:00"
 }
