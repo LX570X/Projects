@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_utc": "2026-12-30T07:19:18+00:00",
+  "updated_utc": "2026-12-31T07:18:41+00:00",
   "events": [
     {
       "id": "emaardev-offer",
@@ -20,32 +20,32 @@
     {
       "id": "uae-waters-tanker-strikes",
       "type": "geopolitical",
-      "title": "Gulf: last UAE-coast hit Dec 22 (Khor Fakkan); two tankers hit off Oman Dec 28 and other incidents off Kuwait, Saudi Arabia and Qatar Dec 24-26. Iran rejected the US offer of direct talks (Dec 28) until sanctions and the naval blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)",
+      "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)",
       "targets": [
         "uae"
       ],
       "start_utc": "2026-12-04T00:00:00Z",
-      "end_utc": "2026-12-31T00:00:00Z",
+      "end_utc": "2027-01-15T00:00:00Z",
       "window_before_h": 0,
       "window_after_h": 0,
       "gate": "info",
       "pinned_price": null,
-      "source": "https://www.brecorder.com/news/40454060/drones-attack-three-tankers-near-uaes-fujairah-port; https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"
+      "source": "https://political.org/2026/12/30/projectile-strikes-vehicle-carrier-off-fujairah-causing-fire-ukmto-says/; https://www.thenationalnews.com/news/mena/2026/12/30/tanker-at-aramco-refinery-struck-by-projectile-ukmto-says/"
     },
     {
       "id": "binance-pq-wallet-migration",
       "type": "venue",
-      "title": "Binance wallet moves: post-quantum cold-wallet migration (since Dec 5) and, from Dec 10, transfers out of the hot wallet breached on Oct 29 (LUNC first); hot-wallet service restored with security upgrades; proof of reserves to follow. Reserve trackers may show drops that are not customer outflows; ignore any 'migrate your funds' message",
+      "title": "Binance wallet moves: on Dec 30 Binance began moving funds out of nine hot wallets on six networks (incl. Ethereum, Base, Arbitrum, Optimism) to new addresses - post-hack security work, 'funds secure, no user action needed'; post-quantum system upgrades targeted by Jan 31, cold wallets by end of March. Deposits/withdrawals on those networks may be briefly delayed; spot trading unaffected. Use only the deposit address Binance shows now; ignore any 'migrate your funds' message",
       "targets": [
         "crypto"
       ],
       "start_utc": "2026-12-05T00:00:00Z",
-      "end_utc": "2026-12-31T00:00:00Z",
+      "end_utc": "2027-01-31T00:00:00Z",
       "window_before_h": 0,
       "window_after_h": 0,
       "gate": "info",
       "pinned_price": null,
-      "source": "https://x.com/binance/status/2130991668203598177; https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security"
+      "source": "https://en.cryptonomist.ch/2026/12/30/binance-wallet-transfers/; https://theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008"
     },
     {
       "id": "fab-rights-2026",
@@ -80,7 +80,7 @@
     {
       "id": "enbd-icd-dib-swap",
       "type": "corporate_action",
-      "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps ~2.02bn DIB shares for 469.0M new ENBD shares (a related-party ratio, ~0.23 ENBD per DIB - not offered to minorities) on top of the 32.5% from the Emirates Islamic deal. CMA exempted ENBD from a mandatory offer. ENBD EGM Thu Jan 14 (75% of represented shares; adjourned if under 50% attend); EI completion ~Feb 19, swap ~Mar 12. New ENBD/DIB buys paused through the vote",
+      "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps ~2.02bn DIB shares for 469.0M new ENBD shares (a related-party ratio, ~0.23 ENBD per DIB - not offered to minorities) on top of the 32.5% from the Emirates Islamic deal. CMA exempted ENBD from a mandatory offer. ENBD EGM Thu Jan 14 15:00 Dubai (75% of represented shares; adjourned if under 50% attend); EI completion ~Feb 19, swap ~Mar 12. New ENBD/DIB buys paused through the vote; re-check then whether to keep the pause to completion (new ENBD shares listed by ~Mar 22)",
       "targets": [
         "EMIRATESNBD",
         "DIB"
@@ -92,21 +92,6 @@
       "gate": "block_new_buys",
       "pinned_price": null,
       "source": "https://www.wam.ae/en (\"Emirates NBD signs purchase agreement to acquire ICD's entire Dubai Islamic Bank stake in share swap\", Dec 23 2026); https://www.thenationalnews.com/business/banking/2026/12/23/dubai-consolidates-banks-as-emirates-nbd-moves-to-take-majority-stake-in-dib/; https://enterpriseam.com (Dec 25, 2026: ENBD EGM Jan 14)"
-    },
-    {
-      "id": "fomc-minutes-2026-12-30",
-      "type": "macro",
-      "title": "TODAY 19:00 UTC: Fed minutes of the Dec 8-9 meeting (12-0 hike to 4.00-4.25%; dots signal 2+ hikes in 2027) - January hike ~83-85% priced, a second hike by March ~62%",
-      "targets": [
-        "crypto"
-      ],
-      "start_utc": "2026-12-30T19:00:00Z",
-      "end_utc": null,
-      "window_before_h": 0,
-      "window_after_h": 12,
-      "gate": "info",
-      "pinned_price": null,
-      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
     {
       "id": "us-new-year-2027-01-01",
@@ -259,5 +244,5 @@
       "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
     }
   ],
-  "generated_at_utc": "2026-12-30T07:19:18+00:00"
+  "generated_at_utc": "2026-12-31T07:18:41+00:00"
 }

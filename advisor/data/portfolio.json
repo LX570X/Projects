@@ -590,11 +590,11 @@
     "why_it_matters": "On a day when every asset on the crypto board fell and four names confirmed trend breaks, the system produced no trade. That is the design: the BTC stop is a single daily close below a fixed level and that level was not touched, and the satellite trigger needed a qualifying name and there was none. Both outcomes were computed, not decided."
   },
   "book_signal_state": {
-    "as_of": "2026-12-30",
-    "for_the_user": "December list stands. Still waiting for 'done' and for an answer on the optional USDC split. No notification. Jan 1 instruction comes from the monthly routine.",
-    "crypto": "BTC ~48.6k, ETH ~1,568 (~3% under its 50-day). All coins SELL, below falling 50-day averages. No opportunity/satellite buys. Core Jan 1 BTC/ETH buy is signal-agnostic - Dec 31 check is about venue/USDT safety.",
-    "uae": "DFM +0.3%, ADX +0.2%. No broker, so no action. SALIK, AIRARABIA, TECOM, ALDAR pass the entry rules (TALABAT out intraday, reward/risk 1.32); ENBD/DIB STRONG BUY but paused (vote Jan 14); FAB paused (rights); EMAARDEV settling. No strike on UAE land. UAE closed Jan 1.",
-    "macro": "S&P -0.35% to 7,393, VIX 15.6; US 10y 5.06%; DXY ~106.8 (22-month high); Brent $89.37 (Dec 29 settle). January hike ~83-85% priced. Fed minutes tonight."
+    "as_of": "2026-12-31",
+    "for_the_user": "December list never confirmed. Jan 1 instruction comes from the monthly routine; the venue check is GO. Still waiting for 'done' and for an answer on the optional USDC split. No notification today.",
+    "crypto": "BTC ~50.9k (+4.7%, short squeeze), ~6% under its falling 50-day; ETH ~1,640, just above its 50-day (~1,606) intraday, completed bar below. All coins rated SELL; no opportunity/satellite buys. Core Jan 1 BTC/ETH buy is signal-agnostic.",
+    "uae": "DFM -0.25%, ADX -0.05% (last session of 2026). No broker. DEWA, TALABAT, AIRARABIA, TECOM, ALDAR pass the entry rules; SALIK hit its target; ENBD/DIB STRONG BUY but paused (vote Jan 14); FAB paused (rights); EMAARDEV pinned. Fujairah ship hit Dec 30, no land strike. Closed Jan 1, reopen Jan 4.",
+    "macro": "Fed minutes hawkish (almost all see more hikes; 50 bp floated). S&P -0.84% to 7,331, VIX 16.8; US 10y 5.06%; DXY ~107.05; Brent $87.03 (Dec 30 settle, -2.6% on a US crude build)."
   },
   "bookkeeping_correction": {
     "found": "2026-09-29",
@@ -1146,6 +1146,10 @@
     "status_2026_12_30": {
       "venue_check": "venue_health ok (USDT/USD Kraken 0.99896; USDC/USDT 1.00086; BTC gap +0.002%; reserves -0.03% 1d). No halt/hack/order; Scroll support ended Dec 30, EU closures Dec 31 (not UAE); no new Tether statement.",
       "decision": "No venue event - no push. USDC split still a proposal awaiting the user. Dec 31 venue re-check before the Jan 1 instruction."
+    },
+    "status_2026_12_31": {
+      "venue_check": "venue_health ok (USDT/USD Kraken 0.99878; USDC/USDT 1.0010; BTC gap -0.003%; reserves +3.4% 1d on price). No halt/hack/order. Dec 30 hot-wallet migration (9 wallets, 6 networks) - routine, no user action. EU closures today (not UAE). No Jan 1 maintenance notice found.",
+      "decision": "Pre-Jan 1 check: GO for the core BTC/ETH DCA (signal-agnostic). Check announcements and USDT >= 0.995 before buying; limit order. USDC split still a proposal awaiting the user."
     }
   },
   "pre_uae_trade_fixes": [
