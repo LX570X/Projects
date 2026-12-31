@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-31T07:10:40+00:00",
+ "generated_at_utc": "2026-12-31T07:20:23+00:00",
  "signals": [
   {
    "ticker": "BTCUSDT",
@@ -8,8 +8,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 50864.87,
-   "change24h_pct": 4.66,
+   "last": 51009.18,
+   "change24h_pct": 5.022,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -26,9 +26,9 @@
    "macd_cross": null,
    "pct_b": 0.874,
    "atr14": 2205.8071428571425,
-   "stop_suggest": 46453.25571428572,
+   "stop_suggest": 46597.565714285716,
    "target1": 54073.00660000005,
-   "target2": 61893.90571428571,
+   "target2": 62038.21571428571,
    "hi52": 87395.67,
    "lo52": 40832.87,
    "hi20": 49999.98,
@@ -36,8 +36,8 @@
    "core_score": -35,
    "prev_close": 49999.98,
    "hi52_bars": 260,
-   "off_52w_high_pct": -41.8,
-   "off_window_high_pct": -41.8,
+   "off_52w_high_pct": -41.63,
+   "off_window_high_pct": -41.63,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
    "bar_close": 49999.98,
@@ -46,24 +46,30 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.73,
+   "rr": 0.69,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: on Dec 30 Binance began moving funds out of nine hot wallets on six networks (incl. Ethereum, Base, Arbitrum, Optimism) to new addresses - post-hack security work, 'funds secure, no user action needed'; post-quantum system upgrades targeted by Jan 31, cold wallets by end of March. Deposits/withdrawals on those networks may be briefly delayed; spot trading unaffected. Use only the deposit address Binance shows now; ignore any 'migrate your funds' message"
+    },
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -7,
+   "score_ctx": -8,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-25-us-china-truce",
     "ctx-2026-12-26-binance-dprk-intrusions",
-    "ctx-2026-12-30-mtgox-move"
+    "ctx-2026-12-30-mtgox-move",
+    "ctx-2026-12-31-short-squeeze"
    ],
    "stretch_points": 0,
    "band_sessions": 18,
@@ -81,8 +87,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 1639.82,
-   "change24h_pct": 4.548,
+   "last": 1643.03,
+   "change24h_pct": 4.712,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -91,7 +97,7 @@
     "50-day average sloping down",
     "MACD momentum positive",
     "RSI 54 neutral",
-    "live (unfinished bar at 1639.82): would read HOLD (score 15) if the session closed here \u2014 provisional, not the rating"
+    "live (unfinished bar at 1643.03): would read HOLD (score 15) if the session closed here \u2014 provisional, not the rating"
    ],
    "rsi": 53.9,
    "sma20": 1507.0495000000008,
@@ -100,9 +106,9 @@
    "macd_cross": null,
    "pct_b": 0.808,
    "atr14": 82.30714285714285,
-   "stop_suggest": 1475.2057142857143,
-   "target1": 1886.7414285714285,
-   "target2": 2051.3557142857144,
+   "stop_suggest": 1478.4157142857143,
+   "target1": 1889.9514285714286,
+   "target2": 2054.5657142857144,
    "hi52": 2807.34,
    "lo52": 1243.2,
    "hi20": 1596.18,
@@ -110,8 +116,8 @@
    "core_score": -35,
    "prev_close": 1596.18,
    "hi52_bars": 260,
-   "off_52w_high_pct": -41.59,
-   "off_window_high_pct": -41.59,
+   "off_52w_high_pct": -41.47,
+   "off_window_high_pct": -41.47,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
    "bar_close": 1596.18,
@@ -125,18 +131,24 @@
    "buy_allowed": false,
    "gates": [
     {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: on Dec 30 Binance began moving funds out of nine hot wallets on six networks (incl. Ethereum, Base, Arbitrum, Optimism) to new addresses - post-hack security work, 'funds secure, no user action needed'; post-quantum system upgrades targeted by Jan 31, cold wallets by end of March. Deposits/withdrawals on those networks may be briefly delayed; spot trading unaffected. Use only the deposit address Binance shows now; ignore any 'migrate your funds' message"
+    },
+    {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-25-us-china-truce",
-    "ctx-2026-12-26-binance-dprk-intrusions"
+    "ctx-2026-12-26-binance-dprk-intrusions",
+    "ctx-2026-12-31-short-squeeze"
    ],
    "stretch_points": 0,
    "band_sessions": 21,
@@ -154,8 +166,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 474.5,
-   "change24h_pct": 3.58,
+   "last": 475.1,
+   "change24h_pct": 3.734,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -172,9 +184,9 @@
    "macd_cross": null,
    "pct_b": 0.756,
    "atr14": 16.324285714285704,
-   "stop_suggest": 441.8514285714286,
+   "stop_suggest": 442.4514285714286,
    "target1": 507.18979999999897,
-   "target2": 556.1214285714285,
+   "target2": 556.7214285714285,
    "hi52": 809.99,
    "lo52": 398.65,
    "hi20": 467.9,
@@ -182,8 +194,8 @@
    "core_score": -35,
    "prev_close": 463.7,
    "hi52_bars": 260,
-   "off_52w_high_pct": -41.42,
-   "off_window_high_pct": -41.42,
+   "off_52w_high_pct": -41.34,
+   "off_window_high_pct": -41.34,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
    "bar_close": 463.7,
@@ -192,17 +204,22 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.0,
+   "rr": 0.98,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: on Dec 30 Binance began moving funds out of nine hot wallets on six networks (incl. Ethereum, Base, Arbitrum, Optimism) to new addresses - post-hack security work, 'funds secure, no user action needed'; post-quantum system upgrades targeted by Jan 31, cold wallets by end of March. Deposits/withdrawals on those networks may be briefly delayed; spot trading unaffected. Use only the deposit address Binance shows now; ignore any 'migrate your funds' message"
+    },
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -226,8 +243,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 60.84,
-   "change24h_pct": 1.434,
+   "last": 60.98,
+   "change24h_pct": 1.65,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -244,7 +261,7 @@
    "macd_cross": null,
    "pct_b": 0.729,
    "atr14": 3.0392857142857146,
-   "stop_suggest": 54.761428571428574,
+   "stop_suggest": 54.90142857142857,
    "target1": 61.38,
    "target2": 65.11959999999979,
    "hi52": 124.95,
@@ -254,8 +271,8 @@
    "core_score": -35,
    "prev_close": 60.4,
    "hi52_bars": 260,
-   "off_52w_high_pct": -51.31,
-   "off_window_high_pct": -51.31,
+   "off_52w_high_pct": -51.2,
+   "off_window_high_pct": -51.2,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
    "bar_close": 60.4,
@@ -264,17 +281,22 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.09,
+   "rr": 0.07,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: on Dec 30 Binance began moving funds out of nine hot wallets on six networks (incl. Ethereum, Base, Arbitrum, Optimism) to new addresses - post-hack security work, 'funds secure, no user action needed'; post-quantum system upgrades targeted by Jan 31, cold wallets by end of March. Deposits/withdrawals on those networks may be briefly delayed; spot trading unaffected. Use only the deposit address Binance shows now; ignore any 'migrate your funds' message"
+    },
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -298,8 +320,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.7626,
-   "change24h_pct": 1.1,
+   "last": 0.7637,
+   "change24h_pct": 1.152,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -326,8 +348,8 @@
    "core_score": -35,
    "prev_close": 0.7571,
    "hi52_bars": 260,
-   "off_52w_high_pct": -55.14,
-   "off_window_high_pct": -55.14,
+   "off_52w_high_pct": -55.07,
+   "off_window_high_pct": -55.07,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
    "bar_close": 0.7571,
@@ -336,17 +358,22 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.48,
+   "rr": 1.41,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: on Dec 30 Binance began moving funds out of nine hot wallets on six networks (incl. Ethereum, Base, Arbitrum, Optimism) to new addresses - post-hack security work, 'funds secure, no user action needed'; post-quantum system upgrades targeted by Jan 31, cold wallets by end of March. Deposits/withdrawals on those networks may be briefly delayed; spot trading unaffected. Use only the deposit address Binance shows now; ignore any 'migrate your funds' message"
+    },
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -370,8 +397,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.04789,
-   "change24h_pct": 3.034,
+   "last": 0.04796,
+   "change24h_pct": 3.095,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -398,8 +425,8 @@
    "core_score": -35,
    "prev_close": 0.04704,
    "hi52_bars": 260,
-   "off_52w_high_pct": -59.62,
-   "off_window_high_pct": -59.62,
+   "off_52w_high_pct": -59.56,
+   "off_window_high_pct": -59.56,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
    "bar_close": 0.04704,
@@ -408,17 +435,22 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.75,
+   "rr": 0.72,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: on Dec 30 Binance began moving funds out of nine hot wallets on six networks (incl. Ethereum, Base, Arbitrum, Optimism) to new addresses - post-hack security work, 'funds secure, no user action needed'; post-quantum system upgrades targeted by Jan 31, cold wallets by end of March. Deposits/withdrawals on those networks may be briefly delayed; spot trading unaffected. Use only the deposit address Binance shows now; ignore any 'migrate your funds' message"
+    },
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -442,8 +474,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 7.749,
-   "change24h_pct": 4.027,
+   "last": 7.755,
+   "change24h_pct": 3.996,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -460,7 +492,7 @@
    "macd_cross": null,
    "pct_b": 0.57,
    "atr14": 0.39385714285714274,
-   "stop_suggest": 6.961285714285714,
+   "stop_suggest": 6.9672857142857145,
    "target1": 7.954,
    "target2": 8.256660000000009,
    "hi52": 15.777,
@@ -470,8 +502,8 @@
    "core_score": -35,
    "prev_close": 7.636,
    "hi52_bars": 260,
-   "off_52w_high_pct": -50.88,
-   "off_window_high_pct": -50.88,
+   "off_52w_high_pct": -50.85,
+   "off_window_high_pct": -50.85,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
    "bar_close": 7.636,
@@ -480,17 +512,22 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.26,
+   "rr": 0.25,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: on Dec 30 Binance began moving funds out of nine hot wallets on six networks (incl. Ethereum, Base, Arbitrum, Optimism) to new addresses - post-hack security work, 'funds secure, no user action needed'; post-quantum system upgrades targeted by Jan 31, cold wallets by end of March. Deposits/withdrawals on those networks may be briefly delayed; spot trading unaffected. Use only the deposit address Binance shows now; ignore any 'migrate your funds' message"
+    },
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -514,8 +551,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 5.723,
-   "change24h_pct": 3.043,
+   "last": 5.732,
+   "change24h_pct": 3.168,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -542,8 +579,8 @@
    "core_score": -35,
    "prev_close": 5.63,
    "hi52_bars": 260,
-   "off_52w_high_pct": -52.34,
-   "off_window_high_pct": -52.34,
+   "off_52w_high_pct": -52.27,
+   "off_window_high_pct": -52.27,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
    "bar_close": 5.63,
@@ -552,17 +589,22 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.44,
+   "rr": 1.37,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: on Dec 30 Binance began moving funds out of nine hot wallets on six networks (incl. Ethereum, Base, Arbitrum, Optimism) to new addresses - post-hack security work, 'funds secure, no user action needed'; post-quantum system upgrades targeted by Jan 31, cold wallets by end of March. Deposits/withdrawals on those networks may be briefly delayed; spot trading unaffected. Use only the deposit address Binance shows now; ignore any 'migrate your funds' message"
+    },
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -586,8 +628,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.1291,
-   "change24h_pct": 4.281,
+   "last": 0.1295,
+   "change24h_pct": 4.52,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -614,8 +656,8 @@
    "core_score": -35,
    "prev_close": 0.1266,
    "hi52_bars": 260,
-   "off_52w_high_pct": -55.28,
-   "off_window_high_pct": -55.28,
+   "off_52w_high_pct": -55.14,
+   "off_window_high_pct": -55.14,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
    "bar_close": 0.1266,
@@ -624,17 +666,22 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.33,
+   "rr": 0.3,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: on Dec 30 Binance began moving funds out of nine hot wallets on six networks (incl. Ethereum, Base, Arbitrum, Optimism) to new addresses - post-hack security work, 'funds secure, no user action needed'; post-quantum system upgrades targeted by Jan 31, cold wallets by end of March. Deposits/withdrawals on those networks may be briefly delayed; spot trading unaffected. Use only the deposit address Binance shows now; ignore any 'migrate your funds' message"
+    },
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -658,8 +705,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.697,
-   "change24h_pct": 2.651,
+   "last": 0.699,
+   "change24h_pct": 2.946,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -676,7 +723,7 @@
    "macd_cross": null,
    "pct_b": 0.101,
    "atr14": 0.03700000000000002,
-   "stop_suggest": 0.6599999999999999,
+   "stop_suggest": 0.6619999999999999,
    "target1": 0.785,
    "target2": 0.8640000000000002,
    "hi52": 1.843,
@@ -687,7 +734,7 @@
    "prev_close": 0.692,
    "hi52_bars": 183,
    "off_52w_high_pct": null,
-   "off_window_high_pct": -62.18,
+   "off_window_high_pct": -62.07,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
    "bar_close": 0.692,
@@ -696,17 +743,22 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.38,
+   "rr": 2.32,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: on Dec 30 Binance began moving funds out of nine hot wallets on six networks (incl. Ethereum, Base, Arbitrum, Optimism) to new addresses - post-hack security work, 'funds secure, no user action needed'; post-quantum system upgrades targeted by Jan 31, cold wallets by end of March. Deposits/withdrawals on those networks may be briefly delayed; spot trading unaffected. Use only the deposit address Binance shows now; ignore any 'migrate your funds' message"
+    },
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -730,8 +782,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 41.38,
-   "change24h_pct": 4.574,
+   "last": 41.49,
+   "change24h_pct": 4.693,
    "score": -60,
    "signal": "STRONG SELL",
    "reasons": [
@@ -741,7 +793,7 @@
     "MACD momentum flat (not scored)",
     "fresh MACD bearish cross (last 3 sessions)",
     "RSI 46 neutral",
-    "live (unfinished bar at 41.38): would read HOLD (score 5) if the session closed here \u2014 provisional, not the rating"
+    "live (unfinished bar at 41.49): would read HOLD (score 5) if the session closed here \u2014 provisional, not the rating"
    ],
    "rsi": 45.5,
    "sma20": 41.20600000000005,
@@ -751,8 +803,8 @@
    "pct_b": 0.318,
    "atr14": 1.9249999999999987,
    "stop_suggest": 38.18875,
-   "target1": 41.470800000000054,
-   "target2": 43.86,
+   "target1": 43.86,
+   "target2": 51.114999999999995,
    "hi52": 75.0,
    "lo52": 31.13,
    "hi20": 43.86,
@@ -760,8 +812,8 @@
    "core_score": -60,
    "prev_close": 40.19,
    "hi52_bars": 260,
-   "off_52w_high_pct": -44.83,
-   "off_window_high_pct": -44.83,
+   "off_52w_high_pct": -44.68,
+   "off_window_high_pct": -44.68,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
    "bar_close": 40.19,
@@ -770,17 +822,22 @@
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.03,
+   "rr": 0.72,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
+    {
+     "id": "binance-pq-wallet-migration",
+     "gate": "info",
+     "title": "Binance wallet moves: on Dec 30 Binance began moving funds out of nine hot wallets on six networks (incl. Ethereum, Base, Arbitrum, Optimism) to new addresses - post-hack security work, 'funds secure, no user action needed'; post-quantum system upgrades targeted by Jan 31, cold wallets by end of March. Deposits/withdrawals on those networks may be briefly delayed; spot trading unaffected. Use only the deposit address Binance shows now; ignore any 'migrate your funds' message"
+    },
     {
      "id": "binance-kucoin-eu-2027-01-07",
      "gate": "info",
      "title": "Binance stopped transfers with KuCoin Global and ~15 other platforms under the EU's 22nd Russia sanctions package (Binance notice Dec 18). Jan 7: a further 22nd-package date (reported end of the wind-down; EU ban on Kyrgyzstan-based crypto providers starts) - do not send USDT to KuCoin"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -6,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -845,8 +902,14 @@
    "rr": 0.71,
    "rr_basis": "level",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -2,
+   "gates": [
+    {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    }
+   ],
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -866,8 +929,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:EMIRATESNBD.AE",
-   "last": 38.46,
-   "change24h_pct": -0.722771467050376,
+   "last": 38.48,
+   "change24h_pct": -0.671145243164295,
    "score": 40,
    "signal": "STRONG BUY",
    "reasons": [
@@ -878,7 +941,7 @@
     "fresh MACD bearish cross (last 3 sessions)",
     "RSI 64 neutral",
     "score 40 is within the 10-point hysteresis margin of STRONG BUY \u2014 band held (raw BUY)",
-    "new buys blocked by event window: Emirates NBD to take ~51.4% of DIB: ICD swaps ~2.02bn DIB shares for 469.0M new ENBD shares (a related-party ratio, ~0.23 ENBD per DIB - not offered to minorities) on top of the 32.5% from the Emirates Islamic deal. CMA exempted ENBD from a mandatory offer. ENBD EGM Thu Jan 14 (75% of represented shares; adjourned if under 50% attend); EI completion ~Feb 19, swap ~Mar 12. New ENBD/DIB buys paused through the vote"
+    "new buys blocked by event window: Emirates NBD to take ~51.4% of DIB: ICD swaps ~2.02bn DIB shares for 469.0M new ENBD shares (a related-party ratio, ~0.23 ENBD per DIB - not offered to minorities) on top of the 32.5% from the Emirates Islamic deal. CMA exempted ENBD from a mandatory offer. ENBD EGM Thu Jan 14 15:00 Dubai (75% of represented shares; adjourned if under 50% attend); EI completion ~Feb 19, swap ~Mar 12. New ENBD/DIB buys paused through the vote; re-check then whether to keep the pause to completion (new ENBD shares listed by ~Mar 22)"
    ],
    "rsi": 63.9,
    "sma20": 37.739999900000015,
@@ -887,9 +950,9 @@
    "macd_cross": "bearish",
    "pct_b": 0.862,
    "atr14": 0.7271431428571431,
-   "stop_suggest": 37.00571371428571,
+   "stop_suggest": 37.02571371428571,
    "target1": 39.459999,
-   "target2": 42.09571571428572,
+   "target2": 42.11571571428571,
    "hi52": 39.48,
    "lo52": 24.450001,
    "hi20": 39.459999,
@@ -897,8 +960,8 @@
    "core_score": 40,
    "prev_close": 38.740002,
    "hi52_bars": 260,
-   "off_52w_high_pct": -2.58,
-   "off_window_high_pct": -2.58,
+   "off_52w_high_pct": -2.53,
+   "off_window_high_pct": -2.53,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
    "bar_close": 38.860001,
@@ -907,14 +970,19 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.69,
+   "rr": 0.67,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    },
+    {
      "id": "enbd-icd-dib-swap",
      "gate": "block_new_buys",
-     "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps ~2.02bn DIB shares for 469.0M new ENBD shares (a related-party ratio, ~0.23 ENBD per DIB - not offered to minorities) on top of the 32.5% from the Emirates Islamic deal. CMA exempted ENBD from a mandatory offer. ENBD EGM Thu Jan 14 (75% of represented shares; adjourned if under 50% attend); EI completion ~Feb 19, swap ~Mar 12. New ENBD/DIB buys paused through the vote"
+     "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps ~2.02bn DIB shares for 469.0M new ENBD shares (a related-party ratio, ~0.23 ENBD per DIB - not offered to minorities) on top of the 32.5% from the Emirates Islamic deal. CMA exempted ENBD from a mandatory offer. ENBD EGM Thu Jan 14 15:00 Dubai (75% of represented shares; adjourned if under 50% attend); EI completion ~Feb 19, swap ~Mar 12. New ENBD/DIB buys paused through the vote; re-check then whether to keep the pause to completion (new ENBD shares listed by ~Mar 22)"
     }
    ],
    "score_ctx": 5,
@@ -938,8 +1006,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:DIB.AE",
-   "last": 11.36,
-   "change24h_pct": 0.5309717544459192,
+   "last": 11.34,
+   "change24h_pct": 0.35398060699090017,
    "score": 75,
    "signal": "STRONG BUY",
    "reasons": [
@@ -950,7 +1018,7 @@
     "fresh MACD bullish cross (last 3 sessions)",
     "RSI 85 overbought \u2014 pullback risk (timing hint, not scored)",
     "price above upper Bollinger band (stretched up; not scored)",
-    "new buys blocked by event window: Emirates NBD to take ~51.4% of DIB: ICD swaps ~2.02bn DIB shares for 469.0M new ENBD shares (a related-party ratio, ~0.23 ENBD per DIB - not offered to minorities) on top of the 32.5% from the Emirates Islamic deal. CMA exempted ENBD from a mandatory offer. ENBD EGM Thu Jan 14 (75% of represented shares; adjourned if under 50% attend); EI completion ~Feb 19, swap ~Mar 12. New ENBD/DIB buys paused through the vote"
+    "new buys blocked by event window: Emirates NBD to take ~51.4% of DIB: ICD swaps ~2.02bn DIB shares for 469.0M new ENBD shares (a related-party ratio, ~0.23 ENBD per DIB - not offered to minorities) on top of the 32.5% from the Emirates Islamic deal. CMA exempted ENBD from a mandatory offer. ENBD EGM Thu Jan 14 15:00 Dubai (75% of represented shares; adjourned if under 50% attend); EI completion ~Feb 19, swap ~Mar 12. New ENBD/DIB buys paused through the vote; re-check then whether to keep the pause to completion (new ENBD shares listed by ~Mar 22)"
    ],
    "rsi": 84.8,
    "sma20": 10.229000000000001,
@@ -959,7 +1027,7 @@
    "macd_cross": "bullish",
    "pct_b": 1.191,
    "atr14": 0.2914285714285713,
-   "stop_suggest": 10.777142857142858,
+   "stop_suggest": 10.757142857142858,
    "target1": 11.56,
    "target2": 11.6,
    "hi52": 11.6,
@@ -969,8 +1037,8 @@
    "core_score": 75,
    "prev_close": 11.3,
    "hi52_bars": 260,
-   "off_52w_high_pct": -2.07,
-   "off_window_high_pct": -2.07,
+   "off_52w_high_pct": -2.24,
+   "off_window_high_pct": -2.24,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
    "bar_close": 11.56,
@@ -979,14 +1047,19 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "extended - wait",
-   "rr": 0.34,
+   "rr": 0.38,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
     {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    },
+    {
      "id": "enbd-icd-dib-swap",
      "gate": "block_new_buys",
-     "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps ~2.02bn DIB shares for 469.0M new ENBD shares (a related-party ratio, ~0.23 ENBD per DIB - not offered to minorities) on top of the 32.5% from the Emirates Islamic deal. CMA exempted ENBD from a mandatory offer. ENBD EGM Thu Jan 14 (75% of represented shares; adjourned if under 50% attend); EI completion ~Feb 19, swap ~Mar 12. New ENBD/DIB buys paused through the vote"
+     "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps ~2.02bn DIB shares for 469.0M new ENBD shares (a related-party ratio, ~0.23 ENBD per DIB - not offered to minorities) on top of the 32.5% from the Emirates Islamic deal. CMA exempted ENBD from a mandatory offer. ENBD EGM Thu Jan 14 15:00 Dubai (75% of represented shares; adjourned if under 50% attend); EI completion ~Feb 19, swap ~Mar 12. New ENBD/DIB buys paused through the vote; re-check then whether to keep the pause to completion (new ENBD shares listed by ~Mar 22)"
     }
    ],
    "score_ctx": 5,
@@ -1052,8 +1125,14 @@
    "rr": 0.17,
    "rr_basis": "level",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -2,
+   "gates": [
+    {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    }
+   ],
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1114,8 +1193,14 @@
    "rr": 2.03,
    "rr_basis": "level",
    "buy_allowed": true,
-   "gates": [],
-   "score_ctx": -2,
+   "gates": [
+    {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    }
+   ],
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1177,8 +1262,14 @@
    "rr": 1.91,
    "rr_basis": "level",
    "buy_allowed": true,
-   "gates": [],
-   "score_ctx": -2,
+   "gates": [
+    {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    }
+   ],
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1239,8 +1330,14 @@
    "rr": 1.5,
    "rr_basis": "atr_cap",
    "buy_allowed": true,
-   "gates": [],
-   "score_ctx": -2,
+   "gates": [
+    {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    }
+   ],
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1260,8 +1357,8 @@
    "kind": "stock",
    "currency": "AED",
    "source": "yahoo:EMAARDEV.AE",
-   "last": 14.66,
-   "change24h_pct": -0.6775083152516403,
+   "last": 14.7,
+   "change24h_pct": -0.4065056094269548,
    "score": 35,
    "signal": "EVENT-PINNED",
    "reasons": [
@@ -1289,8 +1386,8 @@
    "core_score": 35,
    "prev_close": 14.76,
    "hi52_bars": 260,
-   "off_52w_high_pct": -27.06,
-   "off_window_high_pct": -27.06,
+   "off_52w_high_pct": -26.87,
+   "off_window_high_pct": -26.87,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
    "bar_close": 14.7,
@@ -1307,9 +1404,14 @@
      "id": "emaardev-offer",
      "gate": "not_rated",
      "title": "Emaar Development: Dh15 offer closed Dec 10 (Emaar >97%); removed from DFM indices Dec 21; settlement (expected Dec 22) not yet confirmed; compulsory acquisition to START within 60 days of settlement at Dh15, then DFM delisting"
+    },
+    {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-emaardev-offer",
     "ctx-2026-12-08-gulf-shipping"
@@ -1371,8 +1473,14 @@
    "rr": 1.14,
    "rr_basis": "level",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -2,
+   "gates": [
+    {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    }
+   ],
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1435,8 +1543,14 @@
    "rr": 1.5,
    "rr_basis": "atr_cap",
    "buy_allowed": true,
-   "gates": [],
-   "score_ctx": -2,
+   "gates": [
+    {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    }
+   ],
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1456,26 +1570,26 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ALDAR",
-   "last": 9.81,
-   "change24h_pct": -0.4060913705583702,
+   "last": 9.82,
+   "change24h_pct": -0.3045685279187804,
    "score": 25,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-30 reading (score 25); live reading BUY (score 25) is provisional",
     "price above 50-day average (8.924) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
     "RSI 61 neutral"
    ],
-   "rsi": 60.9,
-   "sma20": 9.7845,
-   "sma50": 8.9236,
-   "macd_hist": -0.05932525918523812,
+   "rsi": 61.3,
+   "sma20": 9.785,
+   "sma50": 8.9238,
+   "macd_hist": -0.05868708254706029,
    "macd_cross": null,
-   "pct_b": 0.533,
+   "pct_b": 0.546,
    "atr14": 0.18708486434373256,
-   "stop_suggest": 9.435830271312536,
-   "target1": 10.371254593031198,
+   "stop_suggest": 9.445830271312536,
+   "target1": 10.381254593031198,
    "target2": 10.46,
    "hi52": 11.8,
    "lo52": 7.03,
@@ -1484,7 +1598,7 @@
    "core_score": 25,
    "prev_close": 9.85,
    "hi52_bars": null,
-   "off_52w_high_pct": -16.86,
+   "off_52w_high_pct": -16.78,
    "off_window_high_pct": null,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
@@ -1497,8 +1611,14 @@
    "rr": 1.5,
    "rr_basis": "atr_cap",
    "buy_allowed": true,
-   "gates": [],
-   "score_ctx": -2,
+   "gates": [
+    {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    }
+   ],
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1509,7 +1629,7 @@
    "prev_band": "BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
-   "stale_runs": 1
+   "stale_runs": 0
   },
   {
    "ticker": "FAB",
@@ -1523,7 +1643,7 @@
    "score": 35,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-30 reading (score 35); live reading BUY (score 35) is provisional",
     "price above 50-day average (21.13) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
@@ -1563,12 +1683,17 @@
    "buy_allowed": false,
    "gates": [
     {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    },
+    {
      "id": "fab-rights-2026",
      "gate": "block_new_buys",
      "title": "FAB AED 15bn rights issue (1.11bn new shares at AED 13.52, ~30% discount): approved by shareholders Dec 7, Mubadala (37.9%) takes up in full; awaits CBUAE/CMA approval; ex-rights, record and subscription dates NOT yet published; completion targeted mid-March 2027"
     }
    ],
-   "score_ctx": -10,
+   "score_ctx": -11,
    "ctx_items": [
     "ctx-2026-12-07-fab-rights",
     "ctx-2026-12-08-gulf-shipping"
@@ -1589,27 +1714,28 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADCB",
-   "last": 19.38,
-   "change24h_pct": -0.30864197530865445,
+   "last": 19.42,
+   "change24h_pct": -0.10288065843621075,
    "score": 25,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-30 reading (score 25); live reading BUY (score 35) is provisional",
     "price above 50-day average (18.11) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
-    "RSI 61 neutral"
+    "TradingView technical consensus bullish",
+    "RSI 63 neutral"
    ],
-   "rsi": 61.3,
-   "sma20": 19.361,
-   "sma50": 18.1072,
-   "macd_hist": -0.08382764530600106,
+   "rsi": 62.6,
+   "sma20": 19.363,
+   "sma50": 18.108,
+   "macd_hist": -0.08127493875329528,
    "macd_cross": null,
-   "pct_b": 0.537,
+   "pct_b": 0.61,
    "atr14": 0.3401971510691479,
    "stop_suggest": 18.914950712232713,
    "target1": 19.88,
-   "target2": 21.08098575534574,
+   "target2": 21.120985755345743,
    "hi52": 19.88,
    "lo52": 11.58,
    "hi20": 19.88,
@@ -1617,21 +1743,27 @@
    "core_score": 25,
    "prev_close": 19.44,
    "hi52_bars": null,
-   "off_52w_high_pct": -2.52,
+   "off_52w_high_pct": -2.31,
    "off_window_high_pct": null,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
    "bar_close": null,
    "signal_live": "BUY",
-   "score_live": 25,
+   "score_live": 35,
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.08,
+   "rr": 0.91,
    "rr_basis": "level",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -2,
+   "gates": [
+    {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    }
+   ],
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1651,27 +1783,27 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:IHC",
-   "last": 308.1,
-   "change24h_pct": 0.03246753246755052,
+   "last": 308.5,
+   "change24h_pct": 0.16233766233766378,
    "score": -25,
    "signal": "SELL",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-30 reading (score -25); live reading SELL (score -25) is provisional",
     "price below 50-day average (319.6) \u2014 downtrend",
     "20-day avg below 50-day avg (bearish structure)",
     "MACD momentum positive",
-    "RSI 35 neutral"
+    "RSI 36 neutral"
    ],
-   "rsi": 34.5,
-   "sma20": 310.44,
-   "sma50": 319.55,
-   "macd_hist": 0.5855104522157637,
+   "rsi": 36.1,
+   "sma20": 310.46,
+   "sma50": 319.558,
+   "macd_hist": 0.6110375177428216,
    "macd_cross": null,
-   "pct_b": 0.233,
+   "pct_b": 0.274,
    "atr14": 3.178411112965512,
-   "stop_suggest": 304.9215888870345,
-   "target1": 317.63523333889657,
-   "target2": 319.55,
+   "stop_suggest": 305.32158888703447,
+   "target1": 318.03523333889655,
+   "target2": 319.558,
    "hi52": 404.0,
    "lo52": 307.1,
    "hi20": 320.0,
@@ -1679,7 +1811,7 @@
    "core_score": -25,
    "prev_close": 308.0,
    "hi52_bars": null,
-   "off_52w_high_pct": -23.74,
+   "off_52w_high_pct": -23.64,
    "off_window_high_pct": null,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
@@ -1692,8 +1824,14 @@
    "rr": 3.0,
    "rr_basis": "atr_cap",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -2,
+   "gates": [
+    {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    }
+   ],
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1713,28 +1851,28 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ETISALAT",
-   "last": 25.96,
-   "change24h_pct": -0.15384615384614886,
+   "last": 25.98,
+   "change24h_pct": -0.07692307692307443,
    "score": 35,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-30 reading (score 35); live reading BUY (score 35) is provisional",
     "price above 50-day average (23.58) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
     "TradingView technical consensus bullish",
-    "RSI 65 neutral"
+    "RSI 66 neutral"
    ],
-   "rsi": 65.4,
-   "sma20": 25.71,
-   "sma50": 23.5788,
-   "macd_hist": -0.12989214978102281,
+   "rsi": 65.8,
+   "sma20": 25.711000000000002,
+   "sma50": 23.5792,
+   "macd_hist": -0.12861579650466992,
    "macd_cross": null,
-   "pct_b": 0.622,
+   "pct_b": 0.631,
    "atr14": 0.4394573646893587,
-   "stop_suggest": 25.081085270621283,
+   "stop_suggest": 25.101085270621283,
    "target1": 26.6,
-   "target2": 28.157286823446796,
+   "target2": 28.177286823446792,
    "hi52": 26.6,
    "lo52": 17.6,
    "hi20": 26.6,
@@ -1742,7 +1880,7 @@
    "core_score": 35,
    "prev_close": 26.0,
    "hi52_bars": null,
-   "off_52w_high_pct": -2.41,
+   "off_52w_high_pct": -2.33,
    "off_window_high_pct": null,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
@@ -1752,11 +1890,17 @@
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.73,
+   "rr": 0.71,
    "rr_basis": "level",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -2,
+   "gates": [
+    {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    }
+   ],
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1781,7 +1925,7 @@
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-30 reading (score 65); live reading STRONG BUY (score 65) is provisional",
     "price above 50-day average (3.48) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum positive",
@@ -1819,8 +1963,14 @@
    "rr": 0.18,
    "rr_basis": "level",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -2,
+   "gates": [
+    {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    }
+   ],
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1840,29 +1990,28 @@
    "kind": "stock",
    "currency": "AED",
    "source": "tradingview:ADX:ADIB",
-   "last": 23.88,
-   "change24h_pct": -0.417014178482078,
+   "last": 23.96,
+   "change24h_pct": -0.08340283569641116,
    "score": 50,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-30 reading (score 50); live reading BUY (score 50) is provisional",
     "price above 50-day average (23.17) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum flat (not scored)",
     "TradingView technical consensus bullish",
-    "RSI 54 neutral",
-    "score 50 is within the 10-point hysteresis margin of BUY \u2014 band held (raw STRONG BUY)"
+    "RSI 55 neutral"
    ],
-   "rsi": 53.7,
-   "sma20": 23.768,
-   "sma50": 23.167665408399998,
-   "macd_hist": -0.011596376821589163,
+   "rsi": 54.8,
+   "sma20": 23.772,
+   "sma50": 23.1692654084,
+   "macd_hist": -0.006490963716177592,
    "macd_cross": null,
-   "pct_b": 0.559,
+   "pct_b": 0.599,
    "atr14": 0.4680307904903556,
-   "stop_suggest": 22.943938419019286,
+   "stop_suggest": 23.023938419019288,
    "target1": 25.14,
-   "target2": 26.220153952451778,
+   "target2": 26.30015395245178,
    "hi52": 27.79358152,
    "lo52": 18.17119707,
    "hi20": 25.14,
@@ -1870,7 +2019,7 @@
    "core_score": 50,
    "prev_close": 23.98,
    "hi52_bars": null,
-   "off_52w_high_pct": -14.08,
+   "off_52w_high_pct": -13.79,
    "off_window_high_pct": null,
    "bar_date": "2026-12-30",
    "session_date": "2026-12-30",
@@ -1880,11 +2029,17 @@
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.35,
+   "rr": 1.26,
    "rr_basis": "level",
    "buy_allowed": false,
-   "gates": [],
-   "score_ctx": -2,
+   "gates": [
+    {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    }
+   ],
+   "score_ctx": -3,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping"
    ],
@@ -1909,7 +2064,7 @@
    "score": 35,
    "signal": "BUY",
    "reasons": [
-    "UAE session in progress: scanner indicators include the unfinished bar (first reading since the last completed session)",
+    "UAE session in progress: rating held at the 2026-12-30 reading (score 35); live reading BUY (score 35) is provisional",
     "price above 50-day average (5.877) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
@@ -1946,7 +2101,13 @@
    "rr": 1.27,
    "rr_basis": "level",
    "buy_allowed": false,
-   "gates": [],
+   "gates": [
+    {
+     "id": "uae-waters-tanker-strikes",
+     "gate": "info",
+     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+    }
+   ],
    "score_ctx": 0,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping",
@@ -1963,8 +2124,8 @@
   }
  ],
  "portfolio": [],
- "engine_version": "b2aeccb9d31c8cc921025068393604da3b52b313",
- "data_ref_utc": "2026-12-31T07:10:06+00:00",
+ "engine_version": "cab1a0f3001a6a9c92d2d129c81f2b9c229c3a17",
+ "data_ref_utc": "2026-12-31T07:19:50+00:00",
  "regime": {
   "crypto": {
    "state": "risk_off",
@@ -2001,6 +2162,12 @@
      "label": "Gulf security headlines",
      "detail": "105 gulf_security headlines in 48h",
      "kind": "risk"
+    },
+    {
+     "id": "event_window",
+     "label": "Event window",
+     "detail": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)",
+     "kind": "context"
     }
    ],
    "breadth": {
@@ -2011,9 +2178,9 @@
  },
  "venue_health": {
   "status": "ok",
-  "usdt_usd_kraken": 0.99878,
-  "usdc_usdt_binance": 1.001,
-  "btc_gap_pct": -0.003,
+  "usdt_usd_kraken": 0.99877,
+  "usdc_usdt_binance": 1.00102,
+  "btc_gap_pct": 0.022,
   "btc_gap_basis": "same-moment quotes",
   "binance_cex_assets_d1": 3.376,
   "notes": [],
@@ -2022,175 +2189,175 @@
  "data_health": {
   "BTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ETHUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "binance"
   },
   "BNBUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "binance"
   },
   "SOLUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "binance"
   },
   "XRPUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "binance"
   },
   "DOGEUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LINKUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "binance"
   },
   "AVAXUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ADAUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "binance"
   },
   "GRAMUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "binance"
   },
   "EMAAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "yahoo:EMAAR.AE"
   },
   "EMIRATESNBD": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "yahoo:EMIRATESNBD.AE"
   },
   "DIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "yahoo:DIB.AE"
   },
   "SALIK": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "yahoo:SALIK.AE"
   },
   "DEWA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "yahoo:DEWA.AE"
   },
   "TALABAT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "yahoo:TALABAT.AE"
   },
   "AIRARABIA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "yahoo:AIRARABIA.AE"
   },
   "ALDAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ALDAR"
   },
   "FAB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "tradingview:ADX:FAB"
   },
   "ADCB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADCB"
   },
   "IHC": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "tradingview:ADX:IHC"
   },
   "EAND": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ETISALAT"
   },
   "ADNOCGAS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCGAS"
   },
   "ADIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADIB"
   },
   "EMAARDEV": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "yahoo:EMAARDEV.AE"
   },
   "DU": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "yahoo:DU.AE"
   },
   "TECOM": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "yahoo:TECOM.AE"
   },
   "ADNOCDRILL": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2026-12-31T07:10:06+00:00",
+   "last_ok_utc": "2026-12-31T07:19:50+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCDRILL"
   }
@@ -2202,6 +2369,22 @@
    "gate": "not_rated",
    "targets": [
     "EMAARDEV"
+   ]
+  },
+  {
+   "id": "uae-waters-tanker-strikes",
+   "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)",
+   "gate": "info",
+   "targets": [
+    "uae"
+   ]
+  },
+  {
+   "id": "binance-pq-wallet-migration",
+   "title": "Binance wallet moves: on Dec 30 Binance began moving funds out of nine hot wallets on six networks (incl. Ethereum, Base, Arbitrum, Optimism) to new addresses - post-hack security work, 'funds secure, no user action needed'; post-quantum system upgrades targeted by Jan 31, cold wallets by end of March. Deposits/withdrawals on those networks may be briefly delayed; spot trading unaffected. Use only the deposit address Binance shows now; ignore any 'migrate your funds' message",
+   "gate": "info",
+   "targets": [
+    "crypto"
    ]
   },
   {
@@ -2222,7 +2405,7 @@
   },
   {
    "id": "enbd-icd-dib-swap",
-   "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps ~2.02bn DIB shares for 469.0M new ENBD shares (a related-party ratio, ~0.23 ENBD per DIB - not offered to minorities) on top of the 32.5% from the Emirates Islamic deal. CMA exempted ENBD from a mandatory offer. ENBD EGM Thu Jan 14 (75% of represented shares; adjourned if under 50% attend); EI completion ~Feb 19, swap ~Mar 12. New ENBD/DIB buys paused through the vote",
+   "title": "Emirates NBD to take ~51.4% of DIB: ICD swaps ~2.02bn DIB shares for 469.0M new ENBD shares (a related-party ratio, ~0.23 ENBD per DIB - not offered to minorities) on top of the 32.5% from the Emirates Islamic deal. CMA exempted ENBD from a mandatory offer. ENBD EGM Thu Jan 14 15:00 Dubai (75% of represented shares; adjourned if under 50% attend); EI completion ~Feb 19, swap ~Mar 12. New ENBD/DIB buys paused through the vote; re-check then whether to keep the pause to completion (new ENBD shares listed by ~Mar 22)",
    "gate": "block_new_buys",
    "targets": [
     "EMIRATESNBD",
@@ -2232,11 +2415,11 @@
  ],
  "context": {
   "stale": false,
-  "generated_at_utc": "2026-12-30T07:19:18+00:00",
-  "items_used": 11
+  "generated_at_utc": "2026-12-31T07:18:41+00:00",
+  "items_used": 12
  },
  "forecasts": {
-  "open": 270,
+  "open": 276,
   "resolved": 150,
   "brier": 0.276,
   "brier_climatology": 0.2579,

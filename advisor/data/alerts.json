@@ -1,53 +1,17 @@
 {
- "generated_at_utc": "2026-12-31T07:10:40+00:00",
+ "generated_at_utc": "2026-12-31T07:20:23+00:00",
  "alerts": [
   {
-   "ticker": "BTCUSDT",
+   "ticker": "*",
    "severity": "info",
-   "type": "big_move",
-   "msg": "BTCUSDT moved +4.7% in the last day (now 50864.9 USD)"
+   "type": "event_gate",
+   "msg": "Event window open: Binance wallet moves: on Dec 30 Binance began moving funds out of nine hot wallets on six networks (incl. Ethereum, Base, Arbitrum, Optimism) to new addresses - post-hack security work, 'funds secure, no user action needed'; post-quantum system upgrades targeted by Jan 31, cold wallets by end of March. Deposits/withdrawals on those networks may be briefly delayed; spot trading unaffected. Use only the deposit address Binance shows now; ignore any 'migrate your funds' message (binance-pq-wallet-migration) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
   },
   {
-   "ticker": "ETHUSDT",
+   "ticker": "*",
    "severity": "info",
-   "type": "big_move",
-   "msg": "ETHUSDT moved +4.5% in the last day (now 1639.82 USD)"
-  },
-  {
-   "ticker": "LINKUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "LINKUSDT moved +4.0% in the last day (now 7.749 USD)"
-  },
-  {
-   "ticker": "ADAUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "ADAUSDT moved +4.3% in the last day (now 0.1291 USD)"
-  },
-  {
-   "ticker": "LTCUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "LTCUSDT moved +4.6% in the last day (now 41.38 USD)"
-  },
-  {
-   "ticker": "LTCUSDT",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "LTCUSDT: SELL -> STRONG SELL (score -50 -> -60)"
-  },
-  {
-   "ticker": "LTCUSDT",
-   "severity": "info",
-   "type": "macd",
-   "msg": "LTCUSDT: MACD bearish cross"
-  },
-  {
-   "ticker": "EMIRATESNBD",
-   "severity": "info",
-   "type": "macd",
-   "msg": "EMIRATESNBD: MACD bearish cross"
+   "type": "event_gate",
+   "msg": "Event window open: Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys) (uae-waters-tanker-strikes) \u2014 for information for EMAAR, EMIRATESNBD, DIB, SALIK, DEWA, TALABAT +12 more"
   }
  ]
 }
