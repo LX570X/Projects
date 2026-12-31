@@ -1,4 +1,53 @@
 {
- "generated_at_utc": "2026-12-30T07:22:23+00:00",
- "alerts": []
+ "generated_at_utc": "2026-12-31T07:10:40+00:00",
+ "alerts": [
+  {
+   "ticker": "BTCUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "BTCUSDT moved +4.7% in the last day (now 50864.9 USD)"
+  },
+  {
+   "ticker": "ETHUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "ETHUSDT moved +4.5% in the last day (now 1639.82 USD)"
+  },
+  {
+   "ticker": "LINKUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "LINKUSDT moved +4.0% in the last day (now 7.749 USD)"
+  },
+  {
+   "ticker": "ADAUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "ADAUSDT moved +4.3% in the last day (now 0.1291 USD)"
+  },
+  {
+   "ticker": "LTCUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "LTCUSDT moved +4.6% in the last day (now 41.38 USD)"
+  },
+  {
+   "ticker": "LTCUSDT",
+   "severity": "actionable",
+   "type": "signal_change",
+   "msg": "LTCUSDT: SELL -> STRONG SELL (score -50 -> -60)"
+  },
+  {
+   "ticker": "LTCUSDT",
+   "severity": "info",
+   "type": "macd",
+   "msg": "LTCUSDT: MACD bearish cross"
+  },
+  {
+   "ticker": "EMIRATESNBD",
+   "severity": "info",
+   "type": "macd",
+   "msg": "EMIRATESNBD: MACD bearish cross"
+  }
+ ]
 }
