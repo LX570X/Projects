@@ -1,11 +1,23 @@
 {
- "generated_at_utc": "2027-01-01T07:10:27+00:00",
+ "generated_at_utc": "2027-01-01T07:20:18+00:00",
  "alerts": [
+  {
+   "ticker": "LINKUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "LINKUSDT moved -4.3% in the last day (now 7.426 USD)"
+  },
+  {
+   "ticker": "LTCUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "LTCUSDT moved -4.3% in the last day (now 39.7 USD)"
+  },
   {
    "ticker": "*",
    "severity": "info",
    "type": "event_gate",
-   "msg": "Event window open: From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting (binance-asia-bhutan-2027-01-01) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
+   "msg": "Event window open: US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys (us-iran-strike-watch) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +23 more"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2027-01-01T07:10:27+00:00",
+ "generated_at_utc": "2027-01-01T07:20:18+00:00",
  "signals": [
   {
    "ticker": "BTCUSDT",
@@ -8,8 +8,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 49357.36,
-   "change24h_pct": -2.981,
+   "last": 49332.04,
+   "change24h_pct": -3.265,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -26,7 +26,7 @@
    "macd_cross": null,
    "pct_b": 0.765,
    "atr14": 2219.624285714285,
-   "stop_suggest": 44918.11142857143,
+   "stop_suggest": 44892.79142857143,
    "target1": 49999.98,
    "target2": 53580.36180000005,
    "hi52": 87395.67,
@@ -36,8 +36,8 @@
    "core_score": -35,
    "prev_close": 49382.95,
    "hi52_bars": 260,
-   "off_52w_high_pct": -43.52,
-   "off_window_high_pct": -43.52,
+   "off_52w_high_pct": -43.55,
+   "off_window_high_pct": -43.55,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 49382.95,
@@ -46,7 +46,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.14,
+   "rr": 0.15,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -73,10 +73,15 @@
     {
      "id": "binance-asia-bhutan-2027-01-01",
      "gate": "info",
-     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
+     "title": "From Jan 1 Binance makes Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not on the regulator's public register) the contracting party and data controller for 'notified' users of its Abu Dhabi (ADGM) entities. Custody and trading reportedly stay with the Abu Dhabi entities; continued use counts as acceptance; regions not named (UAE residents unconfirmed). No transfer is needed - any 'migrate your funds' message is a scam"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -7,
+   "score_ctx": -10,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
@@ -84,7 +89,7 @@
     "ctx-2026-12-25-us-china-truce",
     "ctx-2026-12-26-binance-dprk-intrusions",
     "ctx-2026-12-30-mtgox-move",
-    "ctx-2026-12-31-short-squeeze"
+    "ctx-2027-01-01-us-iran-strike-risk-crypto"
    ],
    "stretch_points": 0,
    "band_sessions": 19,
@@ -102,8 +107,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 1601.55,
-   "change24h_pct": -2.296,
+   "last": 1598.8,
+   "change24h_pct": -2.698,
    "score": 15,
    "signal": "HOLD",
    "reasons": [
@@ -120,9 +125,9 @@
    "macd_cross": null,
    "pct_b": 0.788,
    "atr14": 77.28642857142857,
-   "stop_suggest": 1446.9771428571428,
-   "target1": 1833.4092857142857,
-   "target2": 1987.982142857143,
+   "stop_suggest": 1444.2271428571428,
+   "target1": 1830.6592857142857,
+   "target2": 1985.232142857143,
    "hi52": 2807.34,
    "lo52": 1243.2,
    "hi20": 1599.62,
@@ -130,8 +135,8 @@
    "core_score": 15,
    "prev_close": 1599.62,
    "hi52_bars": 260,
-   "off_52w_high_pct": -42.95,
-   "off_window_high_pct": -42.95,
+   "off_52w_high_pct": -43.05,
+   "off_window_high_pct": -43.05,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 1599.62,
@@ -167,17 +172,22 @@
     {
      "id": "binance-asia-bhutan-2027-01-01",
      "gate": "info",
-     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
+     "title": "From Jan 1 Binance makes Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not on the regulator's public register) the contracting party and data controller for 'notified' users of its Abu Dhabi (ADGM) entities. Custody and trading reportedly stay with the Abu Dhabi entities; continued use counts as acceptance; regions not named (UAE residents unconfirmed). No transfer is needed - any 'migrate your funds' message is a scam"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -8,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-25-us-china-truce",
     "ctx-2026-12-26-binance-dprk-intrusions",
-    "ctx-2026-12-31-short-squeeze"
+    "ctx-2027-01-01-us-iran-strike-risk-crypto"
    ],
    "stretch_points": 0,
    "band_sessions": 1,
@@ -195,8 +205,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 462.8,
-   "change24h_pct": -2.466,
+   "last": 462.1,
+   "change24h_pct": -2.757,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -213,7 +223,7 @@
    "macd_cross": null,
    "pct_b": 0.731,
    "atr14": 16.380714285714276,
-   "stop_suggest": 430.03857142857146,
+   "stop_suggest": 429.33857142857147,
    "target1": 467.9,
    "target2": 502.8665999999989,
    "hi52": 809.99,
@@ -223,8 +233,8 @@
    "core_score": -35,
    "prev_close": 463.6,
    "hi52_bars": 260,
-   "off_52w_high_pct": -42.86,
-   "off_window_high_pct": -42.86,
+   "off_52w_high_pct": -42.95,
+   "off_window_high_pct": -42.95,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 463.6,
@@ -233,7 +243,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.16,
+   "rr": 0.18,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -260,16 +270,22 @@
     {
      "id": "binance-asia-bhutan-2027-01-01",
      "gate": "info",
-     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
+     "title": "From Jan 1 Binance makes Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not on the regulator's public register) the contracting party and data controller for 'notified' users of its Abu Dhabi (ADGM) entities. Custody and trading reportedly stay with the Abu Dhabi entities; continued use counts as acceptance; regions not named (UAE residents unconfirmed). No transfer is needed - any 'migrate your funds' message is a scam"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -8,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-25-us-china-truce",
-    "ctx-2026-12-26-binance-dprk-intrusions"
+    "ctx-2026-12-26-binance-dprk-intrusions",
+    "ctx-2027-01-01-us-iran-strike-risk-crypto"
    ],
    "stretch_points": 0,
    "band_sessions": 19,
@@ -287,8 +303,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 60.14,
-   "change24h_pct": -1.167,
+   "last": 60.15,
+   "change24h_pct": -1.393,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -305,7 +321,7 @@
    "macd_cross": null,
    "pct_b": 0.642,
    "atr14": 2.9950000000000006,
-   "stop_suggest": 54.15,
+   "stop_suggest": 54.16,
    "target1": 61.38,
    "target2": 64.65019999999978,
    "hi52": 124.95,
@@ -315,8 +331,8 @@
    "core_score": -35,
    "prev_close": 59.81,
    "hi52_bars": 260,
-   "off_52w_high_pct": -51.87,
-   "off_window_high_pct": -51.87,
+   "off_52w_high_pct": -51.86,
+   "off_window_high_pct": -51.86,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 59.81,
@@ -352,16 +368,22 @@
     {
      "id": "binance-asia-bhutan-2027-01-01",
      "gate": "info",
-     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
+     "title": "From Jan 1 Binance makes Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not on the regulator's public register) the contracting party and data controller for 'notified' users of its Abu Dhabi (ADGM) entities. Custody and trading reportedly stay with the Abu Dhabi entities; continued use counts as acceptance; regions not named (UAE residents unconfirmed). No transfer is needed - any 'migrate your funds' message is a scam"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -8,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-25-us-china-truce",
-    "ctx-2026-12-26-binance-dprk-intrusions"
+    "ctx-2026-12-26-binance-dprk-intrusions",
+    "ctx-2027-01-01-us-iran-strike-risk-crypto"
    ],
    "stretch_points": 0,
    "band_sessions": 15,
@@ -379,8 +401,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.7428,
-   "change24h_pct": -2.584,
+   "last": 0.7417,
+   "change24h_pct": -2.881,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -397,7 +419,7 @@
    "macd_cross": null,
    "pct_b": 0.157,
    "atr14": 0.035014285714285706,
-   "stop_suggest": 0.7077857142857144,
+   "stop_suggest": 0.7066857142857144,
    "target1": 0.8191,
    "target2": 0.8491660000000012,
    "hi52": 1.6999,
@@ -407,8 +429,8 @@
    "core_score": -35,
    "prev_close": 0.7398,
    "hi52_bars": 260,
-   "off_52w_high_pct": -56.3,
-   "off_window_high_pct": -56.3,
+   "off_52w_high_pct": -56.37,
+   "off_window_high_pct": -56.37,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 0.7398,
@@ -417,7 +439,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.18,
+   "rr": 2.21,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -444,16 +466,22 @@
     {
      "id": "binance-asia-bhutan-2027-01-01",
      "gate": "info",
-     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
+     "title": "From Jan 1 Binance makes Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not on the regulator's public register) the contracting party and data controller for 'notified' users of its Abu Dhabi (ADGM) entities. Custody and trading reportedly stay with the Abu Dhabi entities; continued use counts as acceptance; regions not named (UAE residents unconfirmed). No transfer is needed - any 'migrate your funds' message is a scam"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -8,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-25-us-china-truce",
-    "ctx-2026-12-26-binance-dprk-intrusions"
+    "ctx-2026-12-26-binance-dprk-intrusions",
+    "ctx-2027-01-01-us-iran-strike-risk-crypto"
    ],
    "stretch_points": 0,
    "band_sessions": 19,
@@ -471,8 +499,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.04649,
-   "change24h_pct": -2.923,
+   "last": 0.04645,
+   "change24h_pct": -3.169,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -499,8 +527,8 @@
    "core_score": -35,
    "prev_close": 0.04614,
    "hi52_bars": 260,
-   "off_52w_high_pct": -60.8,
-   "off_window_high_pct": -60.8,
+   "off_52w_high_pct": -60.84,
+   "off_window_high_pct": -60.84,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 0.04614,
@@ -509,7 +537,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.55,
+   "rr": 1.59,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -536,16 +564,22 @@
     {
      "id": "binance-asia-bhutan-2027-01-01",
      "gate": "info",
-     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
+     "title": "From Jan 1 Binance makes Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not on the regulator's public register) the contracting party and data controller for 'notified' users of its Abu Dhabi (ADGM) entities. Custody and trading reportedly stay with the Abu Dhabi entities; continued use counts as acceptance; regions not named (UAE residents unconfirmed). No transfer is needed - any 'migrate your funds' message is a scam"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -8,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-25-us-china-truce",
-    "ctx-2026-12-26-binance-dprk-intrusions"
+    "ctx-2026-12-26-binance-dprk-intrusions",
+    "ctx-2027-01-01-us-iran-strike-risk-crypto"
    ],
    "stretch_points": 0,
    "band_sessions": 15,
@@ -563,8 +597,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 7.439,
-   "change24h_pct": -3.988,
+   "last": 7.426,
+   "change24h_pct": -4.267,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -591,8 +625,8 @@
    "core_score": -35,
    "prev_close": 7.408,
    "hi52_bars": 260,
-   "off_52w_high_pct": -52.85,
-   "off_window_high_pct": -52.85,
+   "off_52w_high_pct": -52.93,
+   "off_window_high_pct": -52.93,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 7.408,
@@ -601,7 +635,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.8,
+   "rr": 0.84,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -628,16 +662,22 @@
     {
      "id": "binance-asia-bhutan-2027-01-01",
      "gate": "info",
-     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
+     "title": "From Jan 1 Binance makes Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not on the regulator's public register) the contracting party and data controller for 'notified' users of its Abu Dhabi (ADGM) entities. Custody and trading reportedly stay with the Abu Dhabi entities; continued use counts as acceptance; regions not named (UAE residents unconfirmed). No transfer is needed - any 'migrate your funds' message is a scam"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -8,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-25-us-china-truce",
-    "ctx-2026-12-26-binance-dprk-intrusions"
+    "ctx-2026-12-26-binance-dprk-intrusions",
+    "ctx-2027-01-01-us-iran-strike-risk-crypto"
    ],
    "stretch_points": 0,
    "band_sessions": 15,
@@ -655,8 +695,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 5.548,
-   "change24h_pct": -3.058,
+   "last": 5.54,
+   "change24h_pct": -3.383,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -673,7 +713,7 @@
    "macd_cross": null,
    "pct_b": 0.151,
    "atr14": 0.28099999999999997,
-   "stop_suggest": 5.267,
+   "stop_suggest": 5.259,
    "target1": 6.145,
    "target2": 6.223959999999982,
    "hi52": 12.008,
@@ -683,8 +723,8 @@
    "core_score": -35,
    "prev_close": 5.513,
    "hi52_bars": 260,
-   "off_52w_high_pct": -53.8,
-   "off_window_high_pct": -53.8,
+   "off_52w_high_pct": -53.86,
+   "off_window_high_pct": -53.86,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 5.513,
@@ -693,7 +733,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.12,
+   "rr": 2.15,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -720,16 +760,22 @@
     {
      "id": "binance-asia-bhutan-2027-01-01",
      "gate": "info",
-     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
+     "title": "From Jan 1 Binance makes Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not on the regulator's public register) the contracting party and data controller for 'notified' users of its Abu Dhabi (ADGM) entities. Custody and trading reportedly stay with the Abu Dhabi entities; continued use counts as acceptance; regions not named (UAE residents unconfirmed). No transfer is needed - any 'migrate your funds' message is a scam"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -8,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-25-us-china-truce",
-    "ctx-2026-12-26-binance-dprk-intrusions"
+    "ctx-2026-12-26-binance-dprk-intrusions",
+    "ctx-2027-01-01-us-iran-strike-risk-crypto"
    ],
    "stretch_points": 0,
    "band_sessions": 21,
@@ -747,8 +793,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.1255,
-   "change24h_pct": -2.789,
+   "last": 0.1254,
+   "change24h_pct": -3.241,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -775,8 +821,8 @@
    "core_score": -35,
    "prev_close": 0.1247,
    "hi52_bars": 260,
-   "off_52w_high_pct": -56.53,
-   "off_window_high_pct": -56.53,
+   "off_52w_high_pct": -56.56,
+   "off_window_high_pct": -56.56,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 0.1247,
@@ -785,7 +831,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.82,
+   "rr": 0.84,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -812,16 +858,22 @@
     {
      "id": "binance-asia-bhutan-2027-01-01",
      "gate": "info",
-     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
+     "title": "From Jan 1 Binance makes Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not on the regulator's public register) the contracting party and data controller for 'notified' users of its Abu Dhabi (ADGM) entities. Custody and trading reportedly stay with the Abu Dhabi entities; continued use counts as acceptance; regions not named (UAE residents unconfirmed). No transfer is needed - any 'migrate your funds' message is a scam"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -8,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-25-us-china-truce",
-    "ctx-2026-12-26-binance-dprk-intrusions"
+    "ctx-2026-12-26-binance-dprk-intrusions",
+    "ctx-2027-01-01-us-iran-strike-risk-crypto"
    ],
    "stretch_points": 0,
    "band_sessions": 22,
@@ -840,7 +892,7 @@
    "currency": "USD",
    "source": "binance",
    "last": 0.696,
-   "change24h_pct": -0.287,
+   "change24h_pct": -0.429,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -904,16 +956,22 @@
     {
      "id": "binance-asia-bhutan-2027-01-01",
      "gate": "info",
-     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
+     "title": "From Jan 1 Binance makes Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not on the regulator's public register) the contracting party and data controller for 'notified' users of its Abu Dhabi (ADGM) entities. Custody and trading reportedly stay with the Abu Dhabi entities; continued use counts as acceptance; regions not named (UAE residents unconfirmed). No transfer is needed - any 'migrate your funds' message is a scam"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -8,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-25-us-china-truce",
-    "ctx-2026-12-26-binance-dprk-intrusions"
+    "ctx-2026-12-26-binance-dprk-intrusions",
+    "ctx-2027-01-01-us-iran-strike-risk-crypto"
    ],
    "stretch_points": 0,
    "band_sessions": 16,
@@ -931,8 +989,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 39.79,
-   "change24h_pct": -3.749,
+   "last": 39.7,
+   "change24h_pct": -4.314,
    "score": -60,
    "signal": "STRONG SELL",
    "reasons": [
@@ -950,7 +1008,7 @@
    "macd_cross": "bearish",
    "pct_b": 0.256,
    "atr14": 1.9057142857142841,
-   "stop_suggest": 37.88428571428572,
+   "stop_suggest": 37.79428571428572,
    "target1": 41.26620000000005,
    "target2": 43.86,
    "hi52": 75.0,
@@ -960,8 +1018,8 @@
    "core_score": -60,
    "prev_close": 40.0,
    "hi52_bars": 260,
-   "off_52w_high_pct": -46.95,
-   "off_window_high_pct": -46.95,
+   "off_52w_high_pct": -47.07,
+   "off_window_high_pct": -47.07,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 40.0,
@@ -970,7 +1028,7 @@
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.77,
+   "rr": 0.82,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -997,16 +1055,22 @@
     {
      "id": "binance-asia-bhutan-2027-01-01",
      "gate": "info",
-     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
+     "title": "From Jan 1 Binance makes Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not on the regulator's public register) the contracting party and data controller for 'notified' users of its Abu Dhabi (ADGM) entities. Custody and trading reportedly stay with the Abu Dhabi entities; continued use counts as acceptance; regions not named (UAE residents unconfirmed). No transfer is needed - any 'migrate your funds' message is a scam"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -5,
+   "score_ctx": -8,
    "ctx_items": [
     "ctx-2026-12-08-tether-cushion",
     "ctx-2026-12-15-dollar-riskoff",
     "ctx-2026-12-18-global-tightening",
     "ctx-2026-12-25-us-china-truce",
-    "ctx-2026-12-26-binance-dprk-intrusions"
+    "ctx-2026-12-26-binance-dprk-intrusions",
+    "ctx-2027-01-01-us-iran-strike-risk-crypto"
    ],
    "stretch_points": 0,
    "band_sessions": 2,
@@ -1069,17 +1133,23 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": 0,
    "band_sessions": 8,
@@ -1146,7 +1216,7 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "enbd-icd-dib-swap",
@@ -1157,12 +1227,18 @@
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": 5,
+   "score_ctx": 4,
    "ctx_items": [
     "ctx-2026-12-08-dib-ei-deal",
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": 0,
    "band_sessions": 3,
@@ -1228,7 +1304,7 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "enbd-icd-dib-swap",
@@ -1239,12 +1315,18 @@
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": 5,
+   "score_ctx": 4,
    "ctx_items": [
     "ctx-2026-12-08-dib-ei-deal",
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": -30,
    "band_sessions": 3,
@@ -1308,17 +1390,23 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": 0,
    "band_sessions": 20,
@@ -1381,17 +1469,23 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": 0,
    "band_sessions": 8,
@@ -1455,17 +1549,23 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": 0,
    "band_sessions": 5,
@@ -1528,17 +1628,23 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": 0,
    "band_sessions": 9,
@@ -1607,18 +1713,24 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -4,
    "ctx_items": [
     "ctx-2026-12-08-emaardev-offer",
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": 0,
    "band_sessions": 20,
@@ -1681,17 +1793,23 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": 0,
    "band_sessions": 8,
@@ -1756,17 +1874,23 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": -10,
    "band_sessions": 1,
@@ -1830,17 +1954,23 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": 0,
    "band_sessions": 8,
@@ -1905,7 +2035,7 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "fab-rights-2026",
@@ -1916,12 +2046,18 @@
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -10,
+   "score_ctx": -12,
    "ctx_items": [
     "ctx-2026-12-07-fab-rights",
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": 0,
    "band_sessions": 16,
@@ -1985,17 +2121,23 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": 0,
    "band_sessions": 13,
@@ -2059,17 +2201,23 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": 0,
    "band_sessions": 20,
@@ -2133,17 +2281,23 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": 0,
    "band_sessions": 5,
@@ -2208,17 +2362,23 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": -30,
    "band_sessions": 20,
@@ -2282,17 +2442,23 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": -2,
+   "score_ctx": -4,
    "ctx_items": [
-    "ctx-2026-12-08-gulf-shipping"
+    "ctx-2026-12-08-gulf-shipping",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": 0,
    "band_sessions": 9,
@@ -2356,18 +2522,24 @@
     {
      "id": "uae-waters-tanker-strikes",
      "gate": "info",
-     "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)"
+     "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)"
     },
     {
      "id": "uae-new-year-2027-01-01",
      "gate": "info",
      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4"
+    },
+    {
+     "id": "us-iran-strike-watch",
+     "gate": "info",
+     "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys"
     }
    ],
-   "score_ctx": 0,
+   "score_ctx": -2,
    "ctx_items": [
     "ctx-2026-12-08-gulf-shipping",
-    "ctx-2026-12-24-adnocdrill-award"
+    "ctx-2026-12-24-adnocdrill-award",
+    "ctx-2027-01-01-us-iran-strike-risk-uae"
    ],
    "stretch_points": 0,
    "band_sessions": 8,
@@ -2380,8 +2552,8 @@
   }
  ],
  "portfolio": [],
- "engine_version": "1f0228fe77d5733ed7f7d0e60114d724c417408e",
- "data_ref_utc": "2027-01-01T07:09:54+00:00",
+ "engine_version": "8a39db8d093aeb1ba9266aed1dd50aa217bfa579",
+ "data_ref_utc": "2027-01-01T07:19:44+00:00",
  "regime": {
   "crypto": {
    "state": "risk_off",
@@ -2428,7 +2600,7 @@
     {
      "id": "event_window",
      "label": "Event window",
-     "detail": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys); UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4",
+     "detail": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys); UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4; US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys",
      "kind": "context"
     }
    ],
@@ -2440,9 +2612,9 @@
  },
  "venue_health": {
   "status": "ok",
-  "usdt_usd_kraken": 0.99869,
-  "usdc_usdt_binance": 1.00109,
-  "btc_gap_pct": -0.001,
+  "usdt_usd_kraken": 0.99872,
+  "usdc_usdt_binance": 1.00108,
+  "btc_gap_pct": 0.005,
   "btc_gap_basis": "same-moment quotes",
   "binance_cex_assets_d1": -0.898,
   "notes": [],
@@ -2451,175 +2623,175 @@
  "data_health": {
   "BTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ETHUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "binance"
   },
   "BNBUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "binance"
   },
   "SOLUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "binance"
   },
   "XRPUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "binance"
   },
   "DOGEUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LINKUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "binance"
   },
   "AVAXUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ADAUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "binance"
   },
   "GRAMUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "binance"
   },
   "EMAAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "yahoo:EMAAR.AE"
   },
   "EMIRATESNBD": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "yahoo:EMIRATESNBD.AE"
   },
   "DIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "yahoo:DIB.AE"
   },
   "SALIK": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "yahoo:SALIK.AE"
   },
   "DEWA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "yahoo:DEWA.AE"
   },
   "TALABAT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "yahoo:TALABAT.AE"
   },
   "AIRARABIA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "yahoo:AIRARABIA.AE"
   },
   "ALDAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ALDAR"
   },
   "FAB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "tradingview:ADX:FAB"
   },
   "ADCB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADCB"
   },
   "IHC": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "tradingview:ADX:IHC"
   },
   "EAND": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ETISALAT"
   },
   "ADNOCGAS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCGAS"
   },
   "ADIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADIB"
   },
   "EMAARDEV": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "yahoo:EMAARDEV.AE"
   },
   "DU": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "yahoo:DU.AE"
   },
   "TECOM": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "yahoo:TECOM.AE"
   },
   "ADNOCDRILL": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T07:09:54+00:00",
+   "last_ok_utc": "2027-01-01T07:19:44+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCDRILL"
   }
@@ -2635,7 +2807,7 @@
   },
   {
    "id": "uae-waters-tanker-strikes",
-   "title": "Gulf: a car carrier was hit by a projectile ~5 nm east of Fujairah (Dec 30, fire on board, no attribution) - the first UAE-coast hit since Dec 22; Houthis claimed attacks on Saudi energy sites and a tanker was struck at Aramco's Jazan refinery (Dec 30); two tankers hit off Oman Dec 28. Iran still refuses US talks until sanctions and the blockade end. No strike on UAE land - context only (a land strike would pause all UAE buys)",
+   "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)",
    "gate": "info",
    "targets": [
     "uae"
@@ -2700,20 +2872,29 @@
   },
   {
    "id": "binance-asia-bhutan-2027-01-01",
-   "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting",
+   "title": "From Jan 1 Binance makes Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not on the regulator's public register) the contracting party and data controller for 'notified' users of its Abu Dhabi (ADGM) entities. Custody and trading reportedly stay with the Abu Dhabi entities; continued use counts as acceptance; regions not named (UAE residents unconfirmed). No transfer is needed - any 'migrate your funds' message is a scam",
    "gate": "info",
    "targets": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "us-iran-strike-watch",
+   "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys",
+   "gate": "info",
+   "targets": [
+    "uae",
     "crypto"
    ]
   }
  ],
  "context": {
   "stale": false,
-  "generated_at_utc": "2026-12-31T07:18:41+00:00",
-  "items_used": 12
+  "generated_at_utc": "2027-01-01T07:18:32+00:00",
+  "items_used": 13
  },
  "forecasts": {
-  "open": 279,
+  "open": 285,
   "resolved": 159,
   "brier": 0.2768,
   "brier_climatology": 0.2591,
