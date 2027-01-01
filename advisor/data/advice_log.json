@@ -3184,6 +3184,20 @@
       "action": "pre-Jan 1 check: GO for the small monthly BTC/ETH buy; nothing else",
       "rationale": "No Binance/USDT incident (hot-wallet migration is routine, no user action; USDT ~12 bp soft, steady; no Jan 1 maintenance found). BTC +4.7% was a short squeeze after hawkish Fed minutes - still below its falling 50-day, so no opportunity/satellite buys. ETH just above its 50-day intraday (not confirmed). UAE: DEWA, TALABAT, AIRARABIA, TECOM, ALDAR pass the entry rules - no broker (no push). Fujairah ship hit Dec 30 - no land strike. No notification; the monthly routine sends the Jan 1 list.",
       "status": "no action"
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "monthly",
+      "action": "January list issued: 600 AED to USDT; $34 BTC + $34 ETH (50/50); rest USDT; 400 AED in the bank",
+      "rationale": "Core DCA is signal-agnostic; both coins officially below trend (ETH's cross unconfirmed) -> 50/50. Opportunity: no crypto BUY, UAE BUYs need a broker -> hold USDT. Satellite: no alt BUY+ -> wait. Venue check GO (two passes). Pushed once.",
+      "status": "pending user confirmation"
+    },
+    {
+      "date": "2027-01-01",
+      "ticker": "daily",
+      "action": "no change beyond the January list",
+      "rationale": "US weighing new strikes on Iran (no decision); no strike on UAE land; no Binance/USDT incident. Binance Asia (Bhutan) contracting change for notified users - check the app. TECOM STRONG BUY, AIRARABIA and ADNOCGAS pass the entry rules - no broker, UAE closed until Jan 4. No notification beyond the monthly one.",
+      "status": "no action"
     }
   ]
 }

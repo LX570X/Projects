@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-12-31T07:18:41+00:00",
+  "generated_at_utc": "2027-01-01T07:18:32+00:00",
   "items": [
     {
       "id": "ctx-2026-12-07-fab-rights",
@@ -18,7 +18,7 @@
         "https://gazewire.com/economy/fab-shareholders-back-aed15-billion-rights-issue-for-growth",
         "https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-board-approves-proposed-aed-15-billion-rights-issue"
       ],
-      "observed_at": "2026-12-31T07:18:41Z",
+      "observed_at": "2027-01-01T07:18:32Z",
       "expires_at": "2027-01-10T00:00:00Z",
       "half_life_days": 7,
       "mechanism": "AED 15bn rights issue at AED 13.52 (~30% discount), approved Dec 7, Mubadala taking up in full: the ex-rights adjustment is a mechanical gap the chart reads as a breakdown, and new supply overhangs the stock until subscription completes (mid-March 2027)."
@@ -39,7 +39,7 @@
         "https://www.khaleejtimes.com/business/emaar-closes-in-on-full-ownership-of-emaar-development",
         "https://www.emaar.com/en/investor-relations/emaar-development-acquisition-offer"
       ],
-      "observed_at": "2026-12-31T07:18:41Z",
+      "observed_at": "2027-01-01T07:18:32Z",
       "expires_at": "2027-01-10T00:00:00Z",
       "half_life_days": 7,
       "mechanism": "Emaar owns >97% after the Dh15 offer: settlement Dec 22, then squeeze-out of the rest at Dh15 and delisting (~Jan 8) - the price is fixed at the offer; no trade."
@@ -61,7 +61,7 @@
         "https://www.bloomberg.com/news/articles/2026-12-23/dubai-consolidates-stake-in-top-lender-in-4-8-billion-deal",
         "https://edgeconsultancykw.com/emirates-nbd-icd-agreement-dubai-islamic-bank-majority-stake/"
       ],
-      "observed_at": "2026-12-31T07:18:41Z",
+      "observed_at": "2027-01-01T07:18:32Z",
       "expires_at": "2027-01-06T00:00:00Z",
       "half_life_days": 7,
       "mechanism": "Dubai bank consolidation: ENBD to ~51.4% of DIB; CMA exempted ENBD from a mandatory offer; the ICD swap ratio (~AED 9 per DIB) is related-party and not offered to minorities. DIB up ~15% in three sessions to ~11.56 with no disclosure - speculative. ENBD EGM Jan 14; buys paused."
@@ -79,13 +79,13 @@
       "verified": true,
       "source_tier": "secondary",
       "sources": [
-        "https://political.org/2026/12/30/projectile-strikes-vehicle-carrier-off-fujairah-causing-fire-ukmto-says/",
-        "https://www.thenationalnews.com/news/mena/2026/12/30/tanker-at-aramco-refinery-struck-by-projectile-ukmto-says/"
+        "https://thedefensepost.com/2026/12/31/projectile-vehicle-carrier-fujairah/",
+        "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
       ],
-      "observed_at": "2026-12-31T07:18:41Z",
+      "observed_at": "2027-01-01T07:18:32Z",
       "expires_at": "2027-01-10T00:00:00Z",
       "half_life_days": 5,
-      "mechanism": "A car carrier was hit ~5 nm off Fujairah on Dec 30 (fire, no attribution) - the first UAE-coast hit since Dec 22; Windward counts ~10 attacks at the Fujairah/Khor Fakkan/Dibba anchorages in a month (unverified). Houthis claimed attacks on Saudi energy sites and a tanker was hit at Jazan (Dec 30). Iran refuses talks until sanctions and the blockade end. No strike on UAE land. Brent fell anyway (US crude build)."
+      "mechanism": "Ship attacks near the UAE keep rising: car carrier hit off Fujairah Dec 30; Iran claims 13 tankers exploded east of Hormuz over two nights (unverified); 22+ vessels struck in December (JMIC). Brent back to ~$90 on Dec 31 on the US-Iran strike report. No strike on UAE land."
     },
     {
       "id": "ctx-2026-12-08-tether-cushion",
@@ -103,10 +103,10 @@
         "https://cryptonews.net/news/finance/33885225/",
         "https://www.livebitcoinnews.com/usdt-redemptions-stablecoin-supply-36-9b-may-peak/"
       ],
-      "observed_at": "2026-12-31T07:18:41Z",
+      "observed_at": "2027-01-01T07:18:32Z",
       "expires_at": "2027-01-10T00:00:00Z",
       "half_life_days": 5,
-      "mechanism": "USDT ~12 bp under $1 (Kraken 0.99878), steady; stablecoin supply flat. Tether's 'above $6B' cushion vs outside estimates of $2-3B; attestation expected late January. DIFC reserve rule from Jan 1: analysts say USDT's gold/BTC reserves fall outside the DIFC test (not a ban; DIFC only; Binance's ADGM/VARA licences unaffected)."
+      "mechanism": "USDT ~13 bp under $1 (Kraken 0.99869), steady; stablecoin supply flat. Tether's 'above $6B' cushion vs outside estimates of $2-3B; attestation expected late January. DIFC reserve rule from Jan 1: analysts say USDT's gold/BTC reserves fall outside the DIFC test (not a ban; DIFC only; Binance's ADGM/VARA licences unaffected)."
     },
     {
       "id": "ctx-2026-12-15-dollar-riskoff",
@@ -121,13 +121,13 @@
       "verified": true,
       "source_tier": "secondary",
       "sources": [
-        "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day/",
-        "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001"
+        "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026",
+        "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
       ],
-      "observed_at": "2026-12-31T07:18:41Z",
-      "expires_at": "2027-01-04T00:00:00Z",
+      "observed_at": "2027-01-01T07:18:32Z",
+      "expires_at": "2027-01-08T00:00:00Z",
       "half_life_days": 3,
-      "mechanism": "Tight money into year-end: US 10y ~5.06% (first year-end above 5% since 2001), the dollar ~107 (22-month high), a January hike ~85% priced before hawkish minutes. S&P -0.8% Dec 30 (third straight loss). BTC ETFs +$53.2M Dec 30, but 2026 is their first year of net outflows. Mt. Gox's ~34,358 BTC moved Dec 28 still sit in unlabelled wallets."
+      "mechanism": "Tight money: US 10y closed 2026 at ~5.20% (highest year-end since 1999) after oil jumped on the Iran report; DXY ~107.4; S&P -0.9% Dec 31 (four straight losses). BTC ETFs: 2026 their first year of net outflows. Mt. Gox's ~34,358 BTC moved Dec 28 still sit in unlabelled wallets."
     },
     {
       "id": "ctx-2026-12-18-global-tightening",
@@ -145,7 +145,7 @@
         "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike",
         "https://www.axios.com/2026/12/30/fed-minutes-inflation-rate-hikes"
       ],
-      "observed_at": "2026-12-31T07:18:41Z",
+      "observed_at": "2027-01-01T07:18:32Z",
       "expires_at": "2027-01-05T00:00:00Z",
       "half_life_days": 4,
       "mechanism": "Fed minutes (Dec 30): 'almost all participants' expect further hikes; a couple wanted 50 bp in December and said bigger hikes could follow without progress on inflation. January hike ~85% priced before the minutes (no post-minutes figure yet). FOMC Jan 27. Headwind for crypto."
@@ -166,7 +166,7 @@
         "https://www.thenationalnews.com/business/energy/2026/12/23/adnoc-drilling-secures-first-major-drill-to-operate-contract-worth-12bn/",
         "https://forbesmiddleeast.com/industry/energy/adnoc-drilling-wins-$12b-contract-for-first-drill-to-operate-project"
       ],
-      "observed_at": "2026-12-31T07:18:41Z",
+      "observed_at": "2027-01-01T07:18:32Z",
       "expires_at": "2027-01-03T00:00:00Z",
       "half_life_days": 4,
       "mechanism": "ADNOC Drilling won ~$1.2bn of four-year awards from ADNOC Onshore - its first Drill-to-Operate contract (wellhead tie-ins at five fields; ADX filing Dec 23; work from Jan 4)."
@@ -187,7 +187,7 @@
         "https://www.usnews.com/news/politics/articles/2026-12-23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
         "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
       ],
-      "observed_at": "2026-12-31T07:18:41Z",
+      "observed_at": "2027-01-01T07:18:32Z",
       "expires_at": "2027-01-04T00:00:00Z",
       "half_life_days": 3,
       "mechanism": "The US and China extended their trade truce six months to July 10, 2027 (announced Dec 23; export controls excluded) - a risk-on push behind BTC's move toward $50k and record US stocks, helped by short covering."
@@ -208,7 +208,7 @@
         "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
         "https://cryptobriefing.com/north-korean-hackers-binance-employee-computers/"
       ],
-      "observed_at": "2026-12-31T07:18:41Z",
+      "observed_at": "2027-01-01T07:18:32Z",
       "expires_at": "2027-01-05T00:00:00Z",
       "half_life_days": 3,
       "mechanism": "WSJ (Dec 25) and re-reports: North Korean (FaceStealer) hackers had access to at least five Binance staff computers, two executives', starting ~a year before the Oct 29 theft; Binance says fixed at the time, no losses, no client-asset exposure, separate from the TraderTraitor theft. No regulator reaction. Governance overhang for the FSRA review, not an incident."
@@ -229,32 +229,52 @@
         "https://coinmarketcap.com/academy/article/crypto-news-today-dec-29-2026",
         "https://u.today/mt-gox-suddenly-moves-17-billion-worth-of-btc-after-long-pause"
       ],
-      "observed_at": "2026-12-31T07:18:41Z",
+      "observed_at": "2027-01-01T07:18:32Z",
       "expires_at": "2027-01-08T00:00:00Z",
       "half_life_days": 4,
       "mechanism": "Mt. Gox-linked wallets moved ~34,358 BTC (~$1.66B) on Dec 28 to new addresses - the first big move since June. No exchange deposits or distributions yet; a possible supply overhang if creditor payouts follow."
     },
     {
-      "id": "ctx-2026-12-31-short-squeeze",
-      "scope": "asset",
+      "id": "ctx-2027-01-01-us-iran-strike-risk-uae",
+      "scope": "class",
       "targets": [
-        "BTCUSDT",
-        "ETHUSDT"
+        "uae"
       ],
-      "type": "positioning",
-      "direction": 0,
+      "type": "surprise",
+      "direction": -1,
       "magnitude": 1,
-      "confidence": 0.5,
+      "confidence": 0.4,
       "verified": true,
       "source_tier": "secondary",
       "sources": [
-        "https://finwire.io/news/crypto-news/why-is-bitcoin-price-rallying-december-31",
-        "https://finscans.com/news/2026/12/31/bitcoin-rallies-past-51000-as-350-million-in-shorts"
+        "https://www.bloomberg.com/news/articles/2026-12-31/trump-weighs-fresh-round-of-major-strikes-on-iran-nyt-says",
+        "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
       ],
-      "observed_at": "2026-12-31T07:18:41Z",
+      "observed_at": "2027-01-01T07:18:32Z",
+      "expires_at": "2027-01-08T00:00:00Z",
+      "half_life_days": 3,
+      "mechanism": "The US is weighing a new round of major strikes on Iran (NYT, Dec 31; no decision, Trump 'nothing imminent'). Iran says it is 'ready for war' and that US-linked regional infrastructure would be targets - a strike raises the risk of retaliation on Gulf states and of a sharp risk-off move in crypto, which trades while US markets are closed."
+    },
+    {
+      "id": "ctx-2027-01-01-us-iran-strike-risk-crypto",
+      "scope": "market",
+      "targets": [
+        "crypto"
+      ],
+      "type": "surprise",
+      "direction": -1,
+      "magnitude": 1,
+      "confidence": 0.4,
+      "verified": true,
+      "source_tier": "secondary",
+      "sources": [
+        "https://www.bloomberg.com/news/articles/2026-12-31/trump-weighs-fresh-round-of-major-strikes-on-iran-nyt-says",
+        "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+      ],
+      "observed_at": "2027-01-01T07:18:32Z",
       "expires_at": "2027-01-06T00:00:00Z",
-      "half_life_days": 2,
-      "mechanism": "The Dec 30-31 jump (BTC briefly >$51.6k) was amplified by ~$350M of BTC short liquidations (~82% of ~$425M) in thin holiday trading, with OKX open interest +6.6% (new leverage). Reported co-catalyst: a developer compromise on Bitcoin's 'Waystone' quantum upgrade. It came hours after hawkish Fed minutes, so there is no macro support: neutral, prone to reverse."
+      "half_life_days": 3,
+      "mechanism": "The US is weighing a new round of major strikes on Iran (NYT, Dec 31; no decision, Trump 'nothing imminent'). Iran says it is 'ready for war' and that US-linked regional infrastructure would be targets - a strike raises the risk of retaliation on Gulf states and of a sharp risk-off move in crypto, which trades while US markets are closed."
     }
   ]
 }
