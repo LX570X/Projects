@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2027-01-01T05:49:15+00:00",
+ "generated_at_utc": "2027-01-01T07:10:27+00:00",
  "signals": [
   {
    "ticker": "BTCUSDT",
@@ -8,8 +8,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 49146.8,
-   "change24h_pct": -4.023,
+   "last": 49357.36,
+   "change24h_pct": -2.981,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -26,7 +26,7 @@
    "macd_cross": null,
    "pct_b": 0.765,
    "atr14": 2219.624285714285,
-   "stop_suggest": 44707.55142857143,
+   "stop_suggest": 44918.11142857143,
    "target1": 49999.98,
    "target2": 53580.36180000005,
    "hi52": 87395.67,
@@ -36,8 +36,8 @@
    "core_score": -35,
    "prev_close": 49382.95,
    "hi52_bars": 260,
-   "off_52w_high_pct": -43.77,
-   "off_window_high_pct": -43.77,
+   "off_52w_high_pct": -43.52,
+   "off_window_high_pct": -43.52,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 49382.95,
@@ -46,7 +46,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.19,
+   "rr": 0.14,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -69,6 +69,11 @@
      "id": "dfsa-fiat-token-2027-01-01",
      "gate": "info",
      "title": "DFSA (DIFC) 'fiat crypto token' reserve test takes effect Jan 1: reserves must be fully in the pegged currency - analysts say USDT's mix likely falls outside (not a ban; DIFC only; Binance's ADGM/VARA rules unchanged)"
+    },
+    {
+     "id": "binance-asia-bhutan-2027-01-01",
+     "gate": "info",
+     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
     }
    ],
    "score_ctx": -7,
@@ -97,8 +102,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 1593.93,
-   "change24h_pct": -3.265,
+   "last": 1601.55,
+   "change24h_pct": -2.296,
    "score": 15,
    "signal": "HOLD",
    "reasons": [
@@ -115,9 +120,9 @@
    "macd_cross": null,
    "pct_b": 0.788,
    "atr14": 77.28642857142857,
-   "stop_suggest": 1439.357142857143,
-   "target1": 1599.62,
-   "target2": 1980.362142857143,
+   "stop_suggest": 1446.9771428571428,
+   "target1": 1833.4092857142857,
+   "target2": 1987.982142857143,
    "hi52": 2807.34,
    "lo52": 1243.2,
    "hi20": 1599.62,
@@ -125,8 +130,8 @@
    "core_score": 15,
    "prev_close": 1599.62,
    "hi52_bars": 260,
-   "off_52w_high_pct": -43.22,
-   "off_window_high_pct": -43.22,
+   "off_52w_high_pct": -42.95,
+   "off_window_high_pct": -42.95,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 1599.62,
@@ -135,8 +140,8 @@
    "band_raw": "HOLD",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.04,
-   "rr_basis": "level",
+   "rr": 1.5,
+   "rr_basis": "atr_cap",
    "buy_allowed": false,
    "gates": [
     {
@@ -158,6 +163,11 @@
      "id": "dfsa-fiat-token-2027-01-01",
      "gate": "info",
      "title": "DFSA (DIFC) 'fiat crypto token' reserve test takes effect Jan 1: reserves must be fully in the pegged currency - analysts say USDT's mix likely falls outside (not a ban; DIFC only; Binance's ADGM/VARA rules unchanged)"
+    },
+    {
+     "id": "binance-asia-bhutan-2027-01-01",
+     "gate": "info",
+     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
     }
    ],
    "score_ctx": -5,
@@ -185,8 +195,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 462.3,
-   "change24h_pct": -3.143,
+   "last": 462.8,
+   "change24h_pct": -2.466,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -203,7 +213,7 @@
    "macd_cross": null,
    "pct_b": 0.731,
    "atr14": 16.380714285714276,
-   "stop_suggest": 429.53857142857146,
+   "stop_suggest": 430.03857142857146,
    "target1": 467.9,
    "target2": 502.8665999999989,
    "hi52": 809.99,
@@ -213,8 +223,8 @@
    "core_score": -35,
    "prev_close": 463.6,
    "hi52_bars": 260,
-   "off_52w_high_pct": -42.93,
-   "off_window_high_pct": -42.93,
+   "off_52w_high_pct": -42.86,
+   "off_window_high_pct": -42.86,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 463.6,
@@ -223,7 +233,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.17,
+   "rr": 0.16,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -246,6 +256,11 @@
      "id": "dfsa-fiat-token-2027-01-01",
      "gate": "info",
      "title": "DFSA (DIFC) 'fiat crypto token' reserve test takes effect Jan 1: reserves must be fully in the pegged currency - analysts say USDT's mix likely falls outside (not a ban; DIFC only; Binance's ADGM/VARA rules unchanged)"
+    },
+    {
+     "id": "binance-asia-bhutan-2027-01-01",
+     "gate": "info",
+     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
     }
    ],
    "score_ctx": -5,
@@ -272,8 +287,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 59.91,
-   "change24h_pct": -2.076,
+   "last": 60.14,
+   "change24h_pct": -1.167,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -290,7 +305,7 @@
    "macd_cross": null,
    "pct_b": 0.642,
    "atr14": 2.9950000000000006,
-   "stop_suggest": 53.919999999999995,
+   "stop_suggest": 54.15,
    "target1": 61.38,
    "target2": 64.65019999999978,
    "hi52": 124.95,
@@ -300,8 +315,8 @@
    "core_score": -35,
    "prev_close": 59.81,
    "hi52_bars": 260,
-   "off_52w_high_pct": -52.05,
-   "off_window_high_pct": -52.05,
+   "off_52w_high_pct": -51.87,
+   "off_window_high_pct": -51.87,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 59.81,
@@ -310,7 +325,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.25,
+   "rr": 0.21,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -333,6 +348,11 @@
      "id": "dfsa-fiat-token-2027-01-01",
      "gate": "info",
      "title": "DFSA (DIFC) 'fiat crypto token' reserve test takes effect Jan 1: reserves must be fully in the pegged currency - analysts say USDT's mix likely falls outside (not a ban; DIFC only; Binance's ADGM/VARA rules unchanged)"
+    },
+    {
+     "id": "binance-asia-bhutan-2027-01-01",
+     "gate": "info",
+     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
     }
    ],
    "score_ctx": -5,
@@ -359,8 +379,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.74,
-   "change24h_pct": -3.356,
+   "last": 0.7428,
+   "change24h_pct": -2.584,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -377,7 +397,7 @@
    "macd_cross": null,
    "pct_b": 0.157,
    "atr14": 0.035014285714285706,
-   "stop_suggest": 0.7049857142857143,
+   "stop_suggest": 0.7077857142857144,
    "target1": 0.8191,
    "target2": 0.8491660000000012,
    "hi52": 1.6999,
@@ -387,8 +407,8 @@
    "core_score": -35,
    "prev_close": 0.7398,
    "hi52_bars": 260,
-   "off_52w_high_pct": -56.47,
-   "off_window_high_pct": -56.47,
+   "off_52w_high_pct": -56.3,
+   "off_window_high_pct": -56.3,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 0.7398,
@@ -397,7 +417,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.26,
+   "rr": 2.18,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -420,6 +440,11 @@
      "id": "dfsa-fiat-token-2027-01-01",
      "gate": "info",
      "title": "DFSA (DIFC) 'fiat crypto token' reserve test takes effect Jan 1: reserves must be fully in the pegged currency - analysts say USDT's mix likely falls outside (not a ban; DIFC only; Binance's ADGM/VARA rules unchanged)"
+    },
+    {
+     "id": "binance-asia-bhutan-2027-01-01",
+     "gate": "info",
+     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
     }
    ],
    "score_ctx": -5,
@@ -446,8 +471,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.04608,
-   "change24h_pct": -4.02,
+   "last": 0.04649,
+   "change24h_pct": -2.923,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -474,8 +499,8 @@
    "core_score": -35,
    "prev_close": 0.04614,
    "hi52_bars": 260,
-   "off_52w_high_pct": -61.15,
-   "off_window_high_pct": -61.15,
+   "off_52w_high_pct": -60.8,
+   "off_window_high_pct": -60.8,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 0.04614,
@@ -484,7 +509,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.95,
+   "rr": 1.55,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -507,6 +532,11 @@
      "id": "dfsa-fiat-token-2027-01-01",
      "gate": "info",
      "title": "DFSA (DIFC) 'fiat crypto token' reserve test takes effect Jan 1: reserves must be fully in the pegged currency - analysts say USDT's mix likely falls outside (not a ban; DIFC only; Binance's ADGM/VARA rules unchanged)"
+    },
+    {
+     "id": "binance-asia-bhutan-2027-01-01",
+     "gate": "info",
+     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
     }
    ],
    "score_ctx": -5,
@@ -533,8 +563,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 7.396,
-   "change24h_pct": -5.289,
+   "last": 7.439,
+   "change24h_pct": -3.988,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -561,8 +591,8 @@
    "core_score": -35,
    "prev_close": 7.408,
    "hi52_bars": 260,
-   "off_52w_high_pct": -53.12,
-   "off_window_high_pct": -53.12,
+   "off_52w_high_pct": -52.85,
+   "off_window_high_pct": -52.85,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 7.408,
@@ -571,7 +601,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.93,
+   "rr": 0.8,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -594,6 +624,11 @@
      "id": "dfsa-fiat-token-2027-01-01",
      "gate": "info",
      "title": "DFSA (DIFC) 'fiat crypto token' reserve test takes effect Jan 1: reserves must be fully in the pegged currency - analysts say USDT's mix likely falls outside (not a ban; DIFC only; Binance's ADGM/VARA rules unchanged)"
+    },
+    {
+     "id": "binance-asia-bhutan-2027-01-01",
+     "gate": "info",
+     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
     }
    ],
    "score_ctx": -5,
@@ -620,8 +655,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 5.504,
-   "change24h_pct": -4.111,
+   "last": 5.548,
+   "change24h_pct": -3.058,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -638,7 +673,7 @@
    "macd_cross": null,
    "pct_b": 0.151,
    "atr14": 0.28099999999999997,
-   "stop_suggest": 5.223,
+   "stop_suggest": 5.267,
    "target1": 6.145,
    "target2": 6.223959999999982,
    "hi52": 12.008,
@@ -648,17 +683,17 @@
    "core_score": -35,
    "prev_close": 5.513,
    "hi52_bars": 260,
-   "off_52w_high_pct": -54.16,
-   "off_window_high_pct": -54.16,
+   "off_52w_high_pct": -53.8,
+   "off_window_high_pct": -53.8,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 5.513,
    "signal_live": "SELL",
-   "score_live": -50,
+   "score_live": -35,
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.28,
+   "rr": 2.12,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -681,6 +716,11 @@
      "id": "dfsa-fiat-token-2027-01-01",
      "gate": "info",
      "title": "DFSA (DIFC) 'fiat crypto token' reserve test takes effect Jan 1: reserves must be fully in the pegged currency - analysts say USDT's mix likely falls outside (not a ban; DIFC only; Binance's ADGM/VARA rules unchanged)"
+    },
+    {
+     "id": "binance-asia-bhutan-2027-01-01",
+     "gate": "info",
+     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
     }
    ],
    "score_ctx": -5,
@@ -707,8 +747,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.1242,
-   "change24h_pct": -3.721,
+   "last": 0.1255,
+   "change24h_pct": -2.789,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -735,8 +775,8 @@
    "core_score": -35,
    "prev_close": 0.1247,
    "hi52_bars": 260,
-   "off_52w_high_pct": -56.98,
-   "off_window_high_pct": -56.98,
+   "off_52w_high_pct": -56.53,
+   "off_window_high_pct": -56.53,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 0.1247,
@@ -745,7 +785,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 1.1,
+   "rr": 0.82,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -768,6 +808,11 @@
      "id": "dfsa-fiat-token-2027-01-01",
      "gate": "info",
      "title": "DFSA (DIFC) 'fiat crypto token' reserve test takes effect Jan 1: reserves must be fully in the pegged currency - analysts say USDT's mix likely falls outside (not a ban; DIFC only; Binance's ADGM/VARA rules unchanged)"
+    },
+    {
+     "id": "binance-asia-bhutan-2027-01-01",
+     "gate": "info",
+     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
     }
    ],
    "score_ctx": -5,
@@ -794,8 +839,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 0.693,
-   "change24h_pct": -1.702,
+   "last": 0.696,
+   "change24h_pct": -0.287,
    "score": -35,
    "signal": "SELL",
    "reasons": [
@@ -812,7 +857,7 @@
    "macd_cross": null,
    "pct_b": 0.129,
    "atr14": 0.035857142857142865,
-   "stop_suggest": 0.657142857142857,
+   "stop_suggest": 0.6601428571428571,
    "target1": 0.785,
    "target2": 0.8543400000000002,
    "hi52": 1.843,
@@ -823,7 +868,7 @@
    "prev_close": 0.691,
    "hi52_bars": 184,
    "off_52w_high_pct": null,
-   "off_window_high_pct": -62.4,
+   "off_window_high_pct": -62.24,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 0.691,
@@ -832,7 +877,7 @@
    "band_raw": "SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 2.57,
+   "rr": 2.48,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -855,6 +900,11 @@
      "id": "dfsa-fiat-token-2027-01-01",
      "gate": "info",
      "title": "DFSA (DIFC) 'fiat crypto token' reserve test takes effect Jan 1: reserves must be fully in the pegged currency - analysts say USDT's mix likely falls outside (not a ban; DIFC only; Binance's ADGM/VARA rules unchanged)"
+    },
+    {
+     "id": "binance-asia-bhutan-2027-01-01",
+     "gate": "info",
+     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
     }
    ],
    "score_ctx": -5,
@@ -881,8 +931,8 @@
    "kind": "crypto",
    "currency": "USD",
    "source": "binance",
-   "last": 39.56,
-   "change24h_pct": -4.491,
+   "last": 39.79,
+   "change24h_pct": -3.749,
    "score": -60,
    "signal": "STRONG SELL",
    "reasons": [
@@ -900,7 +950,7 @@
    "macd_cross": "bearish",
    "pct_b": 0.256,
    "atr14": 1.9057142857142841,
-   "stop_suggest": 37.65428571428572,
+   "stop_suggest": 37.88428571428572,
    "target1": 41.26620000000005,
    "target2": 43.86,
    "hi52": 75.0,
@@ -910,17 +960,17 @@
    "core_score": -60,
    "prev_close": 40.0,
    "hi52_bars": 260,
-   "off_52w_high_pct": -47.25,
-   "off_window_high_pct": -47.25,
+   "off_52w_high_pct": -46.95,
+   "off_window_high_pct": -46.95,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 40.0,
    "signal_live": "STRONG SELL",
-   "score_live": -60,
+   "score_live": -45,
    "band_raw": "STRONG SELL",
    "status": "RATED",
    "entry_hint": "neutral",
-   "rr": 0.9,
+   "rr": 0.77,
    "rr_basis": "level",
    "buy_allowed": false,
    "gates": [
@@ -943,6 +993,11 @@
      "id": "dfsa-fiat-token-2027-01-01",
      "gate": "info",
      "title": "DFSA (DIFC) 'fiat crypto token' reserve test takes effect Jan 1: reserves must be fully in the pegged currency - analysts say USDT's mix likely falls outside (not a ban; DIFC only; Binance's ADGM/VARA rules unchanged)"
+    },
+    {
+     "id": "binance-asia-bhutan-2027-01-01",
+     "gate": "info",
+     "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting"
     }
    ],
    "score_ctx": -5,
@@ -1029,7 +1084,7 @@
    "stretch_points": 0,
    "band_sessions": 8,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -1054,6 +1109,7 @@
     "fresh MACD bearish cross (last 3 sessions)",
     "RSI 61 neutral",
     "score 40 is within the 10-point hysteresis margin of STRONG BUY \u2014 band held (raw BUY)",
+    "live (unfinished bar at 38.8): would read BUY (score 25) if the session closed here \u2014 provisional, not the rating",
     "new buys blocked by event window: Emirates NBD to take ~51.4% of DIB: ICD swaps ~2.02bn DIB shares for 469.0M new ENBD shares (a related-party ratio, ~0.23 ENBD per DIB - not offered to minorities) on top of the 32.5% from the Emirates Islamic deal. CMA exempted ENBD from a mandatory offer. ENBD EGM Thu Jan 14 15:00 Dubai (75% of represented shares; adjourned if under 50% attend); EI completion ~Feb 19, swap ~Mar 12. New ENBD/DIB buys paused through the vote; re-check then whether to keep the pause to completion (new ENBD shares listed by ~Mar 22)"
    ],
    "rsi": 61.0,
@@ -1078,8 +1134,8 @@
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
    "bar_close": 38.48,
-   "signal_live": "STRONG BUY",
-   "score_live": 40,
+   "signal_live": "BUY",
+   "score_live": 25,
    "band_raw": "BUY",
    "status": "RATED",
    "entry_hint": "neutral",
@@ -1111,7 +1167,7 @@
    "stretch_points": 0,
    "band_sessions": 3,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "STRONG BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -1161,7 +1217,7 @@
    "session_date": "2026-12-31",
    "bar_close": 11.34,
    "signal_live": "STRONG BUY",
-   "score_live": 75,
+   "score_live": 65,
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "extended - wait",
@@ -1193,7 +1249,7 @@
    "stretch_points": -30,
    "band_sessions": 3,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "STRONG BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -1267,7 +1323,7 @@
    "stretch_points": 0,
    "band_sessions": 20,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "STRONG BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -1340,7 +1396,7 @@
    "stretch_points": 0,
    "band_sessions": 8,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -1414,7 +1470,7 @@
    "stretch_points": 0,
    "band_sessions": 5,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -1487,7 +1543,7 @@
    "stretch_points": 0,
    "band_sessions": 9,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -1567,7 +1623,7 @@
    "stretch_points": 0,
    "band_sessions": 20,
    "pinned_price": 15.0,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "EVENT-PINNED",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -1640,7 +1696,7 @@
    "stretch_points": 0,
    "band_sessions": 8,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -1689,7 +1745,7 @@
    "session_date": "2026-12-31",
    "bar_close": 3.52,
    "signal_live": "STRONG BUY",
-   "score_live": 60,
+   "score_live": 75,
    "band_raw": "STRONG BUY",
    "status": "RATED",
    "entry_hint": "extended - wait",
@@ -1715,7 +1771,7 @@
    "stretch_points": -10,
    "band_sessions": 1,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -1733,6 +1789,7 @@
    "score": 35,
    "signal": "BUY",
    "reasons": [
+    "UAE session in progress: rating held at the 2026-12-31 reading (score 35); live reading BUY (score 35) is provisional",
     "price above 50-day average (8.925) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
@@ -1760,7 +1817,7 @@
    "off_window_high_pct": null,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
-   "bar_close": 9.9,
+   "bar_close": null,
    "signal_live": "BUY",
    "score_live": 35,
    "band_raw": "BUY",
@@ -1788,7 +1845,7 @@
    "stretch_points": 0,
    "band_sessions": 8,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -1806,6 +1863,7 @@
    "score": 35,
    "signal": "BUY",
    "reasons": [
+    "UAE session in progress: rating held at the 2026-12-31 reading (score 35); live reading BUY (score 35) is provisional",
     "price above 50-day average (21.13) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
@@ -1834,7 +1892,7 @@
    "off_window_high_pct": null,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
-   "bar_close": 22.5,
+   "bar_close": null,
    "signal_live": "BUY",
    "score_live": 35,
    "band_raw": "BUY",
@@ -1868,7 +1926,7 @@
    "stretch_points": 0,
    "band_sessions": 16,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -1886,6 +1944,7 @@
    "score": 35,
    "signal": "BUY",
    "reasons": [
+    "UAE session in progress: rating held at the 2026-12-31 reading (score 35); live reading BUY (score 35) is provisional",
     "price above 50-day average (18.11) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
@@ -1913,7 +1972,7 @@
    "off_window_high_pct": null,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
-   "bar_close": 19.62,
+   "bar_close": null,
    "signal_live": "BUY",
    "score_live": 35,
    "band_raw": "BUY",
@@ -1941,7 +2000,7 @@
    "stretch_points": 0,
    "band_sessions": 13,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -1959,6 +2018,7 @@
    "score": -35,
    "signal": "SELL",
    "reasons": [
+    "UAE session in progress: rating held at the 2026-12-31 reading (score -35); live reading SELL (score -35) is provisional",
     "price below 50-day average (319.5) \u2014 downtrend",
     "20-day avg below 50-day avg (bearish structure)",
     "MACD momentum positive",
@@ -1986,7 +2046,7 @@
    "off_window_high_pct": null,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
-   "bar_close": 308.0,
+   "bar_close": null,
    "signal_live": "SELL",
    "score_live": -35,
    "band_raw": "SELL",
@@ -2014,7 +2074,7 @@
    "stretch_points": 0,
    "band_sessions": 20,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "SELL",
    "prev_trend_state": "below",
    "trend_state": "below",
@@ -2032,6 +2092,7 @@
    "score": 35,
    "signal": "BUY",
    "reasons": [
+    "UAE session in progress: rating held at the 2026-12-31 reading (score 35); live reading BUY (score 35) is provisional",
     "price above 50-day average (23.58) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum negative",
@@ -2059,7 +2120,7 @@
    "off_window_high_pct": null,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
-   "bar_close": 26.0,
+   "bar_close": null,
    "signal_live": "BUY",
    "score_live": 35,
    "band_raw": "BUY",
@@ -2087,7 +2148,7 @@
    "stretch_points": 0,
    "band_sessions": 5,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -2105,6 +2166,7 @@
    "score": 65,
    "signal": "STRONG BUY",
    "reasons": [
+    "UAE session in progress: rating held at the 2026-12-31 reading (score 65); live reading STRONG BUY (score 65) is provisional",
     "price above 50-day average (3.48) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum positive",
@@ -2133,7 +2195,7 @@
    "off_window_high_pct": null,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
-   "bar_close": 3.96,
+   "bar_close": null,
    "signal_live": "STRONG BUY",
    "score_live": 65,
    "band_raw": "STRONG BUY",
@@ -2161,7 +2223,7 @@
    "stretch_points": -30,
    "band_sessions": 20,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "STRONG BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -2179,12 +2241,12 @@
    "score": 50,
    "signal": "BUY",
    "reasons": [
+    "UAE session in progress: rating held at the 2026-12-31 reading (score 50); live reading BUY (score 50) is provisional",
     "price above 50-day average (23.17) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum flat (not scored)",
     "TradingView technical consensus bullish",
-    "RSI 58 neutral",
-    "score 50 is within the 10-point hysteresis margin of BUY \u2014 band held (raw STRONG BUY)"
+    "RSI 58 neutral"
    ],
    "rsi": 57.7,
    "sma20": 23.784,
@@ -2207,7 +2269,7 @@
    "off_window_high_pct": null,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
-   "bar_close": 24.2,
+   "bar_close": null,
    "signal_live": "BUY",
    "score_live": 50,
    "band_raw": "STRONG BUY",
@@ -2235,7 +2297,7 @@
    "stretch_points": 0,
    "band_sessions": 9,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -2253,12 +2315,12 @@
    "score": 50,
    "signal": "BUY",
    "reasons": [
+    "UAE session in progress: rating held at the 2026-12-31 reading (score 50); live reading BUY (score 50) is provisional",
     "price above 50-day average (5.878) \u2014 uptrend",
     "20-day avg above 50-day avg (bullish structure)",
     "MACD momentum flat (not scored)",
     "TradingView technical consensus bullish",
-    "RSI 57 neutral",
-    "score 50 is within the 10-point hysteresis margin of BUY \u2014 band held (raw STRONG BUY)"
+    "RSI 57 neutral"
    ],
    "rsi": 56.7,
    "sma20": 6.009,
@@ -2281,7 +2343,7 @@
    "off_window_high_pct": null,
    "bar_date": "2026-12-31",
    "session_date": "2026-12-31",
-   "bar_close": 6.05,
+   "bar_close": null,
    "signal_live": "BUY",
    "score_live": 50,
    "band_raw": "STRONG BUY",
@@ -2310,7 +2372,7 @@
    "stretch_points": 0,
    "band_sessions": 8,
    "pinned_price": null,
-   "intraday": false,
+   "intraday": true,
    "prev_band": "BUY",
    "prev_trend_state": "above",
    "trend_state": "above",
@@ -2318,8 +2380,8 @@
   }
  ],
  "portfolio": [],
- "engine_version": "03a78c08e36bfa0be4278777916168b27aae7a36",
- "data_ref_utc": "2027-01-01T05:48:41+00:00",
+ "engine_version": "1f0228fe77d5733ed7f7d0e60114d724c417408e",
+ "data_ref_utc": "2027-01-01T07:09:54+00:00",
  "regime": {
   "crypto": {
    "state": "risk_off",
@@ -2327,7 +2389,7 @@
     {
      "id": "liquidity_drain",
      "label": "Stablecoin supply shrinking",
-     "detail": "stablecoin supply -0.86% over 30d",
+     "detail": "stablecoin supply -0.85% over 30d",
      "kind": "risk"
     },
     {
@@ -2360,7 +2422,7 @@
     {
      "id": "gulf_security",
      "label": "Gulf security headlines",
-     "detail": "71 gulf_security headlines in 48h",
+     "detail": "72 gulf_security headlines in 48h",
      "kind": "risk"
     },
     {
@@ -2378,186 +2440,186 @@
  },
  "venue_health": {
   "status": "ok",
-  "usdt_usd_kraken": 0.99867,
-  "usdc_usdt_binance": 1.00108,
-  "btc_gap_pct": -0.006,
+  "usdt_usd_kraken": 0.99869,
+  "usdc_usdt_binance": 1.00109,
+  "btc_gap_pct": -0.001,
   "btc_gap_basis": "same-moment quotes",
-  "binance_cex_assets_d1": -0.872,
+  "binance_cex_assets_d1": -0.898,
   "notes": [],
   "prev_status": "ok"
  },
  "data_health": {
   "BTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ETHUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "binance"
   },
   "BNBUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "binance"
   },
   "SOLUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "binance"
   },
   "XRPUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "binance"
   },
   "DOGEUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LINKUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "binance"
   },
   "AVAXUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "binance"
   },
   "ADAUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "binance"
   },
   "GRAMUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "binance"
   },
   "LTCUSDT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "binance"
   },
   "EMAAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "yahoo:EMAAR.AE"
   },
   "EMIRATESNBD": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "yahoo:EMIRATESNBD.AE"
   },
   "DIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "yahoo:DIB.AE"
   },
   "SALIK": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "yahoo:SALIK.AE"
   },
   "DEWA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "yahoo:DEWA.AE"
   },
   "TALABAT": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "yahoo:TALABAT.AE"
   },
   "AIRARABIA": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "yahoo:AIRARABIA.AE"
   },
   "ALDAR": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ALDAR"
   },
   "FAB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "tradingview:ADX:FAB"
   },
   "ADCB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADCB"
   },
   "IHC": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "tradingview:ADX:IHC"
   },
   "EAND": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ETISALAT"
   },
   "ADNOCGAS": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCGAS"
   },
   "ADIB": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADIB"
   },
   "EMAARDEV": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "yahoo:EMAARDEV.AE"
   },
   "DU": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "yahoo:DU.AE"
   },
   "TECOM": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "yahoo:TECOM.AE"
   },
   "ADNOCDRILL": {
    "consecutive_failures": 0,
-   "last_ok_utc": "2027-01-01T05:48:41+00:00",
+   "last_ok_utc": "2027-01-01T07:09:54+00:00",
    "last_error": null,
    "source": "tradingview:ADX:ADNOCDRILL"
   }
@@ -2634,6 +2696,14 @@
    "gate": "info",
    "targets": [
     "uae"
+   ]
+  },
+  {
+   "id": "binance-asia-bhutan-2027-01-01",
+   "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting",
+   "gate": "info",
+   "targets": [
+    "crypto"
    ]
   }
  ],

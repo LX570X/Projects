@@ -1,59 +1,11 @@
 {
- "generated_at_utc": "2027-01-01T05:49:15+00:00",
+ "generated_at_utc": "2027-01-01T07:10:27+00:00",
  "alerts": [
   {
-   "ticker": "ETHUSDT",
-   "severity": "info",
-   "type": "signal_change",
-   "msg": "ETHUSDT: SELL -> HOLD (score -35 -> 15) - HAIRLINE 50-day cross: price is only 0.17% above the average, inside the 0.5% buffer, so no trend change was confirmed"
-  },
-  {
-   "ticker": "DOGEUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "DOGEUSDT moved -4.0% in the last day (now 0.04608 USD)"
-  },
-  {
-   "ticker": "LINKUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "LINKUSDT moved -5.3% in the last day (now 7.396 USD)"
-  },
-  {
-   "ticker": "AVAXUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "AVAXUSDT moved -4.1% in the last day (now 5.504 USD)"
-  },
-  {
-   "ticker": "TECOM",
-   "severity": "actionable",
-   "type": "signal_change",
-   "msg": "TECOM: BUY -> STRONG BUY (score 50 -> 60)"
-  },
-  {
-   "ticker": "TECOM",
-   "severity": "info",
-   "type": "macd",
-   "msg": "TECOM: MACD bullish cross"
-  },
-  {
    "ticker": "*",
    "severity": "info",
    "type": "event_gate",
-   "msg": "Event window open: US markets closed Fri Jan 1 (no ETF flows); US jobless claims moved to Thu Dec 31 13:30 UTC - holiday-thin crypto trading into the Jan 1 contribution (us-new-year-2027-01-01) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
-  },
-  {
-   "ticker": "*",
-   "severity": "info",
-   "type": "event_gate",
-   "msg": "Event window open: DFSA (DIFC) 'fiat crypto token' reserve test takes effect Jan 1: reserves must be fully in the pegged currency - analysts say USDT's mix likely falls outside (not a ban; DIFC only; Binance's ADGM/VARA rules unchanged) (dfsa-fiat-token-2027-01-01) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
-  },
-  {
-   "ticker": "*",
-   "severity": "info",
-   "type": "event_gate",
-   "msg": "Event window open: UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4 (uae-new-year-2027-01-01) \u2014 for information for EMAAR, EMIRATESNBD, DIB, SALIK, DEWA, TALABAT +12 more"
+   "msg": "Event window open: From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting (binance-asia-bhutan-2027-01-01) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
   }
  ]
 }
