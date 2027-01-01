@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_utc": "2026-12-31T07:18:41+00:00",
+  "updated_utc": "2027-01-01T05:55:24+00:00",
   "events": [
     {
       "id": "emaardev-offer",
@@ -242,7 +242,22 @@
       "gate": "info",
       "pinned_price": null,
       "source": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/"
+    },
+    {
+      "id": "binance-asia-bhutan-2027-01-01",
+      "type": "venue",
+      "title": "From Jan 1 Binance moves 'notified' users to Binance Asia Pte (Bhutan, Gelephu Mindfulness City; in-principle approval only, not yet on the regulator's register Dec 26). Reports say contracts move from the Abu Dhabi ADGM entity; regions not named. Binance says accounts, funds and trading do not change. If the app shows new terms, read them before accepting",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2027-01-01T00:00:00Z",
+      "end_utc": "2027-01-15T00:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://en.cryptonomist.ch/2026/12/26/binance-bhutan-expansion/; https://www.binance.com/square/post/403008203198856"
     }
   ],
-  "generated_at_utc": "2026-12-31T07:18:41+00:00"
+  "generated_at_utc": "2027-01-01T05:55:24+00:00"
 }
