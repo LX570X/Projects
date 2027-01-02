@@ -1,23 +1,41 @@
 {
- "generated_at_utc": "2027-01-01T07:20:18+00:00",
+ "generated_at_utc": "2027-01-02T07:10:54+00:00",
  "alerts": [
   {
-   "ticker": "LINKUSDT",
+   "ticker": "BINANCE",
    "severity": "info",
-   "type": "big_move",
-   "msg": "LINKUSDT moved -4.3% in the last day (now 7.426 USD)"
+   "type": "venue_health",
+   "msg": "BINANCE venue warning: 3 venue headlines from 3 sources in 6h."
   },
   {
-   "ticker": "LTCUSDT",
+   "ticker": "BTCUSDT",
    "severity": "info",
    "type": "big_move",
-   "msg": "LTCUSDT moved -4.3% in the last day (now 39.7 USD)"
+   "msg": "BTCUSDT moved -4.9% in the last day (now 46959.8 USD)"
   },
   {
-   "ticker": "*",
+   "ticker": "ETHUSDT",
    "severity": "info",
-   "type": "event_gate",
-   "msg": "Event window open: US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys (us-iran-strike-watch) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +23 more"
+   "type": "big_move",
+   "msg": "ETHUSDT moved -4.6% in the last day (now 1527.37 USD)"
+  },
+  {
+   "ticker": "SOLUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "SOLUSDT moved -4.4% in the last day (now 57.5 USD)"
+  },
+  {
+   "ticker": "DOGEUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "DOGEUSDT moved -5.8% in the last day (now 0.0438 USD)"
+  },
+  {
+   "ticker": "ADAUSDT",
+   "severity": "info",
+   "type": "big_move",
+   "msg": "ADAUSDT moved -4.9% in the last day (now 0.1195 USD)"
   }
  ]
 }

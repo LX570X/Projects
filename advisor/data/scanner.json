@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2027-01-01T07:19:44+00:00",
+ "generated_at_utc": "2027-01-02T07:10:21+00:00",
  "movers": [
   {
    "symbol": "PNUTUSDT",
@@ -12,93 +12,93 @@
    "setup": false
   },
   {
-   "symbol": "BANANAUSDT",
-   "last": 5.169,
-   "change24h_pct": 37.62,
-   "quote_volume24h": 15907677.538591,
-   "rsi": 88.8,
+   "symbol": "BICOUSDT",
+   "last": 0.00938,
+   "change24h_pct": 13.697,
+   "quote_volume24h": 11387862.0706385,
+   "rsi": 65.2,
    "above_sma20": true,
    "above_sma50": true,
-   "setup": false
+   "setup": true
   },
   {
-   "symbol": "ENJUSDT",
-   "last": 0.01839,
-   "change24h_pct": -19.307,
-   "quote_volume24h": 9189543.912348,
-   "rsi": 58.1,
-   "above_sma20": true,
-   "above_sma50": true,
-   "setup": false
-  },
-  {
-   "symbol": "C98USDT",
-   "last": 0.00838,
-   "change24h_pct": 17.532,
-   "quote_volume24h": 9259620.381688,
-   "rsi": 59.2,
+   "symbol": "ZECUSDT",
+   "last": 904.1,
+   "change24h_pct": -11.25,
+   "quote_volume24h": 158872239.672,
+   "rsi": 56.1,
    "above_sma20": true,
    "above_sma50": true,
    "setup": false
   },
   {
    "symbol": "HOMEUSDT",
-   "last": 0.00999,
-   "change24h_pct": -13.506,
-   "quote_volume24h": 25732846.00669,
-   "rsi": 59.4,
+   "last": 0.00899,
+   "change24h_pct": -10.902,
+   "quote_volume24h": 8633514.97337,
+   "rsi": 55.4,
    "above_sma20": true,
    "above_sma50": true,
    "setup": false
-  },
-  {
-   "symbol": "MINAUSDT",
-   "last": 0.04054,
-   "change24h_pct": -12.892,
-   "quote_volume24h": 11235336.672172,
-   "rsi": 56.4,
-   "above_sma20": true,
-   "above_sma50": true,
-   "setup": false
-  },
-  {
-   "symbol": "TURBOUSDT",
-   "last": 0.000544,
-   "change24h_pct": 10.794,
-   "quote_volume24h": 10010395.271164,
-   "rsi": 62.2,
-   "above_sma20": true,
-   "above_sma50": true,
-   "setup": true
   },
   {
    "symbol": "WLDUSDT",
-   "last": 0.2364,
-   "change24h_pct": -8.23,
-   "quote_volume24h": 21944867.27561,
-   "rsi": 48.3,
+   "last": 0.213,
+   "change24h_pct": -9.477,
+   "quote_volume24h": 13263704.8144,
+   "rsi": 40.7,
+   "above_sma20": false,
+   "above_sma50": false,
+   "setup": false
+  },
+  {
+   "symbol": "BANANAUSDT",
+   "last": 4.644,
+   "change24h_pct": -9.084,
+   "quote_volume24h": 18069217.694507,
+   "rsi": 75.3,
    "above_sma20": true,
    "above_sma50": true,
    "setup": false
   },
   {
-   "symbol": "COWUSDT",
-   "last": 0.1359,
-   "change24h_pct": 8.201,
-   "quote_volume24h": 5419163.57595,
-   "rsi": 78.5,
-   "above_sma20": true,
-   "above_sma50": true,
+   "symbol": "PEPEUSDT",
+   "last": 3.43e-06,
+   "change24h_pct": -8.777,
+   "quote_volume24h": 24090390.62452143,
+   "rsi": 39.1,
+   "above_sma20": false,
+   "above_sma50": false,
    "setup": false
   },
   {
-   "symbol": "AMPUSDT",
-   "last": 0.00047,
-   "change24h_pct": 7.306,
-   "quote_volume24h": 6728619.936417,
-   "rsi": 53.3,
-   "above_sma20": true,
-   "above_sma50": true,
+   "symbol": "SOXLBUSDT",
+   "last": 31.38,
+   "change24h_pct": -7.543,
+   "quote_volume24h": 6206040.95902,
+   "rsi": 38.9,
+   "above_sma20": false,
+   "above_sma50": false,
+   "setup": false
+  },
+  {
+   "symbol": "ARBUSDT",
+   "last": 0.0873,
+   "change24h_pct": -7.521,
+   "quote_volume24h": 7654022.46729,
+   "rsi": 30.1,
+   "above_sma20": false,
+   "above_sma50": false,
+   "setup": false
+  },
+  {
+   "symbol": "INJUSDT",
+   "last": 4.633,
+   "change24h_pct": -7.414,
+   "quote_volume24h": 6630142.08326,
+   "rsi": 36.6,
+   "above_sma20": false,
+   "above_sma50": false,
    "setup": false
   }
  ]
