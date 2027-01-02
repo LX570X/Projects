@@ -643,11 +643,11 @@
     "why_it_matters": "On a day when every asset on the crypto board fell and four names confirmed trend breaks, the system produced no trade. That is the design: the BTC stop is a single daily close below a fixed level and that level was not touched, and the satellite trigger needed a qualifying name and there was none. Both outcomes were computed, not decided."
   },
   "book_signal_state": {
-    "as_of": "2027-01-01",
-    "for_the_user": "January list issued Jan 1 (same shape as December: 600 AED to USDT, $34 BTC + $34 ETH, rest USDT, 400 AED in the bank). Nov/Dec lists never confirmed - if skipped, do not catch up. Check the Binance app for a Binance Asia (Bhutan) notice before trading. Still waiting for 'done' and for an answer on the optional USDC split.",
-    "crypto": "BTC ~49.4k (-3%), ~8% under its falling 50-day; ETH ~1,602, HOLD - hairline, unconfirmed 50-day cross. Other coins SELL. January core buy 50/50; no opportunity/satellite buys.",
-    "uae": "Closed Jan 1, reopens Jan 4. No broker. TECOM STRONG BUY, AIRARABIA, ADNOCGAS (stretched) pass the entry rules; ENBD/DIB paused (vote Jan 14); FAB paused; EMAARDEV pinned. No strike on UAE land; US-Iran strike watch.",
-    "macro": "US 10y closed 2026 ~5.20%; DXY ~107.4; S&P -0.9% Dec 31 to 7,266, VIX 17.7; Brent ~$90 Dec 31 on the NYT Iran-strike report (feed still shows Dec 30 $87.03)."
+    "as_of": "2027-01-02",
+    "for_the_user": "January list issued Jan 1 (600 AED to USDT, $34 BTC + $34 ETH, rest USDT, 400 AED in the bank) - any day this month, no rush. Update iPhone to iOS 27.3.1+ before logging in. All new UAE buys paused after the Jan 2 debris strike in Dubai. Still waiting for 'done' and for an answer on the optional USDC split.",
+    "crypto": "BTC ~46.96k (-4.9%), ~12% under its falling 50-day; ETH ~1,527, SELL again. All coins SELL; war resumed over the weekend. No opportunity/satellite buys.",
+    "uae": "Markets closed until Mon Jan 4. ALL new UAE buys paused (strike on UAE land Jan 2). No broker. Ratings still from Dec 31 (TECOM STRONG BUY, AIRARABIA, ADNOCGAS) - expect re-rating after a risk-off open.",
+    "macro": "US-Israel strikes on Iran resumed Jan 1-2; Iranian retaliation across the Gulf. US 10y ended 2026 ~5.20%; Brent $90.33 Dec 31, weekend WTI quotes ~+8%. Oil reopens Sun ~23:00 UTC; US markets Mon."
   },
   "bookkeeping_correction": {
     "found": "2026-09-29",
@@ -1208,6 +1208,10 @@
       "venue_check": "venue_health ok (USDT/USD Kraken 0.99869; USDC/USDT 1.0011; BTC gap -0.001%; reserves -0.9% 1d on price). No halt/hack/order; no Jan 1-3 maintenance for BTC/ETH/USDT spot.",
       "binance_asia": "From Jan 1 Binance Asia Pte (Bhutan GMC, in-principle approval only) becomes contracting party/data controller for notified users of the Abu Dhabi entities; custody/trading reportedly stay in Abu Dhabi; continued use = acceptance; UAE scope unconfirmed.",
       "decision": "GO for the January core DCA. No extra push (the monthly push already says to check the app). Suggest not adding larger sums to Binance until the scope is clear; USDC split still a proposal."
+    },
+    "status_2027_01_02": {
+      "venue_check": "Exchange ok (USDT/USD Kraken 0.99876; USDC/USDT 1.0010; BTC gap -0.018%; reserves -2.8% 1d with BTC -4.9%). Monitor 'warn' from Binance Wallet/Relay and the iOS advisory - not exchange incidents; tagger fixed. FDUSD ~0.9935 on Binance (informational).",
+      "decision": "January core DCA still valid (signal-agnostic; no venue alert) - any day this month, fixed size. Push sent: update iOS before logging in. USDC split still a proposal."
     }
   },
   "pre_uae_trade_fixes": [

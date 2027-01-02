@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_utc": "2027-01-01T07:18:32+00:00",
+  "updated_utc": "2027-01-02T07:20:07+00:00",
   "events": [
     {
       "id": "emaardev-offer",
@@ -20,7 +20,7 @@
     {
       "id": "uae-waters-tanker-strikes",
       "type": "geopolitical",
-      "title": "Gulf: car carrier hit ~5 nm off Fujairah Dec 30 (UKMTO, unattributed); Iran's navy claims 13 tankers exploded east of Hormuz over two nights (unverified); JMIC counts 22+ vessels struck in December. Houthi attacks on Saudi energy sites. No strike on UAE land - context only (a land strike would pause all UAE buys)",
+      "title": "Gulf shipping: VLCC MT Al Faya (bound for Fujairah) hit near Hormuz Jan 1, 3 crew missing; a drone hit MV Ocean Freedom (one sailor killed); car carrier hit off Fujairah Dec 30; JMIC counts 22+ vessels struck since early December and expects more",
       "targets": [
         "uae"
       ],
@@ -94,21 +94,6 @@
       "source": "https://www.wam.ae/en (\"Emirates NBD signs purchase agreement to acquire ICD's entire Dubai Islamic Bank stake in share swap\", Dec 23 2026); https://www.thenationalnews.com/business/banking/2026/12/23/dubai-consolidates-banks-as-emirates-nbd-moves-to-take-majority-stake-in-dib/; https://enterpriseam.com (Dec 25, 2026: ENBD EGM Jan 14)"
     },
     {
-      "id": "us-new-year-2027-01-01",
-      "type": "macro",
-      "title": "US markets closed Fri Jan 1 (no ETF flows); US jobless claims moved to Thu Dec 31 13:30 UTC - holiday-thin crypto trading into the Jan 1 contribution",
-      "targets": [
-        "crypto"
-      ],
-      "start_utc": "2026-12-31T13:30:00Z",
-      "end_utc": "2027-01-02T00:00:00Z",
-      "window_before_h": 0,
-      "window_after_h": 0,
-      "gate": "info",
-      "pinned_price": null,
-      "source": "https://www.cnbc.com/2026/12/24/stock-market-next-week-outlook-for-dec-28-2026-jan-1-2027.html"
-    },
-    {
       "id": "dfsa-fiat-token-2027-01-01",
       "type": "venue",
       "title": "DFSA (DIFC) 'fiat crypto token' reserve test takes effect Jan 1: reserves must be fully in the pegged currency - analysts say USDT's mix likely falls outside (not a ban; DIFC only; Binance's ADGM/VARA rules unchanged)",
@@ -122,21 +107,6 @@
       "gate": "info",
       "pinned_price": null,
       "source": "https://crypto.news/dubais-financial-center-tightens-stablecoin-reserve-rules-for-2027/"
-    },
-    {
-      "id": "uae-new-year-2027-01-01",
-      "type": "macro",
-      "title": "UAE trading holiday Fri Jan 1, 2027 (CMA announcement after consulting ADX/DFM, ~Dec 24); last session of 2026 Thu Dec 31, markets reopen Mon Jan 4",
-      "targets": [
-        "uae"
-      ],
-      "start_utc": "2026-12-31T20:00:00Z",
-      "end_utc": "2027-01-01T20:00:00Z",
-      "window_before_h": 0,
-      "window_after_h": 0,
-      "gate": "info",
-      "pinned_price": null,
-      "source": "CMA holiday announcement (~Dec 24, 2026; via verifier); https://gulfnews.com/uae/uae-new-year-holiday-2027-public-private-sectors-1.500782147"
     },
     {
       "id": "senate-psi-records-2027-01-04",
@@ -261,19 +231,80 @@
     {
       "id": "us-iran-strike-watch",
       "type": "geopolitical",
-      "title": "US weighing a new round of major strikes on Iran (NYT, Dec 31); Trump: 'nothing imminent'. Iran: 'ready for war', US-linked regional infrastructure would be targets. Unexplained blasts near Bandar Abbas/Qeshm/Bushehr/Isfahan Jan 1 (CENTCOM: no US strikes). Weekend headline risk while US markets are closed. Re-check WAM/MoD/UKMTO before the UAE open Jan 4; a strike on UAE land pauses all UAE buys",
+      "title": "US-Israel strikes on Iran RESUMED Jan 1-2 (Trump announced; Tehran, Mashhad, commanders, missile sites; CNN: a multi-day operation expected). Iran retaliated with missiles and drones at Saudi Arabia, Kuwait, Qatar, Israel and the UAE. Crypto trades through the weekend; US markets reopen Mon Jan 4 14:30 UTC",
       "targets": [
         "uae",
         "crypto"
       ],
       "start_utc": "2026-12-31T00:00:00Z",
-      "end_utc": "2027-01-08T00:00:00Z",
+      "end_utc": "2027-01-15T00:00:00Z",
       "window_before_h": 0,
       "window_after_h": 0,
       "gate": "info",
       "pinned_price": null,
-      "source": "https://www.bloomberg.com/news/articles/2026-12-31/trump-weighs-fresh-round-of-major-strikes-on-iran-nyt-says; https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+      "source": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes; https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
+    },
+    {
+      "id": "uae-land-strike-2027-01-02",
+      "type": "geopolitical",
+      "title": "Iranian missiles and drones at the UAE on Jan 2: air defences intercepted them (MoD: no direct hit on a facility), but debris hit a building in Nad Al Sheba, Dubai - one killed, two injured (Dubai Media Office). UAE airspace briefly partly closed. Event table: strike on UAE land -> ALL new UAE buys paused (conservative reading: interception debris, not a direct hit). Re-check daily; lift only after several quiet days",
+      "targets": [
+        "uae"
+      ],
+      "start_utc": "2027-01-02T00:00:00Z",
+      "end_utc": "2027-01-11T00:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "block_new_buys",
+      "pinned_price": null,
+      "source": "https://www.thenationalnews.com/news/uae/2027/01/02/one-killed-and-two-injured-in-dubai-after-intercepted-debris-hits-building/; https://www.aninews.in/news/world/middle-east/indian-national-killed-by-interception-debris-in-dubai-as-us-israel-strikes-and-iranian-retaliation-spread-across-gulf20270102110635/"
+    },
+    {
+      "id": "binance-wallet-relay-2027-01-01",
+      "type": "venue",
+      "title": "Binance WALLET (the separate self-custody Web3 wallet, not the exchange) suspended its Relay bridge route after a ~$10.9M exploit at Relay, a third-party bridge; Binance found no losses among its bridge users. Exchange spot, Convert and withdrawals not affected. Only if you ever used Binance Wallet bridges: revoke Relay approvals in Approval Management",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2027-01-01T00:00:00Z",
+      "end_utc": "2027-01-10T00:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://www.brecorder.com/news/40456349/binance-wallet-suspends-crypto-relay-services-after-security-incident"
+    },
+    {
+      "id": "ios-d0wnp0ur-2027-01-01",
+      "type": "venue",
+      "title": "Binance security alert (Jan 1): the 'd0wnp0ur' exploit kit targets Safari on iOS/iPadOS 27.0-27.2.1 - visiting a hacked site can steal logged-in session cookies. Update to iOS 27.3.1 or later before logging in to Binance, avoid unknown links, log out and back in, keep the withdrawal whitelist on",
+      "targets": [
+        "crypto"
+      ],
+      "start_utc": "2027-01-01T00:00:00Z",
+      "end_utc": "2027-01-31T00:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://www.cryptotimes.io/2027/01/02/binance-warns-iphone-ipad-users-to-update-over-d0wnp0ur-ios-exploit/; https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit"
+    },
+    {
+      "id": "oil-futures-reopen-2027-01-03",
+      "type": "macro",
+      "title": "Oil futures reopen Sun Jan 3 ~23:00 UTC - the first exchange reaction to the resumed strikes (Brent settled $90.33 Dec 31; weekend WTI quotes ~+8%). Gulf stock markets (Kuwait, Qatar, Saudi) open Sun Jan 3 from ~06:00 UTC",
+      "targets": [
+        "crypto",
+        "uae"
+      ],
+      "start_utc": "2027-01-03T06:00:00Z",
+      "end_utc": "2027-01-04T06:00:00Z",
+      "window_before_h": 0,
+      "window_after_h": 0,
+      "gate": "info",
+      "pinned_price": null,
+      "source": "https://piqmarkets.com/story/us-and-israeli-strikes-on-iran-lift-wti-nearly-8-in-weekend-trading"
     }
   ],
-  "generated_at_utc": "2027-01-01T07:18:32+00:00"
+  "generated_at_utc": "2027-01-02T07:20:07+00:00"
 }
