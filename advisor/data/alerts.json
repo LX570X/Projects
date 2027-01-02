@@ -1,29 +1,17 @@
 {
- "generated_at_utc": "2027-01-02T07:21:55+00:00",
+ "generated_at_utc": "2027-01-02T11:08:40+00:00",
  "alerts": [
   {
-   "ticker": "BINANCE",
+   "ticker": "XRPUSDT",
    "severity": "info",
-   "type": "venue_health",
-   "msg": "BINANCE venue checks back to normal (was warn)."
+   "type": "big_move",
+   "msg": "XRPUSDT moved -4.1% in the last day (now 0.7203 USD)"
   },
   {
-   "ticker": "*",
+   "ticker": "AVAXUSDT",
    "severity": "info",
-   "type": "event_gate",
-   "msg": "Event window open: Binance WALLET (the separate self-custody Web3 wallet, not the exchange) suspended its Relay bridge route after a ~$10.9M exploit at Relay, a third-party bridge; Binance found no losses among its bridge users. Exchange spot, Convert and withdrawals not affected. Only if you ever used Binance Wallet bridges: revoke Relay approvals in Approval Management (binance-wallet-relay-2027-01-01) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
-  },
-  {
-   "ticker": "*",
-   "severity": "info",
-   "type": "event_gate",
-   "msg": "Event window open: Binance security alert (Jan 1): the 'd0wnp0ur' exploit kit targets Safari on iOS/iPadOS 27.0-27.2.1 - visiting a hacked site can steal logged-in session cookies. Update to iOS 27.3.1 or later before logging in to Binance, avoid unknown links, log out and back in, keep the withdrawal whitelist on (ios-d0wnp0ur-2027-01-01) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
-  },
-  {
-   "ticker": "*",
-   "severity": "info",
-   "type": "event_gate",
-   "msg": "Event window open: Iranian missiles and drones at the UAE on Jan 2: air defences intercepted them (MoD: no direct hit on a facility), but debris hit a building in Nad Al Sheba, Dubai - one killed, two injured (Dubai Media Office). UAE airspace briefly partly closed. Event table: strike on UAE land -> ALL new UAE buys paused (conservative reading: interception debris, not a direct hit). Re-check daily; lift only after several quiet days (uae-land-strike-2027-01-02) \u2014 new buys blocked for EMAAR, EMIRATESNBD, DIB, SALIK, DEWA, TALABAT +12 more"
+   "type": "big_move",
+   "msg": "AVAXUSDT moved -5.9% in the last day (now 5.291 USD)"
   }
  ]
 }

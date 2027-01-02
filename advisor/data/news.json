@@ -1,6 +1,30 @@
 {
- "generated_at_utc": "2027-01-02T07:21:54+00:00",
+ "generated_at_utc": "2027-01-02T11:08:20+00:00",
  "items": [
+  {
+   "id": "cbaa246a2219",
+   "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+   "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2027-01-02T08:51:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2027-01-02T11:08:20+00:00"
+  },
+  {
+   "id": "b56771119c13",
+   "title": "China proposes AI law requiring companies to keep systems under control",
+   "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "source_tier": "secondary",
+   "published_utc": "2027-01-02T07:31:00+00:00",
+   "tags": [],
+   "tickers": [],
+   "feed": "cointelegraph",
+   "first_seen_utc": "2027-01-02T11:08:20+00:00"
+  },
   {
    "id": "9d33f83ac13e",
    "title": "Farnborough Airport Arrivals",
@@ -10490,30 +10514,6 @@
    "tickers": [],
    "feed": "gnews_uae",
    "first_seen_utc": "2026-12-29T07:10:46+00:00"
-  },
-  {
-   "id": "e09410abd732",
-   "title": "Algorhythm Holdings (RIME) says JV won US$48M fab contract",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUlA4LVQ0YWI4VVRnUFVwYnlKV1Z0RGJROFAtRVRrbThNXzZ4WGFTLU1qMFV1UnI4NnpHQTZ5TTJxcGs5WWdsbzdMQTFFaXFoRkpvZ2tvb2RianhiQUE1dkRrRU1GVTR2Qlc1N2VuZWhsbWNCUnhpS3JTVVFDX24zMXZXUXp1eS05VUl5WW1OcGtSQQ?oc=5",
-   "source": "Mugglehead Investment Magazine",
-   "source_tier": "tertiary",
-   "published_utc": "2026-12-28T14:07:06+00:00",
-   "tags": [],
-   "tickers": [],
-   "feed": "gnews_uae",
-   "first_seen_utc": "2026-12-29T07:10:46+00:00"
-  },
-  {
-   "id": "3df9346a5776",
-   "title": "5 defining events that shaped the crypto industry in 2026 | The Moon Show",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBCZVAwYzNnSldBNEx2WUcxa3VBSnhNVDkxWXhDTnlTOWd4N18zYnBnLXJHVHVLcDZfR3R3?oc=5",
-   "source": "Howl.Link",
-   "source_tier": "tertiary",
-   "published_utc": "2026-12-28T14:03:46+00:00",
-   "tags": [],
-   "tickers": [],
-   "feed": "gnews_binance",
-   "first_seen_utc": "2026-12-29T07:10:46+00:00"
   }
  ],
  "feeds": {
@@ -10538,24 +10538,24 @@
    "error": null
   },
   "gnews_binance": {
-   "ok": true,
-   "count": 40,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "gnews_tether": {
-   "ok": true,
-   "count": 10,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "gnews_uae": {
-   "ok": true,
-   "count": 36,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "gnews_gulf": {
-   "ok": true,
-   "count": 100,
-   "error": null
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   }
  }
 }
