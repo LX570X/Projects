@@ -1,41 +1,29 @@
 {
- "generated_at_utc": "2027-01-02T07:10:54+00:00",
+ "generated_at_utc": "2027-01-02T07:21:55+00:00",
  "alerts": [
   {
    "ticker": "BINANCE",
    "severity": "info",
    "type": "venue_health",
-   "msg": "BINANCE venue warning: 3 venue headlines from 3 sources in 6h."
+   "msg": "BINANCE venue checks back to normal (was warn)."
   },
   {
-   "ticker": "BTCUSDT",
+   "ticker": "*",
    "severity": "info",
-   "type": "big_move",
-   "msg": "BTCUSDT moved -4.9% in the last day (now 46959.8 USD)"
+   "type": "event_gate",
+   "msg": "Event window open: Binance WALLET (the separate self-custody Web3 wallet, not the exchange) suspended its Relay bridge route after a ~$10.9M exploit at Relay, a third-party bridge; Binance found no losses among its bridge users. Exchange spot, Convert and withdrawals not affected. Only if you ever used Binance Wallet bridges: revoke Relay approvals in Approval Management (binance-wallet-relay-2027-01-01) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
   },
   {
-   "ticker": "ETHUSDT",
+   "ticker": "*",
    "severity": "info",
-   "type": "big_move",
-   "msg": "ETHUSDT moved -4.6% in the last day (now 1527.37 USD)"
+   "type": "event_gate",
+   "msg": "Event window open: Binance security alert (Jan 1): the 'd0wnp0ur' exploit kit targets Safari on iOS/iPadOS 27.0-27.2.1 - visiting a hacked site can steal logged-in session cookies. Update to iOS 27.3.1 or later before logging in to Binance, avoid unknown links, log out and back in, keep the withdrawal whitelist on (ios-d0wnp0ur-2027-01-01) \u2014 for information for BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT, DOGEUSDT +5 more"
   },
   {
-   "ticker": "SOLUSDT",
+   "ticker": "*",
    "severity": "info",
-   "type": "big_move",
-   "msg": "SOLUSDT moved -4.4% in the last day (now 57.5 USD)"
-  },
-  {
-   "ticker": "DOGEUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "DOGEUSDT moved -5.8% in the last day (now 0.0438 USD)"
-  },
-  {
-   "ticker": "ADAUSDT",
-   "severity": "info",
-   "type": "big_move",
-   "msg": "ADAUSDT moved -4.9% in the last day (now 0.1195 USD)"
+   "type": "event_gate",
+   "msg": "Event window open: Iranian missiles and drones at the UAE on Jan 2: air defences intercepted them (MoD: no direct hit on a facility), but debris hit a building in Nad Al Sheba, Dubai - one killed, two injured (Dubai Media Office). UAE airspace briefly partly closed. Event table: strike on UAE land -> ALL new UAE buys paused (conservative reading: interception debris, not a direct hit). Re-check daily; lift only after several quiet days (uae-land-strike-2027-01-02) \u2014 new buys blocked for EMAAR, EMIRATESNBD, DIB, SALIK, DEWA, TALABAT +12 more"
   }
  ]
 }
