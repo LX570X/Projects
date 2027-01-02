@@ -15,7 +15,8 @@
       "window_after_h": 0,
       "gate": "not_rated",
       "pinned_price": 15.0,
-      "source": "https://www.khaleejtimes.com/business/emaar-closes-in-on-full-ownership-of-emaar-development; https://www.emaar.com/en/investor-relations/emaar-development-acquisition-offer"
+      "source": "https://www.khaleejtimes.com/business/emaar-closes-in-on-full-ownership-of-emaar-development; https://www.emaar.com/en/investor-relations/emaar-development-acquisition-offer",
+      "plain": "Emaar Properties is buying the whole company at a fixed price"
     },
     {
       "id": "uae-waters-tanker-strikes",
@@ -60,7 +61,8 @@
       "window_after_h": 0,
       "gate": "block_new_buys",
       "pinned_price": null,
-      "source": "https://gazewire.com/economy/fab-shareholders-back-aed15-billion-rights-issue-for-growth; https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-board-approves-proposed-aed-15-billion-rights-issue"
+      "source": "https://gazewire.com/economy/fab-shareholders-back-aed15-billion-rights-issue-for-growth; https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-board-approves-proposed-aed-15-billion-rights-issue",
+      "plain": "FAB is about to sell new shares cheaply, which pulls its price down"
     },
     {
       "id": "binance-kucoin-eu-2027-01-07",
@@ -91,7 +93,8 @@
       "window_after_h": 0,
       "gate": "block_new_buys",
       "pinned_price": null,
-      "source": "https://www.wam.ae/en (\"Emirates NBD signs purchase agreement to acquire ICD's entire Dubai Islamic Bank stake in share swap\", Dec 23 2026); https://www.thenationalnews.com/business/banking/2026/12/23/dubai-consolidates-banks-as-emirates-nbd-moves-to-take-majority-stake-in-dib/; https://enterpriseam.com (Dec 25, 2026: ENBD EGM Jan 14)"
+      "source": "https://www.wam.ae/en (\"Emirates NBD signs purchase agreement to acquire ICD's entire Dubai Islamic Bank stake in share swap\", Dec 23 2026); https://www.thenationalnews.com/business/banking/2026/12/23/dubai-consolidates-banks-as-emirates-nbd-moves-to-take-majority-stake-in-dib/; https://enterpriseam.com (Dec 25, 2026: ENBD EGM Jan 14)",
+      "plain": "Emirates NBD is taking over DIB, and shareholders vote on 14 January"
     },
     {
       "id": "dfsa-fiat-token-2027-01-01",
@@ -151,7 +154,8 @@
       "window_after_h": 12,
       "gate": "block_new_buys",
       "pinned_price": null,
-      "source": "https://www.bls.gov/schedule/news_release/cpi.htm"
+      "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "plain": "US inflation report"
     },
     {
       "id": "genius-act-2027-01-18",
@@ -181,7 +185,8 @@
       "window_after_h": 12,
       "gate": "block_new_buys",
       "pinned_price": null,
-      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "plain": "US interest rate decision"
     },
     {
       "id": "tether-q4-attestation",
@@ -257,7 +262,8 @@
       "window_after_h": 0,
       "gate": "block_new_buys",
       "pinned_price": null,
-      "source": "https://www.thenationalnews.com/news/uae/2027/01/02/one-killed-and-two-injured-in-dubai-after-intercepted-debris-hits-building/; https://www.aninews.in/news/world/middle-east/indian-national-killed-by-interception-debris-in-dubai-as-us-israel-strikes-and-iranian-retaliation-spread-across-gulf20270102110635/"
+      "source": "https://www.thenationalnews.com/news/uae/2027/01/02/one-killed-and-two-injured-in-dubai-after-intercepted-debris-hits-building/; https://www.aninews.in/news/world/middle-east/indian-national-killed-by-interception-debris-in-dubai-as-us-israel-strikes-and-iranian-retaliation-spread-across-gulf20270102110635/",
+      "plain": "Dubai was hit by debris from an attack on 2 January"
     },
     {
       "id": "binance-wallet-relay-2027-01-01",

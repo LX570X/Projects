@@ -1,5 +1,50 @@
 # Live Trading Advisor (UAE stocks + Binance crypto)
 
+A daily helper that answers three questions in plain words: **what should I do
+today, is there a problem at Binance, and is this a good time to buy?** It only advises. You
+make every trade yourself.
+
+**Open the dashboard:** https://claude.ai/artifact/E9P37uw1kWFyavyeeFhSZb
+(opens with your own Claude account)
+
+## How to use it
+
+1. **Open the dashboard** and read the blue part at the top. If there is a to-do
+   list, follow the steps and tap **I did it** or **I skipped it**.
+2. **Look at the three answers** below it: any problem at Binance, buy extra
+   crypto, buy UAE stocks.
+3. **Ignore the rest unless you're curious.** Prices, dates and the meaning of
+   each word are further down; the full tables are folded at the bottom.
+
+You get a phone alert only when there is something to do: the monthly list on the
+1st, a problem at Binance, or a price we planned for on something you own.
+
+### The monthly plan
+
+| Part | AED | What happens to it |
+|---|---|---|
+| UAE stocks | 400 | Stays in the bank until there is a UAE broker account |
+| Bitcoin and Ethereum | 250 | Bought every month, whatever the price |
+| Good chances | 250 | Stays as USDT until something passes the buying rules |
+| Small bets | 100 | Stays as USDT until another coin looks strong |
+
+### What the ratings mean
+
+| On the page | Meaning |
+|---|---|
+| Can buy | Passes every rule today |
+| Paused | The trend is up, but an event blocks new buys; the price may still be too high afterwards |
+| Wait for a dip | Healthy, but too little to gain for the risk at this price |
+| Monthly buy only | Bitcoin and Ethereum: just the small fixed buy |
+| Watch / Not now / Avoid | Unclear / below its average / clearly falling |
+
+The ratings are **not proven yet**. They describe the trend and help avoid bad
+moments; they do not predict prices.
+
+---
+
+# How it works (technical)
+
 A self-updating market advisor:
 
 1. **`.github/workflows/market-data.yml`** runs on GitHub Actions (runners have
@@ -74,6 +119,11 @@ Daily (`market-data`):
 - `data/alert_state.json` — push cooldowns and open venue alerts
 - `reports/latest.md`, `reports/dashboard.html` — human-readable report
 
+The page is built by `build_dashboard.py` (assembly and technical tables),
+`simple_view.py` (the plain-language top) and `ui/page.css` + `ui/page.js`.
+To preview it: `python3 advisor/build_dashboard.py`, then open
+`advisor/reports/dashboard.html`. Tests: `cd advisor && python3 -m unittest`.
+
 Hourly, once enabled (`advisor-sentinel`): `data/sentinel.json` (venue status,
 newly flagged headlines, what was pushed) plus refreshed `external.json`,
 `external_history.csv`, `news.json` and `alert_state.json`. It never writes
@@ -87,6 +137,7 @@ Written by the daily session (inputs to the engine):
   price recaps); feeds the shadow context score only
 - `data/portfolio.json` — holdings, monthly plan, and the `instructions`
   ledger (what the user was told to do, and whether they confirmed it)
+- `data/brief.json` — the news and dates shown on the dashboard, in plain words
 
 ## Measurement tools (run by hand or by the workflow)
 

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "updated": "2027-01-02T10:48:31+00:00",
+  "sub": "There's no rush: any day in January is fine. Everything else waits, because war in the region restarted and no coin passes the buying rules.",
+  "news": [
+    {
+      "title": "War with Iran restarted, and Dubai was hit by debris",
+      "text": "The US and Israel resumed strikes on Iran on 1 and 2 January. Iran fired back at Gulf states. Pieces of an intercepted attack fell on a building in Nad Al Sheba, killing one person and injuring two.",
+      "means": "All new UAE stock buys are paused. The stock prices on this page are from 31 December, before the attack. Follow official NCEMA alerts for your safety.",
+      "source": "The National",
+      "link": "https://www.thenationalnews.com/news/uae/2027/01/02/one-killed-and-two-injured-in-dubai-after-intercepted-debris-hits-building/"
+    },
+    {
+      "title": "Bitcoin fell about 5%",
+      "text": "Crypto trades all weekend, so it reacted first. Many traders who had borrowed money to bet on a rise were forced to sell.",
+      "means": "Your monthly buy stays the same size. Don't add more because the price dropped, and don't sell in a panic.",
+      "source": "CoinSpectator",
+      "link": "https://coinspectator.com/bitcoin-com/2027/01/02/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/"
+    },
+    {
+      "title": "Update your iPhone before you open Binance",
+      "text": "Binance warned about a flaw in Safari on older iOS 27 versions. A hacked website can steal the login of an account you left open.",
+      "means": "Install iOS 27.3.1 or later, then log out of Binance and back in.",
+      "source": "The Crypto Times",
+      "link": "https://www.cryptotimes.io/2027/01/02/binance-warns-iphone-ipad-users-to-update-over-d0wnp0ur-ios-exploit/"
+    },
+    {
+      "title": "A hack hit Binance Wallet's partner, not your account",
+      "text": "About $10.9 million was stolen from Relay, an outside service used inside Binance Wallet. That is a separate app area. Normal Binance accounts were not part of it.",
+      "means": "Nothing to do, unless you have used Binance Wallet to move coins between networks.",
+      "source": "Business Recorder",
+      "link": "https://www.brecorder.com/news/40456349/binance-wallet-suspends-crypto-relay-services-after-security-incident"
+    }
+  ],
+  "dates": [
+    {
+      "when": "2027-01-04T06:00:00Z",
+      "what": "UAE stock market reopens",
+      "means": "New buys are still paused, until it has been quiet for several days"
+    },
+    {
+      "when": "2027-01-08T08:00:00Z",
+      "what": "US jobs report",
+      "time": false,
+      "means": "Prices may jump up or down. Nothing for you to do"
+    },
+    {
+      "when": "2027-01-13T13:30:00Z",
+      "what": "US inflation report",
+      "means": "No extra crypto buys from the day before"
+    },
+    {
+      "when": "2027-01-14T11:00:00Z",
+      "what": "Emirates NBD shareholders vote",
+      "means": "Emirates NBD and DIB stay paused until after it"
+    },
+    {
+      "when": "2027-01-27T19:00:00Z",
+      "what": "US interest rate decision",
+      "means": "No extra buys from the day before"
+    },
+    {
+      "when": "2027-02-01T05:47:00Z",
+      "what": "Your February list arrives",
+      "means": "I'll send it to your phone"
+    }
+  ]
+}

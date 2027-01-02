@@ -7,7 +7,9 @@ clock (main(now=...) pins the clock for tests).
 
 Optional inputs (every one may be missing or malformed; the section that uses
 it is then hidden or says 'not available yet', it never breaks the page):
-  data/portfolio.json   - last confirmation date + pending instruction banner
+  data/portfolio.json   - the instruction to show as the to-do list, the monthly
+                          plan and the questions (see simple_view.py)
+  data/brief.json       - plain-language news and dates (daily session)
   data/external.json    - outside data (Fear & Greed, funding, DXY, ...)
   data/news.json        - latest headlines
   data/calendar.json    - event windows behind the per-asset gates
@@ -23,6 +25,8 @@ import math
 import os
 import sys
 from datetime import date, datetime, timezone, timedelta
+
+import simple_view
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
@@ -386,60 +390,6 @@ def idea_card(s, note=None, unvalidated=False):
 
 
 # ----------------------------------------------------------------- banners
-
-def confirm_banner(book, now):
-    """'Days since you last confirmed your holdings' + pending instruction."""
-    book = _d(book)
-    if not book:
-        return ""
-    dubai_today = (now + DUBAI).date()
-    cands = []
-    fill = _d(_d(book.get("cash")).get("fill"))
-    d = dubai_date(fill.get("as_of"))
-    if d:
-        cands.append((d, "cash balance"))
-    instructions = [i for i in _l(book.get("instructions")) if isinstance(i, dict)]
-    for ins in instructions:
-        d = dubai_date(ins.get("confirmed_at"))
-        if d:
-            cands.append((d, "instruction " + str(ins.get("id") or "")))
-    parts = []
-    if cands:
-        last, what = max(cands, key=lambda c: c[0])
-        days = max(0, (dubai_today - last).days)
-        cls = "banner-crit" if days > 30 else ("banner-warn" if days > 7 else "")
-        parts.append(f"""<div class="banner {cls}" role="status">
-<span class="big">{days} day{'s' if days != 1 else ''}</span>
-<span>since you last confirmed your holdings (last confirmation {esc(last.isoformat())}, {esc(what.strip())}).
-<span class="muted">To reset this, reply with your current balances from Binance Wallet &gt; Overview.</span></span>
-</div>""")
-    else:
-        parts.append('<div class="banner banner-warn" role="status"><span>No confirmed holdings on record yet — '
-                     'reply with your current balances so the advisor works from real numbers.</span></div>')
-
-    pend = []
-    for ins in instructions:
-        if ins.get("confirmed_at") or ins.get("requires_action") is False:
-            continue
-        pend.append((str(ins.get("issued_at") or ""), ins))
-    act = _d(book.get("last_action"))
-    if act.get("action") or act.get("end_state"):
-        status = str(act.get("execution") or "")
-        is_pending = "PENDING" in status.upper() or not status
-        label = "Pending instruction" if is_pending else "Last instruction"
-        parts.append(f"""<div class="banner {'banner-warn' if is_pending else ''}" role="status">
-<span class="chip {'chip-warn' if is_pending else 'chip-hold'}">{esc(label)}</span>
-<span><strong>{esc(act.get('action') or act.get('ticker') or '')}</strong>{(' · issued ' + esc(act['date'])) if act.get('date') else ''}{(' — ' + esc(status)) if status else ''}</span>
-</div>""")
-    elif pend:
-        pend.sort(key=lambda p: p[0], reverse=True)
-        ins = pend[0][1]
-        parts.append(f"""<div class="banner banner-warn" role="status">
-<span class="chip chip-warn">Pending instruction</span>
-<span><strong>{esc(ins.get('end_state') or ins.get('id') or '')}</strong>{(' · issued ' + esc(ins['issued_at'])) if ins.get('issued_at') else ''}</span>
-</div>""")
-    return "\n".join(parts)
-
 
 def context_age_h(ctx, now):
     dt = parse_iso(_d(ctx).get("updated"))
@@ -1026,17 +976,6 @@ def main(now=None):
     eval_html = _safe("eval", eval_section, evaluation)
 
     now = now or datetime.now(timezone.utc)
-    dubai = now + timedelta(hours=4)
-# UAE equities trade MONDAY-FRIDAY. A four-day week was asserted here
-    # from 2026-10-14 to 2026-10-17, because the bar source then held ZERO Friday
-    # bars in 206 spanning a year. REVERTED on 2026-10-17: a SETTLED Friday bar
-    # (2026-10-16) exists for all ten names with a genuine intraday range -
-    # EMIRATESNBD O 31.28 H 31.62 L 30.92 C 31.58 - and there is no Saturday bar.
-    # Friday is a session. The missing year of Fridays is a defect in the source's
-    # historical date stamps, which are separately known to be unstable for recent
-    # bars. Do NOT re-derive the trading calendar from this source's weekday counts.
-    open_uae = dubai.weekday() <= 4 and (10, 0) <= (dubai.hour, dubai.minute) <= (15, 0)
-
     def score_of(s):
         return _num(s.get("score")) or 0.0
 
@@ -1125,50 +1064,27 @@ def main(now=None):
         port_html = (f'<section><p class="eyebrow">Your holdings</p>'
                      f'<div class="ideas">{"".join(cards)}</div></section>')
 
-    # The standing instruction is rendered from the book, NOT from the holdings
-    # list. On 2026-10-13 ETH was exited and holdings went empty, which would have
-    # removed the "Your holdings" card and left the mobile view showing no
-    # instruction at all on the one day it mattered most. An action the user has to
-    # take should not be a side effect of still owning the thing.
-    act_html = ""
-    act = _d(book.get("last_action"))
-    if act.get("end_state"):
-        bits = []
-        for label, key in (("Why", "why"), ("Do not", "do_not"), ("Status", "execution")):
-            if act.get(key):
-                bits.append(f'<p class="idea-note"><strong>{esc(label)}:</strong> {esc(act[key])}</p>')
-        verdict = str(act.get("action") or "").upper()
-        chip = "chip-sell chip-strong" if "SELL" in verdict else (
-            "chip-buy chip-strong" if "BUY" in verdict else "chip-hold")
-        act_html = f"""<section>
-<p class="eyebrow">Do this now — {esc(act.get('date', ''))}</p>
-<div class="idea idea-act{' idea-act-sell' if 'SELL' in verdict or 'CONVERT' in verdict else ''}">
-<div class="idea-head"><span class="chip {chip}">{esc(act.get('action', ''))}</span>
-<strong>{esc(act.get('ticker', ''))}</strong></div>
-<p class="idea-why"><strong>{esc(act['end_state'])}</strong></p>
-{''.join(bits)}
-</div></section>"""
+    def note_for(s):
+        # newest note only, and only if it is recent: asset_notes is an
+        # append-only log, so its first entry can be months old (a July
+        # "Bitcoin reclaims $65K" headline next to a $48k price).
+        best, best_d = None, None
+        for n in _l(notes.get(s["ticker"])):
+            n = _d(n)
+            try:
+                d = datetime.fromisoformat(str(n.get("date"))[:10]).replace(tzinfo=timezone.utc)
+            except ValueError:
+                continue
+            if n.get("headline") and (best_d is None or d >= best_d):
+                best, best_d = n, d
+        if best is None or (now - best_d).days > NOTE_MAX_AGE_DAYS:
+            return None
+        return f"{best_d:%d %b}: {best.get('headline')}"
 
     ideas_html = ""
     if buys or sells:
         picks = buys[:4] + sells[:3]
 
-        def note_for(s):
-            # newest note only, and only if it is recent: asset_notes is an
-            # append-only log, so its first entry can be months old (a July
-            # "Bitcoin reclaims $65K" headline next to a $48k price).
-            best, best_d = None, None
-            for n in _l(notes.get(s["ticker"])):
-                n = _d(n)
-                try:
-                    d = datetime.fromisoformat(str(n.get("date"))[:10]).replace(tzinfo=timezone.utc)
-                except ValueError:
-                    continue
-                if n.get("headline") and (best_d is None or d >= best_d):
-                    best, best_d = n, d
-            if best is None or (now - best_d).days > NOTE_MAX_AGE_DAYS:
-                return None
-            return f"{best_d:%d %b}: {best.get('headline')}"
         cards = "\n".join(idea_card(s, note_for(s), is_unvalidated(s, verdicts) and "BUY" in s["signal"])
                           for s in picks)
         any_unv = any(is_unvalidated(s, verdicts) and "BUY" in s["signal"] for s in picks)
@@ -1324,9 +1240,7 @@ volatile — <strong>check the story before touching anything here</strong>. The
                     f'<p class="ctx-updated">News context updated {esc(ctx.get("updated", ""))}</p></section>')
 
     # ---- 2026-12 additions (each optional; a failure hides only that section)
-    banners = "\n".join(x for x in (_safe("confirm banner", confirm_banner, book, now),
-                                    _safe("stale banner", stale_banner, ctx, now)) if x)
-    banners_html = f'<div class="banners">{banners}</div>' if banners else ""
+    stale_html = _safe("stale banner", stale_banner, ctx, now)
     regime_html = _safe("regime", regime_card, sig, external, now)
     cond_cards = [x for x in (_safe("venue", venue_card, sig, sentinel, now),
                               _safe("gates", gates_card, sig, signals, calendar, now)) if x]
@@ -1353,227 +1267,54 @@ at the 20-day swing low; targets are 2× and 4×ATR. Size positions so that a st
     engine_v = str(sig.get("engine_version") or "")
     engine_txt = f" · engine {esc(engine_v[:7])}" if engine_v else ""
 
+    brief = load("brief.json", {})
+    top_html, body_html, chart_json = simple_view.build(sig, snap, book, brief, calendar, evaluation, now, notes)
+
+    def fold(title, sub, *parts):
+        inner = "\n".join(p for p in parts if p)
+        return (f'<details class="fold"><summary><span>{esc(title)}<small>{esc(sub)}</small></span></summary>'
+                f'<div class="tech">{inner}</div></details>') if inner else ""
+
+    folds = "".join((
+        fold("Full rating tables", "Scores, stops, targets and trends for every coin and stock",
+             "<p>These words describe the price trend. They are not orders. SELL on Bitcoin or Ethereum means "
+             "\"don't buy extra\": it doesn't cancel the monthly buy, and you don't need to convert what you already have.</p>",
+             section_table('crypto', 'Crypto (Binance)', 'Prices in USD (USDT pairs), daily bars, sorted by score.'),
+             section_table('stock', 'UAE stocks (DFM and ADX)', 'Prices in AED, sorted by score.')),
+        fold("Trade ideas and position size", "Entry, stop and target, and how much a budget can risk", calc_html, ideas_html, watch_html),
+        fold("Market conditions and safety checks", "Outside data, the Binance check and every event being tracked", cond_html),
+        fold("News and alerts", "Headlines, context notes and the changes since the last run", alerts_html, ctx_html, news_html),
+        fold("Do the ratings work?", "The track record of the ratings and of the forecasts", eval_html, fc_html),
+        fold("Biggest movers on Binance", "Not part of your plan; for curiosity only", scanner_html),
+        fold("Data health and method", "Where the numbers come from and how ratings are made", health_html,
+             f'<section><p class="eyebrow">How the ratings are made</p>{method_html}'
+             f'<p class="ctx-updated">Signals computed {esc(sig.get("generated_at_utc", ""))} UTC; '
+             f'data as of {esc(snap.get("fetched_at_utc", ""))}{engine_txt}</p></section>'),
+    ))
+    def ui(name):
+        with open(os.path.join(HERE, "ui", name), encoding="utf-8") as f:
+            return f.read()
+    css, js = ui("page.css"), ui("page.js")
     doc = f"""<title>UAE + Crypto Trading Advisor</title>
+<meta name="claude:search" content="A daily personal money page for Bitcoin, other coins on Binance, and UAE stocks. It shows one clear to-do list, whether money on Binance looks safe, if it is a good day to buy, short news in plain words, price charts against the 50-day average, a monthly savings plan and dates to watch. Blue and white, made for a phone. Also known as the trading dashboard or trading desk.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap">
 <style>
-:root {{
-  color-scheme: light;
-  --page: #f9f9f7; --surface: #fcfcfb; --ink: #0b0b0b; --ink-2: #52514e;
-  --muted: #898781; --grid: #e1e0d9; --border: rgba(11,11,11,0.10);
-  --accent: #2a78d6; --good: #0ca30c; --good-text: #006300;
-  --warn: #fab219; --warn-text: #7a4f00; --crit: #d03b3b;
-}}
-@media (prefers-color-scheme: dark) {{
-  :root:not([data-theme="light"]) {{
-    color-scheme: dark;
-    --page: #0d0d0d; --surface: #1a1a19; --ink: #ffffff; --ink-2: #c3c2b7;
-    --muted: #898781; --grid: #2c2c2a; --border: rgba(255,255,255,0.10);
-    --accent: #3987e5; --good: #0ca30c; --good-text: #0ca30c;
-    --warn: #fab219; --warn-text: #fab219; --crit: #e66767;
-  }}
-}}
-:root[data-theme="dark"] {{
-  color-scheme: dark;
-  --page: #0d0d0d; --surface: #1a1a19; --ink: #ffffff; --ink-2: #c3c2b7;
-  --muted: #898781; --grid: #2c2c2a; --border: rgba(255,255,255,0.10);
-  --accent: #3987e5; --good: #0ca30c; --good-text: #0ca30c;
-  --warn: #fab219; --warn-text: #fab219; --crit: #e66767;
-}}
-* {{ box-sizing: border-box; }}
-body {{ background: var(--page); color: var(--ink);
-  font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
-  margin: 0; padding: 32px 20px 60px; }}
-main {{ max-width: 1060px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px; }}
-.eyebrow {{ font-size: 12px; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase;
-  color: var(--muted); margin: 0 0 6px; }}
-h1 {{ font-size: 30px; margin: 0 0 4px; letter-spacing: -0.01em; text-wrap: balance; }}
-.asof {{ color: var(--ink-2); margin: 0; }}
-.pills {{ display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }}
-.pill {{ border: 1px solid var(--border); background: var(--surface); border-radius: 999px;
-  padding: 4px 12px; font-size: 13px; color: var(--ink-2); }}
-.pill .dot {{ display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }}
-.dot-open {{ background: var(--good); }} .dot-closed {{ background: var(--muted); }}
-.section-sub {{ margin: 0 0 12px; color: var(--ink-2); }}
-.table-wrap {{ overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }}
-table {{ border-collapse: collapse; width: 100%; min-width: 860px; }}
-table.sig-ext {{ min-width: 0; }}
-table.sig-ext .spark {{ width: 84px; height: 26px; }}
-table.sig-ext .sub, table.sig-ext .asset-name {{ white-space: normal; max-width: 160px; }}
-table.sig-ext .sub.hint {{ white-space: nowrap; }}
-th, td {{ text-align: left; padding: 9px 12px; border-top: 1px solid var(--grid); white-space: nowrap; }}
-table.sig-ext th, table.sig-ext td {{ padding: 9px 8px; }}
-thead th {{ border-top: 0; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em;
-  color: var(--muted); font-weight: 600; }}
-.th-sub {{ display: block; font-size: 10px; text-transform: none; letter-spacing: 0; font-weight: 400; }}
-tbody tr:hover {{ background: color-mix(in srgb, var(--accent) 6%, transparent); }}
-td.num, th.num {{ text-align: right; font-variant-numeric: tabular-nums; }}
-.unit {{ color: var(--muted); font-size: 12px; margin-left: 4px; }}
-.asset-name {{ display: block; color: var(--muted); font-size: 12px; font-weight: 400; }}
-.sub {{ display: block; color: var(--muted); font-size: 11.5px; font-weight: 400; margin-top: 2px; }}
-.muted {{ color: var(--muted); }} .small {{ font-size: 13px; margin: 4px 0; }}
-.na {{ color: var(--muted); font-style: italic; font-weight: 400; }}
-.live-hint {{ color: var(--accent); }}
-.rr-low {{ color: var(--warn-text); }}
-.shadow {{ color: var(--ink-2); font-style: italic; }}
-.pin-cell {{ text-align: center !important; color: var(--accent); font-size: 13px; }}
-.chip {{ display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 12px;
-  font-weight: 700; letter-spacing: 0.02em; }}
-.chip-sm {{ font-size: 11px; padding: 1px 7px; font-weight: 600; vertical-align: 1px; }}
-.chip-buy {{ background: color-mix(in srgb, var(--good) 16%, transparent); color: var(--good-text); }}
-.chip-sell {{ background: color-mix(in srgb, var(--crit) 14%, transparent); color: var(--crit); }}
-.chip-hold {{ background: color-mix(in srgb, var(--muted) 16%, transparent); color: var(--ink-2); }}
-.chip-warn {{ background: color-mix(in srgb, var(--warn) 24%, transparent); color: var(--warn-text); }}
-.chip-pin {{ background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); }}
-.chip-strong {{ outline: 1.5px solid currentColor; }}
-.delta-up {{ color: var(--good-text); }} .delta-down {{ color: var(--crit); }}
-.spark-line {{ stroke: var(--accent); stroke-width: 2; }}
-.spark-area {{ fill: color-mix(in srgb, var(--accent) 12%, transparent); }}
-.spark-end {{ fill: var(--accent); }}
-.spark-down .spark-line {{ stroke: var(--crit); }}
-.spark-down .spark-area {{ fill: color-mix(in srgb, var(--crit) 10%, transparent); }}
-.spark-down .spark-end {{ fill: var(--crit); }}
-.ideas {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }}
-.idea {{ background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }}
-.idea-head {{ display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }}
-.idea-why {{ color: var(--ink-2); margin: 8px 0 4px; font-size: 13.5px; }}
-.idea-note {{ color: var(--ink-2); margin: 4px 0; font-size: 13px; font-style: italic; }}
-.gate-note {{ font-style: normal; margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--grid); }}
-.levels {{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 10px; }}
-.lvl-label {{ display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }}
-.lvl-val {{ font-variant-numeric: tabular-nums; font-weight: 600; }}
-ul.watch, ul.alerts, ul.ctx, ul.news {{ margin: 0; padding: 0 0 0 2px; list-style: none;
-  display: flex; flex-direction: column; gap: 8px; }}
-ul.alerts li, ul.watch li, ul.ctx li, ul.news li {{ background: var(--surface); border: 1px solid var(--border);
-  border-radius: 8px; padding: 8px 12px; }}
-.ctx-updated {{ color: var(--muted); font-size: 12px; margin: 8px 0 0; }}
-.idea-act {{ border-width: 2px; border-color: var(--accent); }}
-.idea-act-sell {{ border-color: var(--crit); }}
-.idea-act .idea-why {{ font-size: 17px; }}
-.calc-row {{ display: flex; flex-wrap: wrap; gap: 12px; margin: 4px 0 10px; }}
-.calc-row label {{ display: flex; align-items: center; gap: 8px; background: var(--surface);
-  border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; font-size: 13.5px; color: var(--ink-2); }}
-.calc-row input, .calc-row select {{ font: inherit; color: var(--ink); background: var(--page);
-  border: 1px solid var(--grid); border-radius: 6px; padding: 4px 8px; width: 110px; }}
-.size-line {{ display: block; margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--grid);
-  font-size: 13.5px; color: var(--ink); }}
-.banners {{ display: flex; flex-direction: column; gap: 10px; margin-top: -12px; }}
-.banner {{ display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; background: var(--surface);
-  border: 1px solid var(--border); border-radius: 10px; padding: 10px 16px; color: var(--ink-2); font-size: 14px; }}
-.banner .big {{ font-size: 22px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }}
-.banner-warn {{ border-color: var(--warn); background: color-mix(in srgb, var(--warn) 9%, var(--surface)); }}
-.banner-crit {{ border-color: var(--crit); background: color-mix(in srgb, var(--crit) 8%, var(--surface)); }}
-.banner-crit .big {{ color: var(--crit); }}
-.stack {{ display: flex; flex-direction: column; gap: 14px; }}
-.cards {{ display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }}
-.cards-2 {{ grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }}
-.cards-3 {{ grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); }}
-.card {{ background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; min-width: 0; }}
-.card-warn {{ border: 2px solid var(--warn); }}
-.card-alert {{ border: 2px solid var(--crit); }}
-.card h3 {{ font-size: 16px; margin: 0 0 4px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }}
-.card h4 {{ font-size: 12px; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); margin: 14px 0 6px; }}
-.card .split h4 {{ margin-top: 4px; }}
-.card-sub {{ color: var(--ink-2); font-size: 13px; margin: 0 0 10px; }}
-.split {{ display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }}
-.regime-mkt + .regime-mkt {{ margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--grid); }}
-.regime-head {{ display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 14px; }}
-.regime-head .muted {{ font-size: 12.5px; }}
-ul.flags {{ list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px;
-  font-size: 13.5px; color: var(--ink-2); }}
-.kv {{ display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 14px; margin: 0; font-size: 14px;
-  max-width: 560px; }}
-.kv dt {{ color: var(--ink-2); }}
-.kv dd {{ margin: 0; text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }}
-.kv dd .sub {{ font-weight: 400; }}
-.table-wrap.flat {{ border: 0; border-radius: 0; background: transparent; }}
-table.mini {{ min-width: 0; font-size: 13px; }}
-table.mini th, table.mini td {{ padding: 6px 8px; }}
-table.mini th:first-child, table.mini td:first-child {{ padding-left: 0; }}
-table.mini th:last-child, table.mini td:last-child {{ padding-right: 0; }}
-table.mini thead th {{ font-size: 11px; }}
-table.mini td.wrap {{ white-space: normal; min-width: 120px; }}
-table.ext td {{ vertical-align: top; }}
-table.ext tr:first-child td {{ border-top: 0; }}
-.chg-cell {{ white-space: normal !important; }}
-.show-sm {{ display: none; }}
-.chg {{ display: inline-block; font-size: 12px; color: var(--ink-2); margin-left: 8px; white-space: nowrap; }}
-.chg small {{ color: var(--muted); font-size: 10.5px; }}
-.base-row td {{ color: var(--ink-2); font-style: italic; }}
-.track {{ margin: -4px 0 12px; font-size: 13px; color: var(--ink-2); }}
-ul.news a {{ color: var(--ink); font-weight: 600; text-decoration: none; }}
-ul.news a:hover {{ text-decoration: underline; }}
-ul.news .meta {{ display: block; color: var(--muted); font-size: 12px; margin-top: 2px; }}
-.tier {{ display: inline-block; font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
-  border-radius: 4px; padding: 0 5px; margin-right: 4px; }}
-.tier-primary {{ background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent); }}
-.tier-secondary {{ background: color-mix(in srgb, var(--muted) 18%, transparent); color: var(--ink-2); }}
-.tier-tertiary {{ border: 1px solid var(--grid); color: var(--muted); }}
-.tags {{ display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }}
-.tag {{ font-size: 11px; border: 1px solid var(--border); border-radius: 999px; padding: 0 8px; color: var(--ink-2); }}
-.tag-ticker {{ border-color: color-mix(in srgb, var(--accent) 40%, transparent); color: var(--accent); }}
-details.notes {{ margin-top: 10px; font-size: 13px; color: var(--ink-2); }}
-details.notes summary {{ cursor: pointer; color: var(--accent); }}
-details.notes ul {{ margin: 8px 0 0; padding-left: 18px; }}
-@media (max-width: 700px) {{
-  body {{ padding: 24px 16px 48px; }}
-  .hide-sm {{ display: none; }}
-  .show-sm {{ display: block; }}
-  table.sig-ext td .unit {{ display: none; }}
-  table.sig-ext td.asset, table.sig-ext thead th:first-child {{ position: sticky; left: 0; z-index: 1;
-    background: var(--surface); }}
-  table.mini td.wrap {{ min-width: 0; }}
-  table, table.sig-ext {{ min-width: 0; }}
-  th, td, table.sig-ext th, table.sig-ext td {{ padding: 8px 8px; }}
-  .levels {{ grid-template-columns: repeat(2, 1fr); }}
-  .split {{ grid-template-columns: minmax(0, 1fr); }}
-  .ideas, .cards, .cards-2, .cards-3 {{ grid-template-columns: minmax(0, 1fr); }}
-  .banner .big {{ font-size: 20px; }}
-}}
-@media (max-width: 420px) {{
-  .hide-xs {{ display: none; }}
-}}
-footer {{ color: var(--ink-2); font-size: 13px; border-top: 1px solid var(--grid); padding-top: 16px; }}
-footer p {{ max-width: 72ch; }}
-a {{ color: var(--accent); }}
-:focus-visible {{ outline: 2px solid var(--accent); outline-offset: 2px; }}
-@media (prefers-reduced-motion: no-preference) {{
-  tbody tr {{ transition: background 120ms ease; }}
-}}
-</style>
+{css}</style>
+{top_html}
 <main>
-<header>
-<p class="eyebrow">Live advisor — DFM · ADX · Binance</p>
-<h1>UAE + Crypto Trading Desk</h1>
-<p class="asof">Signals computed {esc(sig.get('generated_at_utc', ''))} UTC · data as of {esc(snap.get('fetched_at_utc', ''))} · {dubai.strftime('%H:%M')} Dubai time{engine_txt}</p>
-<div class="pills">
-<span class="pill"><span class="dot {'dot-open' if open_uae else 'dot-closed'}"></span>UAE market {'OPEN' if open_uae else 'CLOSED'} (Mon–Fri 10:00–15:00 Dubai)</span>
-<span class="pill"><span class="dot dot-open"></span>Crypto 24/7</span>
-<span class="pill" title="The hourly schedule cannot run until the workflow is on the default branch; the daily session refreshes it">Updates daily (~11:10 Dubai)</span>
-</div>
-</header>
-{banners_html}
-{act_html}
-{cond_html}
-{port_html}
-{ideas_html}
-{calc_html}
-{section_table('crypto', 'Crypto — execute on Binance', 'Prices in USD (USDT pairs), daily bars, sorted by score.')}
-{section_table('stock', 'UAE stocks — execute via Al Ramz', 'DFM and ADX listings, prices in AED, sorted by score.')}
-{eval_html}
-{fc_html}
-{scanner_html}
-{watch_html}
-{alerts_html}
-{ctx_html}
-{news_html}
-{health_html}
-<footer>
-<p class="eyebrow">Method &amp; risk</p>
-{method_html}
-<p><strong>This is educational analysis, not licensed financial advice.</strong> Markets can and do
-move against any signal. Execution happens manually in your own Binance and Al Ramz accounts —
-never trade money you cannot afford to lose.</p>
-</footer>
+{f'<div class="band" style="padding-bottom:0"><div class="wrap">{stale_html}</div></div>' if stale_html else ''}
+{f'<div class="band"><div class="wrap">{port_html}</div></div>' if port_html else ''}
+{body_html}
+<section class="band zone" id="details"><div class="wrap"><h2>All the numbers</h2>
+<p>You don't need these to follow the advice. They are here if you want to check how it was made.</p>
+<div class="folds">{folds}</div></div></section>
 </main>
+<footer class="band"><div class="wrap"><p><b>This is educational analysis, not licensed financial advice.</b> Prices can move against any rating.</p>
+<p>You make every trade yourself in your own accounts. Never use money you can't afford to lose.</p></div></footer>
+<script type="application/json" id="chart-data">{chart_json}</script>
+<script>
+{js}</script>
 """
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:

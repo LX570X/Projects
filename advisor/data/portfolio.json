@@ -489,7 +489,8 @@
       "board_going_in": "Crypto board entirely SELL or worse. Under the plan, core_crypto DCA is signal-agnostic (only the BTC/ETH split is signal-driven), so the 250 AED BTC/ETH buy still applies; the opportunity 250 and satellite 100 stay in USDT because nothing qualifies.",
       "uae_400": "Stays in the user's bank, earmarked, until the broker decision is made - per where_the_money_physically_goes.",
       "note_for_the_routine": "Keep the shopping list to ONE short instruction the user can execute in one sitting. Three months of multi-step instructions produced one executed trade."
-    }
+    },
+    "stocks_account_open": false
   },
   "trailing_stop_rule": {
     "adopted": "2026-08-21",
@@ -728,15 +729,6 @@
   "data_notes_live": {
     "IHC": "stale_runs reset to 0 - IHC moved off 360.00 to 354.90, so the pin has cleared after four runs. No longer a concern.",
     "EMAARDEV": "stale_runs 1 at 12.80. Threshold for stocks is 10 runs. Nothing flagged."
-  },
-  "last_action": {
-    "date": "2026-12-01",
-    "ticker": "BINANCE - DEC 1 PLAN",
-    "action": "Do the Dec 1 list",
-    "end_state": "1) Buy 600 AED of USDT on Binance. 2) Convert $34 to BTC and $34 to ETH; keep the rest as USDT. 3) Keep 400 AED in your bank for UAE stocks.",
-    "why": "Monthly plan. BTC and ETH are both below trend, so the split is 50/50; nothing else is rated BUY, so the other 350 AED waits as USDT. Binance safety check today was clean.",
-    "do_not": "If you skipped November's list, don't double up - just do this one. Ignore any 'refund' or 'compensation' messages. Don't use WLFI, USD1 or futures.",
-    "execution": "PENDING - reply 'done' (and say whether you also did November's)"
   },
   "eth_exit": {
     "date": "2026-10-13",
@@ -1265,7 +1257,81 @@
       "requires_action": true,
       "pushed_at": "2027-01-01",
       "confirmed_at": null,
-      "fill": null
+      "fill": null,
+      "title": "your January buy",
+      "when": "Any day this month, once. If you missed earlier months, don't add them.",
+      "steps": [
+        {
+          "do": "Update your iPhone",
+          "note": "Settings, General, Software Update. You need iOS 27.3.1 or later. Then log out of Binance and log in again."
+        },
+        {
+          "do": "Look for warnings in the Binance app",
+          "note": "Stop and tell me in the chat if you see a notice about \"Binance Asia\", or a warning about withdrawals or maintenance. Don't tap Accept first. A message that asks you to move your coins is a scam."
+        },
+        {
+          "do": "Buy 600 AED of USDT",
+          "note": "That is about $163. Use a bank transfer or Aani inside the official app."
+        },
+        {
+          "do": "Convert 34 USDT to Bitcoin (BTC), then 34 USDT to Ethereum (ETH)",
+          "note": "Tap Convert. From: USDT. To: BTC. Then do it again with ETH. Together that is about 250 AED. Leave your other USDT alone."
+        },
+        {
+          "do": "Keep 400 AED in your bank",
+          "note": "This is for UAE stocks, after you open a broker account. Ask me in the chat how."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "2026-12-01-monthly",
+      "about": "2026-12-01-monthly",
+      "text": "Did you do the December list?",
+      "help": "600 AED into USDT, then $34 each of Bitcoin and Ethereum. If you skipped it, that's fine. Don't catch up.",
+      "options": [
+        {
+          "value": "done",
+          "label": "Yes, done"
+        },
+        {
+          "value": "skipped",
+          "label": "No, skipped"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-01-monthly",
+      "about": "2026-11-01-monthly",
+      "text": "Did you do the November list?",
+      "help": "The same amounts as December.",
+      "options": [
+        {
+          "value": "done",
+          "label": "Yes, done"
+        },
+        {
+          "value": "skipped",
+          "label": "No, skipped"
+        }
+      ]
+    },
+    {
+      "id": "q-2026-12-07-a",
+      "about": "usdc-split",
+      "text": "Keep part of your digital dollars as USDC?",
+      "help": "USDC is another digital dollar from a different company. Holding both means one company's trouble can't hit all of it. It's optional.",
+      "options": [
+        {
+          "value": "yes",
+          "label": "Yes"
+        },
+        {
+          "value": "no",
+          "label": "No, keep USDT"
+        }
+      ]
     }
   ]
 }
