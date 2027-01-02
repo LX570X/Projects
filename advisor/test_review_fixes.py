@@ -320,6 +320,30 @@ class WsjIntrusionCoverage(unittest.TestCase):
             self.assertIn("venue", news.tag_item(t, self.WL)[0], t)
 
 
+class WalletThirdPartyAndDeviceAdvisory(unittest.TestCase):
+    """2027-01-02: the Relay exploit inside the self-custody Binance Wallet and
+    Binance's iOS-update warning set venue_health to 'warn' for an exchange user."""
+    WL = {"uae_stocks": [], "crypto": []}
+
+    def test_adjacent_headlines_are_not_exchange_incidents(self):
+        for t in ("Binance Wallet suspends crypto relay services after security incident",
+                  "Binance Wallet suspends Relay after security incident",
+                  "Binance Wallet suspends crucial service after third-party security incident",
+                  "Binance Wallet and Relay Disagree on What Users Should Do After $10.9M Hack",
+                  "Binance Warns iPhone, iPad Users to Update Over d0wnp0ur iOS Exploit",
+                  "350 Million iPhones at Risk from Vulnerability: Binance Urges iOS Users to Update "
+                  "as Hacker Attack Tool \"d0wnp0ur\" Takes Shape"):
+            self.assertNotIn("venue", news.tag_item(t, self.WL)[0], t)
+
+    def test_real_incidents_still_count(self):
+        for t in ("Binance Wallet hacked, users' funds drained",
+                  "Binance halts withdrawals after bridge partner exploit",
+                  "Binance Wallet suffers new exploit as relay partner is drained",
+                  "Binance hacked: exchange urges users to update passwords",
+                  "Binance suspends withdrawals after security incident"):
+            self.assertIn("venue", news.tag_item(t, self.WL)[0], t)
+
+
 class PrevSessionByLocalDate(unittest.TestCase):
     def test_monday_bar_not_merged_away(self):
         import fetch_external as fe

@@ -330,6 +330,16 @@ _NEW_INCIDENT_STRICT = _rx(r"\b(?:new|fresh|another|second|latest)\s+(?:\w+\s+)?
                            r"\bagain\s+(?:\w+\s+){0,1}(?:hack|breach|exploit|attack|halt|suspend|outage|drain|freez|froze)\w*")
 _WITHDRAWAL_HALT = _rx(r"\b(?:halt|suspend|paus|freez|froze|stop|block|disrupt|delay)\w*\s+(?:\w+\s+){0,2}withdrawals?\b|"
                        r"\bwithdrawals?\s+(?:\w+\s+){0,2}(?:halt|suspend|paus|frozen|froze|stop|block|disrupt|delay)\w*")
+# A third-party incident inside the self-custody Binance Wallet ("Binance Wallet
+# suspends Relay after security incident", "... after third-party security
+# incident") is not an exchange incident; nor is Binance WARNING users about a
+# device flaw ("Binance warns iPhone users to update over d0wnp0ur iOS exploit").
+# 2027-01-02: such headlines set venue_health to 'warn'. A withdrawal halt, or a
+# new-incident word, keeps either a venue incident.
+_WALLET_THIRD_PARTY = _rx(r"\bbinance (?:web3 )?wallet\b(?=.*\b(?:third[- ]party|relay|bridges?|partners?|dapps?|protocols?)\b)")
+_DEVICE_ADVISORY = _rx(r"\bbinance (?:warns?|urges?|alerts?|advises?|tells)\b"
+                       r"(?=.*\b(?:iphones?|ipads?|ios|android|apple|safari|chrome|browsers?|devices?)\b)"
+                       r"(?=.*\b(?:updat\w*|patch\w*|exploit\w*|vulnerabilit\w*|flaws?)\b)")
 # "Binance will suspend MUUB deposits, withdrawals and some conversions": a
 # scheduled notice for ONE token (network upgrade, dividend, delisting) - not a
 # venue incident, unless the token is a stablecoin the user holds.
@@ -473,7 +483,9 @@ def tag_item(title, watchlist):
             and not _VENUE_STRONG.search(t) and not re.search(r"\b(USDT|USDC|FDUSD)\b", t)
         recovery = bool(_RECOVERY.search(t)) and not _NEW_INCIDENT_STRICT.search(t) \
             and not _WITHDRAWAL_HALT.search(t)
-        if not (follow_up or retrospective or single_token or recovery):
+        adjacent = bool(_WALLET_THIRD_PARTY.search(t) or _DEVICE_ADVISORY.search(t)) \
+            and not _NEW_INCIDENT_STRICT.search(t) and not _WITHDRAWAL_HALT.search(t)
+        if not (follow_up or retrospective or single_token or recovery or adjacent):
             tags.add("venue")
     if _STABLE_ENTITY.search(t) or _STABLE_CS.search(t) or (_USDT_SOLO.search(t) and _STABLE_RISK.search(t)):
         tags.add("stablecoin")
